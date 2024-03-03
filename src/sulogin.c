@@ -27,7 +27,7 @@
 /*
  * Global variables
  */
-const char *Prog;
+static const char Prog[] = "sulogin";
 
 static char name[BUFSIZ];
 static char pass[BUFSIZ];
@@ -83,7 +83,6 @@ static void catch_signals (unused int sig)
 	tcsetattr (0, TCSANOW, &termio);
 #endif
 
-	Prog = Basename (argv[0]);
 	log_set_progname(Prog);
 	log_set_logfd(stderr);
 	(void) setlocale (LC_ALL, "");
