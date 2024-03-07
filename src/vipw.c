@@ -50,7 +50,7 @@
 /*
  * Global variables
  */
-const char *Prog;
+static const char *Prog;
 
 static const char *filename, *fileeditname;
 static bool filelocked = false;
@@ -470,7 +470,9 @@ int main (int argc, char **argv)
 	bool editshadow = false;
 	bool do_vipw;
 
-	Prog = Basename (argv[0]);
+	do_vipw = (strcmp(Basename(argv[0]), "vigr") != 0);
+
+	Prog = do_vipw ? "vipw" : "vigr";
 	log_set_progname(Prog);
 	log_set_logfd(stderr);
 
@@ -480,9 +482,7 @@ int main (int argc, char **argv)
 
 	process_root_flag ("-R", argc, argv);
 
-	do_vipw = (strcmp (Prog, "vigr") != 0);
-
-	OPENLOG (do_vipw ? "vipw" : "vigr");
+	OPENLOG(Prog);
 
 	{
 		/*
