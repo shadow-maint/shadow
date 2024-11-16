@@ -64,7 +64,7 @@ shadowtcb_status shadowtcb_gain_priv (void)
  * to exit soon.
  */
 #define OUT_OF_MEMORY do { \
-	fprintf(log_get_logfd(), "%s: %s\n", log_get_progname(), strerror(errno)); \
+	fprinte(log_get_logfd(), "%s", log_get_progname()); \
 	(void) fflush (log_get_logfd()); \
 } while (false)
 
