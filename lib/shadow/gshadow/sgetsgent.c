@@ -56,6 +56,9 @@ sgetsgent(const char *s)
 	sgroup.sg_adm = build_list(fields[2]);
 	sgroup.sg_mem = build_list(fields[3]);
 
+	if (sgroup.sg_adm == NULL || sgroup.sg_mem == NULL)
+		return NULL;
+
 	return &sgroup;
 }
 
@@ -66,7 +69,9 @@ build_list(char *s)
 	char    **l;
 	size_t  n;
 
-	l = xastrsep2ls(s, ",");
+	l = astrsep2ls(s, ",");
+	if (l == NULL)
+		return NULL;
 
 	n = lslen(l);
 	if (streq(l[n-1], ""))
