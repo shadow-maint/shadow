@@ -136,6 +136,8 @@ libshadow_la_SOURCES = \
 	memory/memdup/memdup.h \
 	memory/memdup/strndup.c \
 	memory/memdup/strndup.h \
+	memory/memmem/strnprefix.c \
+	memory/memmem/strnprefix.h \
 	memory/memset/memzero.c \
 	memory/memset/memzero.h \
 	memory/strnlen/strnlen.c \

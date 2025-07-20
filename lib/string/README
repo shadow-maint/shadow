@@ -92,11 +92,6 @@ memory/ - memory operations
     strneq_a()
 	Like strneq(), but takes an array.
 
-    strnprefix()  // Unimplemented
-	Return true if a [[gnu::nonstring]] starts with a prefix.
-    STRNPFX()  // Unimplemented
-	Like strnprefix(), but takes an array.
-
     memeq(3)
 	Return true if two blocks of memory are equal.
 
@@ -127,6 +122,13 @@ memory/ - memory operations
 
     memcpy_a()
 	Like memcpy(3), but takes two arrays.
+
+  memmem/ - Memory search
+
+    strnprefix()
+	Return true if a [[gnu::nonstring]] starts with a prefix.
+    strnprefix_a()
+	Like strnprefix(), but takes an array.
 
   strnlen/ - String length
 
