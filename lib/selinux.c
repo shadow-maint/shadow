@@ -240,7 +240,4 @@ int relabel_directory(const char *path)
 	close(fd);
 	return 0;
 }
-
-#else				/* !WITH_SELINUX */
-extern int ISO_C_forbids_an_empty_translation_unit;
 #endif				/* !WITH_SELINUX */
