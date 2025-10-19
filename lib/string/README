@@ -301,10 +301,6 @@ string/ - string operations
     strsep2ls_a()
 	Like strsep2ls(), but take an array.
 
-    astrsep2ls()
-	Variant of strsep2ls() that allocates the array of strings.
-	(But the strings themselves are not duplicated.)
-
   strftime.h
     strftime_a()
 	Like strftime(3), but takes an array.
