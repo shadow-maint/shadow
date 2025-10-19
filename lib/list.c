@@ -1,10 +1,9 @@
-/*
- * SPDX-FileCopyrightText: 1991 - 1994, Julianne Frances Haugh
- * SPDX-FileCopyrightText: 1996 - 1997, Marek Michałkiewicz
- * SPDX-FileCopyrightText: 2003 - 2005, Tomasz Kłoczko
- *
- * SPDX-License-Identifier: BSD-3-Clause
- */
+// SPDX-FileCopyrightText: 1991-1994, Julianne Frances Haugh
+// SPDX-FileCopyrightText: 1996-1997, Marek Michałkiewicz
+// SPDX-FileCopyrightText: 2003-2005, Tomasz Kłoczko
+// SPDX-FileCopyrightText: 2025-2026, Alejandro Colomar <alx@kernel.org>
+// SPDX-License-Identifier: BSD-3-Clause
+
 
 #include "config.h"
 
@@ -16,9 +15,9 @@
 
 #include "alloc/malloc.h"
 #include "defines.h"
+#include "string/strchr/strchrscnt.h"
 #include "string/strcmp/streq.h"
 #include "string/strdup/strdup.h"
-#include "string/strtok/astrsep2ls.h"
 #include "string/strtok/strsep2ls.h"
 
 #undef NDEBUG
@@ -235,12 +234,16 @@ acsv2ls(char *s)
 	char    **l;
 	size_t  n;
 
-	l = astrsep2ls(s, ",", &n);
+	n = strchrscnt(s, ",") + 2;
+
+	l = malloc_T(n, char *);
 	if (l == NULL)
 		return NULL;
 
-	if (streq(l[n-1], ""))
-		l[n-1] = NULL;
+	if (csv2ls(s, n, l) == -1) {
+		free(l);
+		return NULL;
+	}
 
 	return l;
 }
