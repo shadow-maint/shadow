@@ -17,10 +17,6 @@
 #include "string/strtok/strsep2ls.h"
 
 
-// xastrsep2ls - exit-on-error allocate string separate to list-of-strings
-#define xastrsep2ls(s, delim, np)  exit_if_null(astrsep2ls(s, delim, np))
-
-
 ATTR_ACCESS(read_write, 1) ATTR_ACCESS(write_only, 3)
 ATTR_STRING(1) ATTR_STRING(2)
 inline char **astrsep2ls(char *restrict s, const char *restrict delim,
