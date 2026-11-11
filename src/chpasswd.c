@@ -467,9 +467,9 @@ int main (int argc, char **argv)
 
 	process_flags (argc, argv);
 
-	salt = get_salt();
 	process_root_flag ("-R", argc, argv);
 	prefix = process_prefix_flag ("-P", argc, argv);
+	salt = get_salt();
 
 #ifdef USE_PAM
 	if (md5flg || eflg || cflg || prefix[0]) {
