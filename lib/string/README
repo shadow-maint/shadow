@@ -130,7 +130,7 @@ memory/ - memory operations
     strnprefix_a()
 	Like strnprefix(), but takes an array.
 
-  strnlen/ - String length
+  strnlen/ - Nonstring length
 
     strnlen_a()
 	Like strnlen(3), but take an array.
