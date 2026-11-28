@@ -236,12 +236,8 @@ libshadow_la_SOURCES = \
 	string/strchr/strnul.h \
 	string/strcmp/strcaseeq.c \
 	string/strcmp/strcaseeq.h \
-	string/strcmp/strcaseprefix.c \
-	string/strcmp/strcaseprefix.h \
 	string/strcmp/streq.c \
 	string/strcmp/streq.h \
-	string/strcmp/strprefix.c \
-	string/strcmp/strprefix.h \
 	string/strcpy/stpecpy.c \
 	string/strcpy/stpecpy.h \
 	string/strcpy/strtcat.c \
@@ -262,6 +258,10 @@ libshadow_la_SOURCES = \
 	string/strspn/strrcspn.h \
 	string/strspn/strrspn.c \
 	string/strspn/strrspn.h \
+	string/strstr/strcaseprefix.c \
+	string/strstr/strcaseprefix.h \
+	string/strstr/strprefix.c \
+	string/strstr/strprefix.h \
 	string/strtok/stpsep.c \
 	string/strtok/stpsep.h \
 	string/strtok/astrsep2ls.c \

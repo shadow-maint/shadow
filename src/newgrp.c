@@ -35,8 +35,8 @@
 #include "shadowlog.h"
 #include "string/sprintf/stprintf.h"
 #include "string/strcmp/streq.h"
-#include "string/strcmp/strprefix.h"
 #include "string/strdup/strdup.h"
+#include "string/strstr/strprefix.h"
 
 #undef NDEBUG
 #include <assert.h>

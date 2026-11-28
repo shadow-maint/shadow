@@ -15,10 +15,10 @@
 #include "../libsubid/subid.h"
 #include "shadowlog.h"
 #include "string/sprintf/stprintf.h"
-#include "string/strcmp/strcaseprefix.h"
 #include "string/strcmp/streq.h"
-#include "string/strcmp/strprefix.h"
 #include "string/strspn/stpspn.h"
+#include "string/strstr/strcaseprefix.h"
+#include "string/strstr/strprefix.h"
 #include "string/strtok/stpsep.h"
 
 

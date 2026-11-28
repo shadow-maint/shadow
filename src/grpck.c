@@ -29,7 +29,7 @@
 #include "shadowlog.h"
 #include "sssd.h"
 #include "string/strcmp/streq.h"
-#include "string/strcmp/strprefix.h"
+#include "string/strstr/strprefix.h"
 
 #ifdef SHADOWGRP
 #include "sgroupio.h"
