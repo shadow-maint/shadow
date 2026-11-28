@@ -26,7 +26,7 @@ Don't use some libc functions without Really Good Reasons:
 	memcmp(3) would be legitimate for sorting memory.
 
     strncmp(3)
-	Use strneq_a(), or strpfx(), or else,
+	Use strneq_a(), or strprefix(), or else,
 	depending on what you want.
 	The return value of strncmp(3) is confusing,
 	and it is unclear the purpose of its use when you read it.
@@ -92,10 +92,10 @@ memory/ - memory operations
     strneq_a()
 	Like strneq(), but takes an array.
 
-    strnpfx()  // Unimplemented
+    strnprefix()  // Unimplemented
 	Return true if a [[gnu::nonstring]] starts with a prefix.
     STRNPFX()  // Unimplemented
-	Like strnpfx(), but takes an array.
+	Like strnprefix(), but takes an array.
 
     memeq(3)
 	Return true if two blocks of memory are equal.
@@ -177,33 +177,27 @@ string/ - string operations
 
   strstr/ - String search
 
-    stppfx()  // Current name: strprefix()
+    strprefix()
 	Return a pointer to the end of the prefix,
 	or NULL if not found.
 
-    stpsfx()  // Unimplemented
+    strsuffix()  // Unimplemented
 	Return a pointer to the beginning of the suffix,
 	or NULL if not found.
+
+    strcaseprefix()  // Unimplemented
+	Like strprefix(), but ignore upper-/lower-case.
+
+    strcasesuffix()  // Unimplemented
+	Like strsuffix(), but ignore upper-/lower-case.
 
   strcmp/ - String comparison
 
     streq(3)
 	Return true if the strings are equal.
 
-    strpfx()  // Unimplemented
-	Return true if the string starts with a prefix.
-
-    strsfx()  // Unimplemented
-	Return true if the string ends with a suffix.
-
     strcaseeq()
 	Like streq(3), but ignore upper-/lower-case.
-
-    strcasepfx()  // Unimplemented
-	Like strpfx(), but ignore upper-/lower-case.
-
-    strcasesfx()  // Unimplemented
-	Like strsfx(), but ignore upper-/lower-case.
 
   strcpy/ - String copying
 
