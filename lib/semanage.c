@@ -270,16 +270,15 @@ done:
 
 int del_seuser (const char *login_name)
 {
-	semanage_handle_t *handle = NULL;
+	semanage_handle_t *handle;
 	semanage_seuser_key_t *key = NULL;
 	int ret;
 	int exists = 0;
 
-	handle = semanage_init ();
+	handle = semanage_init();
 	if (NULL == handle) {
 		fprintf (log_get_logfd(), _("Cannot init SELinux management\n"));
-		ret = 1;
-		goto done;
+		return 1;
 	}
 
 	ret = semanage_seuser_key_create (handle, login_name, &key);
@@ -338,8 +337,7 @@ int del_seuser (const char *login_name)
 	ret = 0;
 done:
 	semanage_seuser_key_free (key);
-	if (handle)
-		semanage_disconnect (handle);
+	semanage_disconnect (handle);
 	semanage_handle_destroy (handle);
 	return ret;
 }
