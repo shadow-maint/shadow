@@ -58,8 +58,8 @@ static void semanage_error_callback(MAYBE_UNUSED void *_1,
 
 static semanage_handle_t *semanage_init (void)
 {
-	int ret;
-	semanage_handle_t *handle = NULL;
+	int                ret;
+	semanage_handle_t  *handle;
 
 	handle = semanage_handle_create ();
 	if (NULL == handle) {
@@ -98,8 +98,7 @@ static semanage_handle_t *semanage_init (void)
 	return handle;
 
 fail:
-	if (handle)
-		semanage_disconnect (handle);
+	semanage_disconnect (handle);
 	semanage_handle_destroy (handle);
 	return NULL;
 }
