@@ -276,70 +276,55 @@ int del_seuser (const char *login_name)
 	int exists = 0;
 
 	handle = semanage_init();
+	defer {semanage_handle_destroy(handle);}
 	if (NULL == handle) {
 		fprintf (log_get_logfd(), _("Cannot init SELinux management\n"));
 		return 1;
 	}
+	defer {semanage_disconnect(handle);}
 
-	ret = semanage_seuser_key_create (handle, login_name, &key);
+	ret = semanage_seuser_key_create(handle, login_name, &key);
+	defer {semanage_seuser_key_free(key);}
 	if (ret != 0) {
 		fprintf (log_get_logfd(), _("Cannot create SELinux user key\n"));
-		ret = 1;
-		goto done;
+		return 1;
 	}
 
-	ret = semanage_seuser_exists (handle, key, &exists);
-	if (ret < 0) {
+	if (semanage_seuser_exists(handle, key, &exists) < 0) {
 		fprintf (log_get_logfd(), _("Cannot verify the SELinux user\n"));
-		ret = 1;
-		goto done;
+		return 1;
 	}
-
 	if (0 == exists) {
 		fprintf (log_get_logfd(),
 		         _("Login mapping for %s is not defined, OK if default mapping was used\n"),
 		         login_name);
-		ret = 0;  /* probably default mapping */
-		goto done;
+		return 0;  /* probably default mapping */
 	}
 
-	ret = semanage_seuser_exists_local (handle, key, &exists);
-	if (ret < 0) {
+	if (semanage_seuser_exists_local(handle, key, &exists) < 0) {
 		fprintf (log_get_logfd(), _("Cannot verify the SELinux user\n"));
-		ret = 1;
-		goto done;
+		return 1;
 	}
-
 	if (0 == exists) {
 		fprintf (log_get_logfd(),
 		         _("Login mapping for %s is defined in policy, cannot be deleted\n"),
 		         login_name);
-		ret = 0; /* Login mapping defined in policy can't be deleted */
-		goto done;
+		return 0;  /* Login mapping defined in policy can't be deleted */
 	}
 
-	ret = semanage_seuser_del_local (handle, key);
-	if (ret != 0) {
+	if (semanage_seuser_del_local(handle, key) != 0) {
 		fprintf (log_get_logfd(),
 		         _("Could not delete login mapping for %s"),
 		         login_name);
-		ret = 1;
-		goto done;
+		return 1;
 	}
 
-	ret = semanage_commit (handle);
-	if (ret < 0) {
+	if (semanage_commit(handle) < 0) {
 		fprintf (log_get_logfd(), _("Cannot commit SELinux transaction\n"));
-		ret = 1;
-		goto done;
+		return 1;
 	}
 
-	ret = 0;
-done:
-	semanage_seuser_key_free (key);
-	semanage_disconnect (handle);
-	semanage_handle_destroy (handle);
-	return ret;
+	return 0;
 }
 #else				/* !WITH_SELINUX */
 extern int ISO_C_forbids_an_empty_translation_unit;
