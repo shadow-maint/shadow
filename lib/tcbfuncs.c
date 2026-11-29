@@ -247,11 +247,13 @@ static shadowtcb_status
 rmdir_leading(const char *relpath)
 {
 	char  *ind, *path, *p;
-	shadowtcb_status ret = SHADOWTCB_SUCCESS;
 
 	path = aprintf(TCB_DIR "/%s", relpath);
-	if (path == NULL)
-		goto oom;
+	defer {free(path);}
+	if (path == NULL) {
+		OUT_OF_MEMORY;
+		return SHADOWTCB_FAILURE;
+	}
 
 	p = strprefix(path, TCB_DIR "/");
 
@@ -263,18 +265,12 @@ rmdir_leading(const char *relpath)
 				fprinte(log_get_logfd(),
 				        _("%s: Cannot remove directory %s"),
 				        log_get_progname(), path);
-				ret = SHADOWTCB_FAILURE;
+				return SHADOWTCB_FAILURE;
 			}
 			break;
 		}
 	}
-
-	free(path);
-	return ret;
-
-oom:
-	OUT_OF_MEMORY;
-	return SHADOWTCB_FAILURE;
+	return SHADOWTCB_SUCCESS;
 }
 
 static shadowtcb_status move_dir (const char *user_newname, uid_t user_newid)
