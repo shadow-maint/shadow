@@ -154,58 +154,47 @@ static int semanage_user_add (semanage_handle_t *handle,
                              const char *seuser_name,
                              const char *serange)
 {
-	int ret;
-	semanage_seuser_t *seuser = NULL;
+	int                ret;
+	semanage_seuser_t  *seuser = NULL;
 
 	ret = semanage_seuser_create (handle, &seuser);
+	defer {semanage_seuser_free(seuser);}
 	if (ret != 0) {
 		fprintf (log_get_logfd(),
 		         _("Cannot create SELinux login mapping for %s\n"),
 		         login_name);
-		ret = 1;
-		goto done;
+		return 1;
 	}
 
-	ret = semanage_seuser_set_name (handle, seuser, login_name);
-	if (ret != 0) {
+	if (semanage_seuser_set_name(handle, seuser, login_name) != 0) {
 		fprintf (log_get_logfd(), _("Could not set name for %s\n"), login_name);
-		ret = 1;
-		goto done;
+		return 1;
 	}
 
 	if (serange && semanage_mls_enabled(handle)) {
-		ret = semanage_seuser_set_mlsrange (handle, seuser, serange);
-		if (ret != 0) {
+		if (semanage_seuser_set_mlsrange(handle, seuser, serange) != 0) {
 			fprintf (log_get_logfd(),
 			         _("Could not set serange for %s to %s\n"),
 			         login_name, serange);
-			ret = 1;
-			goto done;
+			return 1;
 		}
 	}
 
-	ret = semanage_seuser_set_sename (handle, seuser, seuser_name);
-	if (ret != 0) {
+	if (semanage_seuser_set_sename(handle, seuser, seuser_name) != 0) {
 		fprintf (log_get_logfd(),
 		         _("Could not set SELinux user for %s\n"),
 		         login_name);
-		ret = 1;
-		goto done;
+		return 1;
 	}
 
-	ret = semanage_seuser_modify_local (handle, key, seuser);
-	if (ret != 0) {
+	if (semanage_seuser_modify_local(handle, key, seuser) != 0) {
 		fprintf (log_get_logfd(),
 		         _("Could not add login mapping for %s\n"),
 		         login_name);
-		ret = 1;
-		goto done;
+		return 1;
 	}
 
-	ret = 0;
-done:
-	semanage_seuser_free (seuser);
-	return ret;
+	return 0;
 }
 
 
