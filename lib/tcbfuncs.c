@@ -275,85 +275,81 @@ rmdir_leading(const char *relpath)
 
 static shadowtcb_status move_dir (const char *user_newname, uid_t user_newid)
 {
-	char *olddir = NULL, *newdir = NULL;
-	char *real_old_dir = NULL, *real_new_dir = NULL;
-	char *real_old_dir_rel = NULL, *real_new_dir_rel = NULL;
-	uid_t old_uid, the_newid;
-	struct stat oldmode;
-	shadowtcb_status ret = SHADOWTCB_FAILURE;
+	char         *olddir, *newdir;
+	char         *real_old_dir, *real_new_dir;
+	char         *real_old_dir_rel, *real_new_dir_rel;
+	uid_t        old_uid, the_newid;
+	struct stat  oldmode;
 
-	if (NULL == stored_tcb_user) {
+	if (NULL == stored_tcb_user)
 		return SHADOWTCB_FAILURE;
-	}
+
 	olddir = aprintf(TCB_DIR "/%s", stored_tcb_user);
+	defer {free(olddir);}
 	if (olddir == NULL) {
-		goto out_free_nomem;
+		OUT_OF_MEMORY;
+		return SHADOWTCB_FAILURE;
 	}
 	if (stat (olddir, &oldmode) != 0) {
 		fprinte(log_get_logfd(), _("%s: Cannot stat %s"),
 		        log_get_progname(), olddir);
-		goto out_free;
+		return SHADOWTCB_FAILURE;
 	}
 	old_uid = oldmode.st_uid;
 	the_newid = (user_newid == -1) ? old_uid : user_newid;
-	real_old_dir = shadowtcb_path_existing (stored_tcb_user);
-	if (NULL == real_old_dir) {
-		goto out_free;
-	}
+
+	real_old_dir = shadowtcb_path_existing(stored_tcb_user);
+	defer {free(real_old_dir);}
+	if (NULL == real_old_dir)
+		return SHADOWTCB_FAILURE;
+
 	real_new_dir = shadowtcb_path (user_newname, the_newid);
-	if (NULL == real_new_dir) {
-		goto out_free;
-	}
-	if (streq(real_old_dir, real_new_dir)) {
-		ret = SHADOWTCB_SUCCESS;
-		goto out_free;
-	}
+	defer {free(real_new_dir);}
+	if (NULL == real_new_dir)
+		return SHADOWTCB_FAILURE;
+
+	if (streq(real_old_dir, real_new_dir))
+		return SHADOWTCB_SUCCESS;
+
 	real_old_dir_rel = shadowtcb_path_rel_existing (stored_tcb_user);
-	if (NULL == real_old_dir_rel) {
-		goto out_free;
-	}
-	if (mkdir_leading (user_newname, the_newid) == SHADOWTCB_FAILURE) {
-		goto out_free;
-	}
+	defer {free(real_old_dir_rel);}
+	if (NULL == real_old_dir_rel)
+		return SHADOWTCB_FAILURE;
+
+	if (mkdir_leading(user_newname, the_newid) == SHADOWTCB_FAILURE)
+		return SHADOWTCB_FAILURE;
+
 	if (rename (real_old_dir, real_new_dir) != 0) {
 		fprinte(log_get_logfd(), _("%s: Cannot rename %s to %s"),
 		        log_get_progname(), real_old_dir, real_new_dir);
-		goto out_free;
+		return SHADOWTCB_FAILURE;
 	}
-	if (rmdir_leading (real_old_dir_rel) == SHADOWTCB_FAILURE) {
-		goto out_free;
-	}
+	if (rmdir_leading(real_old_dir_rel) == SHADOWTCB_FAILURE)
+		return SHADOWTCB_FAILURE;
+
 	if ((unlink (olddir) != 0) && (errno != ENOENT)) {
 		fprinte(log_get_logfd(), _("%s: Cannot remove %s"),
 		        log_get_progname(), olddir);
-		goto out_free;
+		return SHADOWTCB_FAILURE;
 	}
 	newdir = aprintf(TCB_DIR "/%s", user_newname);
+	defer {free(newdir);}
 	if (newdir == NULL) {
-		goto out_free_nomem;
+		OUT_OF_MEMORY;
+		return SHADOWTCB_FAILURE;
 	}
 	real_new_dir_rel = shadowtcb_path_rel (user_newname, the_newid);
-	if (NULL == real_new_dir_rel) {
-		goto out_free;
-	}
+	defer {free(real_new_dir_rel);}
+	if (NULL == real_new_dir_rel)
+		return SHADOWTCB_FAILURE;
+
 	if (   !streq(real_new_dir, newdir)
 	    && (symlink (real_new_dir_rel, newdir) != 0)) {
 		fprinte(log_get_logfd(), _("%s: Cannot create symbolic link %s"),
 		        log_get_progname(), real_new_dir_rel);
-		goto out_free;
+		return SHADOWTCB_FAILURE;
 	}
-	ret = SHADOWTCB_SUCCESS;
-	goto out_free;
-out_free_nomem:
-	OUT_OF_MEMORY;
-out_free:
-	free (olddir);
-	free (newdir);
-	free (real_old_dir);
-	free (real_new_dir);
-	free (real_old_dir_rel);
-	free (real_new_dir_rel);
-	return ret;
+	return SHADOWTCB_SUCCESS;
 }
 
 shadowtcb_status shadowtcb_set_user (const char* name)
