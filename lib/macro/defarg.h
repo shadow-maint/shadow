@@ -2,8 +2,8 @@
 // SPDX-License-Identifier: BSD-3-Clause
 
 
-#ifndef SHADOW_INCLUDE_LIB_MACRO_H_
-#define SHADOW_INCLUDE_LIB_MACRO_H_
+#ifndef SHADOW_INCLUDE_LIB_MACRO_DEFARG_H_
+#define SHADOW_INCLUDE_LIB_MACRO_DEFARG_H_
 
 
 #include "config.h"
