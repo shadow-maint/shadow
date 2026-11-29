@@ -845,24 +845,25 @@ commonio_close(struct commonio_db *db, MAYBE_UNUSED bool process_selinux)
 	}
 	db->isopen = false;
 
+	defer {free_linked_list(db);}
+
 	if (!db->changed || db->readonly) {
 		if (NULL != db->fp) {
 			(void) fclose (db->fp);
 			db->fp = NULL;
 		}
-		goto success;
+		return 1;
 	}
 
-	if ((NULL != db->ops->cio_close_hook) && (db->ops->cio_close_hook() == 0)) {
-		goto fail;
-	}
+	if ((NULL != db->ops->cio_close_hook) && (db->ops->cio_close_hook() == 0))
+		return 0;
 
 	memzero_explicit(&sb, sizeof(sb));
 	if (NULL != db->fp) {
 		if (fstat (fileno (db->fp), &sb) != 0) {
 			(void) fclose (db->fp);
 			db->fp = NULL;
-			goto fail;
+			return 0;
 		}
 
 		/*
@@ -891,7 +892,7 @@ commonio_close(struct commonio_db *db, MAYBE_UNUSED bool process_selinux)
 		}
 #endif
 		if (errors)
-			goto fail;
+			return 0;
 	} else {
 		/*
 		 * Default permissions for new [g]shadow files.
@@ -902,7 +903,7 @@ commonio_close(struct commonio_db *db, MAYBE_UNUSED bool process_selinux)
 	}
 
 	if (stprintf_a(tmpf, "%s.cioXXXXXX", db->filename) == -1)
-		goto fail;
+		return 0;
 
 #ifdef WITH_SELINUX
 	if (process_selinux
@@ -912,9 +913,8 @@ commonio_close(struct commonio_db *db, MAYBE_UNUSED bool process_selinux)
 #endif
 
 	db->fp = fmkstemp_set_perms(tmpf, &sb);
-	if (NULL == db->fp) {
-		goto fail;
-	}
+	if (NULL == db->fp)
+		return 0;
 
 	if (write_all (db) != 0) {
 		errors = true;
@@ -936,28 +936,19 @@ commonio_close(struct commonio_db *db, MAYBE_UNUSED bool process_selinux)
 
 	if (errors) {
 		unlink(tmpf);
-		goto fail;
+		return 0;
 	}
 
-	if (rename(tmpf, db->filename) != 0) {
-		goto fail;
-	}
+	if (rename(tmpf, db->filename) != 0)
+		return 0;
 
 #ifdef WITH_SELINUX
-	if (process_selinux
-	    && reset_selinux_file_context () != 0) {
-		goto fail;
-	}
+	if (process_selinux && reset_selinux_file_context() != 0)
+		return 0;
 #endif
 
 	nscd_need_reload = true;
-	goto success;
-      fail:
-	errors = true;
-      success:
-
-	free_linked_list (db);
-	return !errors;
+	return 1;
 }
 
 static /*@dependent@*/ /*@null@*/struct commonio_entry *next_entry_by_name (
