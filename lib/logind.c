@@ -6,13 +6,13 @@
 
 #include "config.h"
 
-#ident "$Id$"
+#include <systemd/sd-login.h>
 
 #include "attr.h"
 #include "defines.h"
+#include "macro/defer.h"
 #include "prototypes.h"
 
-#include <systemd/sd-login.h>
 
 int get_session_host (char **out, pid_t main_pid)
 {
@@ -24,15 +24,12 @@ int get_session_host (char **out, pid_t main_pid)
 	if (ret < 0) {
 		return ret;
 	}
+	defer {free(session);}
 	ret = sd_session_get_remote_host (session, &host);
-	if (ret < 0) {
-		goto done;
-	}
+	if (ret < 0)
+		return ret;
 
 	*out = host;
-
-done:
-	free (session);
 	return ret;
 }
 
