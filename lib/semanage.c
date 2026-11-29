@@ -199,10 +199,10 @@ static int semanage_user_add (semanage_handle_t *handle,
 
 int set_seuser (const char *login_name, const char *seuser_name, const char *serange)
 {
+	int                   ret;
+	int                   seuser_exists = 0;
 	semanage_handle_t     *handle;
 	semanage_seuser_key_t *key = NULL;
-	int ret;
-	int seuser_exists = 0;
 
 	if (NULL == seuser_name) {
 		/* don't care, just let system pick the defaults */
@@ -210,58 +210,45 @@ int set_seuser (const char *login_name, const char *seuser_name, const char *ser
 	}
 
 	handle = semanage_init();
+	defer {semanage_handle_destroy(handle);}
 	if (NULL == handle) {
 		fprintf (log_get_logfd(), _("Cannot init SELinux management\n"));
 		return 1;
 	}
+	defer {semanage_disconnect(handle);}
 
 	ret = semanage_seuser_key_create (handle, login_name, &key);
+	defer {semanage_seuser_key_free(key);}
 	if (ret != 0) {
 		fprintf (log_get_logfd(), _("Cannot create SELinux user key\n"));
-		ret = 1;
-		goto done;
+		return 1;
 	}
 
-	ret = semanage_seuser_exists (handle, key, &seuser_exists);
-	if (ret < 0) {
+	if (semanage_seuser_exists(handle, key, &seuser_exists) < 0) {
 		fprintf (log_get_logfd(), _("Cannot verify the SELinux user\n"));
-		ret = 1;
-		goto done;
+		return 1;
 	}
-
 	if (0 != seuser_exists) {
-		ret = semanage_user_mod (handle, key, login_name, seuser_name, serange);
-		if (ret != 0) {
+		if (semanage_user_mod(handle, key, login_name, seuser_name, serange) != 0) {
 			fprintf (log_get_logfd(),
 			         _("Cannot modify SELinux user mapping\n"));
-			ret = 1;
-			goto done;
+			return 1;
 		}
 	} else {
-		ret = semanage_user_add (handle, key, login_name, seuser_name, serange);
-		if (ret != 0) {
+		if (semanage_user_add(handle, key, login_name, seuser_name, serange) != 0) {
 			fprintf (log_get_logfd(),
 			         _("Cannot add SELinux user mapping\n"));
-			ret = 1;
-			goto done;
+			return 1;
 		}
 	}
 
-	ret = semanage_commit (handle);
-	if (ret < 0) {
+	if (semanage_commit(handle) < 0) {
 		fprintf (log_get_logfd(), _("Cannot commit SELinux transaction\n"));
-		ret = 1;
-		goto done;
+		return 1;
 	}
 
-	ret = 0;
 	reset_selinux_handle();
-
-done:
-	semanage_seuser_key_free (key);
-	semanage_disconnect (handle);
-	semanage_handle_destroy (handle);
-	return ret;
+	return 0;
 }
 
 
