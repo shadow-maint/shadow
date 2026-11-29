@@ -26,6 +26,7 @@
 #include "defines.h"
 #include "fs/mkstemp/fmkomstemp.h"
 #include "io/fprintf.h"
+#include "macro/defer.h"
 #include "memory/memset/memzero.h"
 #include "nscd.h"
 #ifdef WITH_TCB
@@ -322,32 +323,29 @@ bool commonio_present (const struct commonio_db *db)
 
 int commonio_lock_nowait (struct commonio_db *db, bool log)
 {
-	int   err = 0;
-	char  *file = NULL;
-	char  *lock = NULL;
+	char  *file;
+	char  *lock;
 
 	if (db->locked) {
 		return 1;
 	}
 
 	file = aprintf("%s.%ju", db->filename, (uintmax_t) getpid());
+	defer {free(file);}
 	if (file == NULL)
-		goto cleanup_ENOMEM;
+		return 0;
 
 	lock = aprintf("%s.lock", db->filename);
+	defer {free(lock);}
 	if (lock == NULL)
-		goto cleanup_ENOMEM;
+		return 0;
 
 	if (do_lock_file (file, lock, log) != 0) {
 		db->locked = true;
 		lock_count++;
-		err = 1;
+		return 1;
 	}
-
-cleanup_ENOMEM:
-	free(file);
-	free(lock);
-	return err;
+	return 0;
 }
 
 
