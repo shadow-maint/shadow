@@ -21,6 +21,7 @@
 #include "fs/readlink/readlinknul.h"
 #include "getdef.h"
 #include "io/fprintf.h"
+#include "macro/defer.h"
 #include "prototypes.h"
 #include "tcbfuncs.h"
 #include "shadowio.h"
@@ -175,9 +176,11 @@ static /*@null@*/ char *shadowtcb_path_existing (const char *name)
 
 static shadowtcb_status mkdir_leading (const char *name, uid_t uid)
 {
-	char *ind, *dir, *ptr, *path = shadowtcb_path_rel (name, uid);
-	struct stat st;
+	char         *ind, *dir, *ptr, *path;
+	struct stat  st;
 
+	path = shadowtcb_path_rel(name, uid);
+	defer {free(path);}
 	if (NULL == path) {
 		return SHADOWTCB_FAILURE;
 	}
@@ -185,11 +188,12 @@ static shadowtcb_status mkdir_leading (const char *name, uid_t uid)
 	if (stat (TCB_DIR, &st) != 0) {
 		fprinte(log_get_logfd(), _("%s: Cannot stat %s"),
 		        log_get_progname(), TCB_DIR);
-		goto out_free_path;
+		return SHADOWTCB_FAILURE;
 	}
 	while (NULL != (ind = strchr(ptr, '/'))) {
 		stpcpy(ind, "");
 		dir = aprintf(TCB_DIR "/%s", path);
+		defer {free(dir);}
 		if (dir == NULL) {
 			OUT_OF_MEMORY;
 			return SHADOWTCB_FAILURE;
@@ -197,29 +201,22 @@ static shadowtcb_status mkdir_leading (const char *name, uid_t uid)
 		if ((mkdir (dir, 0700) != 0) && (errno != EEXIST)) {
 			fprinte(log_get_logfd(), _("%s: Cannot create directory %s"),
 			        log_get_progname(), dir);
-			goto out_free_dir;
+			return SHADOWTCB_FAILURE;
 		}
 		if (chown (dir, 0, st.st_gid) != 0) {
 			fprinte(log_get_logfd(), _("%s: Cannot change owner of %s"),
 			        log_get_progname(), dir);
-			goto out_free_dir;
+			return SHADOWTCB_FAILURE;
 		}
 		if (chmod (dir, 0711) != 0) {
 			fprinte(log_get_logfd(), _("%s: Cannot change mode of %s"),
 			        log_get_progname(), dir);
-			goto out_free_dir;
+			return SHADOWTCB_FAILURE;
 		}
-		free (dir);
 		*ind = '/';
 		ptr = ind + 1;
 	}
-	free (path);
 	return SHADOWTCB_SUCCESS;
-out_free_dir:
-	free (dir);
-out_free_path:
-	free (path);
-	return SHADOWTCB_FAILURE;
 }
 
 static shadowtcb_status unlink_suffs (const char *user)
