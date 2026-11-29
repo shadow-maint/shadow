@@ -199,7 +199,7 @@ static int semanage_user_add (semanage_handle_t *handle,
 
 int set_seuser (const char *login_name, const char *seuser_name, const char *serange)
 {
-	semanage_handle_t *handle = NULL;
+	semanage_handle_t     *handle;
 	semanage_seuser_key_t *key = NULL;
 	int ret;
 	int seuser_exists = 0;
@@ -209,11 +209,10 @@ int set_seuser (const char *login_name, const char *seuser_name, const char *ser
 		return 0;
 	}
 
-	handle = semanage_init ();
+	handle = semanage_init();
 	if (NULL == handle) {
 		fprintf (log_get_logfd(), _("Cannot init SELinux management\n"));
-		ret = 1;
-		goto done;
+		return 1;
 	}
 
 	ret = semanage_seuser_key_create (handle, login_name, &key);
@@ -260,8 +259,7 @@ int set_seuser (const char *login_name, const char *seuser_name, const char *ser
 
 done:
 	semanage_seuser_key_free (key);
-	if (handle)
-		semanage_disconnect (handle);
+	semanage_disconnect (handle);
 	semanage_handle_destroy (handle);
 	return ret;
 }
