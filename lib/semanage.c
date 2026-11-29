@@ -22,6 +22,7 @@
 #include <semanage/semanage.h>
 
 #include "attr.h"
+#include "macro/defer.h"
 #include "prototypes.h"
 #include "shadowlog.h"
 #include "string/sprintf/aprintf.h"
@@ -110,50 +111,40 @@ static int semanage_user_mod (semanage_handle_t *handle,
                               const char *seuser_name,
                               const char *serange)
 {
-	int ret;
-	semanage_seuser_t *seuser = NULL;
+	semanage_seuser_t  *seuser = NULL;
 
 	semanage_seuser_query (handle, key, &seuser);
+	defer {semanage_seuser_free(seuser);}
 	if (NULL == seuser) {
 		fprintf (log_get_logfd(),
 		         _("Could not query seuser for %s\n"), login_name);
-		ret = 1;
-		goto done;
+		return 1;
 	}
 
 	if (serange && semanage_mls_enabled(handle)) {
-		ret = semanage_seuser_set_mlsrange (handle, seuser, serange);
-		if (ret != 0) {
+		if (semanage_seuser_set_mlsrange(handle, seuser, serange) != 0) {
 			fprintf (log_get_logfd(),
 			         _("Could not set serange for %s to %s\n"),
 			         login_name, serange);
-			ret = 1;
-			goto done;
+			return 1;
 		}
 	}
 
-	ret = semanage_seuser_set_sename (handle, seuser, seuser_name);
-	if (ret != 0) {
+	if (semanage_seuser_set_sename(handle, seuser, seuser_name) != 0) {
 		fprintf (log_get_logfd(),
 		         _("Could not set sename for %s\n"),
 		         login_name);
-		ret = 1;
-		goto done;
+		return 1;
 	}
 
-	ret = semanage_seuser_modify_local (handle, key, seuser);
-	if (ret != 0) {
+	if (semanage_seuser_modify_local(handle, key, seuser) != 0) {
 		fprintf (log_get_logfd(),
 		         _("Could not modify login mapping for %s\n"),
 		         login_name);
-		ret = 1;
-		goto done;
+		return 1;
 	}
 
-	ret = 0;
-done:
-	semanage_seuser_free (seuser);
-	return ret;
+	return 0;
 }
 
 
