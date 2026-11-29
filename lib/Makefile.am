@@ -117,6 +117,7 @@ libshadow_la_SOURCES = \
 	lockpw.c \
 	loginprompt.c \
 	macro/defarg.h \
+	macro/defer.h \
 	mail.c \
 	memory/memcmp/memeq.c \
 	memory/memcmp/memeq.h \
