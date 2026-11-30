@@ -181,23 +181,21 @@ extern struct group *prefix_getgrgid(gid_t gid)
 
 extern struct passwd *prefix_getpwuid(uid_t uid)
 {
-	if (passwd_db_file) {
-		FILE* fg;
-		struct passwd *pwd = NULL;
+	FILE           *fg;
+	struct passwd  *pwd;
 
-		fg = fopen(passwd_db_file, "r");
-		if (!fg)
-			return NULL;
-		while (NULL != (pwd = fgetpwent(fg))) {
-			if (uid == pwd->pw_uid)
-				break;
-		}
-		fclose(fg);
-		return pwd;
-	}
-	else {
+	if (passwd_db_file == NULL)
 		return getpwuid(uid);
+
+	fg = fopen(passwd_db_file, "r");
+	if (!fg)
+		return NULL;
+	while (NULL != (pwd = fgetpwent(fg))) {
+		if (uid == pwd->pw_uid)
+			break;
 	}
+	fclose(fg);
+	return pwd;
 }
 
 extern struct passwd *prefix_getpwnam(const char* name)
