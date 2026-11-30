@@ -1,17 +1,21 @@
-/*
- * SPDX-FileCopyrightText: 1991 - 1994, Julianne Frances Haugh
- * SPDX-FileCopyrightText: 1996 - 1997, Marek Michałkiewicz
- * SPDX-FileCopyrightText: 2003 - 2005, Tomasz Kłoczko
- *
- * SPDX-License-Identifier: BSD-3-Clause
- */
+// SPDX-FileCopyrightText: 1991-1994, Julianne Frances Haugh
+// SPDX-FileCopyrightText: 1996-1997, Marek Michałkiewicz
+// SPDX-FileCopyrightText: 2003-2005, Tomasz Kłoczko
+// SPDX-FileCopyrightText: 2025-2026, Alejandro Colomar <alx@kernel.org>
+// SPDX-License-Identifier: BSD-3-Clause
+
 
 #include "config.h"
 
+#include "list.h"
+
+#include <stddef.h>
+#include <stdlib.h>
+#include <sys/types.h>
+
 #include "alloc/malloc.h"
-#include "prototypes.h"
 #include "defines.h"
-#include "string/strchr/strchrcnt.h"
+#include "string/strchr/strchrscnt.h"
 #include "string/strcmp/streq.h"
 #include "string/strdup/strdup.h"
 #include "string/strtok/strsep2ls.h"
@@ -147,7 +151,8 @@ dup_list(char *const *list)
 
 	assert (NULL != list);
 
-	for (i = 0; NULL != list[i]; i++);
+	for (i = 0; NULL != list[i]; i++)
+		continue;
 
 	tmp = xmalloc_T(i + 1, char *);
 
@@ -203,7 +208,6 @@ comma_to_list(const char *comma)
 {
 	char *members;
 	char **array;
-	size_t  n;
 
 	assert (NULL != comma);
 
@@ -213,26 +217,49 @@ comma_to_list(const char *comma)
 
 	members = xstrdup (comma);
 
-	/*
-	 * Allocate the array we're going to store the pointers into.
-	 * n: number of delimiters + last element + NULL
-	 */
+	array = acsv2ls(members);
+	if (array == NULL)
+		exit(EXIT_FAILURE);
 
-	n = strchrcnt(members, ',') + 2;
-	array = xmalloc_T(n, char *);
-
-	/*
-	 * Empty list is special - 0 members, not 1 empty member.  --marekm
-	 */
-
-	if (streq(members, "")) {
-		*array = NULL;
-		free (members);
-		return array;
-	}
-
-	strsep2ls(members, ",", n, array);
+	if (array[0] == NULL)
+		free(members);
 
 	return array;
 }
 
+
+char **
+acsv2ls(char *s)
+{
+	char    **l;
+	size_t  n;
+
+	n = strchrscnt(s, ",") + 2;
+
+	l = malloc_T(n, char *);
+	if (l == NULL)
+		return NULL;
+
+	if (csv2ls(s, n, l) == -1) {
+		free(l);
+		return NULL;
+	}
+
+	return l;
+}
+
+
+int
+csv2ls(char *s, size_t n, char *ls[restrict n])
+{
+	ssize_t  i;
+
+	i = strsep2ls(s, ",", n, ls);
+	if (i == -1)
+		return -1;
+
+	if (streq(ls[i-1], ""))
+		ls[i-1] = NULL;
+
+	return 0;
+}
