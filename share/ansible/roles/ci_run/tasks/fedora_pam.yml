@@ -1,0 +1,13 @@
+- name: Remove password hashing algorithm from system-auth file
+  ansible.builtin.lineinfile:
+    path: /etc/pam.d/system-auth
+    regexp: '^password.*pam_unix\.so.*'
+    line: 'password    sufficient    pam_unix.so shadow nullok use_authtok'
+    backrefs: yes
+
+- name: Remove password hashing algorithm from password-auth file
+  ansible.builtin.lineinfile:
+    path: /etc/pam.d/password-auth
+    regexp: '^password.*pam_unix\.so.*'
+    line: 'password    sufficient    pam_unix.so shadow nullok use_authtok'
+    backrefs: yes

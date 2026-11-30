@@ -53,6 +53,7 @@
     ./autogen.sh
     --disable-man
     --disable-nls
+    --with-sha-crypt
     --with-bcrypt
     --without-selinux
   args:
