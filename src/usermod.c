@@ -1252,7 +1252,7 @@ process_flags(int argc, char **argv, struct option_flags *flags)
 #endif				/* ENABLE_SUBIDS */
 #ifdef WITH_SELINUX
 			case 'Z':
-				if (prefix[0]) {
+				if (!streq(prefix, "")) {
 					eprintf(_("%s: -Z cannot be used with --prefix\n"),
 					         Prog);
 					exit (E_BAD_ARG);
@@ -1311,7 +1311,7 @@ process_flags(int argc, char **argv, struct option_flags *flags)
 	if (!gflg) {
 		user_newgid = user_gid;
 	}
-	if (prefix[0]) {
+	if (!streq(prefix, "")) {
 		prefix_user_home = xaprintf("%s/%s", prefix, user_home);
 		if (user_newhome) {
 			prefix_user_newhome = xaprintf("%s/%s",
@@ -2008,7 +2008,7 @@ static void move_mailbox (void)
 	 * replacing /var/spool/mail/luser with a hard link to /etc/passwd
 	 * between stat and chown).  --marekm
 	 */
-	if (prefix[0]) {
+	if (!streq(prefix, "")) {
 		mailfile = xaprintf("%s/%s/%s", prefix, maildir, user_name);
 	} else {
 		mailfile = xaprintf("%s/%s", maildir, user_name);
@@ -2055,7 +2055,7 @@ static void move_mailbox (void)
 	if (lflg) {
 		char  *newmailfile;
 
-		if (prefix[0]) {
+		if (!streq(prefix, "")) {
 			newmailfile = xaprintf("%s/%s/%s",
 			                       prefix, maildir, user_newname);
 		} else {
