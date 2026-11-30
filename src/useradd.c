@@ -541,7 +541,7 @@ set_defaults(void)
 	bool  out_btrfs_subvolume_system = false;
 	bool  out_log_init = false;
 	char  buf[1024];
-	char  *new_file = NULL;
+	char  *new_file;
 	char  *new_file_dup = NULL;
 	char  *default_file = USER_DEFAULTS_FILE;
 	FILE  *ifp;
@@ -549,6 +549,7 @@ set_defaults(void)
 
 
 	new_file = aprintf("%s%s%s", prefix, streq(prefix,"")?"":"/", NEW_USER_FILE);
+	defer {free(new_file);}
 	if (new_file == NULL) {
 		eprinte(_("%s: cannot create new defaults file"), Prog);
 		return -1;
@@ -558,7 +559,7 @@ set_defaults(void)
 		default_file = aprintf("%s/%s", prefix, USER_DEFAULTS_FILE);
 		if (default_file == NULL) {
 			eprinte(_("%s: cannot create new defaults file"), Prog);
-			goto err_free_new;
+			return -1;
 		}
 	}
 
@@ -746,9 +747,6 @@ set_defaults(void)
 err_free_def:
 	if (!streq(prefix, ""))
 		free(default_file);
-err_free_new:
-	free(new_file);
-
 	return ret;
 }
 
