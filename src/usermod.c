@@ -894,7 +894,8 @@ update_gshadow(const struct sgrp *sgrp, bool process_selinux)
 		is_member = !is_member;
 	}
 
-	nsgrp = __sgr_dup (sgrp);
+	nsgrp = __sgr_dup(sgrp);
+	defer {free(nsgrp);}
 	if (NULL == nsgrp) {
 		eprintf(_("%s: Out of memory. Cannot update %s.\n"),
 			 Prog, sgr_dbname ());
@@ -971,7 +972,7 @@ update_gshadow(const struct sgrp *sgrp, bool process_selinux)
 			user_newname, nsgrp->sg_namp);
 	}
 	if (!changed)
-		goto free_nsgrp;
+		return;
 
 	/*
 	 * Update the group entry to reflect the changes.
@@ -983,9 +984,6 @@ update_gshadow(const struct sgrp *sgrp, bool process_selinux)
 			sgr_dbname(), nsgrp->sg_namp);
 		fail_exit (E_GRP_UPDATE, process_selinux);
 	}
-
-free_nsgrp:
-	free (nsgrp);
 }
 #endif				/* SHADOWGRP */
 
