@@ -141,77 +141,77 @@ extern const char* process_prefix_flag (const char* short_opt, int argc, char **
 
 extern struct group *prefix_getgrnam(const char *name)
 {
-	FILE          *fg;
+	FILE          *f;
 	struct group  *grp;
 
 	if (group_db_file == NULL)
 		return getgrnam(name);
 
-	fg = fopen(group_db_file, "r");
-	if (!fg)
+	f = fopen(group_db_file, "r");
+	if (!f)
 		return NULL;
-	while (NULL != (grp = fgetgrent(fg))) {
+	while (NULL != (grp = fgetgrent(f))) {
 		if (streq(name, grp->gr_name))
 			break;
 	}
-	fclose(fg);
+	fclose(f);
 	return grp;
 }
 
 extern struct group *prefix_getgrgid(gid_t gid)
 {
-	FILE          *fg;
+	FILE          *f;
 	struct group  *grp;
 
 	if (group_db_file == NULL)
 		return getgrgid(gid);
 
-	fg = fopen(group_db_file, "r");
-	if (!fg)
+	f = fopen(group_db_file, "r");
+	if (!f)
 		return NULL;
-	while (NULL != (grp = fgetgrent(fg))) {
+	while (NULL != (grp = fgetgrent(f))) {
 		if (gid == grp->gr_gid)
 			break;
 	}
-	fclose(fg);
+	fclose(f);
 	return grp;
 }
 
 extern struct passwd *prefix_getpwuid(uid_t uid)
 {
-	FILE           *fg;
+	FILE           *f;
 	struct passwd  *pwd;
 
 	if (passwd_db_file == NULL)
 		return getpwuid(uid);
 
-	fg = fopen(passwd_db_file, "r");
-	if (!fg)
+	f = fopen(passwd_db_file, "r");
+	if (!f)
 		return NULL;
-	while (NULL != (pwd = fgetpwent(fg))) {
+	while (NULL != (pwd = fgetpwent(f))) {
 		if (uid == pwd->pw_uid)
 			break;
 	}
-	fclose(fg);
+	fclose(f);
 	return pwd;
 }
 
 extern struct passwd *prefix_getpwnam(const char* name)
 {
-	FILE           *fg;
+	FILE           *f;
 	struct passwd  *pwd;
 
 	if (passwd_db_file == NULL)
 		return getpwnam(name);
 
-	fg = fopen(passwd_db_file, "r");
-	if (!fg)
+	f = fopen(passwd_db_file, "r");
+	if (!f)
 		return NULL;
-	while (NULL != (pwd = fgetpwent(fg))) {
+	while (NULL != (pwd = fgetpwent(f))) {
 		if (streq(name, pwd->pw_name))
 			break;
 	}
-	fclose(fg);
+	fclose(f);
 	return pwd;
 }
 
@@ -220,39 +220,39 @@ extern int prefix_getpwnam_r(const char* name, struct passwd* pwd,
                              char* buf, size_t buflen, struct passwd** result)
 {
 	int   ret;
-	FILE  *fg;
+	FILE  *f;
 
 	if (passwd_db_file == NULL)
 		return getpwnam_r(name, pwd, buf, buflen, result);
 
-	fg = fopen(passwd_db_file, "r");
-	if (!fg)
+	f = fopen(passwd_db_file, "r");
+	if (!f)
 		return errno;
-	while ((ret = fgetpwent_r(fg, pwd, buf, buflen, result)) == 0) {
+	while ((ret = fgetpwent_r(f, pwd, buf, buflen, result)) == 0) {
 		if (streq(name, pwd->pw_name))
 			break;
 	}
-	fclose(fg);
+	fclose(f);
 	return ret;
 }
 #endif
 
 extern struct spwd *prefix_getspnam(const char* name)
 {
-	FILE         *fg;
+	FILE         *f;
 	struct spwd  *sp;
 
 	if (spw_db_file == NULL)
 		return getspnam(name);
 
-	fg = fopen(spw_db_file, "r");
-	if (!fg)
+	f = fopen(spw_db_file, "r");
+	if (!f)
 		return NULL;
-	while (NULL != (sp = fgetspent(fg))) {
+	while (NULL != (sp = fgetspent(f))) {
 		if (streq(name, sp->sp_namp))
 			break;
 	}
-	fclose(fg);
+	fclose(f);
 	return sp;
 }
 
