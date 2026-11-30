@@ -543,10 +543,9 @@ set_defaults(void)
 	char  buf[1024];
 	char  *new_file;
 	char  *new_file_dup = NULL;
-	char  *default_file = USER_DEFAULTS_FILE;
+	char  *default_file;
 	FILE  *ifp;
 	FILE  *ofp;
-
 
 	new_file = aprintf("%s%s%s", prefix, streq(prefix,"")?"":"/", NEW_USER_FILE);
 	defer {free(new_file);}
@@ -555,12 +554,11 @@ set_defaults(void)
 		return -1;
 	}
 
-	if (!streq(prefix, "")) {
-		default_file = aprintf("%s/%s", prefix, USER_DEFAULTS_FILE);
-		if (default_file == NULL) {
-			eprinte(_("%s: cannot create new defaults file"), Prog);
-			return -1;
-		}
+	default_file = aprintf("%s%s%s", prefix, streq(prefix,"")?"":"/",
+	                       USER_DEFAULTS_FILE);
+	if (default_file == NULL) {
+		eprinte(_("%s: cannot create new defaults file"), Prog);
+		return -1;
 	}
 
 	new_file_dup = strdup(new_file);
@@ -745,8 +743,7 @@ set_defaults(void)
 	ret = 0;
 
 err_free_def:
-	if (!streq(prefix, ""))
-		free(default_file);
+	free(default_file);
 	return ret;
 }
 
