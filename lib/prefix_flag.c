@@ -244,23 +244,21 @@ extern int prefix_getpwnam_r(const char* name, struct passwd* pwd,
 #endif
 extern struct spwd *prefix_getspnam(const char* name)
 {
-	if (spw_db_file) {
-		FILE* fg;
-		struct spwd *sp = NULL;
+	FILE         *fg;
+	struct spwd  *sp;
 
-		fg = fopen(spw_db_file, "r");
-		if (!fg)
-			return NULL;
-		while (NULL != (sp = fgetspent(fg))) {
-			if (streq(name, sp->sp_namp))
-				break;
-		}
-		fclose(fg);
-		return sp;
-	}
-	else {
+	if (spw_db_file == NULL)
 		return getspnam(name);
+
+	fg = fopen(spw_db_file, "r");
+	if (!fg)
+		return NULL;
+	while (NULL != (sp = fgetspent(fg))) {
+		if (streq(name, sp->sp_namp))
+			break;
 	}
+	fclose(fg);
+	return sp;
 }
 
 extern void prefix_setpwent(void)
