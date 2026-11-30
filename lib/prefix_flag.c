@@ -199,25 +199,24 @@ extern struct passwd *prefix_getpwuid(uid_t uid)
 		return getpwuid(uid);
 	}
 }
+
 extern struct passwd *prefix_getpwnam(const char* name)
 {
-	if (passwd_db_file) {
-		FILE* fg;
-		struct passwd *pwd = NULL;
+	FILE           *fg;
+	struct passwd  *pwd;
 
-		fg = fopen(passwd_db_file, "r");
-		if (!fg)
-			return NULL;
-		while (NULL != (pwd = fgetpwent(fg))) {
-			if (streq(name, pwd->pw_name))
-				break;
-		}
-		fclose(fg);
-		return pwd;
-	}
-	else {
+	if (passwd_db_file == NULL)
 		return getpwnam(name);
+
+	fg = fopen(passwd_db_file, "r");
+	if (!fg)
+		return NULL;
+	while (NULL != (pwd = fgetpwent(fg))) {
+		if (streq(name, pwd->pw_name))
+			break;
 	}
+	fclose(fg);
+	return pwd;
 }
 
 #if HAVE_FGETPWENT_R
