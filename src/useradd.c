@@ -527,7 +527,6 @@ static void show_defaults (void)
 static int
 set_defaults(void)
 {
-	int   ret = -1;
 	bool  out_group = false;
 	bool  out_groups = false;
 	bool  out_home = false;
@@ -556,24 +555,24 @@ set_defaults(void)
 
 	default_file = aprintf("%s%s%s", prefix, streq(prefix,"")?"":"/",
 	                       USER_DEFAULTS_FILE);
+	defer {free(default_file);}
 	if (default_file == NULL) {
 		eprinte(_("%s: cannot create new defaults file"), Prog);
 		return -1;
 	}
 
 	new_file_dup = strdup(new_file);
+	defer {free(new_file_dup);}
 	if (new_file_dup == NULL) {
 		eprintf(_("%s: cannot create directory for defaults file\n"),
 			Prog);
-		goto err_free_def;
+		return -1;
 	}
 
-	ret = mkdir(dirname(new_file_dup), 0755);
-	free(new_file_dup);
-	if (-1 == ret && EEXIST != errno) {
+	if (mkdir(dirname(new_file_dup), 0755) == -1 && EEXIST != errno) {
 		eprintf(_("%s: cannot create directory for defaults file\n"),
 			Prog);
-		goto err_free_def;
+		return -1;
 	}
 
 	/*
@@ -583,7 +582,7 @@ set_defaults(void)
 	if (NULL == ofp) {
 		eprintf(_("%s: cannot open new defaults file\n"),
 		         Prog);
-		goto err_free_def;
+		return -1;
 	}
 
 	/*
@@ -609,7 +608,7 @@ set_defaults(void)
 				         Prog, default_file, buf);
 				fclose(ifp);
 				fclose(ofp);
-				goto err_free_def;
+				return -1;
 			}
 		}
 
@@ -707,7 +706,7 @@ set_defaults(void)
 	    || (fclose (ofp) != 0))
 	{
 		unlink (new_file);
-		goto err_free_def;
+		return -1;
 	}
 
 	/*
@@ -718,7 +717,7 @@ set_defaults(void)
 	if ((link (default_file, buf) != 0) && (ENOENT != errno)) {
 		eprinte(_("%s: Cannot create backup file (%s)"), Prog, buf);
 		unlink (new_file);
-		goto err_free_def;
+		return -1;
 	}
 
 	/*
@@ -726,7 +725,7 @@ set_defaults(void)
 	 */
 	if (rename (new_file, default_file) != 0) {
 		eprinte("%s: rename: %s", Prog, new_file);
-		goto err_free_def;
+		return -1;
 	}
 #ifdef WITH_AUDIT
 	audit_logger (AUDIT_USYS_CONFIG,
@@ -740,11 +739,7 @@ set_defaults(void)
 	         (unsigned int) def_group, def_home, def_shell,
 	         def_inactive, def_expire, def_template,
 	         def_create_mail_spool, def_log_init);
-	ret = 0;
-
-err_free_def:
-	free(default_file);
-	return ret;
+	return 0;
 }
 
 /*
