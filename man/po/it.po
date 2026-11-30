@@ -8,7 +8,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: shadow 4.1.5\n"
-"POT-Creation-Date: 2026-07-29 11:13+0200\n"
+"POT-Creation-Date: 2026-11-30 13:11+0100\n"
 "PO-Revision-Date: 2013-08-23 01:38+0200\n"
 "Last-Translator: Giuseppe Sacco <eppesuig@debian.org>\n"
 "Language-Team: Italian <tp@lists.linux.it>\n"
@@ -87,7 +87,7 @@ msgid "shadow-utils"
 msgstr "shadow-utils"
 
 #. (itstool) path: refmeta/refmiscinfo
-msgid "4.20.0"
+msgid "4.21.0-rc1"
 msgstr ""
 
 # type: Plain text
@@ -601,7 +601,6 @@ msgid "CONFIGURATION"
 msgstr "CONFIGURAZIONE"
 
 #. (itstool) path: para/filename
-#. (itstool) path: term/filename
 msgid "/etc/login.defs"
 msgstr "/etc/login.defs"
 
@@ -618,7 +617,6 @@ msgstr ""
 "filename> cambiano il comportamento di questo strumento:"
 
 #. (itstool) path: term/option
-#. (itstool) path: listitem/para
 #. (itstool) path: para/phrase
 #. (itstool) path: phrase/option
 #. (itstool) path: para/option
@@ -1144,6 +1142,13 @@ msgstr ""
 "Se il testo contiene <replaceable>%s</replaceable>, questo verrà sostituito "
 "dal nome dell'utente."
 
+#. (itstool) path: citerefentry/refentrytitle
+#. (itstool) path: para/filename
+#. (itstool) path: refmeta/refentrytitle
+#. (itstool) path: refnamediv/refname
+msgid "login.defs"
+msgstr "login.defs"
+
 #. (itstool) path: listitem/para
 msgid "Shadow password suite configuration."
 msgstr "Configurazione del pacchetto password shadow"
@@ -1156,13 +1161,6 @@ msgstr "Configurazione del pacchetto password shadow"
 #. (itstool) path: varlistentry/term
 msgid "chsh"
 msgstr "chsh"
-
-#. (itstool) path: citerefentry/refentrytitle
-#. (itstool) path: para/filename
-#. (itstool) path: refmeta/refentrytitle
-#. (itstool) path: refnamediv/refname
-msgid "login.defs"
-msgstr "login.defs"
 
 #. (itstool) path: refsect1/para
 msgid "<_:citerefentry-1/>, <_:citerefentry-2/>, <_:citerefentry-3/>."
@@ -6258,22 +6256,54 @@ msgstr ""
 msgid "shadow password suite configuration"
 msgstr "configurazione del pacchetto password shadow"
 
+# type: Plain text
 #. (itstool) path: refsect1/para
 #, fuzzy
 #| msgid ""
-#| "The <filename>/etc/login.defs</filename> file defines the site-specific "
-#| "configuration for the shadow password suite. This file is required. "
-#| "Absence of this file will not prevent system operation, but will probably "
-#| "result in undesirable operation."
+#| "This password supersedes any password specified in <filename>/etc/group</"
+#| "filename>."
 msgid ""
-"The <_:filename-1/> file defines the site-specific configuration for the "
-"shadow password suite. This file is required. Absence of this file will not "
-"prevent system operation, but will probably result in undesirable operation."
+"The configuration for the shadow password suite is defined by <_:filename-1/"
+">."
 msgstr ""
-"Il file <filename>/etc/login.defs</filename> contiene la configurazione "
-"specifica per questo sistema relativa al pacchetto password shadow. Questo "
-"file è obbligatorio. La sua assenza non bloccerà l'utilizzo del sistema, ma "
-"probabilmente sarà causa di risultati non desiderati."
+"Questa password ha la precedenza su ogni altra specificata in <filename>/etc/"
+"group</filename>."
+
+#. (itstool) path: para/literal
+msgid "libeconf"
+msgstr ""
+
+#. (itstool) path: para/filename
+#, fuzzy
+#| msgid "/etc/login.defs"
+msgid "/usr/etc/login.defs"
+msgstr "/etc/login.defs"
+
+#. (itstool) path: para/filename
+#, fuzzy
+#| msgid "/etc/login.defs"
+msgid "/usr/lib/login.defs"
+msgstr "/etc/login.defs"
+
+#. (itstool) path: para/filename
+#, fuzzy
+#| msgid "/etc/login.defs"
+msgid "/etc/login.defs.d/"
+msgstr "/etc/login.defs"
+
+#. (itstool) path: refsect1/para
+msgid ""
+"Depending on compile-time configuration, the settings are either read from a "
+"single file (<_:filename-1/>), or merged hierarchically (if compiled with "
+"<_:literal-2/> support): from <_:filename-3/>, <_:filename-4/>, "
+"<_:filename-5/>, and drop-ins under <_:filename-6/>."
+msgstr ""
+
+#. (itstool) path: refsect1/para
+msgid ""
+"The merging follows the UAPI configuration file specification: https://uapi-"
+"group.org/specifications/specs/configuration_files_specification/"
+msgstr ""
 
 #. (itstool) path: refsect1/para
 msgid ""
@@ -6360,6 +6390,17 @@ msgid ""
 msgstr ""
 "Questa impostazione non viene applicata agli utenti di sistema e può essere "
 "modificata sulla riga di comando."
+
+#. (itstool) path: term/option
+msgid "FORCE_SHADOW"
+msgstr ""
+
+#. (itstool) path: listitem/para
+msgid ""
+"If set to <_:replaceable-1/>, the shadow utilities will create <_:filename-2/"
+"> and/or <_:filename-3/> if they are missing, and use them. The default "
+"value is <_:replaceable-4/>."
+msgstr ""
 
 #. (itstool) path: term/option
 #, fuzzy
@@ -7192,6 +7233,10 @@ msgstr ""
 "shadow password utilizzano quali parametri."
 
 #. (itstool) path: listitem/para
+msgid "FORCE_SHADOW <_:phrase-1/>"
+msgstr ""
+
+#. (itstool) path: listitem/para
 msgid "<_:phrase-1/> CHFN_RESTRICT <_:phrase-2/>"
 msgstr ""
 
@@ -7207,8 +7252,8 @@ msgstr "SHA_CRYPT_MAX_ROUNDS SHA_CRYPT_MIN_ROUNDS"
 #| "ENCRYPT_METHOD MAX_MEMBERS_PER_GROUP MD5_CRYPT_ENAB <phrase "
 #| "condition=\"sha_crypt\">SHA_CRYPT_MAX_ROUNDS SHA_CRYPT_MIN_ROUNDS</phrase>"
 msgid ""
-"<_:phrase-1/> ENCRYPT_METHOD MAX_MEMBERS_PER_GROUP SHA_CRYPT_MAX_ROUNDS "
-"SHA_CRYPT_MIN_ROUNDS <_:phrase-2/>"
+"<_:phrase-1/> ENCRYPT_METHOD FORCE_SHADOW MAX_MEMBERS_PER_GROUP "
+"SHA_CRYPT_MAX_ROUNDS SHA_CRYPT_MIN_ROUNDS <_:phrase-2/>"
 msgstr ""
 "ENCRYPT_METHOD MAX_MEMBERS_PER_GROUP MD5_CRYPT_ENAB <phrase "
 "condition=\"sha_crypt\">SHA_CRYPT_MAX_ROUNDS SHA_CRYPT_MIN_ROUNDS</phrase>"
@@ -7217,8 +7262,8 @@ msgstr ""
 #, fuzzy
 #| msgid "SHA_CRYPT_MAX_ROUNDS SHA_CRYPT_MIN_ROUNDS"
 msgid ""
-"<_:phrase-1/> <_:phrase-2/> SHA_CRYPT_MAX_ROUNDS SHA_CRYPT_MIN_ROUNDS "
-"<_:phrase-3/>"
+"<_:phrase-1/> <_:phrase-2/> FORCE_SHADOW SHA_CRYPT_MAX_ROUNDS "
+"SHA_CRYPT_MIN_ROUNDS <_:phrase-3/>"
 msgstr "SHA_CRYPT_MAX_ROUNDS SHA_CRYPT_MIN_ROUNDS"
 
 #. (itstool) path: listitem/para
@@ -7226,8 +7271,17 @@ msgid "CHSH_AUTH LOGIN_STRING"
 msgstr "CHSH_AUTH LOGIN_STRING"
 
 #. (itstool) path: listitem/para
-msgid "GID_MAX GID_MIN MAX_MEMBERS_PER_GROUP SYS_GID_MAX SYS_GID_MIN"
+#, fuzzy
+#| msgid "GID_MAX GID_MIN MAX_MEMBERS_PER_GROUP SYS_GID_MAX SYS_GID_MIN"
+msgid ""
+"FORCE_SHADOW GID_MAX GID_MIN MAX_MEMBERS_PER_GROUP SYS_GID_MAX SYS_GID_MIN"
 msgstr "GID_MAX GID_MIN MAX_MEMBERS_PER_GROUP SYS_GID_MAX SYS_GID_MIN"
+
+#. (itstool) path: listitem/para
+#, fuzzy
+#| msgid "MAX_MEMBERS_PER_GROUP"
+msgid "FORCE_SHADOW MAX_MEMBERS_PER_GROUP"
+msgstr "MAX_MEMBERS_PER_GROUP"
 
 #. (itstool) path: varlistentry/term
 #. (itstool) path: refnamediv/refname
@@ -7276,12 +7330,12 @@ msgstr "newgrp / sg"
 #| "phrase> SYS_GID_MAX SYS_GID_MIN SYS_UID_MAX SYS_UID_MIN UID_MAX UID_MIN "
 #| "UMASK"
 msgid ""
-"<_:phrase-1/> ENCRYPT_METHOD GID_MAX GID_MIN MAX_MEMBERS_PER_GROUP HOME_MODE "
-"PASS_MAX_DAYS PASS_WARN_AGE SHA_CRYPT_MAX_ROUNDS SHA_CRYPT_MIN_ROUNDS "
-"SUB_GID_COUNT SUB_GID_MAX SUB_GID_MIN SUB_GID_DETERMINISTIC "
-"SUB_GID_STORE_BY_UID SUB_UID_COUNT SUB_UID_MAX SUB_UID_MIN "
-"SUB_UID_DETERMINISTIC SUB_UID_STORE_BY_UID SYS_GID_MAX SYS_GID_MIN "
-"SYS_UID_MAX SYS_UID_MIN UID_MAX UID_MIN UMASK "
+"<_:phrase-1/> ENCRYPT_METHOD FORCE_SHADOW GID_MAX GID_MIN "
+"MAX_MEMBERS_PER_GROUP HOME_MODE PASS_MAX_DAYS PASS_WARN_AGE "
+"SHA_CRYPT_MAX_ROUNDS SHA_CRYPT_MIN_ROUNDS SUB_GID_COUNT SUB_GID_MAX "
+"SUB_GID_MIN SUB_GID_DETERMINISTIC SUB_GID_STORE_BY_UID SUB_UID_COUNT "
+"SUB_UID_MAX SUB_UID_MIN SUB_UID_DETERMINISTIC SUB_UID_STORE_BY_UID "
+"SYS_GID_MAX SYS_GID_MIN SYS_UID_MAX SYS_UID_MIN UID_MAX UID_MIN UMASK "
 "UNSAFE_SUB_GID_DETERMINISTIC_WRAP UNSAFE_SUB_UID_DETERMINISTIC_WRAP "
 "<_:phrase-2/>"
 msgstr ""
@@ -7297,9 +7351,9 @@ msgstr ""
 #| "PASS_CHANGE_TRIES PASS_MAX_LEN PASS_MIN_LEN <phrase "
 #| "condition=\"sha_crypt\">SHA_CRYPT_MAX_ROUNDS SHA_CRYPT_MIN_ROUNDS</phrase>"
 msgid ""
-"<_:phrase-1/> ENCRYPT_METHOD OBSCURE_CHECKS_ENAB PASS_ALWAYS_WARN "
-"PASS_CHANGE_TRIES PASS_MIN_LEN SHA_CRYPT_MAX_ROUNDS SHA_CRYPT_MIN_ROUNDS "
-"<_:phrase-2/>"
+"<_:phrase-1/> ENCRYPT_METHOD FORCE_SHADOW OBSCURE_CHECKS_ENAB "
+"PASS_ALWAYS_WARN PASS_CHANGE_TRIES PASS_MIN_LEN SHA_CRYPT_MAX_ROUNDS "
+"SHA_CRYPT_MIN_ROUNDS <_:phrase-2/>"
 msgstr ""
 "ENCRYPT_METHOD MD5_CRYPT_ENAB OBSCURE_CHECKS_ENAB PASS_ALWAYS_WARN "
 "PASS_CHANGE_TRIES PASS_MAX_LEN PASS_MIN_LEN <phrase "
@@ -7314,7 +7368,7 @@ msgstr ""
 #| msgid ""
 #| "PASS_MAX_DAYS PASS_MIN_DAYS PASS_WARN_AGE <phrase "
 #| "condition=\"tcb\">USE_TCB</phrase>"
-msgid "PASS_MAX_DAYS PASS_WARN_AGE <_:phrase-1/>"
+msgid "FORCE_SHADOW PASS_MAX_DAYS PASS_WARN_AGE <_:phrase-1/>"
 msgstr ""
 "PASS_MAX_DAYS PASS_MIN_DAYS PASS_WARN_AGE <phrase condition=\"tcb\">USE_TCB</"
 "phrase>"
@@ -7327,6 +7381,16 @@ msgstr ""
 #. (itstool) path: para/command
 msgid "pwconv"
 msgstr "pwconv"
+
+#. (itstool) path: listitem/para
+#, fuzzy
+#| msgid ""
+#| "PASS_MAX_DAYS PASS_MIN_DAYS PASS_WARN_AGE <phrase "
+#| "condition=\"tcb\">USE_TCB</phrase>"
+msgid "PASS_MAX_DAYS PASS_WARN_AGE <_:phrase-1/>"
+msgstr ""
+"PASS_MAX_DAYS PASS_MIN_DAYS PASS_WARN_AGE <phrase condition=\"tcb\">USE_TCB</"
+"phrase>"
 
 #. (itstool) path: varlistentry/term
 #. (itstool) path: citerefentry/refentrytitle
@@ -7371,7 +7435,7 @@ msgstr ""
 #| "SYS_UID_MIN UID_MAX UID_MIN UMASK <phrase "
 #| "condition=\"tcb\">TCB_AUTH_GROUP TCB_SYMLINK USE_TCB</phrase>"
 msgid ""
-"CREATE_HOME GID_MAX GID_MIN HOME_MODE LASTLOG_UID_MAX MAIL_DIR "
+"CREATE_HOME FORCE_SHADOW GID_MAX GID_MIN HOME_MODE LASTLOG_UID_MAX MAIL_DIR "
 "MAX_MEMBERS_PER_GROUP PASS_MAX_DAYS PASS_WARN_AGE SUB_GID_COUNT SUB_GID_MAX "
 "SUB_GID_MIN SUB_GID_DETERMINISTIC SUB_GID_STORE_BY_UID SUB_UID_COUNT "
 "SUB_UID_MAX SUB_UID_MIN SUB_UID_DETERMINISTIC SUB_UID_STORE_BY_UID "
@@ -7394,8 +7458,8 @@ msgstr ""
 #| "MAIL_DIR MAIL_FILE MAX_MEMBERS_PER_GROUP USERDEL_CMD USERGROUPS_ENAB "
 #| "<phrase condition=\"tcb\">TCB_SYMLINKS USE_TCB</phrase>"
 msgid ""
-"MAIL_DIR MAIL_FILE MAX_MEMBERS_PER_GROUP USERDEL_CMD USERGROUPS_ENAB "
-"<_:phrase-1/>"
+"FORCE_SHADOW MAIL_DIR MAIL_FILE MAX_MEMBERS_PER_GROUP USERDEL_CMD "
+"USERGROUPS_ENAB <_:phrase-1/>"
 msgstr ""
 "\"MAIL_DIR MAIL_FILE MAX_MEMBERS_PER_GROUP USERDEL_CMD USERGROUPS_ENAB "
 "<phrase condition=\"tcb\">TCB_SYMLINKS USE_TCB</phrase>"
@@ -7408,10 +7472,11 @@ msgstr ""
 #| "SYS_UID_MIN UID_MAX UID_MIN UMASK <phrase "
 #| "condition=\"tcb\">TCB_AUTH_GROUP TCB_SYMLINK USE_TCB</phrase>"
 msgid ""
-"LASTLOG_UID_MAX MAIL_DIR MAIL_FILE MAX_MEMBERS_PER_GROUP SUB_GID_COUNT "
-"SUB_GID_MAX SUB_GID_MIN SUB_GID_DETERMINISTIC SUB_UID_COUNT SUB_UID_MAX "
-"SUB_UID_MIN SUB_UID_DETERMINISTIC UNSAFE_SUB_GID_DETERMINISTIC_WRAP "
-"UNSAFE_SUB_UID_DETERMINISTIC_WRAP <_:phrase-1/>"
+"FORCE_SHADOW LASTLOG_UID_MAX MAIL_DIR MAIL_FILE MAX_MEMBERS_PER_GROUP "
+"SUB_GID_COUNT SUB_GID_MAX SUB_GID_MIN SUB_GID_DETERMINISTIC SUB_UID_COUNT "
+"SUB_UID_MAX SUB_UID_MIN SUB_UID_DETERMINISTIC "
+"UNSAFE_SUB_GID_DETERMINISTIC_WRAP UNSAFE_SUB_UID_DETERMINISTIC_WRAP "
+"<_:phrase-1/>"
 msgstr ""
 "CREATE_HOME GID_MAX GID_MIN MAIL_DIR MAX_MEMBERS_PER_GROUP PASS_MAX_DAYS "
 "PASS_MIN_DAYS PASS_WARN_AGE SYS_GID_MAX SYS_GID_MIN SYS_UID_MAX SYS_UID_MIN "
@@ -13055,6 +13120,23 @@ msgid ""
 "<_:citerefentry-4/>, <_:citerefentry-5/>, <_:citerefentry-6/>, "
 "<_:citerefentry-7/>."
 msgstr ""
+
+#, fuzzy
+#~| msgid ""
+#~| "The <filename>/etc/login.defs</filename> file defines the site-specific "
+#~| "configuration for the shadow password suite. This file is required. "
+#~| "Absence of this file will not prevent system operation, but will "
+#~| "probably result in undesirable operation."
+#~ msgid ""
+#~ "The <_:filename-1/> file defines the site-specific configuration for the "
+#~ "shadow password suite. This file is required. Absence of this file will "
+#~ "not prevent system operation, but will probably result in undesirable "
+#~ "operation."
+#~ msgstr ""
+#~ "Il file <filename>/etc/login.defs</filename> contiene la configurazione "
+#~ "specifica per questo sistema relativa al pacchetto password shadow. "
+#~ "Questo file è obbligatorio. La sua assenza non bloccerà l'utilizzo del "
+#~ "sistema, ma probabilmente sarà causa di risultati non desiderati."
 
 # type: Plain text
 #, fuzzy
