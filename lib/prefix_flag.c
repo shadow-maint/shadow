@@ -219,29 +219,29 @@ extern struct passwd *prefix_getpwnam(const char* name)
 		return getpwnam(name);
 	}
 }
+
 #if HAVE_FGETPWENT_R
 extern int prefix_getpwnam_r(const char* name, struct passwd* pwd,
                              char* buf, size_t buflen, struct passwd** result)
 {
-	if (passwd_db_file) {
-		FILE* fg;
-		int ret = 0;
+	int   ret;
+	FILE  *fg;
 
-		fg = fopen(passwd_db_file, "r");
-		if (!fg)
-			return errno;
-		while ((ret = fgetpwent_r(fg, pwd, buf, buflen, result)) == 0) {
-			if (streq(name, pwd->pw_name))
-				break;
-		}
-		fclose(fg);
-		return ret;
-	}
-	else {
+	if (passwd_db_file == NULL)
 		return getpwnam_r(name, pwd, buf, buflen, result);
+
+	fg = fopen(passwd_db_file, "r");
+	if (!fg)
+		return errno;
+	while ((ret = fgetpwent_r(fg, pwd, buf, buflen, result)) == 0) {
+		if (streq(name, pwd->pw_name))
+			break;
 	}
+	fclose(fg);
+	return ret;
 }
 #endif
+
 extern struct spwd *prefix_getspnam(const char* name)
 {
 	FILE         *fg;
