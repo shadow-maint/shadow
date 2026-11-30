@@ -17,6 +17,7 @@
 #include "exitcodes.h"
 #include "groupio.h"
 #include "io/fprintf.h"
+#include "macro/defer.h"
 #include "pwio.h"
 #ifdef	SHADOWGRP
 #include "sgroupio.h"
@@ -150,12 +151,13 @@ extern struct group *prefix_getgrnam(const char *name)
 	f = fopen(group_db_file, "r");
 	if (!f)
 		return NULL;
+	defer {fclose(f);}
+
 	while (NULL != (grp = fgetgrent(f))) {
 		if (streq(name, grp->gr_name))
-			break;
+			return grp;
 	}
-	fclose(f);
-	return grp;
+	return NULL;
 }
 
 extern struct group *prefix_getgrgid(gid_t gid)
@@ -169,12 +171,13 @@ extern struct group *prefix_getgrgid(gid_t gid)
 	f = fopen(group_db_file, "r");
 	if (!f)
 		return NULL;
+	defer {fclose(f);}
+
 	while (NULL != (grp = fgetgrent(f))) {
 		if (gid == grp->gr_gid)
-			break;
+			return grp;
 	}
-	fclose(f);
-	return grp;
+	return NULL;
 }
 
 extern struct passwd *prefix_getpwuid(uid_t uid)
@@ -188,12 +191,13 @@ extern struct passwd *prefix_getpwuid(uid_t uid)
 	f = fopen(passwd_db_file, "r");
 	if (!f)
 		return NULL;
+	defer {fclose(f);}
+
 	while (NULL != (pwd = fgetpwent(f))) {
 		if (uid == pwd->pw_uid)
-			break;
+			return pwd;
 	}
-	fclose(f);
-	return pwd;
+	return NULL;
 }
 
 extern struct passwd *prefix_getpwnam(const char* name)
@@ -207,12 +211,13 @@ extern struct passwd *prefix_getpwnam(const char* name)
 	f = fopen(passwd_db_file, "r");
 	if (!f)
 		return NULL;
+	defer {fclose(f);}
+
 	while (NULL != (pwd = fgetpwent(f))) {
 		if (streq(name, pwd->pw_name))
-			break;
+			return pwd;
 	}
-	fclose(f);
-	return pwd;
+	return NULL;
 }
 
 #if HAVE_FGETPWENT_R
@@ -228,11 +233,12 @@ extern int prefix_getpwnam_r(const char* name, struct passwd* pwd,
 	f = fopen(passwd_db_file, "r");
 	if (!f)
 		return errno;
+	defer {fclose(f);}
+
 	while ((ret = fgetpwent_r(f, pwd, buf, buflen, result)) == 0) {
 		if (streq(name, pwd->pw_name))
-			break;
+			return 0;
 	}
-	fclose(f);
 	return ret;
 }
 #endif
@@ -248,12 +254,13 @@ extern struct spwd *prefix_getspnam(const char* name)
 	f = fopen(spw_db_file, "r");
 	if (!f)
 		return NULL;
+	defer {fclose(f);}
+
 	while (NULL != (sp = fgetspent(f))) {
 		if (streq(name, sp->sp_namp))
-			break;
+			return sp;
 	}
-	fclose(f);
-	return sp;
+	return NULL;
 }
 
 extern void prefix_setpwent(void)
