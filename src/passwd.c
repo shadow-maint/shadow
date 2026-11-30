@@ -752,7 +752,7 @@ main(int argc, char **argv)
 	process_root_flag ("-R", argc, argv);
 	prefix = process_prefix_flag ("-P", argc, argv);
 
-	if (prefix[0]) {
+	if (!streq(prefix, "")) {
 		use_pam = false;
 		do_update_age = true;
 	}

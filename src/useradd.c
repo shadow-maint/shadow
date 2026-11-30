@@ -339,7 +339,7 @@ get_defaults(const struct option_flags *flags)
 	char        *cp;
 	const char  *ccp;
 
-	if (prefix[0]) {
+	if (!streq(prefix, "")) {
 		default_file = aprintf("%s/%s", prefix, USER_DEFAULTS_FILE);
 		if (default_file == NULL)
 			return;
@@ -434,7 +434,7 @@ get_defaults(const struct option_flags *flags)
 			if (streq(ccp, ""))
 				ccp = SKEL_DIR;
 
-			if (prefix[0])
+			if (!streq(prefix, ""))
 				def_template = xaprintf("%s/%s", prefix, ccp);
 			else
 				def_template = xstrdup(ccp);
@@ -447,7 +447,7 @@ get_defaults(const struct option_flags *flags)
 			if (streq(ccp, ""))
 				ccp = USRSKELDIR;
 
-			if (prefix[0]) {
+			if (!streq(prefix, "")) {
 				def_usrtemplate = xaprintf("%s/%s", prefix, ccp);
 			} else {
 				def_usrtemplate = xstrdup(ccp);
@@ -494,7 +494,7 @@ get_defaults(const struct option_flags *flags)
 	}
 	(void) fclose (fp);
      getdef_err:
-	if (prefix[0]) {
+	if (!streq(prefix, "")) {
 		free(default_file);
 	}
 }
@@ -552,13 +552,13 @@ set_defaults(void)
 	FILE  *ofp;
 
 
-	new_file = aprintf("%s%s%s", prefix, prefix[0]?"/":"", NEW_USER_FILE);
+	new_file = aprintf("%s%s%s", prefix, streq(prefix,"")?"":"/", NEW_USER_FILE);
 	if (new_file == NULL) {
 		eprinte(_("%s: cannot create new defaults file"), Prog);
 		return -1;
 	}
 
-	if (prefix[0]) {
+	if (!streq(prefix, "")) {
 		default_file = aprintf("%s/%s", prefix, USER_DEFAULTS_FILE);
 		if (default_file == NULL) {
 			eprinte(_("%s: cannot create new defaults file"), Prog);
@@ -748,7 +748,7 @@ set_defaults(void)
 	ret = 0;
 
 err_free_def:
-	if (prefix[0])
+	if (!streq(prefix, ""))
 		free(default_file);
 err_free_new:
 	free(new_file);
@@ -1403,7 +1403,7 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 				break;
 #ifdef WITH_SELINUX
 			case 'Z':
-				if (prefix[0]) {
+				if (!streq(prefix, "")) {
 					eprintf(_("%s: -Z cannot be used with --prefix\n"),
 					         Prog);
 					exit (E_BAD_ARG);
@@ -1510,7 +1510,7 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 		if (!dflg) {
 			user_home = xaprintf("%s/%s", def_home, user_name);
 		}
-		if (prefix[0]) {
+		if (!streq(prefix, "")) {
 			prefix_user_home = xaprintf("%s/%s", prefix, user_home);
 		} else {
 			prefix_user_home = user_home;
@@ -2323,7 +2323,7 @@ static void create_mail(MAYBE_UNUSED const struct option_flags *flags)
 	if (NULL == spool) {
 		return;
 	}
-	if (prefix[0])
+	if (!streq(prefix, ""))
 		file = xaprintf("%s/%s/%s", prefix, spool, user_name);
 	else
 		file = xaprintf("%s/%s", spool, user_name);
