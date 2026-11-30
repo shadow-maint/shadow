@@ -9,13 +9,12 @@
 
 #include "config.h"
 
-#ident "$Id$"
-
 #include <stdbool.h>
 #include <stdio.h>
 #include <stdlib.h>
 
 #include "alloc/malloc.h"
+#include "macro/defer.h"
 #include "prototypes.h"
 #include "string/strcmp/strcaseprefix.h"
 
@@ -53,9 +52,8 @@ static int rpmatch(const char *response);
 bool
 yes_or_no(bool read_only)
 {
-	bool   ret;
-	char   *buf;
-	size_t size;
+	char    *buf;
+	size_t  size;
 
 	if (read_only) {
 		puts(_("No"));
@@ -64,14 +62,13 @@ yes_or_no(bool read_only)
 
 	fflush(stdout);
 
-	ret = false;
 	buf = malloc_T(0, char);
+	defer {free(buf);}
 	size = 0;
-	if (getline(&buf, &size, stdin) != -1)
-		ret = rpmatch(buf) == 1;
+	if (getline(&buf, &size, stdin) == -1)
+		return false;
 
-	free(buf);
-	return ret;
+	return rpmatch(buf) == 1;
 }
 
 

@@ -595,18 +595,19 @@ commonio_open(struct commonio_db *db, int mode)
 	}
 
 	buf = malloc_T(0, char);
+	defer {free(buf);}
 	buflen = 0;
 	while (getline(&buf, &buflen, db->fp) != -1) {
 		struct commonio_entry  *p;
 
 		if (stpsep(buf, "\n") == NULL) {
 			fprintf(log_get_logfd(), _("%s: Non-text file.\n"), db->filename);
-			goto cleanup_buf;
+			goto cleanup_errno;
 		}
 
 		line = strdup (buf);
 		if (NULL == line) {
-			goto cleanup_buf;
+			goto cleanup_errno;
 		}
 
 		if (name_is_nis (line)) {
@@ -633,8 +634,6 @@ commonio_open(struct commonio_db *db, int mode)
 		add_one_entry (db, p);
 	}
 
-	free (buf);
-
 	if (ferror (db->fp) != 0) {
 		goto cleanup_errno;
 	}
@@ -650,9 +649,6 @@ commonio_open(struct commonio_db *db, int mode)
 	db->ops->cio_free(eptr);
       cleanup_line:
 	free (line);
-      cleanup_buf:
-	free (buf);
-	errno = ENOMEM;
       cleanup_errno:
 	saved_errno = errno;
 	free_linked_list (db);

@@ -44,7 +44,6 @@ fgetsgent(FILE *fp)
 
 	buf = malloc_T(0, char);
 	defer {free(buf);}
-
 	buflen = 0;
 	if (getline(&buf, &buflen, fp) == -1)
 		return NULL;
