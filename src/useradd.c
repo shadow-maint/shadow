@@ -335,16 +335,15 @@ static void
 get_defaults(const struct option_flags *flags)
 {
 	FILE        *fp;
-	char        *default_file = USER_DEFAULTS_FILE;
+	char        *default_file;
 	char        buf[1024];
 	char        *cp;
 	const char  *ccp;
 
-	if (!streq(prefix, "")) {
-		default_file = aprintf("%s/%s", prefix, USER_DEFAULTS_FILE);
-		if (default_file == NULL)
-			return;
-	}
+	default_file = aprintf("%s%s%s", prefix, streq(prefix,"")?"":"/",
+	                       USER_DEFAULTS_FILE);
+	if (default_file == NULL)
+		return;
 
 	/*
 	 * Open the defaults file for reading.
@@ -495,9 +494,7 @@ get_defaults(const struct option_flags *flags)
 	}
 
      getdef_err:
-	if (!streq(prefix, "")) {
-		free(default_file);
-	}
+	free(default_file);
 }
 
 /*
