@@ -342,6 +342,7 @@ get_defaults(const struct option_flags *flags)
 
 	default_file = aprintf("%s%s%s", prefix, streq(prefix,"")?"":"/",
 	                       USER_DEFAULTS_FILE);
+	defer {free(default_file);}
 	if (default_file == NULL)
 		return;
 
@@ -351,7 +352,7 @@ get_defaults(const struct option_flags *flags)
 
 	fp = fopen(default_file, "r");
 	if (NULL == fp)
-		goto getdef_err;
+		return;
 	defer {fclose(fp);}
 
 	/*
@@ -492,9 +493,6 @@ get_defaults(const struct option_flags *flags)
 			def_log_init = xstrdup(ccp);
 		}
 	}
-
-     getdef_err:
-	free(default_file);
 }
 
 /*
