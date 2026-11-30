@@ -44,6 +44,7 @@
 #include "io/fgets/fgets.h"
 #include "io/fprintf.h"
 #include "io/syslog.h"
+#include "macro/defer.h"
 #include "memory/memset/memzero.h"
 #include "nscd.h"
 #include "prototypes.h"
@@ -349,10 +350,10 @@ get_defaults(const struct option_flags *flags)
 	 * Open the defaults file for reading.
 	 */
 
-	fp = fopen (default_file, "r");
-	if (NULL == fp) {
+	fp = fopen(default_file, "r");
+	if (NULL == fp)
 		goto getdef_err;
-	}
+	defer {fclose(fp);}
 
 	/*
 	 * Read the file a line at a time. Only the lines that have relevant
@@ -492,7 +493,7 @@ get_defaults(const struct option_flags *flags)
 			def_log_init = xstrdup(ccp);
 		}
 	}
-	(void) fclose (fp);
+
      getdef_err:
 	if (!streq(prefix, "")) {
 		free(default_file);
