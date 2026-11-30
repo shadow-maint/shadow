@@ -161,22 +161,21 @@ extern struct group *prefix_getgrnam(const char *name)
 
 extern struct group *prefix_getgrgid(gid_t gid)
 {
-	if (group_db_file) {
-		FILE* fg;
-		struct group * grp = NULL;
+	FILE          *fg;
+	struct group  *grp;
 
-		fg = fopen(group_db_file, "r");
-		if (!fg)
-			return NULL;
-		while (NULL != (grp = fgetgrent(fg))) {
-			if (gid == grp->gr_gid)
-				break;
-		}
-		fclose(fg);
-		return grp;
+	if (group_db_file == NULL)
+		return getgrgid(gid);
+
+	fg = fopen(group_db_file, "r");
+	if (!fg)
+		return NULL;
+	while (NULL != (grp = fgetgrent(fg))) {
+		if (gid == grp->gr_gid)
+			break;
 	}
-
-	return getgrgid(gid);
+	fclose(fg);
+	return grp;
 }
 
 extern struct passwd *prefix_getpwuid(uid_t uid)
