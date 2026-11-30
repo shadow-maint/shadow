@@ -40,6 +40,7 @@
 #include "groupio.h"
 #include "io/fprintf.h"
 #include "io/syslog.h"
+#include "macro/defer.h"
 #include "memory/memset/memzero.h"
 #include "nscd.h"
 #include "prototypes.h"
@@ -760,12 +761,13 @@ update_group(const struct group *grp, bool process_selinux)
 		is_member = !is_member;
 	}
 
-	ngrp = __gr_dup (grp);
+	ngrp = __gr_dup(grp);
 	if (NULL == ngrp) {
 		eprintf(_("%s: Out of memory. Cannot update %s.\n"),
 			 Prog, gr_dbname ());
 		fail_exit (E_GRP_UPDATE, process_selinux);
 	}
+	defer {gr_free(ngrp);}
 
 	if (was_member) {
 		if ((!Gflg) || is_member) {
@@ -825,7 +827,7 @@ update_group(const struct group *grp, bool process_selinux)
 			user_newname, ngrp->gr_name);
 	}
 	if (!changed)
-		goto free_ngrp;
+		return;
 
 	if (gr_update (ngrp) == 0) {
 		eprintf(_("%s: failed to prepare the new %s entry '%s'\n"),
@@ -833,9 +835,6 @@ update_group(const struct group *grp, bool process_selinux)
 		SYSLOG(LOG_WARN, "failed to prepare the new %s entry '%s'", gr_dbname(), ngrp->gr_name);
 		fail_exit (E_GRP_UPDATE, process_selinux);
 	}
-
-free_ngrp:
-	gr_free(ngrp);
 }
 
 
