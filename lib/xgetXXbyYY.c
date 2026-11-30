@@ -34,6 +34,7 @@
 
 #include "alloc/malloc.h"
 #include "alloc/realloc.h"
+#include "macro/defer.h"
 #include "prototypes.h"
 #include "shadowlog.h"
 
@@ -49,18 +50,19 @@
 /*@null@*/ /*@only@*/LOOKUP_TYPE *XFUNCTION_NAME (ARG_TYPE ARG_NAME)
 {
 #if HAVE_FUNCTION_R
-	LOOKUP_TYPE *result=NULL;
-	char *buffer;
+	char         *buffer;
+	LOOKUP_TYPE  *result;
 	/* we have to start with something */
-	size_t length = 0x100;
+	size_t       length = 0x100;
 
 	result = malloc_T(1, LOOKUP_TYPE);
+	defer {free(result);}
 	if (NULL == result) {
 		goto oom;
 	}
 
 	buffer = malloc_T(0, char);
-
+	defer {free(buffer);}
 	while (true) {
 		int status;
 		LOOKUP_TYPE *resbuf = NULL;
@@ -74,24 +76,17 @@
 			if (NULL == ret_result) {
 				goto oom;
 			}
-			free(buffer);
-			free(result);
 			return ret_result;
 		}
 
-		if (ERANGE != status) {
-			break;
-		}
-
-		if (length == SIZE_MAX) {
-			break;
-		}
+		if (ERANGE != status)
+			return NULL;
+		if (length == SIZE_MAX)
+			return NULL;
 
 		length = (length <= SIZE_MAX / 4) ? length * 4 : SIZE_MAX;
 	}
 
-	free(buffer);
-	free(result);
 	return NULL;
 
 #else /* !HAVE_FUNCTION_R */
