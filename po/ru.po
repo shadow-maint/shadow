@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: shadow 4.1.5.1-1\n"
 "Report-Msgid-Bugs-To: pkg-shadow-devel@lists.alioth.debian.org\n"
-"POT-Creation-Date: 2026-07-28 17:11+0200\n"
+"POT-Creation-Date: 2026-11-28 15:16+0100\n"
 "PO-Revision-Date: 2017-03-05 11:14+0300\n"
 "Last-Translator: Yuri Kozlov <yuray@komyakino.ru>\n"
 "Language-Team: Russian <debian-l10n-russian@lists.debian.org>\n"
@@ -76,30 +76,30 @@ msgid "Unable to change owner or mode of tty stdin"
 msgstr "Не удалось изменить владельца или права на tty stdin: %s"
 
 #: lib/cleanup_group.c:178 lib/cleanup_group.c:200 lib/cleanup_user.c:101
-#: lib/cleanup_user.c:122 src/chage.c:100 src/chage.c:107 src/chage.c:543
-#: src/chage.c:549 src/chfn.c:87 src/chfn.c:457 src/chgpasswd.c:84
-#: src/chgpasswd.c:93 src/chgpasswd.c:300 src/chgpasswd.c:315 src/chpasswd.c:88
+#: lib/cleanup_user.c:122 src/chage.c:98 src/chage.c:105 src/chage.c:541
+#: src/chage.c:547 src/chfn.c:87 src/chfn.c:457 src/chgpasswd.c:84
+#: src/chgpasswd.c:93 src/chgpasswd.c:303 src/chgpasswd.c:318 src/chpasswd.c:88
 #: src/chpasswd.c:96 src/chpasswd.c:304 src/chpasswd.c:318 src/chsh.c:87
 #: src/chsh.c:436 src/grpck.c:109 src/grpck.c:118 src/grpck.c:358
 #: src/grpck.c:367 src/grpconv.c:68 src/grpconv.c:76 src/grpconv.c:257
 #: src/grpconv.c:262 src/grpunconv.c:67 src/grpunconv.c:75 src/grpunconv.c:217
 #: src/grpunconv.c:223 src/newusers.c:164 src/newusers.c:171 src/newusers.c:178
-#: src/newusers.c:186 src/newusers.c:195 src/newusers.c:202 src/newusers.c:846
-#: src/newusers.c:860 src/newusers.c:887 src/newusers.c:902 src/newusers.c:912
-#: src/newusers.c:920 src/passwd.c:426 src/passwd.c:434 src/passwd.c:498
-#: src/passwd.c:510 src/pwck.c:95 src/pwck.c:105 src/pwck.c:346 src/pwck.c:357
+#: src/newusers.c:186 src/newusers.c:195 src/newusers.c:202 src/newusers.c:840
+#: src/newusers.c:854 src/newusers.c:881 src/newusers.c:896 src/newusers.c:906
+#: src/newusers.c:914 src/passwd.c:427 src/passwd.c:435 src/passwd.c:499
+#: src/passwd.c:511 src/pwck.c:95 src/pwck.c:105 src/pwck.c:346 src/pwck.c:357
 #: src/pwck.c:586 src/pwck.c:669 src/pwconv.c:93 src/pwconv.c:101
 #: src/pwconv.c:303 src/pwconv.c:309 src/pwunconv.c:55 src/pwunconv.c:62
 #: src/pwunconv.c:215 src/pwunconv.c:220 src/useradd.c:278 src/useradd.c:283
 #: src/useradd.c:288 src/useradd.c:294 src/useradd.c:301 src/useradd.c:306
-#: src/useradd.c:1600 src/useradd.c:1613 src/useradd.c:1630 src/useradd.c:1644
-#: src/useradd.c:1695 src/useradd.c:1709 src/userdel.c:397 src/userdel.c:410
-#: src/userdel.c:423 src/userdel.c:438 src/userdel.c:454 src/userdel.c:468
-#: src/userdel.c:484 src/userdel.c:491 src/userdel.c:498 src/userdel.c:506
-#: src/userdel.c:515 src/userdel.c:522 src/usermod.c:667 src/usermod.c:674
+#: src/useradd.c:1601 src/useradd.c:1614 src/useradd.c:1631 src/useradd.c:1645
+#: src/useradd.c:1696 src/useradd.c:1710 src/userdel.c:399 src/userdel.c:412
+#: src/userdel.c:425 src/userdel.c:440 src/userdel.c:456 src/userdel.c:470
+#: src/userdel.c:486 src/userdel.c:493 src/userdel.c:500 src/userdel.c:508
+#: src/userdel.c:517 src/userdel.c:524 src/usermod.c:667 src/usermod.c:674
 #: src/usermod.c:683 src/usermod.c:691 src/usermod.c:698 src/usermod.c:705
-#: src/usermod.c:1482 src/usermod.c:1495 src/usermod.c:1514 src/usermod.c:1529
-#: src/usermod.c:1543 src/usermod.c:1555 src/vipw.c:168 src/vipw.c:464
+#: src/usermod.c:1480 src/usermod.c:1493 src/usermod.c:1512 src/usermod.c:1527
+#: src/usermod.c:1541 src/usermod.c:1553 src/vipw.c:168 src/vipw.c:464
 #, c-format
 msgid "%s: failed to unlock %s\n"
 msgstr "%s: не удалось разблокировать %s\n"
@@ -195,14 +195,14 @@ msgstr "%s: не удалось получить уникальный GID (ко�
 msgid "%s: Can't get unique GID (no more available GIDs)\n"
 msgstr "%s: не удалось получить уникальный GID (кончились свободные GID-ы)\n"
 
-#: lib/find_new_sub_gids.c:77
+#: lib/find_new_sub_gids.c:78
 #, c-format
 msgid ""
 "%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic "
 "subordinate GIDs\n"
 msgstr ""
 
-#: lib/find_new_sub_gids.c:86
+#: lib/find_new_sub_gids.c:87
 #, fuzzy, c-format
 #| msgid ""
 #| "%s: Invalid configuration: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX "
@@ -213,12 +213,12 @@ msgid ""
 msgstr ""
 "%s: неверная настройка: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX (%lu)\n"
 
-#: lib/find_new_sub_gids.c:95
+#: lib/find_new_sub_gids.c:96
 #, c-format
 msgid "%s: SUB_GID range [%lu, %lu] is too large to represent\n"
 msgstr ""
 
-#: lib/find_new_sub_gids.c:104
+#: lib/find_new_sub_gids.c:105
 #, fuzzy, c-format
 #| msgid ""
 #| "%s: Invalid configuration: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX "
@@ -229,21 +229,21 @@ msgid ""
 msgstr ""
 "%s: неверная настройка: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX (%lu)\n"
 
-#: lib/find_new_sub_gids.c:121
+#: lib/find_new_sub_gids.c:122
 #, c-format
 msgid ""
 "%s: Deterministic subordinate GID range for UID %ju exceeds SUB_GID_MAX "
 "(%lu)\n"
 msgstr ""
 
-#: lib/find_new_sub_uids.c:77
+#: lib/find_new_sub_uids.c:78
 #, c-format
 msgid ""
 "%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic "
 "subordinate UIDs\n"
 msgstr ""
 
-#: lib/find_new_sub_uids.c:86
+#: lib/find_new_sub_uids.c:87
 #, fuzzy, c-format
 #| msgid ""
 #| "%s: Invalid configuration: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX "
@@ -254,12 +254,12 @@ msgid ""
 msgstr ""
 "%s: неверная настройка: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX (%lu)\n"
 
-#: lib/find_new_sub_uids.c:95
+#: lib/find_new_sub_uids.c:96
 #, c-format
 msgid "%s: SUB_UID range [%lu, %lu] is too large to represent\n"
 msgstr ""
 
-#: lib/find_new_sub_uids.c:104
+#: lib/find_new_sub_uids.c:105
 #, fuzzy, c-format
 #| msgid ""
 #| "%s: Invalid configuration: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX "
@@ -270,7 +270,7 @@ msgid ""
 msgstr ""
 "%s: неверная настройка: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX (%lu)\n"
 
-#: lib/find_new_sub_uids.c:121
+#: lib/find_new_sub_uids.c:122
 #, c-format
 msgid ""
 "%s: Deterministic subordinate UID range for UID %ju exceeds SUB_UID_MAX "
@@ -329,59 +329,59 @@ msgstr "Не удалось выделить память для загрузк�
 msgid "configuration error - unknown item '%s' (notify administrator)\n"
 msgstr "ошибка настройки: неизвестный элемент «%s» (сообщите администратору)\n"
 
-#: lib/idmapping.c:52
+#: lib/idmapping.c:51
 #, fuzzy, c-format
 #| msgid "%s: Authentication failure\n"
 msgid "%s: Memory allocation failure\n"
 msgstr "%s: не удалось пройти проверку подлинности\n"
 
-#: lib/idmapping.c:62 lib/idmapping.c:68 lib/idmapping.c:74
+#: lib/idmapping.c:62 lib/idmapping.c:69 lib/idmapping.c:76
 #, c-format
 msgid "%s: subuid overflow detected.\n"
 msgstr ""
 
-#: lib/idmapping.c:146
+#: lib/idmapping.c:135
 #, fuzzy, c-format
 #| msgid "%s: invalid field '%s'\n"
 msgid "%s: Invalid map file %s specified\n"
 msgstr "%s: неверное поле «%s»\n"
 
-#: lib/idmapping.c:153
+#: lib/idmapping.c:167
 #, c-format
 msgid "%s: Could not prctl(PR_SET_KEEPCAPS)\n"
 msgstr ""
 
-#: lib/idmapping.c:158
+#: lib/idmapping.c:172
 #, fuzzy, c-format
 #| msgid "Could not set name for %s\n"
 msgid "%s: Could not seteuid to %d\n"
 msgstr "Невозможно задать имя для %s\n"
 
-#: lib/idmapping.c:174
+#: lib/idmapping.c:188
 #, fuzzy, c-format
 #| msgid "Could not set name for %s\n"
 msgid "%s: Could not set caps\n"
 msgstr "Невозможно задать имя для %s\n"
 
-#: lib/idmapping.c:193
+#: lib/idmapping.c:206
 #, fuzzy, c-format
 #| msgid "%s: line %d: chown %s failed: %s\n"
 msgid "%s: seprintf failed!\n"
 msgstr "%s: строка %d: вызов chown %s завершился неудачно: %s\n"
 
-#: lib/idmapping.c:200
+#: lib/idmapping.c:213
 #, fuzzy, c-format
 #| msgid "%s: line %d: chown %s failed: %s\n"
 msgid "%s: open of %s failed"
 msgstr "%s: строка %d: вызов chown %s завершился неудачно: %s\n"
 
-#: lib/idmapping.c:205
+#: lib/idmapping.c:218
 #, fuzzy, c-format
 #| msgid "%s: line %d: chown %s failed: %s\n"
 msgid "%s: write to %s failed"
 msgstr "%s: строка %d: вызов chown %s завершился неудачно: %s\n"
 
-#: lib/idmapping.c:210
+#: lib/idmapping.c:223
 #, fuzzy, c-format
 #| msgid "%s: line %d: chown %s failed: %s\n"
 msgid "%s: closing %s failed"
@@ -466,7 +466,8 @@ msgstr "passwd: %s\n"
 msgid "passwd: password unchanged\n"
 msgstr "passwd: пароль не изменён\n"
 
-#: lib/pam_pass.c:56
+#: lib/pam_pass.c:56 src/passwd.c:1098
+#, c-format
 msgid "passwd: password updated successfully\n"
 msgstr "passwd: пароль успешно обновлён\n"
 
@@ -495,16 +496,16 @@ msgid ""
 "%s\n"
 msgstr "passwd: не удалось выполнить pam_start(), ошибка %d\n"
 
-#: lib/pwauth.c:37 src/newgrp.c:177
+#: lib/pwauth.c:36 src/newgrp.c:177
 msgid "Password: "
 msgstr "Пароль: "
 
-#: lib/pwauth.c:39
+#: lib/pwauth.c:38
 #, c-format
 msgid "%s's Password: "
 msgstr "Пароль пользователя %s: "
 
-#: lib/pwdcheck.c:35 src/passwd.c:223
+#: lib/pwdcheck.c:35 src/passwd.c:224
 #, c-format
 msgid "Incorrect password for %s.\n"
 msgstr "Неверный пароль для %s.\n"
@@ -519,7 +520,7 @@ msgstr "%s: несколько параметров --root\n"
 msgid "%s: option '%s' requires an argument\n"
 msgstr "%s: для параметра «%s» требуется аргумент\n"
 
-#: lib/root_flag.c:78 src/chage.c:730
+#: lib/root_flag.c:78 src/chage.c:728
 #, fuzzy, c-format
 #| msgid "failed to drop privileges"
 msgid "%s: failed to drop privileges"
@@ -549,7 +550,7 @@ msgstr "%s: не удалось выполнить chroot в каталог %s: 
 msgid "%s: cannot chdir in chroot directory %s"
 msgstr "%s: не удалось выполнить chdir в chroot-каталог %s: %s\n"
 
-#: lib/salt.c:385
+#: lib/salt.c:400
 #, fuzzy, c-format
 #| msgid ""
 #| "Invalid ENCRYPT_METHOD value: '%s'.\n"
@@ -561,7 +562,7 @@ msgstr ""
 "Неправильное значение для ENCRYPT_METHOD: «%s».\n"
 "Используется значение по умолчанию DES.\n"
 
-#: lib/salt.c:397
+#: lib/salt.c:415
 #, c-format
 msgid ""
 "Unable to generate a salt from setting \"%s\", check your settings in "
@@ -730,7 +731,7 @@ msgstr "Неверный корневой каталог «%s»\n"
 msgid "Can't change root directory to '%s'\n"
 msgstr "Не удалось изменить корневой каталог на «%s»\n"
 
-#: lib/tcbfuncs.c:67 lib/xgetXXbyYY.c:116 src/passwd.c:447
+#: lib/tcbfuncs.c:67 lib/xgetXXbyYY.c:116 src/passwd.c:448
 #, c-format
 msgid "%s: out of memory\n"
 msgstr "%s: нехватка памяти\n"
@@ -842,7 +843,7 @@ msgstr "%s: пользователь %s сейчас работает в сис�
 msgid "%s: user %s is currently used by process %d\n"
 msgstr "%s: пользователь %s сейчас работает в системе\n"
 
-#: lib/utmp.c:68
+#: lib/utmp.c:70
 msgid "Unable to determine your tty name."
 msgstr "Не удалось определить название вашего tty."
 
@@ -850,7 +851,7 @@ msgstr "Не удалось определить название вашего t
 msgid "No"
 msgstr "Нет"
 
-#: src/chage.c:133 src/userdel.c:141 src/usermod.c:420
+#: src/chage.c:131 src/userdel.c:141 src/usermod.c:420
 #, c-format
 msgid ""
 "Usage: %s [options] LOGIN\n"
@@ -861,7 +862,7 @@ msgstr ""
 "\n"
 "Параметры:\n"
 
-#: src/chage.c:137
+#: src/chage.c:135
 msgid ""
 "  -d, --lastday LAST_DAY        set date of last password change to "
 "LAST_DAY\n"
@@ -869,17 +870,17 @@ msgstr ""
 "  -d, --lastday ПОСЛ_ДЕНЬ       установить последний день смены пароля\n"
 "                                в ПОСЛ_ДЕНЬ\n"
 
-#: src/chage.c:138
+#: src/chage.c:136
 msgid ""
 "  -E, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
 msgstr ""
 "  -E, --expiredate ДАТА_УСТ     установить дату окончания действия\n"
 "                                учётной записи в ДАТА_УСТ\n"
 
-#: src/chage.c:139 src/chgpasswd.c:127 src/chpasswd.c:129 src/chsh.c:111
-#: src/faillog.c:81 src/gpasswd.c:134 src/groupadd.c:115 src/groupdel.c:85
+#: src/chage.c:137 src/chgpasswd.c:127 src/chpasswd.c:129 src/chsh.c:111
+#: src/faillog.c:81 src/gpasswd.c:134 src/groupadd.c:113 src/groupdel.c:85
 #: src/groupmod.c:128 src/grpck.c:151 src/grpconv.c:93 src/grpunconv.c:92
-#: src/lastlog.c:77 src/newusers.c:144 src/passwd.c:159 src/pwck.c:142
+#: src/lastlog.c:77 src/newusers.c:144 src/passwd.c:160 src/pwck.c:142
 #: src/pwconv.c:118 src/pwunconv.c:78 src/su.c:452 src/useradd.c:917
 #: src/userdel.c:149 src/usermod.c:435 src/vipw.c:92
 msgid "  -h, --help                    display this help message and exit\n"
@@ -887,13 +888,13 @@ msgstr ""
 "  -h, --help                    показать данное сообщение и закончить "
 "работу\n"
 
-#: src/chage.c:140
+#: src/chage.c:138
 #, fuzzy
 #| msgid "  -g, --group                   edit group database\n"
 msgid "  -i, --iso8601                 use YYYY-MM-DD when printing dates\n"
 msgstr "  -g, --group                   редактировать базу данных групп\n"
 
-#: src/chage.c:141
+#: src/chage.c:139
 msgid ""
 "  -I, --inactive INACTIVE       set password inactive after expiration\n"
 "                                to INACTIVE\n"
@@ -901,11 +902,11 @@ msgstr ""
 "  -I, --inactive НЕАКТИВНОСТЬ   установить неактивность пароля после\n"
 "                                устаревания в значение НЕАКТИВНОСТЬ\n"
 
-#: src/chage.c:143
+#: src/chage.c:141
 msgid "  -l, --list                    show account aging information\n"
 msgstr "  -l, --list                    показать «возраст» учётной записи\n"
 
-#: src/chage.c:144
+#: src/chage.c:142
 #, fuzzy
 msgid ""
 "  -M, --maxdays MAX_DAYS        set maximum number of days before password\n"
@@ -914,209 +915,209 @@ msgstr ""
 "  -M, --maxdays МАКС_ДНЕЙ       установить максимальное число дней перед\n"
 "                                сменой пароля в МАКС_ДНЕЙ\n"
 
-#: src/chage.c:146 src/chfn.c:116 src/chgpasswd.c:128 src/chpasswd.c:130
-#: src/chsh.c:112 src/faillog.c:85 src/groupadd.c:121 src/groupdel.c:86
+#: src/chage.c:144 src/chfn.c:116 src/chgpasswd.c:128 src/chpasswd.c:130
+#: src/chsh.c:112 src/faillog.c:85 src/groupadd.c:119 src/groupdel.c:86
 #: src/groupmod.c:133 src/grpck.c:154 src/grpconv.c:94 src/grpunconv.c:93
-#: src/lastlog.c:78 src/newusers.c:146 src/passwd.c:166 src/pwck.c:146
+#: src/lastlog.c:78 src/newusers.c:146 src/passwd.c:167 src/pwck.c:146
 #: src/pwconv.c:119 src/pwunconv.c:79 src/useradd.c:932 src/userdel.c:151
 #: src/usermod.c:446 src/vipw.c:95
 msgid "  -R, --root CHROOT_DIR         directory to chroot into\n"
 msgstr ""
 "  -R, --root КАТ_CHROOT         каталог, в который выполняется chroot\n"
 
-#: src/chage.c:147 src/chpasswd.c:131 src/groupadd.c:122 src/passwd.c:167
+#: src/chage.c:145 src/chpasswd.c:131 src/groupadd.c:120 src/passwd.c:168
 #, fuzzy
 #| msgid "  -R, --root CHROOT_DIR         directory to chroot into\n"
 msgid "  -P, --prefix PREFIX_DIR       directory prefix\n"
 msgstr ""
 "  -R, --root КАТ_CHROOT         каталог, в который выполняется chroot\n"
 
-#: src/chage.c:148
+#: src/chage.c:146
 msgid ""
 "  -W, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
 msgstr ""
 "  -W, --warndays ПРЕДУП_ДНЕЙ    установить количество дней с выдачей\n"
 "                                предупреждения в ПРЕДУП_ДНЕЙ\n"
 
-#: src/chage.c:166 src/chfn.c:181 src/chsh.c:126
+#: src/chage.c:164 src/chfn.c:181 src/chsh.c:126
 msgid "Enter the new value, or press ENTER for the default"
 msgstr ""
 "Введите новое значение или нажмите ENTER для выбора значения по умолчанию"
 
-#: src/chage.c:170
+#: src/chage.c:168
 msgid "Maximum Password Age"
 msgstr "Максимальный срок действия пароля"
 
-#: src/chage.c:179
+#: src/chage.c:177
 msgid "Last Password Change (YYYY-MM-DD)"
 msgstr "Последний раз пароль был изменён (ГГГГ-ММ-ДД)"
 
-#: src/chage.c:191
+#: src/chage.c:189
 msgid "Password Expiration Warning"
 msgstr "Предупреждать об истечении срока действия пароля за"
 
-#: src/chage.c:196
+#: src/chage.c:194
 msgid "Password Inactive"
 msgstr "Деактивировать учётную запись через"
 
-#: src/chage.c:206
+#: src/chage.c:204
 msgid "Account Expiration Date (YYYY-MM-DD)"
 msgstr "Дата истечения срока действия учётной записи (ГГГГ-ММ-ДД)"
 
-#: src/chage.c:229 src/chage.c:282 src/chage.c:302
+#: src/chage.c:227 src/chage.c:280 src/chage.c:300
 msgid "never"
 msgstr "никогда"
 
-#: src/chage.c:233 src/chage.c:238 src/chage.c:243
+#: src/chage.c:231 src/chage.c:236 src/chage.c:241
 msgid "future"
 msgstr ""
 
-#: src/chage.c:264
+#: src/chage.c:262
 msgid "Last password change\t\t\t\t\t: "
 msgstr "Последний раз пароль был изменён\t\t\t\t: "
 
-#: src/chage.c:266 src/chage.c:277 src/chage.c:295
+#: src/chage.c:264 src/chage.c:275 src/chage.c:293
 msgid "password must be changed"
 msgstr "пароль должен быть изменён"
 
-#: src/chage.c:275
+#: src/chage.c:273
 msgid "Password expires\t\t\t\t\t: "
 msgstr "Срок действия пароля истекает\t\t\t\t\t: "
 
-#: src/chage.c:293
+#: src/chage.c:291
 msgid "Password inactive\t\t\t\t\t: "
 msgstr "Пароль будет деактивирован через\t\t\t\t: "
 
-#: src/chage.c:311
+#: src/chage.c:309
 msgid "Account expires\t\t\t\t\t\t: "
 msgstr "Срок действия учётной записи истекает\t\t\t\t: "
 
-#: src/chage.c:314
+#: src/chage.c:312
 #, c-format
 msgid "Maximum number of days between password change\t\t: %ld\n"
 msgstr "Максимальное количество дней между сменой пароля\t\t: %ld\n"
 
-#: src/chage.c:316
+#: src/chage.c:314
 #, c-format
 msgid "Number of days of warning before password expires\t: %ld\n"
 msgstr "Количество дней с предупреждением перед деактивацией пароля\t: %ld\n"
 
-#: src/chage.c:352 src/chage.c:361 src/useradd.c:1243 src/usermod.c:1105
+#: src/chage.c:350 src/chage.c:359 src/useradd.c:1245 src/usermod.c:1105
 #, c-format
 msgid "%s: invalid date '%s'\n"
 msgstr "%s: неверная дата «%s»\n"
 
-#: src/chage.c:375 src/chage.c:386 src/chage.c:400 src/chgpasswd.c:195
+#: src/chage.c:373 src/chage.c:384 src/chage.c:398 src/chgpasswd.c:198
 #: src/chpasswd.c:197 src/faillog.c:548 src/faillog.c:557 src/faillog.c:571
-#: src/lastlog.c:332 src/lastlog.c:359 src/newusers.c:673 src/passwd.c:817
-#: src/passwd.c:861 src/passwd.c:872 src/useradd.c:415 src/useradd.c:1269
-#: src/usermod.c:1115
+#: src/lastlog.c:333 src/lastlog.c:361 src/newusers.c:667 src/passwd.c:816
+#: src/passwd.c:858 src/passwd.c:867 src/useradd.c:415 src/useradd.c:1270
+#: src/usermod.c:1113
 #, c-format
 msgid "%s: invalid numeric argument '%s'\n"
 msgstr "%s: неверное числовое значение параметра «%s»\n"
 
-#: src/chage.c:430
+#: src/chage.c:428
 #, c-format
 msgid "%s: do not include \"l\" with other flags\n"
 msgstr "%s: не используйте «l» совместно с другими параметрами\n"
 
-#: src/chage.c:457 src/chage.c:759 src/chfn.c:243 src/chfn.c:251 src/chfn.c:259
+#: src/chage.c:455 src/chage.c:757 src/chfn.c:243 src/chfn.c:251 src/chfn.c:259
 #: src/chfn.c:271 src/chfn.c:285 src/chfn.c:320 src/chfn.c:331
-#: src/gpasswd.c:211 src/login.c:304 src/passwd.c:933 src/passwd.c:979
-#: src/passwd.c:1039
+#: src/gpasswd.c:211 src/login.c:304 src/passwd.c:928 src/passwd.c:974
+#: src/passwd.c:1034
 #, c-format
 msgid "%s: Permission denied.\n"
 msgstr "%s: доступ запрещён.\n"
 
-#: src/chage.c:481 src/chage.c:501 src/chfn.c:408 src/chgpasswd.c:256
-#: src/chgpasswd.c:270 src/chpasswd.c:262 src/chpasswd.c:275 src/chsh.c:386
-#: src/gpasswd.c:345 src/gpasswd.c:354 src/groupadd.c:343 src/groupadd.c:352
-#: src/groupdel.c:214 src/groupdel.c:222 src/groupmod.c:655 src/groupmod.c:665
-#: src/groupmod.c:675 src/grpck.c:281 src/grpck.c:289 src/grpconv.c:159
-#: src/grpconv.c:170 src/grpunconv.c:161 src/grpunconv.c:172 src/newusers.c:749
-#: src/newusers.c:756 src/newusers.c:763 src/newusers.c:771 src/newusers.c:781
-#: src/newusers.c:789 src/passwd.c:459 src/passwd.c:472 src/pwck.c:262
+#: src/chage.c:479 src/chage.c:499 src/chfn.c:408 src/chgpasswd.c:259
+#: src/chgpasswd.c:273 src/chpasswd.c:262 src/chpasswd.c:275 src/chsh.c:386
+#: src/gpasswd.c:345 src/gpasswd.c:354 src/groupadd.c:349 src/groupadd.c:358
+#: src/groupdel.c:214 src/groupdel.c:222 src/groupmod.c:669 src/groupmod.c:679
+#: src/groupmod.c:689 src/grpck.c:281 src/grpck.c:289 src/grpconv.c:159
+#: src/grpconv.c:170 src/grpunconv.c:161 src/grpunconv.c:172 src/newusers.c:743
+#: src/newusers.c:750 src/newusers.c:757 src/newusers.c:765 src/newusers.c:775
+#: src/newusers.c:783 src/passwd.c:460 src/passwd.c:473 src/pwck.c:262
 #: src/pwck.c:269 src/pwconv.c:191 src/pwconv.c:202 src/pwunconv.c:155
-#: src/pwunconv.c:166 src/useradd.c:1732 src/useradd.c:1752 src/useradd.c:1765
-#: src/useradd.c:1782 src/useradd.c:1795 src/useradd.c:1814 src/userdel.c:547
-#: src/userdel.c:558 src/userdel.c:569 src/userdel.c:581 src/userdel.c:595
-#: src/userdel.c:607 src/usermod.c:1580 src/usermod.c:1591 src/usermod.c:1608
-#: src/usermod.c:1619 src/usermod.c:1633 src/usermod.c:1645
+#: src/pwunconv.c:166 src/useradd.c:1733 src/useradd.c:1753 src/useradd.c:1766
+#: src/useradd.c:1783 src/useradd.c:1796 src/useradd.c:1815 src/userdel.c:549
+#: src/userdel.c:560 src/userdel.c:571 src/userdel.c:583 src/userdel.c:597
+#: src/userdel.c:609 src/usermod.c:1578 src/usermod.c:1589 src/usermod.c:1606
+#: src/usermod.c:1617 src/usermod.c:1631 src/usermod.c:1643
 #, c-format
 msgid "%s: cannot lock %s; try again later.\n"
 msgstr "%s: не удалось заблокировать %s; попробуйте ещё раз позже.\n"
 
-#: src/chage.c:488 src/chage.c:508 src/chfn.c:414 src/chgpasswd.c:262
-#: src/chgpasswd.c:276 src/chpasswd.c:268 src/chpasswd.c:281 src/chsh.c:392
+#: src/chage.c:486 src/chage.c:506 src/chfn.c:414 src/chgpasswd.c:265
+#: src/chgpasswd.c:279 src/chpasswd.c:268 src/chpasswd.c:281 src/chsh.c:392
 #: src/gpasswd.c:365 src/gpasswd.c:373 src/gpasswd.c:707 src/gpasswd.c:734
-#: src/groupdel.c:238 src/groupdel.c:245 src/groupmod.c:692 src/groupmod.c:701
-#: src/groupmod.c:710 src/grpck.c:303 src/grpck.c:311 src/grpconv.c:165
-#: src/grpconv.c:176 src/grpunconv.c:167 src/grpunconv.c:178 src/newusers.c:798
-#: src/newusers.c:802 src/newusers.c:806 src/newusers.c:811 src/newusers.c:818
-#: src/newusers.c:824 src/passwd.c:464 src/passwd.c:477 src/pwck.c:282
+#: src/groupdel.c:238 src/groupdel.c:245 src/groupmod.c:706 src/groupmod.c:715
+#: src/groupmod.c:724 src/grpck.c:303 src/grpck.c:311 src/grpconv.c:165
+#: src/grpconv.c:176 src/grpunconv.c:167 src/grpunconv.c:178 src/newusers.c:792
+#: src/newusers.c:796 src/newusers.c:800 src/newusers.c:805 src/newusers.c:812
+#: src/newusers.c:818 src/passwd.c:465 src/passwd.c:478 src/pwck.c:282
 #: src/pwck.c:290 src/pwck.c:582 src/pwconv.c:197 src/pwconv.c:208
-#: src/pwunconv.c:161 src/pwunconv.c:172 src/useradd.c:1738 src/useradd.c:1758
-#: src/useradd.c:1771 src/useradd.c:1788 src/useradd.c:1801 src/useradd.c:1820
-#: src/userdel.c:553 src/userdel.c:564 src/userdel.c:575 src/userdel.c:587
-#: src/userdel.c:601 src/userdel.c:613 src/usermod.c:1586 src/usermod.c:1597
-#: src/usermod.c:1614 src/usermod.c:1625 src/usermod.c:1639 src/usermod.c:1651
+#: src/pwunconv.c:161 src/pwunconv.c:172 src/useradd.c:1739 src/useradd.c:1759
+#: src/useradd.c:1772 src/useradd.c:1789 src/useradd.c:1802 src/useradd.c:1821
+#: src/userdel.c:555 src/userdel.c:566 src/userdel.c:577 src/userdel.c:589
+#: src/userdel.c:603 src/userdel.c:615 src/usermod.c:1584 src/usermod.c:1595
+#: src/usermod.c:1612 src/usermod.c:1623 src/usermod.c:1637 src/usermod.c:1649
 #, c-format
 msgid "%s: cannot open %s\n"
 msgstr "%s: не удалось открыть %s\n"
 
-#: src/chage.c:528 src/chage.c:538 src/chfn.c:452 src/chgpasswd.c:294
-#: src/chgpasswd.c:309 src/chpasswd.c:298 src/chpasswd.c:312 src/chsh.c:431
-#: src/gpasswd.c:596 src/gpasswd.c:609 src/groupadd.c:286 src/groupadd.c:306
-#: src/groupdel.c:158 src/groupdel.c:179 src/groupmod.c:483 src/groupmod.c:503
-#: src/groupmod.c:531 src/grpck.c:339 src/grpck.c:345 src/grpconv.c:245
-#: src/grpconv.c:251 src/grpunconv.c:204 src/newusers.c:841 src/newusers.c:854
-#: src/newusers.c:868 src/newusers.c:875 src/newusers.c:880 src/newusers.c:896
-#: src/passwd.c:493 src/passwd.c:505 src/pwck.c:319 src/pwck.c:329
+#: src/chage.c:526 src/chage.c:536 src/chfn.c:452 src/chgpasswd.c:297
+#: src/chgpasswd.c:312 src/chpasswd.c:298 src/chpasswd.c:312 src/chsh.c:431
+#: src/gpasswd.c:596 src/gpasswd.c:609 src/groupadd.c:292 src/groupadd.c:312
+#: src/groupdel.c:158 src/groupdel.c:179 src/groupmod.c:497 src/groupmod.c:517
+#: src/groupmod.c:545 src/grpck.c:339 src/grpck.c:345 src/grpconv.c:245
+#: src/grpconv.c:251 src/grpunconv.c:204 src/newusers.c:835 src/newusers.c:848
+#: src/newusers.c:862 src/newusers.c:869 src/newusers.c:874 src/newusers.c:890
+#: src/passwd.c:494 src/passwd.c:506 src/pwck.c:319 src/pwck.c:329
 #: src/pwck.c:658 src/pwconv.c:281 src/pwconv.c:287 src/pwunconv.c:202
-#: src/useradd.c:1574 src/useradd.c:1579 src/useradd.c:1588 src/useradd.c:1593
-#: src/useradd.c:1671 src/useradd.c:1678 src/userdel.c:392 src/userdel.c:405
-#: src/userdel.c:418 src/userdel.c:432 src/userdel.c:449 src/userdel.c:463
-#: src/usermod.c:1477 src/usermod.c:1490 src/usermod.c:1507 src/usermod.c:1522
-#: src/usermod.c:1537 src/usermod.c:1550
+#: src/useradd.c:1575 src/useradd.c:1580 src/useradd.c:1589 src/useradd.c:1594
+#: src/useradd.c:1672 src/useradd.c:1679 src/userdel.c:394 src/userdel.c:407
+#: src/userdel.c:420 src/userdel.c:434 src/userdel.c:451 src/userdel.c:465
+#: src/usermod.c:1475 src/usermod.c:1488 src/usermod.c:1505 src/usermod.c:1520
+#: src/usermod.c:1535 src/usermod.c:1548
 #, c-format
 msgid "%s: failure while writing changes to %s\n"
 msgstr "%s: ошибка при записи изменений в %s\n"
 
-#: src/chage.c:582 src/chage.c:604 src/chfn.c:443 src/chsh.c:422
-#: src/gpasswd.c:671 src/gpasswd.c:677 src/groupadd.c:237 src/groupadd.c:246
-#: src/groupmod.c:300 src/groupmod.c:319 src/groupmod.c:735 src/grpck.c:642
+#: src/chage.c:580 src/chage.c:602 src/chfn.c:443 src/chsh.c:422
+#: src/gpasswd.c:671 src/gpasswd.c:677 src/groupadd.c:235 src/groupadd.c:244
+#: src/groupmod.c:304 src/groupmod.c:323 src/groupmod.c:749 src/grpck.c:642
 #: src/grpck.c:650 src/grpconv.c:230 src/grpconv.c:238 src/grpunconv.c:194
-#: src/passwd.c:596 src/passwd.c:698 src/pwck.c:630 src/pwck.c:638
+#: src/passwd.c:597 src/passwd.c:699 src/pwck.c:630 src/pwck.c:638
 #: src/pwconv.c:265 src/pwconv.c:274 src/pwunconv.c:193 src/useradd.c:1054
-#: src/useradd.c:1113 src/useradd.c:1895 src/useradd.c:1910 src/useradd.c:2107
-#: src/useradd.c:2116 src/userdel.c:206 src/userdel.c:270 src/usermod.c:831
-#: src/usermod.c:981 src/usermod.c:1732 src/usermod.c:1744
+#: src/useradd.c:1114 src/useradd.c:1896 src/useradd.c:1911 src/useradd.c:2108
+#: src/useradd.c:2117 src/userdel.c:206 src/userdel.c:271 src/usermod.c:831
+#: src/usermod.c:981 src/usermod.c:1730 src/usermod.c:1742
 #, c-format
 msgid "%s: failed to prepare the new %s entry '%s'\n"
 msgstr "%s: не удалось подготовить новую %s запись «%s»\n"
 
-#: src/chage.c:720
+#: src/chage.c:718
 #, c-format
 msgid "%s: the shadow password file is not present\n"
 msgstr "%s: отсутствует файл паролей shadow\n"
 
-#: src/chage.c:736 src/chfn.c:426 src/chsh.c:405 src/groupmod.c:728
-#: src/passwd.c:564 src/passwd.c:612 src/usermod.c:1679
+#: src/chage.c:734 src/chfn.c:426 src/chsh.c:405 src/groupmod.c:742
+#: src/passwd.c:565 src/passwd.c:613 src/usermod.c:1677
 #, c-format
 msgid "%s: user '%s' does not exist in %s\n"
 msgstr "%s: пользователь «%s» не существует в %s\n"
 
-#: src/chage.c:772
+#: src/chage.c:770
 #, c-format
 msgid "Changing the aging information for %s\n"
 msgstr "Изменение информации о сроках действия для %s\n"
 
-#: src/chage.c:775
+#: src/chage.c:773
 #, c-format
 msgid "%s: error changing fields\n"
 msgstr "%s: ошибка при изменении полей\n"
 
-#: src/chfn.c:108 src/chsh.c:107 src/passwd.c:152
+#: src/chfn.c:108 src/chsh.c:107 src/passwd.c:153
 #, c-format
 msgid ""
 "Usage: %s [options] [LOGIN]\n"
@@ -1186,8 +1187,8 @@ msgid "%s: fields too long\n"
 msgstr "%s: поля слишком длинные\n"
 
 #: src/chfn.c:351 src/chfn.c:603 src/chsh.c:327 src/chsh.c:497
-#: src/gpasswd.c:897 src/newgidmap.c:178 src/newgrp.c:438 src/newuidmap.c:116
-#: src/passwd.c:901 src/su.c:761
+#: src/gpasswd.c:897 src/newgidmap.c:172 src/newgrp.c:438 src/newuidmap.c:107
+#: src/passwd.c:896 src/su.c:761
 #, c-format
 msgid "%s: Cannot determine your user name.\n"
 msgstr "%s: не удалось определить имя пользователя.\n"
@@ -1197,7 +1198,7 @@ msgstr "%s: не удалось определить имя пользовате
 msgid "%s: PAM: %s\n"
 msgstr "%s: PAM: %s\n"
 
-#: src/chfn.c:397 src/chsh.c:376 src/gpasswd.c:1070 src/passwd.c:1105
+#: src/chfn.c:397 src/chsh.c:376 src/gpasswd.c:1070 src/passwd.c:1106
 msgid "Cannot change ID to root.\n"
 msgstr "Не удалось получить права суперпользователя.\n"
 
@@ -1206,7 +1207,7 @@ msgstr "Не удалось получить права суперпользов
 msgid "%s: name with non-ASCII characters: '%s'\n"
 msgstr "%s: имя «%s» содержит не ASCII-символы\n"
 
-#: src/chfn.c:511
+#: src/chfn.c:510
 #, c-format
 msgid "%s: invalid name: '%s'\n"
 msgstr "%s: неверное имя «%s»\n"
@@ -1241,14 +1242,14 @@ msgstr "%s: в «%s» содержатся не ASCII-символы\n"
 msgid "%s: '%s' contains illegal characters\n"
 msgstr "%s: в «%s» содержатся недопустимые символы\n"
 
-#: src/chfn.c:591 src/chsh.c:485 src/passwd.c:909
+#: src/chfn.c:591 src/chsh.c:485 src/passwd.c:904
 #, fuzzy, c-format
 #| msgid "%s: '%s' is not a valid group name\n"
 msgid "%s: Provided user name is not a valid name\n"
 msgstr "%s: «%s» не может быть именем группы\n"
 
 #: src/chfn.c:597 src/chsh.c:491 src/gpasswd.c:199 src/gpasswd.c:242
-#: src/newusers.c:355 src/passwd.c:985 src/userdel.c:976 src/usermod.c:1293
+#: src/newusers.c:355 src/passwd.c:980 src/userdel.c:978 src/usermod.c:1291
 #, c-format
 msgid "%s: user '%s' does not exist\n"
 msgstr "%s: пользователь «%s» не существует\n"
@@ -1298,74 +1299,74 @@ msgstr ""
 msgid "%s: no crypt method defined\n"
 msgstr "%s: алгоритм шифрования %s не поддерживается\n"
 
-#: src/chgpasswd.c:218 src/chpasswd.c:220 src/newusers.c:713 src/useradd.c:1443
-#: src/useradd.c:1448 src/useradd.c:1469 src/usermod.c:1342 src/usermod.c:1348
-#: src/usermod.c:1366 src/usermod.c:1372 src/usermod.c:1379
+#: src/chgpasswd.c:221 src/chpasswd.c:220 src/newusers.c:707 src/useradd.c:1444
+#: src/useradd.c:1449 src/useradd.c:1470 src/usermod.c:1340 src/usermod.c:1346
+#: src/usermod.c:1364 src/usermod.c:1370 src/usermod.c:1377
 #, c-format
 msgid "%s: %s flag is only allowed with the %s flag\n"
 msgstr "%s: параметр %s разрешено использовать только вместе с параметром %s\n"
 
-#: src/chgpasswd.c:224 src/chpasswd.c:226
+#: src/chgpasswd.c:227 src/chpasswd.c:226
 #, fuzzy, c-format
 #| msgid "%s: the -c, -e, and -m flags are exclusive\n"
 msgid "%s: the -c and -e flags are exclusive\n"
 msgstr "%s: параметры -c, -e и -m являются взаимоисключающими\n"
 
-#: src/chgpasswd.c:239 src/chpasswd.c:241 src/newusers.c:729
+#: src/chgpasswd.c:242 src/chpasswd.c:241 src/newusers.c:723
 #, c-format
 msgid "%s: unsupported crypt method: %s\n"
 msgstr "%s: алгоритм шифрования %s не поддерживается\n"
 
-#: src/chgpasswd.c:375 src/chpasswd.c:424 src/newusers.c:986
+#: src/chgpasswd.c:378 src/chpasswd.c:421 src/newusers.c:980
 #, fuzzy, c-format
 #| msgid "%s: line %d: line too long\n"
 msgid "%s: line %jd: line too long\n"
 msgstr "%s: строка %d: слишком длинная строка\n"
 
-#: src/chgpasswd.c:392 src/chpasswd.c:443
+#: src/chgpasswd.c:395 src/chpasswd.c:440
 #, fuzzy, c-format
 #| msgid "%s: line %d: missing new password\n"
 msgid "%s: line %jd: missing new password\n"
 msgstr "%s: строка %d: отсутствует новый пароль\n"
 
-#: src/chgpasswd.c:422 src/chpasswd.c:483 src/gpasswd.c:831 src/newusers.c:443
-#: src/newusers.c:519 src/newusers.c:568 src/passwd.c:330
+#: src/chgpasswd.c:423 src/chpasswd.c:480 src/gpasswd.c:831 src/newusers.c:441
+#: src/newusers.c:512 src/newusers.c:562 src/passwd.c:331
 #, fuzzy, c-format
 #| msgid "%s: failed to crypt password with salt '%s': %s\n"
 msgid "%s: failed to crypt password with salt '%s'"
 msgstr "%s: не удалось зашифровать пароль с солью «%s»: %s\n"
 
-#: src/chgpasswd.c:434
+#: src/chgpasswd.c:435
 #, fuzzy, c-format
 #| msgid "%s: line %d: group '%s' does not exist\n"
 msgid "%s: line %jd: group '%s' does not exist\n"
 msgstr "%s: строка %d: группа «%s» не существует\n"
 
-#: src/chgpasswd.c:493 src/chgpasswd.c:504 src/chpasswd.c:560
-#: src/chpasswd.c:569
+#: src/chgpasswd.c:494 src/chgpasswd.c:505 src/chpasswd.c:557
+#: src/chpasswd.c:566
 #, fuzzy, c-format
 #| msgid "%s: line %d: failed to prepare the new %s entry '%s'\n"
 msgid "%s: line %jd: failed to prepare the new %s entry '%s'\n"
 msgstr "%s: строка %d: не удалось подготовить новую %s запись «%s»\n"
 
-#: src/chgpasswd.c:520 src/chpasswd.c:593
+#: src/chgpasswd.c:521 src/chpasswd.c:590
 #, c-format
 msgid "%s: error detected, changes ignored\n"
 msgstr "%s: обнаружена ошибка, изменения не были сохранены\n"
 
-#: src/chpasswd.c:453 src/newusers.c:1182
+#: src/chpasswd.c:450 src/newusers.c:1176
 #, fuzzy, c-format
 #| msgid "%s: (line %d, user %s) password not changed\n"
 msgid "%s: (line %jd, user %s) password not changed\n"
 msgstr "%s: (строка %d, пользователь %s) пароль не изменён\n"
 
-#: src/chpasswd.c:469
+#: src/chpasswd.c:466
 #, fuzzy, c-format
 #| msgid "%s: (line %d, user %s) password not changed\n"
 msgid "%s: (line %jd, user %s) invalid password hash\n"
 msgstr "%s: (строка %d, пользователь %s) пароль не изменён\n"
 
-#: src/chpasswd.c:495
+#: src/chpasswd.c:492
 #, fuzzy, c-format
 #| msgid "%s: line %d: user '%s' does not exist\n"
 msgid "%s: line %jd: user '%s' does not exist\n"
@@ -1511,17 +1512,17 @@ msgstr "%s: не удалось установить максимальное ч
 msgid "%s: Failed to set locktime for UID %lu\n"
 msgstr "%s: не удалось установить время блокировки для UID %lu\n"
 
-#: src/faillog.c:601 src/lastlog.c:389
+#: src/faillog.c:601 src/lastlog.c:391
 #, c-format
 msgid "%s: Unknown user or range: %s\n"
 msgstr "%s: неизвестный пользователь или диапазон: %s\n"
 
-#: src/faillog.c:614 src/lastlog.c:407
+#: src/faillog.c:614 src/lastlog.c:409
 #, c-format
 msgid "%s: unexpected argument: %s\n"
 msgstr "%s: неожиданный параметр: %s\n"
 
-#: src/faillog.c:637 src/lastlog.c:431
+#: src/faillog.c:637 src/lastlog.c:433
 #, fuzzy, c-format
 #| msgid "%s: Cannot get the size of %s: %s\n"
 msgid "%s: Cannot get the size of %s"
@@ -1594,7 +1595,7 @@ msgstr "Параметры не могут быть указаны одновр�
 msgid "%s: shadow group passwords required for -A\n"
 msgstr "%s: для -A требуется поддержка теневого файла паролей групп\n"
 
-#: src/gpasswd.c:714 src/groupmod.c:219
+#: src/gpasswd.c:714 src/groupmod.c:220
 #, c-format
 msgid "%s: group '%s' does not exist in %s\n"
 msgstr "%s: группа «%s» не существует в %s\n"
@@ -1613,7 +1614,7 @@ msgstr "Изменение пароля для группы %s\n"
 msgid "New Password: "
 msgstr "Новый пароль: "
 
-#: src/gpasswd.c:803 src/passwd.c:299
+#: src/gpasswd.c:803 src/passwd.c:300
 msgid "Re-enter new password: "
 msgstr "Повторите новый пароль: "
 
@@ -1646,7 +1647,7 @@ msgstr "%s: пользователь «%s» не является членом �
 msgid "%s: Not a tty\n"
 msgstr "%s: не tty\n"
 
-#: src/groupadd.c:108 src/groupdel.c:81 src/groupmod.c:121
+#: src/groupadd.c:106 src/groupdel.c:81 src/groupmod.c:121
 #, c-format
 msgid ""
 "Usage: %s [options] GROUP\n"
@@ -1657,7 +1658,7 @@ msgstr ""
 "\n"
 "Параметры:\n"
 
-#: src/groupadd.c:112
+#: src/groupadd.c:110
 msgid ""
 "  -f, --force                   exit successfully if the group already "
 "exists,\n"
@@ -1667,18 +1668,18 @@ msgstr ""
 "                                существует и отменить -g, если GID уже\n"
 "                                используется\n"
 
-#: src/groupadd.c:114
+#: src/groupadd.c:112
 msgid "  -g, --gid GID                 use GID for the new group\n"
 msgstr ""
 "  -g, --gid GID                 для новой группы использовать указанный GID\n"
 
-#: src/groupadd.c:116 src/useradd.c:919
+#: src/groupadd.c:114 src/useradd.c:919
 msgid "  -K, --key KEY=VALUE           override /etc/login.defs defaults\n"
 msgstr ""
 "  -K, --key КЛЮЧ=ЗНАЧЕНИЕ       заменить значение по умолчанию\n"
 "                                из /etc/login.defs\n"
 
-#: src/groupadd.c:117
+#: src/groupadd.c:115
 msgid ""
 "  -o, --non-unique              allow to create groups with duplicate\n"
 "                                (non-unique) GID\n"
@@ -1686,7 +1687,7 @@ msgstr ""
 "  -o, --non-unique              разрешить создание групп с повторяющимся\n"
 "                                (не уникальным) GID\n"
 
-#: src/groupadd.c:119
+#: src/groupadd.c:117
 msgid ""
 "  -p, --password PASSWORD       use this encrypted password for the new "
 "group\n"
@@ -1694,13 +1695,13 @@ msgstr ""
 "  -p, --password ПАРОЛЬ         использовать этот шифрованный пароль для\n"
 "                                новой группы\n"
 
-#: src/groupadd.c:120
+#: src/groupadd.c:118
 #, fuzzy
 #| msgid "  -r, --system                  create a system account\n"
 msgid "  -r, --system                  create a system group\n"
 msgstr "  -r, --system                  создавать системную группу\n"
 
-#: src/groupadd.c:123
+#: src/groupadd.c:121
 #, fuzzy
 #| msgid "  -l, --list                    list the members of the group\n"
 msgid ""
@@ -1708,45 +1709,45 @@ msgid ""
 "\t                         members of this group\n"
 msgstr "  -l, --list                    перечислить всех членов группы\n"
 
-#: src/groupadd.c:221 src/groupmod.c:283
+#: src/groupadd.c:219 src/groupmod.c:287
 #, fuzzy, c-format
 #| msgid "invalid user name '%s'\n"
 msgid "Invalid member username %s\n"
 msgstr "неверное имя пользователя «%s»\n"
 
-#: src/groupadd.c:263
+#: src/groupadd.c:269
 #, c-format
 msgid "%s: '%s' is not a valid group name\n"
 msgstr "%s: «%s» не может быть именем группы\n"
 
-#: src/groupadd.c:368 src/groupadd.c:376 src/newgidmap.c:206
-#: src/newuidmap.c:144
+#: src/groupadd.c:374 src/groupadd.c:382 src/newgidmap.c:200
+#: src/newuidmap.c:135
 #, fuzzy, c-format
 #| msgid "%s: cannot open %s\n"
 msgid "%s: cannot open %s"
 msgstr "%s: не удалось открыть %s\n"
 
-#: src/groupadd.c:427 src/groupmod.c:426 src/newusers.c:246 src/newusers.c:263
+#: src/groupadd.c:433 src/groupmod.c:440 src/newusers.c:246 src/newusers.c:263
 #, c-format
 msgid "%s: invalid group ID '%s'\n"
 msgstr "%s: неверный ID группы «%s»\n"
 
-#: src/groupadd.c:443 src/useradd.c:1328
+#: src/groupadd.c:449 src/useradd.c:1329
 #, c-format
 msgid "%s: -K requires KEY=VALUE\n"
 msgstr "%s: для -К необходимо ИМЯ=ЗНАЧЕНИЕ\n"
 
-#: src/groupadd.c:510 src/groupmod.c:387
+#: src/groupadd.c:516 src/groupmod.c:401
 #, c-format
 msgid "%s: group '%s' already exists\n"
 msgstr "%s: группа «%s» уже существует\n"
 
-#: src/groupadd.c:528 src/groupmod.c:358
+#: src/groupadd.c:534 src/groupmod.c:372
 #, c-format
 msgid "%s: GID '%lu' already exists\n"
 msgstr "%s: GID «%lu» уже существует\n"
 
-#: src/groupadd.c:558 src/groupdel.c:365 src/groupmod.c:769
+#: src/groupadd.c:564 src/groupdel.c:365 src/groupmod.c:783
 #, c-format
 msgid "%s: Cannot setup cleanup service.\n"
 msgstr "%s: не удалось настроить службу очистки.\n"
@@ -1767,9 +1768,9 @@ msgstr ""
 "первичной\n"
 "                                группой пользователя\n"
 
-#: src/groupdel.c:125 src/groupdel.c:136 src/groupmod.c:305 src/groupmod.c:324
-#: src/grpconv.c:193 src/pwconv.c:225 src/userdel.c:344 src/userdel.c:361
-#: src/userdel.c:629 src/userdel.c:636 src/usermod.c:1737 src/usermod.c:1749
+#: src/groupdel.c:125 src/groupdel.c:136 src/groupmod.c:309 src/groupmod.c:328
+#: src/grpconv.c:193 src/pwconv.c:225 src/userdel.c:346 src/userdel.c:363
+#: src/userdel.c:631 src/userdel.c:638 src/usermod.c:1735 src/usermod.c:1747
 #, c-format
 msgid "%s: cannot remove entry '%s' from %s\n"
 msgstr "%s: не удалось удалить запись «%s» из %s\n"
@@ -1779,8 +1780,8 @@ msgstr "%s: не удалось удалить запись «%s» из %s\n"
 msgid "%s: cannot remove the primary group of user '%s'\n"
 msgstr "%s: не удалось удалить первичную группу пользователя «%s»\n"
 
-#: src/groupdel.c:383 src/groupmod.c:785 src/newgrp.c:605 src/useradd.c:374
-#: src/useradd.c:815 src/useradd.c:1292 src/usermod.c:277 src/usermod.c:1127
+#: src/groupdel.c:383 src/groupmod.c:799 src/newgrp.c:605 src/useradd.c:374
+#: src/useradd.c:815 src/useradd.c:1293 src/usermod.c:277 src/usermod.c:1125
 #, c-format
 msgid "%s: group '%s' does not exist\n"
 msgstr "%s: группа «%s» не существует\n"
@@ -1836,7 +1837,7 @@ msgid ""
 "                                members of this group\n"
 msgstr "  -l, --list                    перечислить всех членов группы\n"
 
-#: src/groupmod.c:381 src/newusers.c:288
+#: src/groupmod.c:395 src/newusers.c:288
 #, c-format
 msgid "%s: invalid group name '%s'\n"
 msgstr "%s: неверное имя группы «%s»\n"
@@ -2065,12 +2066,12 @@ msgstr ""
 msgid "%s: Failed to update the lastlog file\n"
 msgstr "%s: не удалось обновить файл lastlog\n"
 
-#: src/lastlog.c:412
+#: src/lastlog.c:414
 #, c-format
 msgid "%s: Option -C cannot be used together with option -S\n"
 msgstr "%s: параметр -C нельзя использовать вместе с параметром -S\n"
 
-#: src/lastlog.c:417
+#: src/lastlog.c:419
 #, c-format
 msgid "%s: Options -C and -S require option -u to specify the user\n"
 msgstr ""
@@ -2182,54 +2183,53 @@ msgstr "Последний вход в систему: %s на %s"
 msgid " from %.*s"
 msgstr " с %.*s"
 
-#: src/newgidmap.c:63
+#: src/newgidmap.c:64
 #, c-format
 msgid "%s: gid range [%lu-%lu) -> [%lu-%lu) not allowed\n"
 msgstr ""
 
-#: src/newgidmap.c:76
+#: src/newgidmap.c:77
 #, c-format
 msgid ""
-"usage: %s [<pid|fd:<pidfd>] <gid> <lowergid> <count> [ <gid> <lowergid> "
-"<count> ] ... \n"
+"usage: %s <pid> <gid> <lowergid> <count> [ <gid> <lowergid> <count> ] ... \n"
 msgstr ""
 
-#: src/newgidmap.c:103
+#: src/newgidmap.c:104
 #, c-format
 msgid "%s: kernel doesn't support setgroups restrictions\n"
 msgstr ""
 
-#: src/newgidmap.c:106
+#: src/newgidmap.c:107
 #, fuzzy, c-format
 #| msgid "%s: failed to find tcb directory for %s\n"
 msgid "%s: couldn't open process setgroups"
 msgstr "%s: не удалось найти каталог tcb для %s\n"
 
-#: src/newgidmap.c:116
+#: src/newgidmap.c:117
 #, fuzzy, c-format
 #| msgid "%s: failed to remove %s\n"
 msgid "%s: failed to read setgroups"
 msgstr "%s: не удалось удалить %s\n"
 
-#: src/newgidmap.c:124
+#: src/newgidmap.c:125
 #, fuzzy, c-format
 #| msgid "%s: failed to remove %s\n"
 msgid "%s: failed to seek setgroups"
 msgstr "%s: не удалось удалить %s\n"
 
-#: src/newgidmap.c:128
+#: src/newgidmap.c:129
 #, fuzzy, c-format
 #| msgid "%s: failed to unlock %s\n"
 msgid "%s: failed to setgroups %s policy"
 msgstr "%s: не удалось разблокировать %s\n"
 
-#: src/newgidmap.c:186 src/newuidmap.c:124
+#: src/newgidmap.c:180 src/newuidmap.c:115
 #, fuzzy, c-format
 #| msgid "%s: Failed to create tcb directory for %s\n"
 msgid "%s: Could not stat directory for target process"
 msgstr "%s: не удалось создать tcb-каталог для %s\n"
 
-#: src/newgidmap.c:198 src/newuidmap.c:136
+#: src/newgidmap.c:192 src/newuidmap.c:127
 #, c-format
 msgid ""
 "%s: Target process is owned by a different user: uid:%lu pw_uid:%lu st_uid:"
@@ -2246,7 +2246,7 @@ msgstr "Использование: newgrp [-] [группа]\n"
 msgid "Usage: sg [-] group [[-c] command]\n"
 msgstr "Использование: sg группа [[-c] команда]\n"
 
-#: src/newgrp.c:191 src/passwd.c:210
+#: src/newgrp.c:191 src/passwd.c:211
 #, fuzzy, c-format
 #| msgid "%s: failed to crypt password with previous salt: %s\n"
 msgid "%s: failed to crypt password with previous salt"
@@ -2267,16 +2267,15 @@ msgstr "%s: «%s» не может быть именем группы\n"
 msgid "%s: GID '%lu' does not exist\n"
 msgstr "%s: GID «%lu» не существует\n"
 
-#: src/newuidmap.c:58
+#: src/newuidmap.c:57
 #, c-format
 msgid "%s: uid range [%lu-%lu) -> [%lu-%lu) not allowed\n"
 msgstr ""
 
-#: src/newuidmap.c:71
+#: src/newuidmap.c:70
 #, c-format
 msgid ""
-"usage: %s [<pid>|fd:<pidfd>] <uid> <loweruid> <count> [ <uid> <loweruid> "
-"<count> ] ... \n"
+"usage: %s <pid> <uid> <loweruid> <count> [ <uid> <loweruid> <count> ] ... \n"
 msgstr ""
 
 #: src/newusers.c:131 src/pwck.c:141 src/usermod.c:427
@@ -2296,138 +2295,138 @@ msgid "%s: group '%s' is a shadow group, but does not exist in /etc/group\n"
 msgstr ""
 "%s: группа «%s» является теневой группой, но не существует в /etc/group\n"
 
-#: src/newusers.c:343 src/useradd.c:1394 src/usermod.c:1206
+#: src/newusers.c:343 src/useradd.c:1395 src/usermod.c:1204
 #, c-format
 msgid "%s: invalid user ID '%s'\n"
 msgstr "%s: неверный пользовательский ID «%s»\n"
 
-#: src/newusers.c:380 src/useradd.c:1495 src/usermod.c:1148
+#: src/newusers.c:380 src/useradd.c:1496 src/usermod.c:1146
 #, fuzzy, c-format
 #| msgid "%s: invalid user name '%s'\n"
 msgid "%s: invalid user name '%s': use --badname to ignore\n"
 msgstr "%s: неверное имя пользователя «%s»\n"
 
-#: src/newusers.c:383 src/useradd.c:1498 src/usermod.c:1151
+#: src/newusers.c:383 src/useradd.c:1499 src/usermod.c:1149
 #, c-format
 msgid "%s: invalid user name '%s'\n"
 msgstr "%s: неверное имя пользователя «%s»\n"
 
-#: src/newusers.c:652
+#: src/newusers.c:646
 #, c-format
 msgid "%s: Provide '--crypt-method' before number of rounds\n"
 msgstr ""
 
-#: src/newusers.c:991
+#: src/newusers.c:985
 #, fuzzy, c-format
 #| msgid "%s: line %d: invalid line\n"
 msgid "%s: line %jd: invalid line\n"
 msgstr "%s: строка %d: некорректная строка\n"
 
-#: src/newusers.c:1001
+#: src/newusers.c:995
 #, c-format
 msgid "%s: cannot update the entry of user %s (not in the passwd database)\n"
 msgstr ""
 "%s: не удалось обновить запись для пользователя %s (его нет в базе данных "
 "passwd)\n"
 
-#: src/newusers.c:1007 src/newusers.c:1040
+#: src/newusers.c:1001 src/newusers.c:1034
 #, fuzzy, c-format
 #| msgid "%s: line %d: can't create user\n"
 msgid "%s: line %jd: can't create user\n"
 msgstr "%s: строка %d: не удалось создать пользователя\n"
 
-#: src/newusers.c:1026
+#: src/newusers.c:1020
 #, fuzzy, c-format
 #| msgid "%s: line %d: can't create group\n"
 msgid "%s: line %jd: can't create group\n"
 msgstr "%s: строка %d: не удалось создать группу\n"
 
-#: src/newusers.c:1051
+#: src/newusers.c:1045
 #, fuzzy, c-format
 #| msgid "%s: line %d: user '%s' does not exist in %s\n"
 msgid "%s: line %jd: user '%s' does not exist in %s\n"
 msgstr "%s: строка %d: пользователь «%s» не существует в %s\n"
 
-#: src/newusers.c:1064
+#: src/newusers.c:1058
 #, fuzzy, c-format
 #| msgid "%s: unlink: %s: %s\n"
 msgid "%s: line %jd"
 msgstr "%s: unlink: %s: %s\n"
 
-#: src/newusers.c:1072
+#: src/newusers.c:1066
 #, fuzzy, c-format
 #| msgid "%s: line %d: can't update password\n"
 msgid "%s: line %jd: can't update password\n"
 msgstr "%s: строка %d: не удалось обновить пароль\n"
 
-#: src/newusers.c:1094
+#: src/newusers.c:1088
 #, fuzzy, c-format
 #| msgid "%s: line %d: mkdir %s failed: %s\n"
 msgid "%s: line %jd: homedir must be an absolute path\n"
 msgstr "%s: строка %d: вызов mkdir %s завершился неудачно: %s\n"
 
-#: src/newusers.c:1099
+#: src/newusers.c:1093
 #, fuzzy, c-format
 #| msgid "%s: line %d: mkdir %s failed: %s\n"
 msgid "%s: line %jd: mkdir %s failed"
 msgstr "%s: строка %d: вызов mkdir %s завершился неудачно: %s\n"
 
-#: src/newusers.c:1107
+#: src/newusers.c:1101
 #, fuzzy, c-format
 #| msgid "%s: line %d: chown %s failed: %s\n"
 msgid "%s: line %jd: chown %s failed"
 msgstr "%s: строка %d: вызов chown %s завершился неудачно: %s\n"
 
-#: src/newusers.c:1117
+#: src/newusers.c:1111
 #, fuzzy, c-format
 #| msgid "%s: line %d: can't update entry\n"
 msgid "%s: line %jd: can't update entry\n"
 msgstr "%s: строка %d: не удалось обновить запись\n"
 
-#: src/newusers.c:1131
+#: src/newusers.c:1125
 #, fuzzy, c-format
 #| msgid "%s: can't find subordinate user range\n"
 msgid "%s: can't find subordinate user range"
 msgstr "%s: не удалось найти подчинённый диапазон пользователей\n"
 
-#: src/newusers.c:1137 src/newusers.c:1155
+#: src/newusers.c:1131 src/newusers.c:1149
 #, c-format
 msgid "%s: failed to prepare new %s entry\n"
 msgstr "%s: не удалось подготовить новую %s запись\n"
 
-#: src/newusers.c:1150
+#: src/newusers.c:1144
 #, fuzzy, c-format
 #| msgid "%s: can't find subordinate group range\n"
 msgid "%s: can't find subordinate group range"
 msgstr "%s: не удалось найти подчинённый диапазон групп\n"
 
-#: src/passwd.c:156
+#: src/passwd.c:157
 msgid ""
 "  -a, --all                     report password status on all accounts\n"
 msgstr ""
 "  -a, --all                     показать состояние паролей всех учётных\n"
 "                                записей\n"
 
-#: src/passwd.c:157
+#: src/passwd.c:158
 msgid ""
 "  -d, --delete                  delete the password for the named account\n"
 msgstr ""
 "  -d, --delete                  удалить пароль заданной учётной записи\n"
 
-#: src/passwd.c:158
+#: src/passwd.c:159
 msgid ""
 "  -e, --expire                  force expire the password for the named "
 "account\n"
 msgstr ""
 "  -e, --expire                  просрочить пароль заданной учётной записи\n"
 
-#: src/passwd.c:160
+#: src/passwd.c:161
 msgid "  -k, --keep-tokens             change password only if expired\n"
 msgstr ""
 "  -k, --keep-tokens             изменять пароль только с истёкшим сроком\n"
 "                                действия\n"
 
-#: src/passwd.c:161
+#: src/passwd.c:162
 msgid ""
 "  -i, --inactive INACTIVE       set password inactive after expiration\n"
 "                                to INACTIVE\n"
@@ -2435,43 +2434,43 @@ msgstr ""
 "  -i, --inactive НЕАКТИВНОСТЬ   установить неактивность пароля после\n"
 "                                истечения срока в значение НЕАКТИВНОСТЬ\n"
 
-#: src/passwd.c:163
+#: src/passwd.c:164
 msgid ""
 "  -l, --lock                    lock the password of the named account\n"
 msgstr ""
 "  -l, --lock                    заблокировать заданную учётную запись\n"
 
-#: src/passwd.c:164 src/vipw.c:94
+#: src/passwd.c:165 src/vipw.c:94
 msgid "  -q, --quiet                   quiet mode\n"
 msgstr ""
 "  -q, --quiet                   сократить количество выводимых сообщений\n"
 
-#: src/passwd.c:165
+#: src/passwd.c:166
 msgid ""
 "  -r, --repository REPOSITORY   change password in REPOSITORY repository\n"
 msgstr "  -r, --repository РЕПОЗИТОРИЙ  изменить пароль в РЕПОЗИТОРИИ\n"
 
-#: src/passwd.c:168
+#: src/passwd.c:169
 msgid ""
 "  -S, --status                  report password status on the named account\n"
 msgstr ""
 "  -S, --status                  показать состояние пароля заданной учётной\n"
 "                                записи\n"
 
-#: src/passwd.c:169
+#: src/passwd.c:170
 msgid ""
 "  -u, --unlock                  unlock the password of the named account\n"
 msgstr ""
 "  -u, --unlock                  разблокировать заданную учётную запись\n"
 
-#: src/passwd.c:170
+#: src/passwd.c:171
 msgid ""
 "  -w, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
 msgstr ""
 "  -w, --warndays ПРЕДУП_ДНЕЙ    установить количество дней с\n"
 "                                выдачей предупреждения в ПРЕДУП_ДНЕЙ\n"
 
-#: src/passwd.c:171
+#: src/passwd.c:172
 msgid ""
 "  -x, --maxdays MAX_DAYS        set maximum number of days before password\n"
 "                                change to MAX_DAYS\n"
@@ -2479,17 +2478,17 @@ msgstr ""
 "  -x, --maxdays МАКС_ДНЕЙ       установить максимальное число дней перед\n"
 "                                сменой пароля в МАКС_ДНЕЙ\n"
 
-#: src/passwd.c:173
+#: src/passwd.c:174
 #, fuzzy
 #| msgid "  -l, --list                    show account aging information\n"
 msgid "  -s, --stdin                   read new token from stdin\n"
 msgstr "  -l, --list                    показать «возраст» учётной записи\n"
 
-#: src/passwd.c:201
+#: src/passwd.c:202
 msgid "Old password: "
 msgstr "Старый пароль: "
 
-#: src/passwd.c:242
+#: src/passwd.c:243
 #, fuzzy, c-format
 #| msgid ""
 #| "Enter the new password (minimum of %d characters)\n"
@@ -2501,21 +2500,21 @@ msgstr ""
 "Введите новый пароль (минимальная длина %d символов)\n"
 "Используйте комбинацию из символов в верхнем и нижнем регистре и цифры.\n"
 
-#: src/passwd.c:258 src/passwd.c:277
+#: src/passwd.c:259 src/passwd.c:278
 #, fuzzy
 #| msgid "%s: fields too long\n"
 msgid "Password is too long.\n"
 msgstr "%s: поля слишком длинные\n"
 
-#: src/passwd.c:265
+#: src/passwd.c:266
 msgid "New password: "
 msgstr "Новый пароль: "
 
-#: src/passwd.c:284
+#: src/passwd.c:285
 msgid "Try again."
 msgstr "Попробуйте ещё раз."
 
-#: src/passwd.c:295
+#: src/passwd.c:296
 msgid ""
 "\n"
 "Warning: weak password (enter it again to use it anyway)."
@@ -2524,22 +2523,22 @@ msgstr ""
 "Предупреждение: слишком простой пароль (чтобы всё равно использовать этот "
 "пароль, введите его ещё раз)."
 
-#: src/passwd.c:307
+#: src/passwd.c:308
 msgid "They don't match; try again.\n"
 msgstr "Пароли не совпадают, попробуйте ещё раз.\n"
 
-#: src/passwd.c:373
+#: src/passwd.c:374
 #, c-format
 msgid "The password for %s cannot be changed.\n"
 msgstr "Пароль пользователя %s не может быть изменён.\n"
 
-#: src/passwd.c:414
+#: src/passwd.c:415
 #, fuzzy, c-format
 #| msgid "%s: shadow passwords required for -e\n"
 msgid "%s: malformed password data obtained for user %s\n"
 msgstr "%s: для параметра -e необходима поддержка теневых паролей\n"
 
-#: src/passwd.c:531
+#: src/passwd.c:532
 #, c-format
 msgid ""
 "%s: unlocking the password would result in a passwordless account.\n"
@@ -2550,39 +2549,39 @@ msgstr ""
 "записи. Вы должны задать пароль с помощью usermod -p для разблокировки "
 "учётной записи пользователя.\n"
 
-#: src/passwd.c:839
+#: src/passwd.c:838
 #, c-format
 msgid "%s: repository %s not supported\n"
 msgstr "%s: хранилище %s не поддерживается\n"
 
-#: src/passwd.c:881
+#: src/passwd.c:876
 #, fuzzy, c-format
 #| msgid "%s: only root can use the -g/--group option\n"
 msgid "%s: only root can use --stdin/-s option\n"
 msgstr "%s: только суперпользователь может использовать параметр -g/--group\n"
 
-#: src/passwd.c:1001
+#: src/passwd.c:996
 #, fuzzy, c-format
 #| msgid "%s: %s is not authorized to change the password of %s\n"
 msgid "%s: root is not authorized by SELinux to change the password of %s\n"
 msgstr "%s: у %s нет прав изменять пароль %s\n"
 
-#: src/passwd.c:1018
+#: src/passwd.c:1013
 #, c-format
 msgid "%s: You may not view or modify password information for %s.\n"
 msgstr "%s: вы не можете посмотреть или изменить пароль %s.\n"
 
-#: src/passwd.c:1064
+#: src/passwd.c:1059
 #, c-format
 msgid "Changing password for %s\n"
 msgstr "Изменение пароля для %s\n"
 
-#: src/passwd.c:1068
+#: src/passwd.c:1063
 #, c-format
 msgid "The password for %s is unchanged.\n"
 msgstr "Пароль для %s не был изменён.\n"
 
-#: src/passwd.c:1123 src/passwd.c:1126
+#: src/passwd.c:1124 src/passwd.c:1127
 #, c-format
 msgid "%s: password changed.\n"
 msgstr "%s: пароль изменён.\n"
@@ -3159,210 +3158,210 @@ msgstr ""
 "  -Z, --selinux-user SEUSER     использовать указанного SEUSER для\n"
 "                                пользовательского сопоставления SELinux\n"
 
-#: src/useradd.c:1042 src/useradd.c:1101 src/userdel.c:200 src/userdel.c:256
+#: src/useradd.c:1042 src/useradd.c:1102 src/userdel.c:200 src/userdel.c:257
 #: src/usermod.c:765 src/usermod.c:900
 #, c-format
 msgid "%s: Out of memory. Cannot update %s.\n"
 msgstr "%s: недостаточно памяти. Не удалось обновить %s.\n"
 
-#: src/useradd.c:1201
+#: src/useradd.c:1203
 #, c-format
 msgid "%s: invalid base directory '%s'\n"
 msgstr "%s: неверный базовый каталог «%s»\n"
 
-#: src/useradd.c:1216
+#: src/useradd.c:1218
 #, c-format
 msgid "%s: invalid comment '%s'\n"
 msgstr "%s: неверный комментарий «%s»\n"
 
-#: src/useradd.c:1226
+#: src/useradd.c:1228
 #, c-format
 msgid "%s: invalid home directory '%s'\n"
 msgstr "%s: неверный домашний каталог «%s»\n"
 
-#: src/useradd.c:1256
+#: src/useradd.c:1258
 #, c-format
 msgid "%s: shadow passwords required for -e\n"
 msgstr "%s: для параметра -e необходима поддержка теневых паролей\n"
 
-#: src/useradd.c:1278
+#: src/useradd.c:1279
 #, c-format
 msgid "%s: shadow passwords required for -f\n"
 msgstr "%s: для параметра -f необходима поддержка теневых паролей\n"
 
-#: src/useradd.c:1353 src/usermod.c:1081 src/usermod.c:1090
+#: src/useradd.c:1354 src/usermod.c:1081 src/usermod.c:1090
 #, c-format
 msgid "%s: invalid field '%s'\n"
 msgstr "%s: неверное поле «%s»\n"
 
-#: src/useradd.c:1373 src/usermod.c:1186
+#: src/useradd.c:1374 src/usermod.c:1184
 #, c-format
 msgid "%s: invalid shell '%s'\n"
 msgstr "%s: неверная оболочка «%s»\n"
 
-#: src/useradd.c:1384 src/usermod.c:1197
+#: src/useradd.c:1385 src/usermod.c:1195
 #, fuzzy, c-format
 #| msgid "%s: Warning: %s is not executable\n"
 msgid "%s: Warning: missing or non-executable shell '%s'\n"
 msgstr "%s: предупреждение: %s не является исполняемым\n"
 
-#: src/useradd.c:1406 src/userdel.c:927 src/usermod.c:1258
+#: src/useradd.c:1407 src/userdel.c:929 src/usermod.c:1256
 #, fuzzy, c-format
 #| msgid "%s: Option -C cannot be used together with option -S\n"
 msgid "%s: -Z cannot be used with --prefix\n"
 msgstr "%s: параметр -C нельзя использовать вместе с параметром -S\n"
 
-#: src/useradd.c:1413 src/userdel.c:934 src/usermod.c:1266
+#: src/useradd.c:1414 src/userdel.c:936 src/usermod.c:1264
 #, c-format
 msgid "%s: -Z requires SELinux enabled kernel\n"
 msgstr "%s: для -Z в ядре требуется включить SELinux\n"
 
-#: src/useradd.c:1453 src/useradd.c:1458 src/useradd.c:1463
+#: src/useradd.c:1454 src/useradd.c:1459 src/useradd.c:1464
 #, c-format
 msgid "%s: options %s and %s conflict\n"
 msgstr "%s: конфликт параметров %s и %s\n"
 
-#: src/useradd.c:1946
+#: src/useradd.c:1947
 #, fuzzy, c-format
 #| msgid "%s: failed to reset the faillog entry of UID %lu: %s\n"
 msgid "%s: failed to open the faillog file for UID %lu"
 msgstr "%s: не удалось сбросить запись в faillog для UID %lu: %s\n"
 
-#: src/useradd.c:1954
+#: src/useradd.c:1955
 #, fuzzy, c-format
 #| msgid "%s: failed to reset the faillog entry of UID %lu: %s\n"
 msgid "%s: failed to reset the faillog entry of UID %lu"
 msgstr "%s: не удалось сбросить запись в faillog для UID %lu: %s\n"
 
-#: src/useradd.c:1959
+#: src/useradd.c:1960
 #, fuzzy, c-format
 #| msgid "%s: failed to reset the faillog entry of UID %lu: %s\n"
 msgid "%s: failed to close the faillog file for UID %lu"
 msgstr "%s: не удалось сбросить запись в faillog для UID %lu: %s\n"
 
-#: src/useradd.c:1988
+#: src/useradd.c:1989
 #, fuzzy, c-format
 #| msgid "%s: failed to reset the lastlog entry of UID %lu: %s\n"
 msgid "%s: failed to open the lastlog file for UID %lu"
 msgstr "%s: не удалось сбросить запись в lastlog для UID %lu: %s\n"
 
-#: src/useradd.c:1996
+#: src/useradd.c:1997
 #, fuzzy, c-format
 #| msgid "%s: failed to reset the lastlog entry of UID %lu: %s\n"
 msgid "%s: failed to reset the lastlog entry of UID %lu"
 msgstr "%s: не удалось сбросить запись в lastlog для UID %lu: %s\n"
 
-#: src/useradd.c:2002
+#: src/useradd.c:2003
 #, fuzzy, c-format
 #| msgid "%s: failed to reset the lastlog entry of UID %lu: %s\n"
 msgid "%s: failed to close the lastlog file for UID %lu"
 msgstr "%s: не удалось сбросить запись в lastlog для UID %lu: %s\n"
 
-#: src/useradd.c:2046
+#: src/useradd.c:2047
 #, fuzzy, c-format
 #| msgid "%s: failed to reset the faillog entry of UID %lu: %s\n"
 msgid "%s: failed to reset the tallylog entry of user \"%s\"\n"
 msgstr "%s: не удалось сбросить запись в faillog для UID %lu: %s\n"
 
-#: src/useradd.c:2123 src/useradd.c:2129
+#: src/useradd.c:2124 src/useradd.c:2130
 #, c-format
 msgid "%s: failed to prepare the new %s entry\n"
 msgstr "%s: не удалось подготовить новую %s запись\n"
 
-#: src/useradd.c:2197
+#: src/useradd.c:2198
 #, fuzzy, c-format
 #| msgid "%s: error changing fields\n"
 msgid "%s: error while duplicating string %s\n"
 msgstr "%s: ошибка при изменении полей\n"
 
-#: src/useradd.c:2205
+#: src/useradd.c:2206
 #, fuzzy, c-format
 #| msgid "%s: cannot create directory %s\n"
 msgid "%s: cannot set SELinux context for home directory %s\n"
 msgstr "%s: не удалось создать каталог %s\n"
 
-#: src/useradd.c:2235
+#: src/useradd.c:2236
 #, c-format
 msgid "%s: error while duplicating string in BTRFS check %s\n"
 msgstr ""
 
-#: src/useradd.c:2245
+#: src/useradd.c:2246
 #, c-format
 msgid ""
 "%s: warning: \"%s\" is not on BTRFS; creating regular directory instead of "
 "subvolume\n"
 msgstr ""
 
-#: src/useradd.c:2249
+#: src/useradd.c:2250
 #, fuzzy, c-format
 #| msgid "%s: failed to allocate memory: %s\n"
 msgid "%s: failed to create BTRFS subvolume: %s\n"
 msgstr "%s: не удалось выделить память: %s\n"
 
-#: src/useradd.c:2259
+#: src/useradd.c:2260
 #, c-format
 msgid "%s: cannot create directory %s\n"
 msgstr "%s: не удалось создать каталог %s\n"
 
-#: src/useradd.c:2265 src/useradd.c:2267 src/useradd.c:2275
+#: src/useradd.c:2266 src/useradd.c:2268 src/useradd.c:2276
 msgid "warning"
 msgstr ""
 
-#: src/useradd.c:2286 src/useradd.c:2375
+#: src/useradd.c:2287 src/useradd.c:2376
 #, c-format
 msgid "%s: cannot reset SELinux file creation context\n"
 msgstr ""
 
-#: src/useradd.c:2333
+#: src/useradd.c:2334
 #, fuzzy, c-format
 #| msgid "Cannot create SELinux login mapping for %s\n"
 msgid "%s: cannot set SELinux context for mailbox file %s\n"
 msgstr "Невозможно создать сопоставление входа SELinux для %s\n"
 
-#: src/useradd.c:2344
+#: src/useradd.c:2345
 msgid "Creating mailbox file"
 msgstr "Создание почтового ящика"
 
-#: src/useradd.c:2350
+#: src/useradd.c:2351
 msgid ""
 "Group 'mail' not found. Creating the user mailbox file with 0600 mode.\n"
 msgstr ""
 "Не найдена группа «mail». Создаётся пользовательский почтовый ящик с правами "
 "0600.\n"
 
-#: src/useradd.c:2362
+#: src/useradd.c:2363
 msgid "Setting mailbox file permissions"
 msgstr "Установка прав на файл почтового ящика"
 
-#: src/useradd.c:2366
+#: src/useradd.c:2367
 #, fuzzy
 #| msgid "Creating mailbox file"
 msgid "Synchronize mailbox file"
 msgstr "Создание почтового ящика"
 
-#: src/useradd.c:2369
+#: src/useradd.c:2370
 #, fuzzy
 #| msgid "Creating mailbox file"
 msgid "Closing mailbox file"
 msgstr "Создание почтового ящика"
 
-#: src/useradd.c:2390
+#: src/useradd.c:2391
 #, c-format
 msgid "%s warning: %s's uid %d is greater than SYS_UID_MAX %d\n"
 msgstr ""
 
-#: src/useradd.c:2397
+#: src/useradd.c:2398
 #, c-format
 msgid ""
 "%s warning: %s's uid %d outside of the UID_MIN %d and UID_MAX %d range.\n"
 msgstr ""
 
-#: src/useradd.c:2529 src/usermod.c:1434
+#: src/useradd.c:2533 src/usermod.c:1432
 #, c-format
 msgid "%s: user '%s' already exists\n"
 msgstr "%s: пользователь «%s» уже существует\n"
 
-#: src/useradd.c:2542
+#: src/useradd.c:2546
 #, c-format
 msgid ""
 "%s: group %s exists - if you want to add this user to that group, use -g.\n"
@@ -3370,46 +3369,46 @@ msgstr ""
 "%s: группа %s существует — для добавления в неё этого пользователя, "
 "используйте -g.\n"
 
-#: src/useradd.c:2565
+#: src/useradd.c:2569
 #, c-format
 msgid "%s: can't create user\n"
 msgstr "%s: не удалось создать пользователя\n"
 
-#: src/useradd.c:2570
+#: src/useradd.c:2574
 #, c-format
 msgid "%s: UID %lu is not unique\n"
 msgstr "%s: UID %lu не является уникальным\n"
 
-#: src/useradd.c:2591
+#: src/useradd.c:2595
 #, c-format
 msgid "%s: Failed to create tcb directory for %s\n"
 msgstr "%s: не удалось создать tcb-каталог для %s\n"
 
-#: src/useradd.c:2603
+#: src/useradd.c:2607
 #, c-format
 msgid "%s: can't create group\n"
 msgstr "%s: не удалось создать группу\n"
 
-#: src/useradd.c:2612
+#: src/useradd.c:2616
 #, fuzzy, c-format
 #| msgid "%s: can't create subordinate user IDs\n"
 msgid "%s: can't create subordinate user IDs"
 msgstr "%s: не удалось создать подчинённые пользовательские ID\n"
 
-#: src/useradd.c:2619
+#: src/useradd.c:2623
 #, fuzzy, c-format
 #| msgid "%s: can't create subordinate group IDs\n"
 msgid "%s: can't create subordinate group IDs"
 msgstr "%s: не удалось создать подчинённые групповые ID\n"
 
-#: src/useradd.c:2646 src/usermod.c:2252
+#: src/useradd.c:2650 src/usermod.c:2250
 #, c-format
 msgid "%s: warning: the user name %s to %s SELinux user mapping failed.\n"
 msgstr ""
 "%s: предупреждение: не удалось сопоставить имя пользователя %s с "
 "пользователем SELinux %s.\n"
 
-#: src/useradd.c:2666
+#: src/useradd.c:2672
 #, fuzzy, c-format
 #| msgid ""
 #| "%s: warning: the home directory already exists.\n"
@@ -3448,92 +3447,92 @@ msgstr ""
 "  -Z, --selinux-user            удалить все пользовательские сопоставления\n"
 "                                SELinux для пользователя\n"
 
-#: src/userdel.c:307
+#: src/userdel.c:309
 #, c-format
 msgid ""
 "%s: group %s not removed because it is not the primary group of user %s.\n"
 msgstr ""
 "%s: группа %s не удалена, так как это не первичная группа пользователя %s.\n"
 
-#: src/userdel.c:314
+#: src/userdel.c:316
 #, c-format
 msgid "%s: group %s not removed because it has other members.\n"
 msgstr "%s: группа %s не удалена, так как в ней есть другие члены.\n"
 
-#: src/userdel.c:330
+#: src/userdel.c:332
 #, c-format
 msgid "%s: group %s is the primary group of another user and is not removed.\n"
 msgstr ""
 "%s: группа %s является первичной для другого пользователя и не может быть "
 "удалена.\n"
 
-#: src/userdel.c:642 src/userdel.c:647
+#: src/userdel.c:644 src/userdel.c:649
 #, c-format
 msgid "%s: cannot remove entry %lu from %s\n"
 msgstr "%s: не удалось удалить запись %lu из %s\n"
 
-#: src/userdel.c:741
+#: src/userdel.c:743
 #, c-format
 msgid "%s: %s mail spool (%s) not found\n"
 msgstr "%s: почтовый ящик %s (%s) не найден\n"
 
-#: src/userdel.c:746 src/userdel.c:760 src/userdel.c:798
+#: src/userdel.c:748 src/userdel.c:762 src/userdel.c:800
 #, fuzzy, c-format
 #| msgid "%s: warning: can't remove %s: %s\n"
 msgid "%s: warning: can't remove %s"
 msgstr "%s: предупреждение: не удалось удалить %s: %s\n"
 
-#: src/userdel.c:783 src/userdel.c:1038
+#: src/userdel.c:785 src/userdel.c:1040
 #, c-format
 msgid "%s: %s not owned by %s, not removing\n"
 msgstr "%s: %s не принадлежит %s, удаление не выполнено\n"
 
-#: src/userdel.c:832
+#: src/userdel.c:834
 #, c-format
 msgid "%s: Can't allocate memory, tcb entry for %s not removed.\n"
 msgstr "%s: не удалось выделить память, элемент tcb для %s не удалён.\n"
 
-#: src/userdel.c:837
+#: src/userdel.c:839
 #, fuzzy, c-format
 #| msgid "%s: Cannot drop privileges: %s\n"
 msgid "%s: Cannot drop privileges"
 msgstr "%s: не удалось снизить уровень привилегий: %s\n"
 
-#: src/userdel.c:846
+#: src/userdel.c:848
 #, fuzzy, c-format
 #| msgid "%s: Cannot remove the content of %s: %s\n"
 msgid "%s: Cannot remove the content of %s"
 msgstr "%s: не удалось удалить содержимое %s: %s\n"
 
-#: src/userdel.c:854
+#: src/userdel.c:856
 #, fuzzy, c-format
 #| msgid "%s: Cannot remove tcb files for %s: %s\n"
 msgid "%s: Cannot remove tcb files for %s"
 msgstr "%s: не удалось удалить файлы tcb для %s: %s\n"
 
-#: src/userdel.c:1034
+#: src/userdel.c:1036
 #, c-format
 msgid "%s: %s home directory (%s) not found\n"
 msgstr "%s: домашний каталог пользователя %s (%s) не найден\n"
 
-#: src/userdel.c:1063
+#: src/userdel.c:1065
 #, c-format
 msgid "%s: not removing directory %s (would remove home of user %s)\n"
 msgstr ""
 "%s: каталог %s не удалён (является домашним каталогом пользователя %s)\n"
 
-#: src/userdel.c:1084
+#: src/userdel.c:1086
 #, fuzzy, c-format
 #| msgid "%s: error removing directory %s\n"
 msgid "%s: error removing subvolume %s\n"
 msgstr "%s: ошибка удаления каталога %s\n"
 
-#: src/userdel.c:1093
+#: src/userdel.c:1095
 #, c-format
 msgid "%s: error removing directory %s\n"
 msgstr "%s: ошибка удаления каталога %s\n"
 
-#: src/userdel.c:1119 src/usermod.c:2264
+#: src/userdel.c:1121 src/usermod.c:2262
 #, c-format
 msgid "%s: warning: the user name %s to SELinux user mapping removal failed.\n"
 msgstr ""
@@ -3705,53 +3704,53 @@ msgstr "%s: пользователь «%s» уже существует в %s\n"
 msgid "%s: homedir must be an absolute path\n"
 msgstr ""
 
-#: src/usermod.c:1218 src/usermod.c:1226
+#: src/usermod.c:1216 src/usermod.c:1224
 #, c-format
 msgid "%s: invalid subordinate uid range '%s'\n"
 msgstr "%s: некорректный диапазон подчинённых uid «%s»\n"
 
-#: src/usermod.c:1234 src/usermod.c:1242
+#: src/usermod.c:1232 src/usermod.c:1240
 #, c-format
 msgid "%s: invalid subordinate gid range '%s'\n"
 msgstr "%s: некорректный диапазон подчинённых gid «%s»\n"
 
-#: src/usermod.c:1337
+#: src/usermod.c:1335
 #, c-format
 msgid "%s: no options\n"
 msgstr "%s: не указаны параметры\n"
 
-#: src/usermod.c:1354
+#: src/usermod.c:1352
 #, c-format
 msgid "%s: %s and %s are mutually exclusive flags\n"
 msgstr ""
 
-#: src/usermod.c:1360
+#: src/usermod.c:1358
 #, c-format
 msgid "%s: the -L, -p, and -U flags are exclusive\n"
 msgstr "%s: параметры -L, -p и -U являются взаимоисключающими\n"
 
-#: src/usermod.c:1428
+#: src/usermod.c:1426
 #, c-format
 msgid "%s: shadow passwords required for -e and -f\n"
 msgstr ""
 "%s: для параметров -e и -f требуется поддержка теневых файлов паролей\n"
 
-#: src/usermod.c:1440
+#: src/usermod.c:1438
 #, c-format
 msgid "%s: UID '%lu' already exists\n"
 msgstr "%s: UID «%lu» уже существует\n"
 
-#: src/usermod.c:1448 src/usermod.c:1455
+#: src/usermod.c:1446 src/usermod.c:1453
 #, c-format
 msgid "%s: %s does not exist, you cannot use the flags %s or %s\n"
 msgstr "%s: %s не существует, нельзя указывать флаги %s или %s\n"
 
-#: src/usermod.c:1771
+#: src/usermod.c:1769
 #, c-format
 msgid "%s: directory %s exists\n"
 msgstr "%s: каталог %s существует\n"
 
-#: src/usermod.c:1781
+#: src/usermod.c:1779
 #, c-format
 msgid ""
 "%s: The previous home directory (%s) was not a directory. It is not removed "
@@ -3760,28 +3759,28 @@ msgstr ""
 "%s: Предыдущий домашний каталог (%s) не являлся домашним каталогом. Он не "
 "удалён и домашний каталог не создан.\n"
 
-#: src/usermod.c:1803 src/usermod.c:2321
+#: src/usermod.c:1801 src/usermod.c:2319
 #, c-format
 msgid "%s: Failed to change ownership of the home directory"
 msgstr "%s: не удалось изменить владельца домашнего каталога"
 
-#: src/usermod.c:1817
+#: src/usermod.c:1815
 #, c-format
 msgid "%s: error: cannot move subvolume from %s to %s - different device\n"
 msgstr ""
 
-#: src/usermod.c:1829
+#: src/usermod.c:1827
 #, c-format
 msgid "%s: warning: failed to completely remove old home directory %s"
 msgstr ""
 "%s: предупреждение: не удалось полностью удалить старый домашний каталог %s"
 
-#: src/usermod.c:1844
+#: src/usermod.c:1842
 #, c-format
 msgid "%s: cannot rename directory %s to %s\n"
 msgstr "%s: не удалось переименовать каталог %s в %s\n"
 
-#: src/usermod.c:1849
+#: src/usermod.c:1847
 #, fuzzy, c-format
 #| msgid ""
 #| "%s: The previous home directory (%s) was not a directory. It is not "
@@ -3793,7 +3792,7 @@ msgstr ""
 "%s: Предыдущий домашний каталог (%s) не являлся домашним каталогом. Он не "
 "удалён и домашний каталог не создан.\n"
 
-#: src/usermod.c:1884 src/usermod.c:1895 src/usermod.c:1910
+#: src/usermod.c:1882 src/usermod.c:1893 src/usermod.c:1908
 #, fuzzy, c-format
 #| msgid "%s: failed to copy the lastlog entry of user %lu to user %lu: %s\n"
 msgid "%s: failed to copy the lastlog entry of user %lu to user %lu"
@@ -3801,7 +3800,7 @@ msgstr ""
 "%s: не удалось скопировать запись lastlog о пользователе %lu в пользователя "
 "%lu: %s\n"
 
-#: src/usermod.c:1917
+#: src/usermod.c:1915
 #, fuzzy, c-format
 #| msgid "%s: failed to copy the lastlog entry of user %lu to user %lu: %s\n"
 msgid "%s: failed to copy the lastlog entry of user %ju to user %ju"
@@ -3809,7 +3808,7 @@ msgstr ""
 "%s: не удалось скопировать запись lastlog о пользователе %lu в пользователя "
 "%lu: %s\n"
 
-#: src/usermod.c:1944 src/usermod.c:1955 src/usermod.c:1970
+#: src/usermod.c:1942 src/usermod.c:1953 src/usermod.c:1968
 #, fuzzy, c-format
 #| msgid "%s: failed to copy the faillog entry of user %lu to user %lu: %s\n"
 msgid "%s: failed to copy the faillog entry of user %lu to user %lu"
@@ -3817,7 +3816,7 @@ msgstr ""
 "%s: не удалось скопировать запись faillog о пользователе %lu в пользователя "
 "%lu: %s\n"
 
-#: src/usermod.c:1977
+#: src/usermod.c:1975
 #, fuzzy, c-format
 #| msgid "%s: failed to copy the faillog entry of user %lu to user %lu: %s\n"
 msgid "%s: failed to copy the faillog entry of user %ju to user %ju"
@@ -3825,50 +3824,50 @@ msgstr ""
 "%s: не удалось скопировать запись faillog о пользователе %lu в пользователя "
 "%lu: %s\n"
 
-#: src/usermod.c:2036
+#: src/usermod.c:2034
 #, c-format
 msgid "%s: warning: %s not owned by %s\n"
 msgstr "%s: предупреждение: %s не принадлежит %s\n"
 
-#: src/usermod.c:2044
+#: src/usermod.c:2042
 msgid "failed to change mailbox owner"
 msgstr "не удалось сменить владельца почтового ящика"
 
-#: src/usermod.c:2068
+#: src/usermod.c:2066
 msgid "failed to rename mailbox"
 msgstr "не удалось переименовать почтовый ящик"
 
-#: src/usermod.c:2159
+#: src/usermod.c:2157
 #, fuzzy, c-format
 #| msgid "%s: invalid subordinate uid range '%s'\n"
 msgid "%s: unable to find new subordinate uid range"
 msgstr "%s: некорректный диапазон подчинённых uid «%s»\n"
 
-#: src/usermod.c:2164
+#: src/usermod.c:2162
 #, fuzzy, c-format
 #| msgid "%s: invalid subordinate gid range '%s'\n"
 msgid "%s: unable to find new subordinate gid range"
 msgstr "%s: некорректный диапазон подчинённых gid «%s»\n"
 
-#: src/usermod.c:2177
+#: src/usermod.c:2175
 #, fuzzy, c-format
 #| msgid "%s: failed to remove uid range %lu-%lu from '%s'\n"
 msgid "%s: failed to remove uid range %ju-%ju from '%s'\n"
 msgstr "%s: не удалось удалить диапазон uid %lu-%lu из «%s»\n"
 
-#: src/usermod.c:2193
+#: src/usermod.c:2191
 #, fuzzy, c-format
 #| msgid "%s: failed to add uid range %lu-%lu from '%s'\n"
 msgid "%s: failed to add uid range %ju-%ju to '%s'\n"
 msgstr "%s: не удалось добавить диапазон uid %lu-%lu в «%s»\n"
 
-#: src/usermod.c:2209
+#: src/usermod.c:2207
 #, fuzzy, c-format
 #| msgid "%s: failed to remove gid range %lu-%lu from '%s'\n"
 msgid "%s: failed to remove gid range %ju-%ju from '%s'\n"
 msgstr "%s: не удалось удалить диапазон gid %lu-%lu из «%s»\n"
 
-#: src/usermod.c:2225
+#: src/usermod.c:2223
 #, fuzzy, c-format
 #| msgid "%s: failed to add gid range %lu-%lu from '%s'\n"
 msgid "%s: failed to add gid range %ju-%ju to '%s'\n"
