@@ -141,22 +141,21 @@ extern const char* process_prefix_flag (const char* short_opt, int argc, char **
 
 extern struct group *prefix_getgrnam(const char *name)
 {
-	if (group_db_file) {
-		FILE* fg;
-		struct group * grp = NULL;
+	FILE          *fg;
+	struct group  *grp;
 
-		fg = fopen(group_db_file, "r");
-		if (!fg)
-			return NULL;
-		while (NULL != (grp = fgetgrent(fg))) {
-			if (streq(name, grp->gr_name))
-				break;
-		}
-		fclose(fg);
-		return grp;
+	if (group_db_file == NULL)
+		return getgrnam(name);
+
+	fg = fopen(group_db_file, "r");
+	if (!fg)
+		return NULL;
+	while (NULL != (grp = fgetgrent(fg))) {
+		if (streq(name, grp->gr_name))
+			break;
 	}
-
-	return getgrnam(name);
+	fclose(fg);
+	return grp;
 }
 
 extern struct group *prefix_getgrgid(gid_t gid)
