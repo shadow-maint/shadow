@@ -52,6 +52,7 @@
   ansible.builtin.command: >
     ./autogen.sh
     --enable-man
+    --with-sha-crypt
     --with-yescrypt
     --without-selinux
   args:

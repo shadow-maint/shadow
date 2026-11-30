@@ -124,3 +124,6 @@
     src: /usr/local/src/shadow/tests/system/etc/login.defs
     dest: /etc/login.defs
     remote_src: yes
+
+- name: Configure PAM to use login.defs for password hashing algorithm
+  ansible.builtin.import_tasks: fedora_pam.yml
