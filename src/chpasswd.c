@@ -382,7 +382,7 @@ int main (int argc, char **argv)
 	salt = get_salt();
 
 #ifdef USE_PAM
-	if (eflg || cflg || prefix[0]) {
+	if (eflg || cflg || !streq(prefix, "")) {
 		use_pam = false;
 	}
 #endif				/* USE_PAM */
