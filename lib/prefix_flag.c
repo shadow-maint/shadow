@@ -85,60 +85,56 @@ extern const char* process_prefix_flag (const char* short_opt, int argc, char **
 		}
 	}
 
+	if (prefix == NULL)
+		return "";
 
+	/* Drop privileges */
+	if (   (setregid(getgid(), getgid()) != 0)
+	    || (setreuid(getuid(), getuid()) != 0)) {
+		fprinte(log_get_logfd(), _("%s: failed to drop privileges"),
+			log_get_progname());
+		exit(EXIT_FAILURE);
+	}
 
-	if (prefix != NULL) {
-		/* Drop privileges */
-		if (   (setregid (getgid (), getgid ()) != 0)
-		    || (setreuid (getuid (), getuid ()) != 0)) {
-			fprinte(log_get_logfd(), _("%s: failed to drop privileges"),
-			        log_get_progname());
-			exit (EXIT_FAILURE);
-		}
+	if (streq(prefix, "") || streq(prefix, "/"))
+		return ""; /* if prefix is "/" then we ignore the flag option */
+	/* should we prevent symbolic link from being used as a prefix? */
 
-		if (streq(prefix, "") || streq(prefix, "/"))
-			return ""; /* if prefix is "/" then we ignore the flag option */
-		/* should we prevent symbolic link from being used as a prefix? */
+	if (prefix[0] != '/') {
+		fprintf(log_get_logfd(),
+			 _("%s: prefix must be an absolute path\n"),
+			 log_get_progname());
+		exit(E_BAD_ARG);
+	}
 
-		if ( prefix[0] != '/') {
-			fprintf (log_get_logfd(),
-				 _("%s: prefix must be an absolute path\n"),
-				 log_get_progname());
-			exit (E_BAD_ARG);
-		}
+	passwd_db_file = xaprintf("%s/%s", prefix, PASSWD_FILE);
+	pw_setdbname(passwd_db_file);
 
-		passwd_db_file = xaprintf("%s/%s", prefix, PASSWD_FILE);
-		pw_setdbname(passwd_db_file);
-
-		group_db_file = xaprintf("%s/%s", prefix, GROUP_FILE);
-		gr_setdbname(group_db_file);
+	group_db_file = xaprintf("%s/%s", prefix, GROUP_FILE);
+	gr_setdbname(group_db_file);
 
 #ifdef  SHADOWGRP
-		sgroup_db_file = xaprintf("%s/%s", prefix, _PATH_GSHADOW);
-		sgr_setdbname(sgroup_db_file);
+	sgroup_db_file = xaprintf("%s/%s", prefix, _PATH_GSHADOW);
+	sgr_setdbname(sgroup_db_file);
 #endif
 
-		spw_db_file = xaprintf("%s/%s", prefix, _PATH_SHADOW);
-		spw_setdbname(spw_db_file);
+	spw_db_file = xaprintf("%s/%s", prefix, _PATH_SHADOW);
+	spw_setdbname(spw_db_file);
 
 #ifdef ENABLE_SUBIDS
-		suid_db_file = xaprintf("%s/%s", prefix, SUBUID_FILE);
-		sub_uid_setdbname(suid_db_file);
+	suid_db_file = xaprintf("%s/%s", prefix, SUBUID_FILE);
+	sub_uid_setdbname(suid_db_file);
 
-		sgid_db_file = xaprintf("%s/%s", prefix, SUBGID_FILE);
-		sub_gid_setdbname(sgid_db_file);
+	sgid_db_file = xaprintf("%s/%s", prefix, SUBGID_FILE);
+	sub_gid_setdbname(sgid_db_file);
 #endif
 
 #ifdef USE_ECONF
-		setdef_config_file(prefix);
+	setdef_config_file(prefix);
 #else
-		def_conf_file = xaprintf("%s/%s", prefix, "/etc/login.defs");
-		setdef_config_file(def_conf_file);
+	def_conf_file = xaprintf("%s/%s", prefix, "/etc/login.defs");
+	setdef_config_file(def_conf_file);
 #endif
-	}
-
-	if (prefix == NULL)
-		return "";
 	return prefix;
 }
 
