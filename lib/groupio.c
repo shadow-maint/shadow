@@ -36,17 +36,13 @@ static int group_open_hook (void);
 
 static /*@null@*/ /*@only@*/void *group_dup (const void *ent)
 {
-	const struct group *gr = ent;
-
-	return __gr_dup (gr);
+	return __gr_dup(ent);
 }
 
 static void
 group_free(/*@only@*/void *ent)
 {
-	struct group *gr = ent;
-
-	gr_free (gr);
+	gr_free(ent);
 }
 
 static const char *group_getname (const void *ent)

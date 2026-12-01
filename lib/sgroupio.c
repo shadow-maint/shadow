@@ -119,23 +119,20 @@
 
 static /*@null@*/ /*@only@*/void *gshadow_dup (const void *ent)
 {
-	const struct sgrp *sg = ent;
-
-	return __sgr_dup (sg);
+	return __sgr_dup(ent);
 }
 
 static void
 gshadow_free(/*@only@*/void *ent)
 {
-	struct sgrp *sg = ent;
-
-	sgr_free (sg);
+	sgr_free(ent);
 }
 
 void
 sgr_free(/*@only@*/struct sgrp *sgent)
 {
 	size_t i;
+
 	free (sgent->sg_namp);
 	if (NULL != sgent->sg_passwd)
 		free(strzero(sgent->sg_passwd));

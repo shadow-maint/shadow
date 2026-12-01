@@ -30,17 +30,13 @@
 
 static /*@null@*/ /*@only@*/void *shadow_dup (const void *ent)
 {
-	const struct spwd *sp = ent;
-
-	return __spw_dup (sp);
+	return __spw_dup(ent);
 }
 
 static void
 shadow_free(/*@only@*/void *ent)
 {
-	struct spwd *sp = ent;
-
-	spw_free (sp);
+	spw_free(ent);
 }
 
 static const char *shadow_getname (const void *ent)
