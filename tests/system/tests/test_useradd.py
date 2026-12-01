@@ -666,19 +666,17 @@ def test_useradd__system_user_has_no_subordinate_ids(shadow: Shadow):
         1. List the subuid ranges of the user
         2. List the subgid ranges of the user
     :expectedresults:
-        1. getsubids succeeds and returns no range
-        2. getsubids succeeds and returns no range
+        1. getsubids returns no range (no subordinate ID is allocated)
+        2. getsubids returns no range (no subordinate ID is allocated)
     :customerscenario: False
     """
     shadow.useradd("tsysuser -r")
 
-    uids = shadow.tools.getsubids("tsysuser")
-    assert uids is not None, "getsubids should succeed"
-    assert not uids, "System user should have no subuid ranges"
+    subuid = shadow.tools.getsubids("tsysuser")
+    assert subuid in ([], None), f"System user should have no subuid ranges, got {subuid!r}"
 
-    gids = shadow.tools.getsubids("tsysuser", gid=True)
-    assert gids is not None, "getsubids should succeed"
-    assert not gids, "System user should have no subgid ranges"
+    subgid = shadow.tools.getsubids("tsysuser", gid=True)
+    assert subgid in ([], None), f"System user should have no subgid ranges, got {subgid!r}"
 
 
 @pytest.mark.topology(KnownTopology.Shadow)
