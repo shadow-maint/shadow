@@ -4,15 +4,7 @@
   ansible.builtin.raw: dnf install -y python3 python3-dnf
 
 - name: Ensure dependencies are installed
-  ansible.builtin.dnf:
-    use_backend: dnf4
-    name:
-      - btrfs-progs
-      - expect
-      - gawk
-      - systemd-devel
-      - util-linux
-    state: present
+  ansible.builtin.raw: dnf install -y btrfs-progs expect gawk systemd-devel util-linux
 
 - name: Ensure build dependencies are installed
   ansible.builtin.command:
