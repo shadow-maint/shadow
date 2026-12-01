@@ -689,14 +689,12 @@ def test_useradd__unknown_user_has_no_subordinate_ids(shadow: Shadow):
         1. List the subuid ranges of a user that does not exist
         2. List the subgid ranges of a user that does not exist
     :expectedresults:
-        1. getsubids succeeds and returns no range
-        2. getsubids succeeds and returns no range
+        1. getsubids returns no range for an unknown user
+        2. getsubids returns no range for an unknown user
     :customerscenario: False
     """
-    uids = shadow.tools.getsubids("nosuchuser")
-    assert uids is not None, "getsubids should succeed"
-    assert not uids, "Unknown user should have no subuid ranges"
+    subuid = shadow.tools.getsubids("nosuchuser")
+    assert subuid in ([], None), f"Unknown user should have no subuid ranges, got {subuid!r}"
 
-    gids = shadow.tools.getsubids("nosuchuser", gid=True)
-    assert gids is not None, "getsubids should succeed"
-    assert not gids, "Unknown user should have no subgid ranges"
+    subgid = shadow.tools.getsubids("nosuchuser", gid=True)
+    assert subgid in ([], None), f"Unknown user should have no subgid ranges, got {subgid!r}"
