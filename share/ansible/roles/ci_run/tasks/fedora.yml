@@ -11,6 +11,7 @@
       - expect
       - gawk
       - systemd-devel
+      - util-linux
     state: present
 
 - name: Ensure build dependencies are installed
