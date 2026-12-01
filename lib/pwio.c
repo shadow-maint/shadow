@@ -23,17 +23,13 @@
 
 static /*@null@*/ /*@only@*/void *passwd_dup (const void *ent)
 {
-	const struct passwd *pw = ent;
-
-	return __pw_dup (pw);
+	return __pw_dup(ent);
 }
 
 static void
 passwd_free(/*@only@*/void *ent)
 {
-	struct passwd *pw = ent;
-
-	pw_free (pw);
+	pw_free(ent);
 }
 
 static const char *passwd_getname (const void *ent)
