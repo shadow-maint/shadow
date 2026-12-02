@@ -2,21 +2,23 @@
 # Copyright (C) 2026 the authors of Shadow (msgids)
 # This file is distributed under the same license as the shadow package.
 # Daniel Nylander <po@danielnylander.se>, 2006, 2008, 2011, 2026.
+# Luna Jernberg <droidbittin@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: shadow 4.20.0-rc2\n"
+"Project-Id-Version: shadow 4.21.0-rc1\n"
 "Report-Msgid-Bugs-To: pkg-shadow-devel@lists.alioth.debian.org\n"
-"POT-Creation-Date: 2026-11-28 15:16+0100\n"
-"PO-Revision-Date: 2026-09-22 02:00+0000\n"
-"Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
+"POT-Creation-Date: 2026-11-30 21:49+0100\n"
+"PO-Revision-Date: 2026-12-02 16:08+0100\n"
+"Last-Translator: Luna Jernberg <droidbittin@gmail.com>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Bugs: Report translation errors to the Language-Team address.\n"
+"X-Generator: Poedit 3.10\n"
 
 #: lib/addgrps.c:64
 #, c-format
@@ -65,10 +67,8 @@ msgid "Cannot open audit interface - aborting.\n"
 msgstr "Kan inte öppna granskningsgränssnittet – avbryter.\n"
 
 #: lib/chowntty.c:60
-#, fuzzy
-#| msgid "Unable to change owner or mode of tty stdin: %s"
 msgid "Unable to change owner or mode of tty stdin"
-msgstr "Kunde inte ändra ägare eller behörigheter för TTY-standard in: %s"
+msgstr "Det gick inte att ändra ägare eller läge för tty stdin"
 
 #: lib/cleanup_group.c:178 lib/cleanup_group.c:200 lib/cleanup_user.c:101
 #: lib/cleanup_user.c:122 src/chage.c:98 src/chage.c:105 src/chage.c:541
@@ -106,11 +106,8 @@ msgstr "%s: Filen är inte en textfil.\n"
 
 #: lib/commonio.c:1012 lib/commonio.c:1117
 #, c-format
-msgid ""
-"Multiple entries named '%s' in %s. Please fix this with pwck or grpck.\n"
-msgstr ""
-"Flera poster med namnet \"%s\" finns i %s. Rätta till detta med pwck eller "
-"grpck.\n"
+msgid "Multiple entries named '%s' in %s. Please fix this with pwck or grpck.\n"
+msgstr "Flera poster med namnet \"%s\" finns i %s. Rätta till detta med pwck eller grpck.\n"
 
 #: lib/copydir.c:109
 #, c-format
@@ -144,12 +141,8 @@ msgstr[1] ""
 
 #: lib/find_new_gid.c:62
 #, c-format
-msgid ""
-"%s: Invalid configuration: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX "
-"(%lu)\n"
-msgstr ""
-"%s: Ogiltig konfiguration: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX "
-"(%lu)\n"
+msgid "%s: Invalid configuration: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX (%lu)\n"
+msgstr "%s: Ogiltig konfiguration: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX (%lu)\n"
 
 #: lib/find_new_gid.c:92
 #, c-format
@@ -162,25 +155,19 @@ msgid "%s: Encountered error attempting to use preferred GID: %s\n"
 msgstr "%s: Ett fel uppstod när det föredragna GID:t skulle användas: %s\n"
 
 #: lib/find_new_gid.c:243 lib/find_new_uid.c:242 src/usermod.c:375
-#, fuzzy, c-format
-#| msgid "failed to allocate memory"
+#, c-format
 msgid "%s: failed to allocate memory"
-msgstr "misslyckades att allokera minne"
+msgstr "%s: misslyckades att allokera minne"
 
 #: lib/find_new_gid.c:325 lib/find_new_gid.c:371
 #, c-format
-msgid ""
-"%s: Can't get unique system GID (%s). Suppressing additional messages.\n"
-msgstr ""
-"%s: Kan inte hitta ett unikt system-GID (%s). Undertrycker ytterligare "
-"meddelanden.\n"
+msgid "%s: Can't get unique system GID (%s). Suppressing additional messages.\n"
+msgstr "%s: Kan inte hitta ett unikt system-GID (%s). Undertrycker ytterligare meddelanden.\n"
 
 #: lib/find_new_gid.c:434 lib/find_new_gid.c:480
 #, c-format
 msgid "%s: Can't get unique GID (%s). Suppressing additional messages.\n"
-msgstr ""
-"%s: Kan inte hitta ett unikt GID (%s). Undertrycker ytterligare "
-"meddelanden.\n"
+msgstr "%s: Kan inte hitta ett unikt GID (%s). Undertrycker ytterligare meddelanden.\n"
 
 #: lib/find_new_gid.c:499
 #, c-format
@@ -189,96 +176,58 @@ msgstr "%s: Kan inte hitta ett unikt GID (inga fler tillgängliga GID:n)\n"
 
 #: lib/find_new_sub_gids.c:78
 #, c-format
-msgid ""
-"%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic "
-"subordinate GIDs\n"
-msgstr ""
-"%s: UID %ju är mindre än UID_MIN %lu, kan inte beräkna deterministiska "
-"underordnade GID:er\n"
+msgid "%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic subordinate GIDs\n"
+msgstr "%s: UID %ju är mindre än UID_MIN %lu, kan inte beräkna deterministiska underordnade GID:er\n"
 
 #: lib/find_new_sub_gids.c:87
 #, c-format
-msgid ""
-"%s: Invalid configuration: SUB_GID_MIN (%lu), SUB_GID_MAX (%lu), "
-"SUB_GID_COUNT (%lu)\n"
-msgstr ""
-"%s: Ogiltig konfiguration: SUB_GID_MIN (%lu), SUB_GID_MAX (%lu), "
-"SUB_GID_COUNT (%lu)\n"
+msgid "%s: Invalid configuration: SUB_GID_MIN (%lu), SUB_GID_MAX (%lu), SUB_GID_COUNT (%lu)\n"
+msgstr "%s: Ogiltig konfiguration: SUB_GID_MIN (%lu), SUB_GID_MAX (%lu), SUB_GID_COUNT (%lu)\n"
 
 #: lib/find_new_sub_gids.c:96
 #, c-format
 msgid "%s: SUB_GID range [%lu, %lu] is too large to represent\n"
-msgstr ""
-"%s: SUB_GID-intervallet [%lu, %lu] är för stort för att representeras\n"
+msgstr "%s: SUB_GID-intervallet [%lu, %lu] är för stort för att representeras\n"
 
 #: lib/find_new_sub_gids.c:105
 #, c-format
-msgid ""
-"%s: Not enough space for any subordinate GIDs (SUB_GID_MIN=%lu, "
-"SUB_GID_MAX=%lu, SUB_GID_COUNT=%lu)\n"
-msgstr ""
-"%s: Inte tillräckligt med utrymme för några underordnade GID:er "
-"(SUB_GID_MIN=%lu, SUB_GID_MAX=%lu, SUB_GID_COUNT=%lu)\n"
+msgid "%s: Not enough space for any subordinate GIDs (SUB_GID_MIN=%lu, SUB_GID_MAX=%lu, SUB_GID_COUNT=%lu)\n"
+msgstr "%s: Inte tillräckligt med utrymme för några underordnade GID:er (SUB_GID_MIN=%lu, SUB_GID_MAX=%lu, SUB_GID_COUNT=%lu)\n"
 
 #: lib/find_new_sub_gids.c:122
 #, c-format
-msgid ""
-"%s: Deterministic subordinate GID range for UID %ju exceeds SUB_GID_MAX "
-"(%lu)\n"
-msgstr ""
-"%s: Deterministiskt underordnat GID-intervall för UID %ju överskrider "
-"SUB_GID_MAX (%lu)\n"
+msgid "%s: Deterministic subordinate GID range for UID %ju exceeds SUB_GID_MAX (%lu)\n"
+msgstr "%s: Deterministiskt underordnat GID-intervall för UID %ju överskrider SUB_GID_MAX (%lu)\n"
 
 #: lib/find_new_sub_uids.c:78
 #, c-format
-msgid ""
-"%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic "
-"subordinate UIDs\n"
-msgstr ""
-"%s: UID %ju är mindre än UID_MIN %lu, kan inte beräkna deterministiska "
-"underordnade UID:er\n"
+msgid "%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic subordinate UIDs\n"
+msgstr "%s: UID %ju är mindre än UID_MIN %lu, kan inte beräkna deterministiska underordnade UID:er\n"
 
 #: lib/find_new_sub_uids.c:87
 #, c-format
-msgid ""
-"%s: Invalid configuration: SUB_UID_MIN (%lu), SUB_UID_MAX (%lu), "
-"SUB_UID_COUNT (%lu)\n"
-msgstr ""
-"%s: Ogiltig konfiguration: SUB_UID_MIN (%lu), SUB_UID_MAX (%lu), "
-"SUB_UID_COUNT (%lu)\n"
+msgid "%s: Invalid configuration: SUB_UID_MIN (%lu), SUB_UID_MAX (%lu), SUB_UID_COUNT (%lu)\n"
+msgstr "%s: Ogiltig konfiguration: SUB_UID_MIN (%lu), SUB_UID_MAX (%lu), SUB_UID_COUNT (%lu)\n"
 
 #: lib/find_new_sub_uids.c:96
 #, c-format
 msgid "%s: SUB_UID range [%lu, %lu] is too large to represent\n"
-msgstr ""
-"%s: SUB_UID-intervallet [%lu, %lu] är för stort för att representeras\n"
+msgstr "%s: SUB_UID-intervallet [%lu, %lu] är för stort för att representeras\n"
 
 #: lib/find_new_sub_uids.c:105
 #, c-format
-msgid ""
-"%s: Not enough space for any subordinate UIDs (SUB_UID_MIN=%lu, "
-"SUB_UID_MAX=%lu, SUB_UID_COUNT=%lu)\n"
-msgstr ""
-"%s: Inte tillräckligt med utrymme för några underordnade UID:er "
-"(SUB_UID_MIN=%lu, SUB_UID_MAX=%lu, SUB_UID_COUNT=%lu)\n"
+msgid "%s: Not enough space for any subordinate UIDs (SUB_UID_MIN=%lu, SUB_UID_MAX=%lu, SUB_UID_COUNT=%lu)\n"
+msgstr "%s: Inte tillräckligt med utrymme för några underordnade UID:er (SUB_UID_MIN=%lu, SUB_UID_MAX=%lu, SUB_UID_COUNT=%lu)\n"
 
 #: lib/find_new_sub_uids.c:122
 #, c-format
-msgid ""
-"%s: Deterministic subordinate UID range for UID %ju exceeds SUB_UID_MAX "
-"(%lu)\n"
-msgstr ""
-"%s: Deterministiskt underordnat UID-intervall för UID %ju överskrider "
-"SUB_UID_MAX (%lu)\n"
+msgid "%s: Deterministic subordinate UID range for UID %ju exceeds SUB_UID_MAX (%lu)\n"
+msgstr "%s: Deterministiskt underordnat UID-intervall för UID %ju överskrider SUB_UID_MAX (%lu)\n"
 
 #: lib/find_new_uid.c:61
 #, c-format
-msgid ""
-"%s: Invalid configuration: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX "
-"(%lu)\n"
-msgstr ""
-"%s: Ogiltig konfiguration: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX "
-"(%lu)\n"
+msgid "%s: Invalid configuration: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX (%lu)\n"
+msgstr "%s: Ogiltig konfiguration: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX (%lu)\n"
 
 #: lib/find_new_uid.c:91
 #, c-format
@@ -292,18 +241,13 @@ msgstr "%s: Ett fel uppstod när det föredragna UID:t skulle användas: %s\n"
 
 #: lib/find_new_uid.c:324 lib/find_new_uid.c:370
 #, c-format
-msgid ""
-"%s: Can't get unique system UID (%s). Suppressing additional messages.\n"
-msgstr ""
-"%s: Kan inte hitta ett unikt system-UID (%s). Undertrycker ytterligare "
-"meddelanden.\n"
+msgid "%s: Can't get unique system UID (%s). Suppressing additional messages.\n"
+msgstr "%s: Kan inte hitta ett unikt system-UID (%s). Undertrycker ytterligare meddelanden.\n"
 
 #: lib/find_new_uid.c:433 lib/find_new_uid.c:479
 #, c-format
 msgid "%s: Can't get unique UID (%s). Suppressing additional messages.\n"
-msgstr ""
-"%s: Kan inte hitta ett unikt UID (%s). Undertrycker ytterligare "
-"meddelanden.\n"
+msgstr "%s: Kan inte hitta ett unikt UID (%s). Undertrycker ytterligare meddelanden.\n"
 
 #: lib/find_new_uid.c:498
 #, c-format
@@ -322,8 +266,7 @@ msgstr "Kunde inte allokera plats för konfigurationsinformationen.\n"
 #: lib/getdef.c:444
 #, c-format
 msgid "configuration error - unknown item '%s' (notify administrator)\n"
-msgstr ""
-"konfigurationsfel – okänd inställning ”%s” (informera administratören)\n"
+msgstr "konfigurationsfel – okänd inställning ”%s” (informera administratören)\n"
 
 #: lib/idmapping.c:51
 #, c-format
@@ -361,22 +304,19 @@ msgid "%s: seprintf failed!\n"
 msgstr "%s: seprintf misslyckades!\n"
 
 #: lib/idmapping.c:213
-#, fuzzy, c-format
-#| msgid "%s: open of %s failed: %s\n"
+#, c-format
 msgid "%s: open of %s failed"
-msgstr "%s: kunde inte öppna %s: %s\n"
+msgstr "%s: öppning av %s misslyckades"
 
 #: lib/idmapping.c:218
-#, fuzzy, c-format
-#| msgid "%s: write to %s failed: %s\n"
+#, c-format
 msgid "%s: write to %s failed"
-msgstr "%s: kunde inte skriva till %s: %s\n"
+msgstr "%s skrivning till %s misslyckades"
 
 #: lib/idmapping.c:223
-#, fuzzy, c-format
-#| msgid "%s: closing %s failed: %s\n"
+#, c-format
 msgid "%s: closing %s failed"
-msgstr "%s: kunde inte stänga %s: %s\n"
+msgstr "%s: stängning av %s misslyckades"
 
 #: lib/limits.c:463
 msgid "Too many logins.\n"
@@ -510,10 +450,9 @@ msgid "%s: option '%s' requires an argument\n"
 msgstr "%s: flaggan ”%s” kräver ett argument\n"
 
 #: lib/root_flag.c:78 src/chage.c:728
-#, fuzzy, c-format
-#| msgid "failed to drop privileges"
+#, c-format
 msgid "%s: failed to drop privileges"
-msgstr "misslyckades med att släppa privilegier"
+msgstr "%s: misslyckades med att släppa privilegier"
 
 #: lib/root_flag.c:85
 #, c-format
@@ -521,55 +460,42 @@ msgid "%s: invalid chroot path '%s', only absolute paths are supported.\n"
 msgstr "%s: ogiltig chroot-sökväg '%s', endast absoluta sökvägar stöds.\n"
 
 #: lib/root_flag.c:91
-#, fuzzy, c-format
-#| msgid "%s: cannot access chroot directory %s: %s\n"
+#, c-format
 msgid "%s: cannot access chroot directory %s"
-msgstr "%s: kan inte komma åt chroot-katalogen %s: %s\n"
+msgstr "%s: kan inte komma åt chroot-katalog %s"
 
 #: lib/root_flag.c:97
-#, fuzzy, c-format
-#| msgid "%s: unable to chroot to directory %s: %s\n"
+#, c-format
 msgid "%s: unable to chroot to directory %s"
-msgstr "%s: kan inte ändra rotkatalog till %s: %s\n"
+msgstr "%s: kan inte utföra chroot till katalog %s"
 
 #: lib/root_flag.c:103
-#, fuzzy, c-format
-#| msgid "%s: cannot chdir in chroot directory %s: %s\n"
+#, c-format
 msgid "%s: cannot chdir in chroot directory %s"
-msgstr "%s: kan inte byta aktuell katalog i chroot-katalogen %s: %s\n"
+msgstr "%s: kan inte chdir i chroot-katalog %s"
 
 #: lib/salt.c:400
-#, fuzzy, c-format
-#| msgid ""
-#| "Invalid ENCRYPT_METHOD value: '%s'.\n"
-#| "Defaulting to DES.\n"
+#, c-format
 msgid ""
 "Invalid ENCRYPT_METHOD value: '%s'.\n"
 "Defaulting to SHA512.\n"
 msgstr ""
-"Ogiltigt värde för ENCRYPT_METHOD: \"%s\".\n"
-"Faller tillbaka på DES.\n"
+"OgiltigtENCRYPT_METHOD värde \"%s\".\n"
+"Faller tillbaka på SHA512.\n"
 
 #: lib/salt.c:415
 #, c-format
-msgid ""
-"Unable to generate a salt from setting \"%s\", check your settings in "
-"ENCRYPT_METHOD and the corresponding configuration for your selected hash "
-"method.\n"
-msgstr ""
-"Det går inte att skapa ett salt från inställningen \"%s\". Kontrollera "
-"inställningen ENCRYPT_METHOD och motsvarande konfiguration för den valda "
-"hashmetoden.\n"
+msgid "Unable to generate a salt from setting \"%s\", check your settings in ENCRYPT_METHOD and the corresponding configuration for your selected hash method.\n"
+msgstr "Det går inte att skapa ett salt från inställningen \"%s\". Kontrollera inställningen ENCRYPT_METHOD och motsvarande konfiguration för den valda hashmetoden.\n"
 
 #: lib/selinux.c:141
 msgid "Cannot open audit interface.\n"
 msgstr "Kan inte öppna granskningsgränssnittet.\n"
 
 #: lib/selinux.c:195
-#, fuzzy, c-format
-#| msgid "%s: can not get previous SELinux process context: %s\n"
+#, c-format
 msgid "%s: can not get previous SELinux process context"
-msgstr "%s: kan inte hämta tidigare SELinux-processkontext: %s\n"
+msgstr "%s: kan inte hämta tidigare SELinux-processkontext"
 
 #: lib/semanage.c:47
 #, c-format
@@ -674,15 +600,12 @@ msgstr "Kan inte verkställa SELinux-transaktion\n"
 #: lib/semanage.c:321
 #, c-format
 msgid "Login mapping for %s is not defined, OK if default mapping was used\n"
-msgstr ""
-"Inloggningsmappning för %s är inte definierad, vilket är okej om "
-"standardmappningen användes\n"
+msgstr "Inloggningsmappning för %s är inte definierad, vilket är okej om standardmappningen användes\n"
 
 #: lib/semanage.c:336
 #, c-format
 msgid "Login mapping for %s is defined in policy, cannot be deleted\n"
-msgstr ""
-"Inloggningsmappning för %s är definierad i policyn och kan inte tas bort\n"
+msgstr "Inloggningsmappning för %s är definierad i policyn och kan inte tas bort\n"
 
 #: lib/semanage.c:345
 #, c-format
@@ -725,10 +648,9 @@ msgstr "%s: minnet är slut\n"
 
 #: lib/tcbfuncs.c:105 lib/tcbfuncs.c:186 lib/tcbfuncs.c:300 lib/tcbfuncs.c:462
 #: lib/tcbfuncs.c:539
-#, fuzzy, c-format
-#| msgid "%s: Cannot stat %s: %s\n"
+#, c-format
 msgid "%s: Cannot stat %s"
-msgstr "%s: Kan inte hämta status för %s: %s\n"
+msgstr "%s: Kan inte hämta status för %s"
 
 #: lib/tcbfuncs.c:120
 #, c-format
@@ -736,66 +658,56 @@ msgid "%s: %s is neither a directory, nor a symlink.\n"
 msgstr "%s: %s är varken en katalog eller en symbolisk länk.\n"
 
 #: lib/tcbfuncs.c:126
-#, fuzzy, c-format
-#| msgid "%s: Cannot read symbolic link %s: %s\n"
+#, c-format
 msgid "%s: Cannot read symbolic link %s"
-msgstr "%s: Kan inte läsa den symboliska länken %s: %s\n"
+msgstr "%s: Kan inte läsa symbolisk länk %s"
 
 #: lib/tcbfuncs.c:198
-#, fuzzy, c-format
-#| msgid "%s: cannot create directory %s\n"
+#, c-format
 msgid "%s: Cannot create directory %s"
-msgstr "%s: kan inte skapa katalogen %s\n"
+msgstr "%s: kan inte skapa katalog %s"
 
 #: lib/tcbfuncs.c:203 lib/tcbfuncs.c:496 lib/tcbfuncs.c:510 lib/tcbfuncs.c:573
 #: lib/tcbfuncs.c:583
-#, fuzzy, c-format
-#| msgid "%s: Cannot change owner of %s: %s\n"
+#, c-format
 msgid "%s: Cannot change owner of %s"
-msgstr "%s: Kan inte ändra ägare på %s: %s\n"
+msgstr "%s: Kan inte ändra ägare på %s"
 
 #: lib/tcbfuncs.c:208 lib/tcbfuncs.c:472 lib/tcbfuncs.c:501 lib/tcbfuncs.c:515
 #: lib/tcbfuncs.c:578 lib/tcbfuncs.c:588
-#, fuzzy, c-format
-#| msgid "%s: Cannot change mode of %s: %s\n"
+#, c-format
 msgid "%s: Cannot change mode of %s"
-msgstr "%s: Kan inte ändra behörigheter på %s: %s\n"
+msgstr "%s: Kan inte ändra läge på %s"
 
 #: lib/tcbfuncs.c:267
-#, fuzzy, c-format
-#| msgid "%s: Cannot remove directory %s: %s\n"
+#, c-format
 msgid "%s: Cannot remove directory %s"
-msgstr "%s: Kan inte ta bort katalogen %s: %s\n"
+msgstr "%s: Kan inte ta bort katalog %s"
 
 #: lib/tcbfuncs.c:326
-#, fuzzy, c-format
-#| msgid "%s: Cannot rename %s to %s: %s\n"
+#, c-format
 msgid "%s: Cannot rename %s to %s"
-msgstr "%s: Kan inte byta namn på %s till %s: %s\n"
+msgstr "%s: Kan inte byta namn på %s till %s"
 
 #: lib/tcbfuncs.c:334
-#, fuzzy, c-format
-#| msgid "%s: Cannot remove %s: %s\n"
+#, c-format
 msgid "%s: Cannot remove %s"
-msgstr "%s: Kan inte ta bort %s: %s\n"
+msgstr "%s: Kan inte ta bort %s"
 
 #: lib/tcbfuncs.c:348
-#, fuzzy, c-format
-#| msgid "%s: Cannot create symbolic link %s: %s\n"
+#, c-format
 msgid "%s: Cannot create symbolic link %s"
-msgstr "%s: Kan inte skapa en symbolisk länk %s: %s\n"
+msgstr "%s: Kan inte skapa en symbolisk länk %s"
 
 #: lib/tcbfuncs.c:467
-#, fuzzy, c-format
-#| msgid "%s: Cannot change owners of %s: %s\n"
+#, c-format
 msgid "%s: Cannot change owners of %s"
-msgstr "%s: Kan inte ändra ägare på %s: %s\n"
+msgstr "%s: Kan inte ändra ägare på %s"
 
 #: lib/tcbfuncs.c:478
-#, fuzzy, c-format
-#| msgid "%s: Cannot lstat %s: %s\n"
+#, c-format
 msgid "%s: Cannot lstat %s"
-msgstr "%s: Kan inte lstat %s: %s\n"
+msgstr "%s: Kan inte lstat %s"
 
 #: lib/tcbfuncs.c:483
 #, c-format
@@ -812,10 +724,9 @@ msgstr ""
 "Kontot förblir låst.\n"
 
 #: lib/tcbfuncs.c:568 src/faillog.c:631
-#, fuzzy, c-format
-#| msgid "%s: cannot open %s\n"
+#, c-format
 msgid "%s: Cannot open %s"
-msgstr "%s: kan inte öppna %s\n"
+msgstr "%s: kan inte öppna %s"
 
 #: lib/user_busy.c:84
 #, c-format
@@ -847,19 +758,12 @@ msgstr ""
 "Flaggor:\n"
 
 #: src/chage.c:135
-msgid ""
-"  -d, --lastday LAST_DAY        set date of last password change to "
-"LAST_DAY\n"
-msgstr ""
-"  -d, --lastday SENASTE_DAG     ställ in datumet för senaste "
-"lösenordsändringen till SENASTE_DAG\n"
+msgid "  -d, --lastday LAST_DAY        set date of last password change to LAST_DAY\n"
+msgstr "  -d, --lastday SENASTE_DAG     ställ in datumet för senaste lösenordsändringen till SENASTE_DAG\n"
 
 #: src/chage.c:136
-msgid ""
-"  -E, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
-msgstr ""
-"  -E, --expiredate UTGÅNGSDATUM ställ in kontots utgångsdatum till "
-"UTGÅNGSDATUM\n"
+msgid "  -E, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
+msgstr "  -E, --expiredate UTGÅNGSDATUM ställ in kontots utgångsdatum till UTGÅNGSDATUM\n"
 
 #: src/chage.c:137 src/chgpasswd.c:127 src/chpasswd.c:129 src/chsh.c:111
 #: src/faillog.c:81 src/gpasswd.c:134 src/groupadd.c:113 src/groupdel.c:85
@@ -868,13 +772,11 @@ msgstr ""
 #: src/pwconv.c:118 src/pwunconv.c:78 src/su.c:452 src/useradd.c:917
 #: src/userdel.c:149 src/usermod.c:435 src/vipw.c:92
 msgid "  -h, --help                    display this help message and exit\n"
-msgstr ""
-"  -h, --help                    visa detta hjälpmeddelande och avsluta\n"
+msgstr "  -h, --help                    visa detta hjälpmeddelande och avsluta\n"
 
 #: src/chage.c:138
 msgid "  -i, --iso8601                 use YYYY-MM-DD when printing dates\n"
-msgstr ""
-"  -i, --iso8601                 använd YYYY-MM-DD vid utskrift av datum\n"
+msgstr "  -i, --iso8601                 använd YYYY-MM-DD vid utskrift av datum\n"
 
 #: src/chage.c:139
 msgid ""
@@ -886,8 +788,7 @@ msgstr ""
 
 #: src/chage.c:141
 msgid "  -l, --list                    show account aging information\n"
-msgstr ""
-"  -l, --list                    visa information om kontots giltighetstider\n"
+msgstr "  -l, --list                    visa information om kontots giltighetstider\n"
 
 #: src/chage.c:142
 msgid ""
@@ -911,11 +812,9 @@ msgid "  -P, --prefix PREFIX_DIR       directory prefix\n"
 msgstr "  -P, --prefix PREFIX_KATALOG   katalogprefix\n"
 
 #: src/chage.c:146
-msgid ""
-"  -W, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
+msgid "  -W, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
 msgstr ""
-"  -W, --warndays VARN_DAGAR     ställ in antal dagar för varning före "
-"utgång\n"
+"  -W, --warndays VARN_DAGAR     ställ in antal dagar för varning före utgång\n"
 "                                till VARN_DAGAR\n"
 
 #: src/chage.c:164 src/chfn.c:181 src/chsh.c:126
@@ -1108,8 +1007,7 @@ msgstr ""
 
 #: src/chfn.c:112
 msgid "  -f, --full-name FULL_NAME     change user's full name\n"
-msgstr ""
-"  -f, --full-name FULLSTÄNDIGT_NAMN     ändra användarens fullständiga namn\n"
+msgstr "  -f, --full-name FULLSTÄNDIGT_NAMN     ändra användarens fullständiga namn\n"
 
 #: src/chfn.c:113
 msgid "  -h, --home-phone HOME_PHONE   change user's home phone number\n"
@@ -1117,9 +1015,7 @@ msgstr "  -h, --home-phone HEMTELEFON   ändra användarens hemtelefonnummer\n"
 
 #: src/chfn.c:114
 msgid "  -o, --other OTHER_INFO        change user's other GECOS information\n"
-msgstr ""
-"  -o, --other ÖVRIG_INFORMATION        ändra användarens övriga GECOS-"
-"information\n"
+msgstr "  -o, --other ÖVRIG_INFORMATION        ändra användarens övriga GECOS-information\n"
 
 #: src/chfn.c:115
 msgid "  -r, --room ROOM_NUMBER        change user's room number\n"
@@ -1127,13 +1023,11 @@ msgstr "  -r, --room RUMSNUMMER        ändra användarens rumsnummer\n"
 
 #: src/chfn.c:117
 msgid "  -u, --help                    display this help message and exit\n"
-msgstr ""
-"  -u, --help                    visa detta hjälpmeddelande och avsluta\n"
+msgstr "  -u, --help                    visa detta hjälpmeddelande och avsluta\n"
 
 #: src/chfn.c:118
 msgid "  -w, --work-phone WORK_PHONE   change user's office phone number\n"
-msgstr ""
-"  -w, --work-phone ARBETSTELEFON   ändra användarens arbetstelefonnummer\n"
+msgstr "  -w, --work-phone ARBETSTELEFON   ändra användarens arbetstelefonnummer\n"
 
 #: src/chfn.c:184 src/chfn.c:186
 msgid "Full Name"
@@ -1301,10 +1195,9 @@ msgstr "%s: rad %jd: nytt lösenord saknas\n"
 
 #: src/chgpasswd.c:423 src/chpasswd.c:480 src/gpasswd.c:831 src/newusers.c:441
 #: src/newusers.c:512 src/newusers.c:562 src/passwd.c:331
-#, fuzzy, c-format
-#| msgid "%s: failed to crypt password with salt '%s': %s\n"
+#, c-format
 msgid "%s: failed to crypt password with salt '%s'"
-msgstr "%s: kunde inte kryptera lösenordet med saltet '%s': %s\n"
+msgstr "%s: misslyckades med att kryptera lösenord med saltet ”%s”"
 
 #: src/chgpasswd.c:435
 #, c-format
@@ -1339,8 +1232,7 @@ msgstr "%s: rad %jd: användaren '%s' finns inte\n"
 
 #: src/chsh.c:113 src/usermod.c:447
 msgid "  -s, --shell SHELL             new login shell for the user account\n"
-msgstr ""
-"  -s, --shell SKAL             nytt inloggningsskal för användarkontot\n"
+msgstr "  -s, --shell SKAL             nytt inloggningsskal för användarkontot\n"
 
 #: src/chsh.c:127
 msgid "Login Shell"
@@ -1393,33 +1285,22 @@ msgstr "%s: Varning: %s är inte en körbar fil\n"
 
 #: src/faillog.c:80
 msgid "  -a, --all                     display faillog records for all users\n"
-msgstr ""
-"  -a, --all                     visa faillog-poster för alla användare\n"
+msgstr "  -a, --all                     visa faillog-poster för alla användare\n"
 
 #: src/faillog.c:82
-msgid ""
-"  -l, --lock-secs SEC           after failed login lock account for SEC "
-"seconds\n"
-msgstr ""
-"  -l, --lock-secs SEK           lås kontot i SEK sekunder efter misslyckad "
-"inloggning\n"
+msgid "  -l, --lock-secs SEC           after failed login lock account for SEC seconds\n"
+msgstr "  -l, --lock-secs SEK           lås kontot i SEK sekunder efter misslyckad inloggning\n"
 
 #: src/faillog.c:83
-msgid ""
-"  -m, --maximum MAX             set maximum failed login counters to MAX\n"
-msgstr ""
-"  -m, --maximum MAX             ställ in maximalt antal misslyckade "
-"inloggningar till MAX\n"
+msgid "  -m, --maximum MAX             set maximum failed login counters to MAX\n"
+msgstr "  -m, --maximum MAX             ställ in maximalt antal misslyckade inloggningar till MAX\n"
 
 #: src/faillog.c:84
 msgid "  -r, --reset                   reset the counters of login failures\n"
-msgstr ""
-"  -r, --reset                   nollställ räknarna för inloggningsfel\n"
+msgstr "  -r, --reset                   nollställ räknarna för inloggningsfel\n"
 
 #: src/faillog.c:86
-msgid ""
-"  -t, --time DAYS               display faillog records more recent than "
-"DAYS\n"
+msgid "  -t, --time DAYS               display faillog records more recent than DAYS\n"
 msgstr "  -t, --time DAGAR               visa faillog-poster nyare än DAGAR\n"
 
 #: src/faillog.c:87
@@ -1429,10 +1310,8 @@ msgid ""
 "                                or -l) only for the specified LOGIN(s)\n"
 msgstr ""
 "  -u, --user ANVÄNDARNAMN/INTERVALL\n"
-"                                visa faillog-posten eller underhåll räknare "
-"och\n"
-"                                gränser för misslyckanden (med -r, -m eller "
-"-l)\n"
+"                                visa faillog-posten eller underhåll räknare och\n"
+"                                gränser för misslyckanden (med -r, -m eller -l)\n"
 "                                endast för angivna ANVÄNDARNAMN\n"
 
 #: src/faillog.c:104 src/faillog.c:119 src/lastlog.c:125
@@ -1457,8 +1336,7 @@ msgstr " [%lds låstid kvar]"
 #: src/faillog.c:252
 #, c-format
 msgid "%s: Failed to reset fail count for UID %lu\n"
-msgstr ""
-"%s: Kunde inte nollställa räknaren för misslyckade inloggningar för UID %lu\n"
+msgstr "%s: Kunde inte nollställa räknaren för misslyckade inloggningar för UID %lu\n"
 
 #: src/faillog.c:347
 #, c-format
@@ -1481,16 +1359,14 @@ msgid "%s: unexpected argument: %s\n"
 msgstr "%s: oväntat argument: %s\n"
 
 #: src/faillog.c:637 src/lastlog.c:433
-#, fuzzy, c-format
-#| msgid "%s: Cannot get the size of %s: %s\n"
+#, c-format
 msgid "%s: Cannot get the size of %s"
-msgstr "%s: Kan inte hämta storleken på %s: %s\n"
+msgstr "%s: Kan inte hämta storleken på %s"
 
 #: src/faillog.c:662
-#, fuzzy, c-format
-#| msgid "%s: Failed to write %s: %s\n"
+#, c-format
 msgid "%s: Failed to write %s"
-msgstr "%s: Kunde inte skriva %s: %s\n"
+msgstr "%s: Misslyckades med att skriva %s"
 
 #: src/gpasswd.c:128
 #, c-format
@@ -1520,11 +1396,8 @@ msgid "  -r, --remove-password         remove the GROUP's password\n"
 msgstr "  -r, --remove-password         ta bort GRUPPENS lösenord\n"
 
 #: src/gpasswd.c:137
-msgid ""
-"  -R, --restrict                restrict access to GROUP to its members\n"
-msgstr ""
-"  -R, --restrict                begränsa åtkomst till GRUPP till dess "
-"medlemmar\n"
+msgid "  -R, --restrict                restrict access to GROUP to its members\n"
+msgstr "  -R, --restrict                begränsa åtkomst till GRUPP till dess medlemmar\n"
 
 #: src/gpasswd.c:138
 msgid "  -M, --members USER,...        set the list of members of GROUP\n"
@@ -1536,8 +1409,7 @@ msgid ""
 "                                set the list of administrators for GROUP\n"
 msgstr ""
 "  -A, --administrators ADMINISTRATÖR,...\n"
-"                                ställ in listan med administratörer för "
-"GRUPP\n"
+"                                ställ in listan med administratörer för GRUPP\n"
 
 #: src/gpasswd.c:142
 msgid "Except for the -A and -M options, the options cannot be combined.\n"
@@ -1617,8 +1489,7 @@ msgstr ""
 
 #: src/groupadd.c:110
 msgid ""
-"  -f, --force                   exit successfully if the group already "
-"exists,\n"
+"  -f, --force                   exit successfully if the group already exists,\n"
 "                                and cancel -g if the GID is already used\n"
 msgstr ""
 "  -f, --force                   avsluta normalt om gruppen redan finns,\n"
@@ -1630,8 +1501,7 @@ msgstr "  -g, --gid GID                 använd GID för den nya gruppen\n"
 
 #: src/groupadd.c:114 src/useradd.c:919
 msgid "  -K, --key KEY=VALUE           override /etc/login.defs defaults\n"
-msgstr ""
-"  -K, --key NYCKEL=VÄRDE        åsidosätt standardvärden i /etc/login.defs\n"
+msgstr "  -K, --key NYCKEL=VÄRDE        åsidosätt standardvärden i /etc/login.defs\n"
 
 #: src/groupadd.c:115
 msgid ""
@@ -1642,12 +1512,8 @@ msgstr ""
 "                                (icke-unika) GID:n\n"
 
 #: src/groupadd.c:117
-msgid ""
-"  -p, --password PASSWORD       use this encrypted password for the new "
-"group\n"
-msgstr ""
-"  -p, --password LÖSENORD       använd detta krypterade lösenord för den nya "
-"gruppen\n"
+msgid "  -p, --password PASSWORD       use this encrypted password for the new group\n"
+msgstr "  -p, --password LÖSENORD       använd detta krypterade lösenord för den nya gruppen\n"
 
 #: src/groupadd.c:118
 msgid "  -r, --system                  create a system group\n"
@@ -1658,8 +1524,7 @@ msgid ""
 "  -U, --users USERS             comma-separated list of users to add as\n"
 "\t                         members of this group\n"
 msgstr ""
-"  -U, --users ANVÄNDARE             kommaseparerad lista över användare som "
-"ska läggas till\n"
+"  -U, --users ANVÄNDARE             kommaseparerad lista över användare som ska läggas till\n"
 "\t                         som medlemmar i denna grupp\n"
 
 #: src/groupadd.c:219 src/groupmod.c:287
@@ -1674,10 +1539,9 @@ msgstr "%s: \"%s\" är inte ett giltigt gruppnamn\n"
 
 #: src/groupadd.c:374 src/groupadd.c:382 src/newgidmap.c:200
 #: src/newuidmap.c:135
-#, fuzzy, c-format
-#| msgid "%s: cannot open %s\n"
+#, c-format
 msgid "%s: cannot open %s"
-msgstr "%s: kan inte öppna %s\n"
+msgstr "%s: kan inte öppna %s"
 
 #: src/groupadd.c:433 src/groupmod.c:440 src/newusers.c:246 src/newusers.c:263
 #, c-format
@@ -1706,19 +1570,12 @@ msgstr "%s: Kan inte konfigurera rensningstjänsten.\n"
 
 #: src/groupdel.c:87 src/groupmod.c:134 src/useradd.c:933 src/userdel.c:152
 #: src/usermod.c:442
-msgid ""
-"  -P, --prefix PREFIX_DIR       prefix directory where are located the /etc/"
-"* files\n"
-msgstr ""
-"  -P, --prefix PREFIX_KATALOG       prefixkatalog där /etc/*-filerna finns\n"
+msgid "  -P, --prefix PREFIX_DIR       prefix directory where are located the /etc/* files\n"
+msgstr "  -P, --prefix PREFIX_KATALOG       prefixkatalog där /etc/*-filerna finns\n"
 
 #: src/groupdel.c:88
-msgid ""
-"  -f, --force                   delete group even if it is the primary group "
-"of a user\n"
-msgstr ""
-"  -f, --force                   ta bort gruppen även om den är en användares "
-"primära grupp\n"
+msgid "  -f, --force                   delete group even if it is the primary group of a user\n"
+msgstr "  -f, --force                   ta bort gruppen även om den är en användares primära grupp\n"
 
 #: src/groupdel.c:125 src/groupdel.c:136 src/groupmod.c:309 src/groupmod.c:328
 #: src/grpconv.c:193 src/pwconv.c:225 src/userdel.c:346 src/userdel.c:363
@@ -1740,12 +1597,10 @@ msgstr "%s: gruppen \"%s\" finns inte\n"
 
 #: src/groupmod.c:125
 msgid ""
-"  -a, --append                  append the users mentioned by -U option to "
-"the group \n"
+"  -a, --append                  append the users mentioned by -U option to the group \n"
 "                                without removing existing user members\n"
 msgstr ""
-"  -a, --append                  lägg till användarna som anges med flaggan "
-"-U i gruppen\n"
+"  -a, --append                  lägg till användarna som anges med flaggan -U i gruppen\n"
 "                                utan att ta bort befintliga medlemmar\n"
 
 #: src/groupmod.c:127
@@ -1757,14 +1612,8 @@ msgid "  -n, --new-name NEW_GROUP      change the name to NEW_GROUP\n"
 msgstr "  -n, --new-name NY_GRUPP       ändra namnet till NY_GRUPP\n"
 
 #: src/groupmod.c:130
-#, fuzzy
-#| msgid ""
-#| "  -o, --non-unique              allow using duplicate (non-unique) UID\n"
-msgid ""
-"  -o, --non-unique              allow using a duplicate (non-unique) GID\n"
-msgstr ""
-"  -o, --non-unique              tillåt användning av ett duplicerat (icke-"
-"unikt) UID\n"
+msgid "  -o, --non-unique              allow using a duplicate (non-unique) GID\n"
+msgstr "  -o, --non-unique              tillåt användning av ett duplicerat (icke-unikt) GID\n"
 
 #: src/groupmod.c:131
 msgid ""
@@ -1779,8 +1628,7 @@ msgid ""
 "  -U, --users USERS             comma-separated list of users to add as\n"
 "                                members of this group\n"
 msgstr ""
-"  -U, --users ANVÄNDARE             kommaseparerad lista över användare som "
-"ska läggas till\n"
+"  -U, --users ANVÄNDARE             kommaseparerad lista över användare som ska läggas till\n"
 "                                som medlemmar i denna grupp\n"
 
 #: src/groupmod.c:395 src/newusers.c:288
@@ -1823,10 +1671,8 @@ msgid "  -s, --sort                    sort entries by UID\n"
 msgstr "  -s, --sort                    sortera poster efter UID\n"
 
 #: src/grpck.c:156
-msgid ""
-"  -S, --silence-warnings        silence controversial/paranoid warnings\n"
-msgstr ""
-"  -S, --silence-warnings        tysta kontroversiella/paranoida varningar\n"
+msgid "  -S, --silence-warnings        silence controversial/paranoid warnings\n"
+msgstr "  -S, --silence-warnings        tysta kontroversiella/paranoida varningar\n"
 
 #: src/grpck.c:231 src/pwck.c:206
 #, c-format
@@ -1880,11 +1726,8 @@ msgstr "lägg till gruppen \"%s\" i %s? "
 
 #: src/grpck.c:668
 #, c-format
-msgid ""
-"group %s has an entry in %s, but its password field in %s is not set to 'x'\n"
-msgstr ""
-"gruppen %s har en post i %s, men dess lösenordsfält i %s är inte inställt "
-"till \"x\"\n"
+msgid "group %s has an entry in %s, but its password field in %s is not set to 'x'\n"
+msgstr "gruppen %s har en post i %s, men dess lösenordsfält i %s är inte inställt till \"x\"\n"
 
 #: src/grpck.c:705
 msgid "invalid shadow group file entry"
@@ -1925,50 +1768,28 @@ msgid "%s: cannot delete %s\n"
 msgstr "%s: kan inte ta bort %s\n"
 
 #: src/lastlog.c:75
-msgid ""
-"  -b, --before DAYS             print only lastlog records older than DAYS\n"
-msgstr ""
-"  -b, --before DAGAR            skriv endast ut lastlog-information äldre än "
-"DAGAR\n"
+msgid "  -b, --before DAYS             print only lastlog records older than DAYS\n"
+msgstr "  -b, --before DAGAR            skriv endast ut lastlog-information äldre än DAGAR\n"
 
 #: src/lastlog.c:76
-msgid ""
-"  -C, --clear                   clear lastlog record of a user (usable only "
-"with -u)\n"
-msgstr ""
-"  -C, --clear                   rensa en användares lastlog-post (kan bara "
-"användas med -u)\n"
+msgid "  -C, --clear                   clear lastlog record of a user (usable only with -u)\n"
+msgstr "  -C, --clear                   rensa en användares lastlog-post (kan bara användas med -u)\n"
 
 #: src/lastlog.c:79
-msgid ""
-"  -S, --set                     set lastlog record to current time (usable "
-"only with -u)\n"
-msgstr ""
-"  -S, --set                     ställ in lastlog-posten till aktuell tid "
-"(kan bara användas med -u)\n"
+msgid "  -S, --set                     set lastlog record to current time (usable only with -u)\n"
+msgstr "  -S, --set                     ställ in lastlog-posten till aktuell tid (kan bara användas med -u)\n"
 
 #: src/lastlog.c:80
-msgid ""
-"  -t, --time DAYS               print only lastlog records more recent than "
-"DAYS\n"
-msgstr ""
-"  -t, --time DAGAR              skriv endast ut lastlog-information från de "
-"senaste DAGAR dagarna\n"
+msgid "  -t, --time DAYS               print only lastlog records more recent than DAYS\n"
+msgstr "  -t, --time DAGAR              skriv endast ut lastlog-information från de senaste DAGAR dagarna\n"
 
 #: src/lastlog.c:81
-msgid ""
-"  -u, --user LOGIN              print lastlog record of the specified LOGIN\n"
-msgstr ""
-"  -u, --user ANVÄNDARNAMN              skriv ut lastlog-information för "
-"angivet ANVÄNDARNAMN\n"
+msgid "  -u, --user LOGIN              print lastlog record of the specified LOGIN\n"
+msgstr "  -u, --user ANVÄNDARNAMN              skriv ut lastlog-information för angivet ANVÄNDARNAMN\n"
 
 #: src/lastlog.c:82
-msgid ""
-"  -a, --active                  print lastlog excluding '**Never logged "
-"in**' users"
-msgstr ""
-"  -a, --active                  skriv ut lastlog utan användare som "
-"'**aldrig har loggat in**'"
+msgid "  -a, --active                  print lastlog excluding '**Never logged in**' users"
+msgstr "  -a, --active                  skriv ut lastlog utan användare som '**aldrig har loggat in**'"
 
 #: src/lastlog.c:150
 #, c-format
@@ -2056,12 +1877,12 @@ msgstr ""
 "\n"
 "[Nedkopplingen har kringgåtts – rootinloggning tillåts.]"
 
-#: src/login.c:497
+#: src/login.c:499
 #, c-format
 msgid "%s: Cannot possibly work without effective root\n"
 msgstr "%s: Kan inte fungera utan effektiva rootbehörigheter\n"
 
-#: src/login.c:606
+#: src/login.c:608
 #, c-format
 msgid ""
 "\n"
@@ -2070,59 +1891,58 @@ msgstr ""
 "\n"
 "Tidsgränsen för inloggningen överskreds efter %u sekunder.\n"
 
-#: src/login.c:619
+#: src/login.c:621
 #, c-format
 msgid "login: PAM Failure, aborting: %s\n"
 msgstr "login: PAM-fel, avbryter: %s\n"
 
-#: src/login.c:649
+#: src/login.c:651
 #, c-format
 msgid "%s login: "
 msgstr "%s användarnamn: "
 
-#: src/login.c:651
+#: src/login.c:653
 msgid "login: "
 msgstr "användarnamn: "
 
-#: src/login.c:694 src/login.c:737
+#: src/login.c:696 src/login.c:739
 #, c-format
 msgid "Maximum number of tries exceeded (%u)\n"
 msgstr "Maximalt antal försök har överskridits (%u)\n"
 
-#: src/login.c:700
+#: src/login.c:702
 msgid "login: abort requested by PAM\n"
 msgstr "login: PAM begärde avbrott\n"
 
-#: src/login.c:731 src/login.c:978 src/sulogin.c:174
+#: src/login.c:733 src/login.c:980 src/sulogin.c:174
 msgid "Login incorrect"
 msgstr "Felaktiga inloggningsuppgifter"
 
-#: src/login.c:777
+#: src/login.c:779
 #, c-format
 msgid "Cannot find user (%s)\n"
 msgstr "Kan inte hitta användaren (%s)\n"
 
-#: src/login.c:1090 src/newgrp.c:297
-#, fuzzy, c-format
-#| msgid "%s: failure forking: %s"
+#: src/login.c:1094 src/newgrp.c:297
+#, c-format
 msgid "%s: failure forking"
-msgstr "%s: kunde inte skapa underprocess: %s"
+msgstr "%s: misslyckande förgrening"
 
-#: src/login.c:1111
+#: src/login.c:1115
 #, c-format
 msgid "TIOCSCTTY failed on %s"
 msgstr "TIOCSCTTY misslyckades på %s"
 
-#: src/login.c:1185
+#: src/login.c:1189
 msgid "Warning: login re-enabled after temporary lockout."
 msgstr "Varning: inloggning har återaktiverats efter tillfällig spärr."
 
-#: src/login.c:1201
+#: src/login.c:1205
 #, c-format
 msgid "Last login: %s on %s"
 msgstr "Senast inloggad: %s på %s"
 
-#: src/login.c:1205
+#: src/login.c:1209
 #, c-format
 msgid " from %.*s"
 msgstr " från %.*s"
@@ -2133,15 +1953,11 @@ msgid "%s: gid range [%lu-%lu) -> [%lu-%lu) not allowed\n"
 msgstr "%s: GID-intervall [%lu-%lu) -> [%lu-%lu) tillåts inte\n"
 
 #: src/newgidmap.c:77
-#, fuzzy, c-format
-#| msgid ""
-#| "usage: %s [<pid|fd:<pidfd>] <gid> <lowergid> <count> [ <gid> <lowergid> "
-#| "<count> ] ... \n"
-msgid ""
-"usage: %s <pid> <gid> <lowergid> <count> [ <gid> <lowergid> <count> ] ... \n"
+#, c-format
+msgid "usage: %s <pid> <gid> <lowergid> <count> [ <gid> <lowergid> <count> ] ... \n"
 msgstr ""
-"användning: %s [<PID|FD:<PIDFD>>] <GID> <LÄGRE_GID> <ANTAL> [ <GID> "
-"<LÄGRE_GID> <ANTAL> ] ... \n"
+"användning: %s <pid> <gid> <lägregid> <beräkna> [ <gid> <lägregid> <beräkna> ] ... \n"
+"\n"
 
 #: src/newgidmap.c:104
 #, c-format
@@ -2149,43 +1965,34 @@ msgid "%s: kernel doesn't support setgroups restrictions\n"
 msgstr "%s: kärnan stöder inte begränsningar för setgroups\n"
 
 #: src/newgidmap.c:107
-#, fuzzy, c-format
-#| msgid "%s: couldn't open process setgroups: %s\n"
+#, c-format
 msgid "%s: couldn't open process setgroups"
-msgstr "%s: kunde inte öppna processens setgroups: %s\n"
+msgstr "%s: kunde inte öppna processen setgroups"
 
 #: src/newgidmap.c:117
-#, fuzzy, c-format
-#| msgid "%s: failed to read setgroups: %s\n"
+#, c-format
 msgid "%s: failed to read setgroups"
-msgstr "%s: kunde inte läsa setgroups: %s\n"
+msgstr "%s: misslyckades med att läsa setgroups"
 
 #: src/newgidmap.c:125
-#, fuzzy, c-format
-#| msgid "%s: failed to seek setgroups: %s\n"
+#, c-format
 msgid "%s: failed to seek setgroups"
-msgstr "%s: kunde inte söka i setgroups: %s\n"
+msgstr "%s: misslyckades med att söka efter setgroups"
 
 #: src/newgidmap.c:129
-#, fuzzy, c-format
-#| msgid "%s: failed to setgroups %s policy: %s\n"
+#, c-format
 msgid "%s: failed to setgroups %s policy"
-msgstr "%s: kunde inte ange setgroups-policy %s: %s\n"
+msgstr "%s: misslyckades med att ange setgroups %s policy"
 
 #: src/newgidmap.c:180 src/newuidmap.c:115
-#, fuzzy, c-format
-#| msgid "%s: Could not stat directory for target process: %s\n"
+#, c-format
 msgid "%s: Could not stat directory for target process"
-msgstr "%s: kunde inte hämta status för katalogen för målprocessen: %s\n"
+msgstr "%s: Kunde inte hämta filinformation för målprocessens katalog"
 
 #: src/newgidmap.c:192 src/newuidmap.c:127
 #, c-format
-msgid ""
-"%s: Target process is owned by a different user: uid:%lu pw_uid:%lu st_uid:"
-"%lu, gid:%lu pw_gid:%lu st_gid:%lu\n"
-msgstr ""
-"%s: Målprocessen ägs av en annan användare: uid:%lu pw_uid:%lu st_uid:%lu, "
-"gid:%lu pw_gid:%lu st_gid:%lu\n"
+msgid "%s: Target process is owned by a different user: uid:%lu pw_uid:%lu st_uid:%lu, gid:%lu pw_gid:%lu st_gid:%lu\n"
+msgstr "%s: Målprocessen ägs av en annan användare: uid:%lu pw_uid:%lu st_uid:%lu, gid:%lu pw_gid:%lu st_gid:%lu\n"
 
 #: src/newgrp.c:74
 msgid "Usage: newgrp [-] [group]\n"
@@ -2196,10 +2003,9 @@ msgid "Usage: sg [-] group [[-c] command]\n"
 msgstr "Användning: sg [-] grupp [[-c] kommando]\n"
 
 #: src/newgrp.c:191 src/passwd.c:211
-#, fuzzy, c-format
-#| msgid "%s: failed to crypt password with previous salt: %s\n"
+#, c-format
 msgid "%s: failed to crypt password with previous salt"
-msgstr "%s: kunde inte kryptera lösenordet med föregående salt: %s\n"
+msgstr "%s: misslyckades med att kryptera lösenordet med det tidigare saltet"
 
 #: src/newgrp.c:211
 msgid "Invalid password.\n"
@@ -2221,15 +2027,11 @@ msgid "%s: uid range [%lu-%lu) -> [%lu-%lu) not allowed\n"
 msgstr "%s: UID-intervall [%lu-%lu) -> [%lu-%lu) tillåts inte\n"
 
 #: src/newuidmap.c:70
-#, fuzzy, c-format
-#| msgid ""
-#| "usage: %s [<pid>|fd:<pidfd>] <uid> <loweruid> <count> [ <uid> <loweruid> "
-#| "<count> ] ... \n"
-msgid ""
-"usage: %s <pid> <uid> <loweruid> <count> [ <uid> <loweruid> <count> ] ... \n"
+#, c-format
+msgid "usage: %s <pid> <uid> <loweruid> <count> [ <uid> <loweruid> <count> ] ... \n"
 msgstr ""
-"användning: %s [<PID>|FD:<PIDFD>] <UID> <LÄGRE_UID> <ANTAL> [ <UID> "
-"<LÄGRE_UID> <ANTAL> ] ... \n"
+"användning: %s <pid> <uid> <lägreuid> <beräkna> [ <uid> <lägreuid> <beräkna> ] ... \n"
+"\n"
 
 #: src/newusers.c:131 src/pwck.c:141 src/usermod.c:427
 msgid "  -b, --badname                 allow bad names\n"
@@ -2272,9 +2074,7 @@ msgstr "%s: rad %jd: ogiltig rad\n"
 #: src/newusers.c:995
 #, c-format
 msgid "%s: cannot update the entry of user %s (not in the passwd database)\n"
-msgstr ""
-"%s: kan inte uppdatera posten för användaren %s (finns inte i passwd-"
-"databasen)\n"
+msgstr "%s: kan inte uppdatera posten för användaren %s (finns inte i passwd-databasen)\n"
 
 #: src/newusers.c:1001 src/newusers.c:1034
 #, c-format
@@ -2292,10 +2092,9 @@ msgid "%s: line %jd: user '%s' does not exist in %s\n"
 msgstr "%s: rad %jd: användaren '%s' finns inte i %s\n"
 
 #: src/newusers.c:1058
-#, fuzzy, c-format
-#| msgid "%s: line %jd: %s\n"
+#, c-format
 msgid "%s: line %jd"
-msgstr "%s: rad %jd: %s\n"
+msgstr "%s: rad %jd"
 
 #: src/newusers.c:1066
 #, c-format
@@ -2308,16 +2107,14 @@ msgid "%s: line %jd: homedir must be an absolute path\n"
 msgstr "%s: rad %jd: hemkatalogen måste vara en absolut sökväg\n"
 
 #: src/newusers.c:1093
-#, fuzzy, c-format
-#| msgid "%s: line %jd: mkdir %s failed: %s\n"
+#, c-format
 msgid "%s: line %jd: mkdir %s failed"
-msgstr "%s: rad %jd: mkdir %s misslyckades: %s\n"
+msgstr "%s: rad %jd: mkdir %s misslyckades"
 
 #: src/newusers.c:1101
-#, fuzzy, c-format
-#| msgid "%s: line %jd: chown %s failed: %s\n"
+#, c-format
 msgid "%s: line %jd: chown %s failed"
-msgstr "%s: rad %jd: chown %s misslyckades: %s\n"
+msgstr "%s: rad %jd: chown %s misslyckades"
 
 #: src/newusers.c:1111
 #, c-format
@@ -2325,10 +2122,9 @@ msgid "%s: line %jd: can't update entry\n"
 msgstr "%s: rad %jd: kan inte uppdatera posten\n"
 
 #: src/newusers.c:1125
-#, fuzzy, c-format
-#| msgid "%s: can't find subordinate user range: %s\n"
+#, c-format
 msgid "%s: can't find subordinate user range"
-msgstr "%s: kan inte hitta intervall för underordnad användare: %s\n"
+msgstr "%s: kan inte hitta underordnat användarintervall"
 
 #: src/newusers.c:1131 src/newusers.c:1149
 #, c-format
@@ -2336,86 +2132,64 @@ msgid "%s: failed to prepare new %s entry\n"
 msgstr "%s: kunde inte förbereda en ny %s-post\n"
 
 #: src/newusers.c:1144
-#, fuzzy, c-format
-#| msgid "%s: can't find subordinate group range: %s\n"
+#, c-format
 msgid "%s: can't find subordinate group range"
-msgstr "%s: kan inte hitta intervall för underordnad grupp: %s\n"
+msgstr "%s: kan inte hitta intervall för underordnade grupper"
 
 #: src/passwd.c:157
-msgid ""
-"  -a, --all                     report password status on all accounts\n"
-msgstr ""
-"  -a, --all                     rapportera lösenordsstatus för alla konton\n"
+msgid "  -a, --all                     report password status on all accounts\n"
+msgstr "  -a, --all                     rapportera lösenordsstatus för alla konton\n"
 
 #: src/passwd.c:158
-msgid ""
-"  -d, --delete                  delete the password for the named account\n"
+msgid "  -d, --delete                  delete the password for the named account\n"
 msgstr "  -d, --delete                  ta bort lösenordet för angivet konto\n"
 
 #: src/passwd.c:159
-msgid ""
-"  -e, --expire                  force expire the password for the named "
-"account\n"
-msgstr ""
-"  -e, --expire                  tvinga lösenordet för det angivna kontot att "
-"löpa ut\n"
+msgid "  -e, --expire                  force expire the password for the named account\n"
+msgstr "  -e, --expire                  tvinga lösenordet för det angivna kontot att löpa ut\n"
 
 #: src/passwd.c:161
 msgid "  -k, --keep-tokens             change password only if expired\n"
-msgstr ""
-"  -k, --keep-tokens             ändra lösenordet endast om det har löpt ut\n"
+msgstr "  -k, --keep-tokens             ändra lösenordet endast om det har löpt ut\n"
 
 #: src/passwd.c:162
 msgid ""
 "  -i, --inactive INACTIVE       set password inactive after expiration\n"
 "                                to INACTIVE\n"
 msgstr ""
-"  -i, --inactive INAKTIV_DAGAR        gör lösenordet inaktivt efter "
-"INAKTIV_DAGAR dagar\n"
+"  -i, --inactive INAKTIV_DAGAR        gör lösenordet inaktivt efter INAKTIV_DAGAR dagar\n"
 "                                från utgången\n"
 
 #: src/passwd.c:164
-msgid ""
-"  -l, --lock                    lock the password of the named account\n"
-msgstr ""
-"  -l, --lock                    lås lösenordet för det angivna kontot\n"
+msgid "  -l, --lock                    lock the password of the named account\n"
+msgstr "  -l, --lock                    lås lösenordet för det angivna kontot\n"
 
 #: src/passwd.c:165 src/vipw.c:94
 msgid "  -q, --quiet                   quiet mode\n"
 msgstr "  -q, --quiet                   tyst läge\n"
 
 #: src/passwd.c:166
-msgid ""
-"  -r, --repository REPOSITORY   change password in REPOSITORY repository\n"
+msgid "  -r, --repository REPOSITORY   change password in REPOSITORY repository\n"
 msgstr "  -r, --repository FÖRRÅD       ändra lösenord i förrådet FÖRRÅD\n"
 
 #: src/passwd.c:169
-msgid ""
-"  -S, --status                  report password status on the named account\n"
-msgstr ""
-"  -S, --status                  rapportera lösenordsstatus för det angivna "
-"kontot\n"
+msgid "  -S, --status                  report password status on the named account\n"
+msgstr "  -S, --status                  rapportera lösenordsstatus för det angivna kontot\n"
 
 #: src/passwd.c:170
-msgid ""
-"  -u, --unlock                  unlock the password of the named account\n"
-msgstr ""
-"  -u, --unlock                  lås upp lösenordet för det angivna kontot\n"
+msgid "  -u, --unlock                  unlock the password of the named account\n"
+msgstr "  -u, --unlock                  lås upp lösenordet för det angivna kontot\n"
 
 #: src/passwd.c:171
-msgid ""
-"  -w, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
-msgstr ""
-"  -w, --warndays VARN_DAGAR     ställ in antal dagar för utgångsvarning till "
-"VARN_DAGAR\n"
+msgid "  -w, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
+msgstr "  -w, --warndays VARN_DAGAR     ställ in antal dagar för utgångsvarning till VARN_DAGAR\n"
 
 #: src/passwd.c:172
 msgid ""
 "  -x, --maxdays MAX_DAYS        set maximum number of days before password\n"
 "                                change to MAX_DAYS\n"
 msgstr ""
-"  -x, --maxdays MAX_DAGAR       ställ in största antal dagar innan "
-"lösenordet måste\n"
+"  -x, --maxdays MAX_DAGAR       ställ in största antal dagar innan lösenordet måste\n"
 "                                ändras till MAX_DAGAR\n"
 
 #: src/passwd.c:174
@@ -2427,15 +2201,12 @@ msgid "Old password: "
 msgstr "Gammalt lösenord: "
 
 #: src/passwd.c:243
-#, fuzzy, c-format
-#| msgid ""
-#| "Enter the new password (minimum of %d characters)\n"
-#| "Please use a combination of upper and lower case letters and numbers.\n"
+#, c-format
 msgid ""
 "Enter the new password (minimum of %zu characters)\n"
 "Please use a combination of upper and lower case letters and numbers.\n"
 msgstr ""
-"Ange det nya lösenordet (minst %d tecken)\n"
+"Ange det nya lösenordet (minst %zu tecken)\n"
 "Använd en kombination av stora och små bokstäver samt siffror.\n"
 
 #: src/passwd.c:259 src/passwd.c:278
@@ -2476,12 +2247,10 @@ msgstr "%s: felaktiga lösenordsdata hämtades för användaren %s\n"
 #, c-format
 msgid ""
 "%s: unlocking the password would result in a passwordless account.\n"
-"You should set a password with usermod -p to unlock the password of this "
-"account.\n"
+"You should set a password with usermod -p to unlock the password of this account.\n"
 msgstr ""
 "%s: Att låsa upp lösenordet skulle leda till ett konto utan lösenord.\n"
-"Du bör ange ett lösenord med usermod -p för att låsa upp lösenordet för "
-"detta konto.\n"
+"Du bör ange ett lösenord med usermod -p för att låsa upp lösenordet för detta konto.\n"
 
 #: src/passwd.c:838
 #, c-format
@@ -2619,11 +2388,8 @@ msgstr "lägg till användaren \"%s\" i %s? "
 
 #: src/pwck.c:649
 #, c-format
-msgid ""
-"user %s has an entry in %s, but its password field in %s is not set to 'x'\n"
-msgstr ""
-"användaren %s har en post i %s, men dess lösenordsfält i %s är inte inställt "
-"till \"x\"\n"
+msgid "user %s has an entry in %s, but its password field in %s is not set to 'x'\n"
+msgstr "användaren %s har en post i %s, men dess lösenordsfält i %s är inte inställt till \"x\"\n"
 
 #: src/pwck.c:721
 msgid "invalid shadow password file entry"
@@ -2710,8 +2476,7 @@ msgstr ""
 
 #: src/su.c:451
 msgid "  -c, --command COMMAND         pass COMMAND to the invoked shell\n"
-msgstr ""
-"  -c, --command KOMMANDO         skicka KOMMANDO till det anropade skalet\n"
+msgstr "  -c, --command KOMMANDO         skicka KOMMANDO till det anropade skalet\n"
 
 #: src/su.c:453
 msgid "  -, -l, --login                make the shell a login shell\n"
@@ -2728,11 +2493,8 @@ msgstr ""
 "                                samma skal\n"
 
 #: src/su.c:457
-msgid ""
-"  -s, --shell SHELL             use SHELL instead of the default in passwd\n"
-msgstr ""
-"  -s, --shell SKAL             använd SKAL i stället för standarden i "
-"passwd\n"
+msgid "  -s, --shell SHELL             use SHELL instead of the default in passwd\n"
+msgstr "  -s, --shell SKAL             använd SKAL i stället för standarden i passwd\n"
 
 #: src/su.c:459
 msgid "If no username is given, assume root.\n"
@@ -2842,18 +2604,13 @@ msgstr "%s: konfigurationen %s= i %s kommer att ignoreras\n"
 
 #: src/useradd.c:388
 #, c-format
-msgid ""
-"%s: the '%s=' configuration in %s has an invalid group, ignoring the bad "
-"group\n"
-msgstr ""
-"%s: konfigurationen '%s=' i %s har en ogiltig grupp; ignorerar den felaktiga "
-"gruppen\n"
+msgid "%s: the '%s=' configuration in %s has an invalid group, ignoring the bad group\n"
+msgstr "%s: konfigurationen '%s=' i %s har en ogiltig grupp; ignorerar den felaktiga gruppen\n"
 
 #: src/useradd.c:557 src/useradd.c:564
-#, fuzzy, c-format
-#| msgid "%s: cannot create new defaults file\n"
+#, c-format
 msgid "%s: cannot create new defaults file"
-msgstr "%s: kan inte skapa ny standardfil\n"
+msgstr "%s: kan inte skapa en ny standardfil"
 
 #: src/useradd.c:571 src/useradd.c:579
 #, c-format
@@ -2871,10 +2628,9 @@ msgid "%s: line too long in %s: %s..."
 msgstr "%s: raden är för lång i %s: %s…"
 
 #: src/useradd.c:724
-#, fuzzy, c-format
-#| msgid "%s: Cannot create backup file (%s): %s\n"
+#, c-format
 msgid "%s: Cannot create backup file (%s)"
-msgstr "%s: Kan inte skapa en säkerhetskopia (%s): %s\n"
+msgstr "%s: säkerhetskopiafil (%s)"
 
 #: src/useradd.c:828 src/usermod.c:290
 #, c-format
@@ -2907,18 +2663,15 @@ msgstr "      --badname                 kontrollera inte felaktiga namn\n"
 
 #: src/useradd.c:900
 msgid ""
-"  -b, --base-dir BASE_DIR       base directory for the home directory of "
-"the\n"
+"  -b, --base-dir BASE_DIR       base directory for the home directory of the\n"
 "                                new account\n"
 msgstr ""
 "  -b, --base-dir BASKATALOG     baskatalog för hemkatalogen för\n"
 "                                det nya kontot\n"
 
 #: src/useradd.c:903
-msgid ""
-"      --btrfs-subvolume-home    use BTRFS subvolume for home directory\n"
-msgstr ""
-"      --btrfs-subvolume-home    använd BTRFS-delvolym för hemkatalogen\n"
+msgid "      --btrfs-subvolume-home    use BTRFS subvolume for home directory\n"
+msgstr "      --btrfs-subvolume-home    använd BTRFS-delvolym för hemkatalogen\n"
 
 #: src/useradd.c:905
 msgid "  -c, --comment COMMENT         GECOS field of the new account\n"
@@ -2929,44 +2682,27 @@ msgid "  -d, --home-dir HOME_DIR       home directory of the new account\n"
 msgstr "  -d, --home-dir HEM_KATALOG       hemkatalogen för det nya kontot\n"
 
 #: src/useradd.c:907
-msgid ""
-"  -D, --defaults                print or change default useradd "
-"configuration\n"
-msgstr ""
-"  -D, --defaults                skriv ut eller ändra standardkonfiguration "
-"för useradd\n"
+msgid "  -D, --defaults                print or change default useradd configuration\n"
+msgstr "  -D, --defaults                skriv ut eller ändra standardkonfiguration för useradd\n"
 
 #: src/useradd.c:908
 msgid "  -e, --expiredate EXPIRE_DATE  expiration date of the new account\n"
 msgstr "  -e, --expiredate UTGÅNGSDATUM utgångsdatum för det nya kontot\n"
 
 #: src/useradd.c:909
-msgid ""
-"  -f, --inactive INACTIVE       password inactivity period of the new "
-"account\n"
-msgstr ""
-"  -f, --inactive INAKTIV_DAGAR  lösenordets inaktivitetsperiod för det nya "
-"kontot\n"
+msgid "  -f, --inactive INACTIVE       password inactivity period of the new account\n"
+msgstr "  -f, --inactive INAKTIV_DAGAR  lösenordets inaktivitetsperiod för det nya kontot\n"
 
 #: src/useradd.c:911
-#, fuzzy
-#| msgid ""
-#| "  -F, --add-subids-for-system   add entries to sub[ud]id even when adding "
-#| "a system user\n"
-msgid ""
-"  -F, --add-subids-for-system   add entries to sub[ug]id even when adding a "
-"system user\n"
-msgstr ""
-"  -F, --add-subids-for-system   lägg till poster i sub[ud]id även när en "
-"systemanvändare läggs till\n"
+msgid "  -F, --add-subids-for-system   add entries to sub[ug]id even when adding a system user\n"
+msgstr "  -F, --add-subids-for-system   lägg till poster till sub[ug]id även när du lägger till en systemanvändare\n"
 
 #: src/useradd.c:913
 msgid ""
 "  -g, --gid GROUP               name or ID of the primary group of the new\n"
 "                                account\n"
 msgstr ""
-"  -g, --gid GRUPP               namn eller ID för den primära gruppen för "
-"det\n"
+"  -g, --gid GRUPP               namn eller ID för den primära gruppen för det\n"
 "                                nya kontot\n"
 
 #: src/useradd.c:915
@@ -2978,18 +2714,15 @@ msgstr ""
 "                                kontot\n"
 
 #: src/useradd.c:918
-msgid ""
-"  -k, --skel SKEL_DIR           use this alternative skeleton directory\n"
-msgstr ""
-"  -k, --skel SKEL_KAT           använd denna alternativa skelettkatalog\n"
+msgid "  -k, --skel SKEL_DIR           use this alternative skeleton directory\n"
+msgstr "  -k, --skel SKEL_KAT           använd denna alternativa skelettkatalog\n"
 
 #: src/useradd.c:921
 msgid ""
 "  -l, --no-log-init             do not add the user to the lastlog and\n"
 "                                faillog databases\n"
 msgstr ""
-"  -l, --no-log-init             lägg inte till användaren till databaserna "
-"lastlog\n"
+"  -l, --no-log-init             lägg inte till användaren till databaserna lastlog\n"
 "                                och faillog\n"
 
 #: src/useradd.c:924
@@ -2997,8 +2730,7 @@ msgid "  -m, --create-home             create the user's home directory\n"
 msgstr "  -m, --create-home             skapa användarens hemkatalog\n"
 
 #: src/useradd.c:925
-msgid ""
-"  -M, --no-create-home          do not create the user's home directory\n"
+msgid "  -M, --no-create-home          do not create the user's home directory\n"
 msgstr "  -M, --no-create-home          skapa inte användarens hemkatalog\n"
 
 #: src/useradd.c:926
@@ -3019,8 +2751,7 @@ msgstr ""
 
 #: src/useradd.c:930
 msgid "  -p, --password PASSWORD       encrypted password of the new account\n"
-msgstr ""
-"  -p, --password LÖSENORD       krypterat lösenord för det nya kontot\n"
+msgstr "  -p, --password LÖSENORD       krypterat lösenord för det nya kontot\n"
 
 #: src/useradd.c:931
 msgid "  -r, --system                  create a system account\n"
@@ -3035,28 +2766,16 @@ msgid "  -u, --uid UID                 user ID of the new account\n"
 msgstr "  -u, --uid UID                 användar-ID för det nya kontot\n"
 
 #: src/useradd.c:936
-msgid ""
-"  -U, --user-group              create a group with the same name as the "
-"user\n"
-msgstr ""
-"  -U, --user-group              skapa en grupp med samma namn som "
-"användaren\n"
+msgid "  -U, --user-group              create a group with the same name as the user\n"
+msgstr "  -U, --user-group              skapa en grupp med samma namn som användaren\n"
 
 #: src/useradd.c:938
-msgid ""
-"  -Z, --selinux-user SEUSER     use a specific SEUSER for the SELinux user "
-"mapping\n"
-msgstr ""
-"  -Z, --selinux-user SEUSER     använd en särskild SEUSER för SELinux-"
-"användarmappningen\n"
+msgid "  -Z, --selinux-user SEUSER     use a specific SEUSER for the SELinux user mapping\n"
+msgstr "  -Z, --selinux-user SEUSER     använd en särskild SEUSER för SELinux-användarmappningen\n"
 
 #: src/useradd.c:939
-msgid ""
-"      --selinux-range SERANGE   use a specific MLS range for the SELinux "
-"user mapping\n"
-msgstr ""
-"      --selinux-range SERANGE   använd ett särskilt MLS-intervall för "
-"SELinux-användarmappningen\n"
+msgid "      --selinux-range SERANGE   use a specific MLS range for the SELinux user mapping\n"
+msgstr "      --selinux-range SERANGE   använd ett särskilt MLS-intervall för SELinux-användarmappningen\n"
 
 #: src/useradd.c:1042 src/useradd.c:1102 src/userdel.c:200 src/userdel.c:257
 #: src/usermod.c:765 src/usermod.c:900
@@ -3120,40 +2839,34 @@ msgid "%s: options %s and %s conflict\n"
 msgstr "%s: flaggorna %s och %s står i konflikt\n"
 
 #: src/useradd.c:1947
-#, fuzzy, c-format
-#| msgid "%s: failed to open the faillog file for UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to open the faillog file for UID %lu"
-msgstr "%s: kunde inte öppna faillog-filen för UID %lu: %s\n"
+msgstr "%s: misslyckades med att öppna felloggfilen för UID %lu"
 
 #: src/useradd.c:1955
-#, fuzzy, c-format
-#| msgid "%s: failed to reset the faillog entry of UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to reset the faillog entry of UID %lu"
-msgstr "%s: kunde inte återställa faillog-posten för UID %lu: %s\n"
+msgstr "%s: misslyckades med att återställa felloggposten för UID %lu"
 
 #: src/useradd.c:1960
-#, fuzzy, c-format
-#| msgid "%s: failed to close the faillog file for UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to close the faillog file for UID %lu"
-msgstr "%s: kunde inte stänga faillog-filen för UID %lu: %s\n"
+msgstr "%s: misslyckades med att stänga felloggfilen för UID %lu"
 
 #: src/useradd.c:1989
-#, fuzzy, c-format
-#| msgid "%s: failed to open the lastlog file for UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to open the lastlog file for UID %lu"
-msgstr "%s: kunde inte öppna lastlog-filen för UID %lu: %s\n"
+msgstr "%s: misslyckades med att öppna den senaste loggfilen för UID %lu"
 
 #: src/useradd.c:1997
-#, fuzzy, c-format
-#| msgid "%s: failed to reset the lastlog entry of UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to reset the lastlog entry of UID %lu"
-msgstr "%s: kunde inte återställa lastlog-posten för UID %lu: %s\n"
+msgstr "%s: misslyckades med att återställa den senaste loggposten för UID %lu"
 
 #: src/useradd.c:2003
-#, fuzzy, c-format
-#| msgid "%s: failed to close the lastlog file for UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to close the lastlog file for UID %lu"
-msgstr "%s: kunde inte stänga lastlog-filen för UID %lu: %s\n"
+msgstr "%s: misslyckades med att stänga den senaste loggfilen för UID %lu"
 
 #: src/useradd.c:2047
 #, c-format
@@ -3182,12 +2895,8 @@ msgstr "%s: fel vid duplicering av sträng i BTRFS-kontroll %s\n"
 
 #: src/useradd.c:2246
 #, c-format
-msgid ""
-"%s: warning: \"%s\" is not on BTRFS; creating regular directory instead of "
-"subvolume\n"
-msgstr ""
-"%s: varning: \"%s\" finns inte på BTRFS; skapar en vanlig katalog i stället "
-"för en delvolym\n"
+msgid "%s: warning: \"%s\" is not on BTRFS; creating regular directory instead of subvolume\n"
+msgstr "%s: varning: \"%s\" finns inte på BTRFS; skapar en vanlig katalog i stället för en delvolym\n"
 
 #: src/useradd.c:2250
 #, c-format
@@ -3201,7 +2910,7 @@ msgstr "%s: kan inte skapa katalogen %s\n"
 
 #: src/useradd.c:2266 src/useradd.c:2268 src/useradd.c:2276
 msgid "warning"
-msgstr ""
+msgstr "varning"
 
 #: src/useradd.c:2287 src/useradd.c:2376
 #, c-format
@@ -3218,11 +2927,8 @@ msgid "Creating mailbox file"
 msgstr "Skapar en postlådefil"
 
 #: src/useradd.c:2351
-msgid ""
-"Group 'mail' not found. Creating the user mailbox file with 0600 mode.\n"
-msgstr ""
-"Gruppen \"mail\" hittades inte. Skapar användarens postlådefil med läget "
-"0600.\n"
+msgid "Group 'mail' not found. Creating the user mailbox file with 0600 mode.\n"
+msgstr "Gruppen \"mail\" hittades inte. Skapar användarens postlådefil med läget 0600.\n"
 
 #: src/useradd.c:2363
 msgid "Setting mailbox file permissions"
@@ -3243,11 +2949,8 @@ msgstr "%s varning: %s:s UID %d är större än SYS_UID_MAX %d\n"
 
 #: src/useradd.c:2398
 #, c-format
-msgid ""
-"%s warning: %s's uid %d outside of the UID_MIN %d and UID_MAX %d range.\n"
-msgstr ""
-"%s varning: %s:s UID %d ligger utanför intervallet UID_MIN %d till UID_MAX "
-"%d.\n"
+msgid "%s warning: %s's uid %d outside of the UID_MIN %d and UID_MAX %d range.\n"
+msgstr "%s varning: %s:s UID %d ligger utanför intervallet UID_MIN %d till UID_MAX %d.\n"
 
 #: src/useradd.c:2533 src/usermod.c:1432
 #, c-format
@@ -3256,11 +2959,8 @@ msgstr "%s: användaren \"%s\" finns redan\n"
 
 #: src/useradd.c:2546
 #, c-format
-msgid ""
-"%s: group %s exists - if you want to add this user to that group, use -g.\n"
-msgstr ""
-"%s: gruppen %s finns redan - om du vill lägga till denna användare till den "
-"gruppen, använd -g.\n"
+msgid "%s: group %s exists - if you want to add this user to that group, use -g.\n"
+msgstr "%s: gruppen %s finns redan - om du vill lägga till denna användare till den gruppen, använd -g.\n"
 
 #: src/useradd.c:2569
 #, c-format
@@ -3283,23 +2983,19 @@ msgid "%s: can't create group\n"
 msgstr "%s: kan inte skapa gruppen\n"
 
 #: src/useradd.c:2616
-#, fuzzy, c-format
-#| msgid "%s: can't create subordinate user IDs: %s\n"
+#, c-format
 msgid "%s: can't create subordinate user IDs"
-msgstr "%s: kan inte skapa underordnade användar-ID:n: %s\n"
+msgstr "%s: kan inte skapa underordnade användar-ID:n"
 
 #: src/useradd.c:2623
-#, fuzzy, c-format
-#| msgid "%s: can't create subordinate group IDs: %s\n"
+#, c-format
 msgid "%s: can't create subordinate group IDs"
-msgstr "%s: kan inte skapa underordnade grupp-ID:n: %s\n"
+msgstr "%s: kan inte skapa underordnade grupp-ID:n"
 
 #: src/useradd.c:2650 src/usermod.c:2250
 #, c-format
 msgid "%s: warning: the user name %s to %s SELinux user mapping failed.\n"
-msgstr ""
-"%s: varning: mappning av användarnamnet %s till SELinux-användaren %s "
-"misslyckades.\n"
+msgstr "%s: varning: mappning av användarnamnet %s till SELinux-användaren %s misslyckades.\n"
 
 #: src/useradd.c:2672
 #, c-format
@@ -3312,15 +3008,12 @@ msgstr ""
 
 #: src/userdel.c:145
 msgid ""
-"  -f, --force                   force some actions that would fail "
-"otherwise\n"
+"  -f, --force                   force some actions that would fail otherwise\n"
 "                                e.g. removal of user still logged in\n"
 "                                or files, even if not owned by the user\n"
 msgstr ""
-"  -f, --force                   tvinga vissa åtgärder som annars skulle "
-"misslyckas,\n"
-"                                t.ex. borttagning av inloggad användare "
-"eller filer\n"
+"  -f, --force                   tvinga vissa åtgärder som annars skulle misslyckas,\n"
+"                                t.ex. borttagning av inloggad användare eller filer\n"
 "                                som inte ägs av användaren\n"
 
 #: src/userdel.c:150
@@ -3328,20 +3021,13 @@ msgid "  -r, --remove                  remove home directory and mail spool\n"
 msgstr "  -r, --remove                  ta bort hemkatalog och postkö\n"
 
 #: src/userdel.c:154
-msgid ""
-"  -Z, --selinux-user            remove any SELinux user mapping for the "
-"user\n"
-msgstr ""
-"  -Z, --selinux-user            ta bort alla SELinux-användarmappningar för "
-"användaren\n"
+msgid "  -Z, --selinux-user            remove any SELinux user mapping for the user\n"
+msgstr "  -Z, --selinux-user            ta bort alla SELinux-användarmappningar för användaren\n"
 
 #: src/userdel.c:309
 #, c-format
-msgid ""
-"%s: group %s not removed because it is not the primary group of user %s.\n"
-msgstr ""
-"%s: gruppen %s togs inte bort eftersom den inte är den primära gruppen för "
-"användaren %s.\n"
+msgid "%s: group %s not removed because it is not the primary group of user %s.\n"
+msgstr "%s: gruppen %s togs inte bort eftersom den inte är den primära gruppen för användaren %s.\n"
 
 #: src/userdel.c:316
 #, c-format
@@ -3351,9 +3037,7 @@ msgstr "%s: gruppen %s togs inte bort eftersom den har andra medlemmar.\n"
 #: src/userdel.c:332
 #, c-format
 msgid "%s: group %s is the primary group of another user and is not removed.\n"
-msgstr ""
-"%s: gruppen %s är den primära gruppen för en annan användare och tas inte "
-"bort.\n"
+msgstr "%s: gruppen %s är den primära gruppen för en annan användare och tas inte bort.\n"
 
 #: src/userdel.c:644 src/userdel.c:649
 #, c-format
@@ -3366,10 +3050,9 @@ msgid "%s: %s mail spool (%s) not found\n"
 msgstr "%s: %s postkö (%s) hittades inte\n"
 
 #: src/userdel.c:748 src/userdel.c:762 src/userdel.c:800
-#, fuzzy, c-format
-#| msgid "%s: warning: can't remove %s: %s\n"
+#, c-format
 msgid "%s: warning: can't remove %s"
-msgstr "%s: varning: kan inte ta bort %s: %s\n"
+msgstr "%s: varning: kan inte ta bort %s"
 
 #: src/userdel.c:785 src/userdel.c:1040
 #, c-format
@@ -3382,22 +3065,19 @@ msgid "%s: Can't allocate memory, tcb entry for %s not removed.\n"
 msgstr "%s: Kan inte allokera minne, TCB-post för %s togs inte bort.\n"
 
 #: src/userdel.c:839
-#, fuzzy, c-format
-#| msgid "%s: Cannot drop privileges: %s\n"
+#, c-format
 msgid "%s: Cannot drop privileges"
-msgstr "%s: Kan inte släppa privilegier: %s\n"
+msgstr "%s: Kan inte släppa privilegier"
 
 #: src/userdel.c:848
-#, fuzzy, c-format
-#| msgid "%s: Cannot remove the content of %s: %s\n"
+#, c-format
 msgid "%s: Cannot remove the content of %s"
-msgstr "%s: Kan inte ta bort innehållet i %s: %s\n"
+msgstr "%s: Kan inte ta bort innehållet i %s"
 
 #: src/userdel.c:856
-#, fuzzy, c-format
-#| msgid "%s: Cannot remove tcb files for %s: %s\n"
+#, c-format
 msgid "%s: Cannot remove tcb files for %s"
-msgstr "%s: Kan inte ta bort tcb-filer för %s: %s\n"
+msgstr "%s: Kan inte ta bort tcb-filer för %s"
 
 #: src/userdel.c:1036
 #, c-format
@@ -3407,9 +3087,7 @@ msgstr "%s: %s hemkatalogen (%s) hittades inte\n"
 #: src/userdel.c:1065
 #, c-format
 msgid "%s: not removing directory %s (would remove home of user %s)\n"
-msgstr ""
-"%s: tar inte bort katalogen %s (skulle ta bort hemkatalogen för användaren "
-"%s)\n"
+msgstr "%s: tar inte bort katalogen %s (skulle ta bort hemkatalogen för användaren %s)\n"
 
 #: src/userdel.c:1086
 #, c-format
@@ -3424,9 +3102,7 @@ msgstr "%s: fel vid borttagning av katalogen %s\n"
 #: src/userdel.c:1121 src/usermod.c:2262
 #, c-format
 msgid "%s: warning: the user name %s to SELinux user mapping removal failed.\n"
-msgstr ""
-"%s: varning: borttagning av mappningen från användarnamnet %s till SELinux-"
-"användare misslyckades.\n"
+msgstr "%s: varning: borttagning av mappningen från användarnamnet %s till SELinux-användare misslyckades.\n"
 
 #: src/usermod.c:424
 msgid ""
@@ -3434,8 +3110,7 @@ msgid ""
 "                                mentioned by the -G option without removing\n"
 "                                the user from other groups\n"
 msgstr ""
-"  -a, --append                  lägg till användaren till ytterligare "
-"GRUPPER\n"
+"  -a, --append                  lägg till användaren till ytterligare GRUPPER\n"
 "                                som anges med flaggan -G utan att ta bort\n"
 "                                användaren från andra grupper\n"
 
@@ -3444,31 +3119,24 @@ msgid "  -c, --comment COMMENT         new value of the GECOS field\n"
 msgstr "  -c, --comment KOMMENTAR       nytt värde för GECOS-fältet\n"
 
 #: src/usermod.c:429
-msgid ""
-"  -d, --home HOME_DIR           new home directory for the user account\n"
+msgid "  -d, --home HOME_DIR           new home directory for the user account\n"
 msgstr "  -d, --home HEM_KATALOG        ny hemkatalog för användarkontot\n"
 
 #: src/usermod.c:430
-msgid ""
-"  -e, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
-msgstr ""
-"  -e, --expiredate UTGÅNGSDATUM ställ in kontots utgångsdatum till "
-"UTGÅNGSDATUM\n"
+msgid "  -e, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
+msgstr "  -e, --expiredate UTGÅNGSDATUM ställ in kontots utgångsdatum till UTGÅNGSDATUM\n"
 
 #: src/usermod.c:431
 msgid ""
 "  -f, --inactive INACTIVE       set password inactive after expiration\n"
 "                                to INACTIVE\n"
 msgstr ""
-"  -f, --inactive INAKTIV_DAGAR  gör lösenordet inaktivt efter INAKTIV_DAGAR "
-"dagar\n"
+"  -f, --inactive INAKTIV_DAGAR  gör lösenordet inaktivt efter INAKTIV_DAGAR dagar\n"
 "                                från utgången\n"
 
 #: src/usermod.c:433
 msgid "  -g, --gid GROUP               force use GROUP as new primary group\n"
-msgstr ""
-"  -g, --gid GRUPP               tvinga användning av GRUPP som ny "
-"primärgrupp\n"
+msgstr "  -g, --gid GRUPP               tvinga användning av GRUPP som ny primärgrupp\n"
 
 #: src/usermod.c:434
 msgid "  -G, --groups GROUPS           new list of supplementary GROUPS\n"
@@ -3476,8 +3144,7 @@ msgstr "  -G, --groups GRUPPER          ny lista över ytterligare GRUPPER\n"
 
 #: src/usermod.c:436
 msgid "  -l, --login NEW_LOGIN         new value of the login name\n"
-msgstr ""
-"  -l, --login NYTT_ANVÄNDARNAMN         nytt värde för inloggningsnamnet\n"
+msgstr "  -l, --login NYTT_ANVÄNDARNAMN         nytt värde för inloggningsnamnet\n"
 
 #: src/usermod.c:437
 msgid "  -L, --lock                    lock the user account\n"
@@ -3492,29 +3159,21 @@ msgstr ""
 "                                en ny plats (använd endast med -d)\n"
 
 #: src/usermod.c:440
-msgid ""
-"  -o, --non-unique              allow using duplicate (non-unique) UID\n"
-msgstr ""
-"  -o, --non-unique              tillåt användning av ett duplicerat (icke-"
-"unikt) UID\n"
+msgid "  -o, --non-unique              allow using duplicate (non-unique) UID\n"
+msgstr "  -o, --non-unique              tillåt användning av ett duplicerat (icke-unikt) UID\n"
 
 #: src/usermod.c:441
-msgid ""
-"  -p, --password PASSWORD       use encrypted password for the new password\n"
-msgstr ""
-"  -p, --password LÖSENORD       använd krypterat lösenord som nytt lösenord\n"
+msgid "  -p, --password PASSWORD       use encrypted password for the new password\n"
+msgstr "  -p, --password LÖSENORD       använd krypterat lösenord som nytt lösenord\n"
 
 #: src/usermod.c:443
 msgid ""
-"  -r, --remove                  remove the user from only the supplemental "
-"GROUPS\n"
+"  -r, --remove                  remove the user from only the supplemental GROUPS\n"
 "                                mentioned by the -G option without removing\n"
 "                                the user from other groups\n"
 msgstr ""
-"  -r, --remove                  ta bort användaren endast från de "
-"ytterligare\n"
-"                                GRUPPER som anges med flaggan -G utan att ta "
-"bort\n"
+"  -r, --remove                  ta bort användaren endast från de ytterligare\n"
+"                                GRUPPER som anges med flaggan -G utan att ta bort\n"
 "                                användaren från andra grupper\n"
 
 #: src/usermod.c:448
@@ -3527,52 +3186,31 @@ msgstr "  -U, --unlock                  lås upp användarkontot\n"
 
 #: src/usermod.c:451
 msgid "  -v, --add-subuids FIRST-LAST  add range of subordinate uids\n"
-msgstr ""
-"  -v, --add-subuids FÖRSTA-SISTA  lägg till intervall med underordnade "
-"UID:n\n"
+msgstr "  -v, --add-subuids FÖRSTA-SISTA  lägg till intervall med underordnade UID:n\n"
 
 #: src/usermod.c:452
 msgid "  -V, --del-subuids FIRST-LAST  remove range of subordinate uids\n"
-msgstr ""
-"  -V, --del-subuids FÖRSTA-SISTA  ta bort intervall med underordnade UID:n\n"
+msgstr "  -V, --del-subuids FÖRSTA-SISTA  ta bort intervall med underordnade UID:n\n"
 
 #: src/usermod.c:453
 msgid "  -w, --add-subgids FIRST-LAST  add range of subordinate gids\n"
-msgstr ""
-"  -w, --add-subgids FÖRSTA-SISTA  lägg till intervall med underordnade "
-"GID:n\n"
+msgstr "  -w, --add-subgids FÖRSTA-SISTA  lägg till intervall med underordnade GID:n\n"
 
 #: src/usermod.c:454
 msgid "  -W, --del-subgids FIRST-LAST  remove range of subordinate gids\n"
-msgstr ""
-"  -W, --del-subgids FÖRSTA-SISTA  ta bort intervall med underordnade GID:n\n"
+msgstr "  -W, --del-subgids FÖRSTA-SISTA  ta bort intervall med underordnade GID:n\n"
 
 #: src/usermod.c:455
-#, fuzzy
-#| msgid ""
-#| "  -S, --add-subids              add entries to sub[ud]id based on system "
-#| "defaults\n"
-msgid ""
-"  -S, --add-subids              add entries to sub[ug]id based on system "
-"defaults\n"
-msgstr ""
-"  -S, --add-subids              lägg till poster i sub[ud]id baserat på "
-"systemstandarder\n"
+msgid "  -S, --add-subids              add entries to sub[ug]id based on system defaults\n"
+msgstr "  -S, --add-subids              llägg till poster i sub[ug]id baserat på systemstandardvärden\n"
 
 #: src/usermod.c:458
-msgid ""
-"  -Z, --selinux-user SEUSER     new SELinux user mapping for the user "
-"account\n"
-msgstr ""
-"  -Z, --selinux-user SEUSER     ny SELinux-användarmappning för "
-"användarkontot\n"
+msgid "  -Z, --selinux-user SEUSER     new SELinux user mapping for the user account\n"
+msgstr "  -Z, --selinux-user SEUSER     ny SELinux-användarmappning för användarkontot\n"
 
 #: src/usermod.c:459
-msgid ""
-"      --selinux-range SERANGE   new SELinux MLS range for the user account\n"
-msgstr ""
-"      --selinux-range SERANGE   nytt SELinux-MLS-intervall för "
-"användarkontot\n"
+msgid "      --selinux-range SERANGE   new SELinux MLS range for the user account\n"
+msgstr "      --selinux-range SERANGE   nytt SELinux-MLS-intervall för användarkontot\n"
 
 #: src/usermod.c:481
 #, c-format
@@ -3580,10 +3218,8 @@ msgid ""
 "%s: unlocking the user's password would result in a passwordless account.\n"
 "You should set a password with usermod -p to unlock this user's password.\n"
 msgstr ""
-"%s: Att låsa upp användarens lösenord skulle leda till ett konto utan "
-"lösenord.\n"
-"Du bör ange ett lösenord med usermod -p för att låsa upp användarens "
-"lösenord.\n"
+"%s: Att låsa upp användarens lösenord skulle leda till ett konto utan lösenord.\n"
+"Du bör ange ett lösenord med usermod -p för att låsa upp användarens lösenord.\n"
 
 #: src/usermod.c:518 src/usermod.c:603
 #, c-format
@@ -3642,12 +3278,8 @@ msgstr "%s: katalogen %s finns redan\n"
 
 #: src/usermod.c:1779
 #, c-format
-msgid ""
-"%s: The previous home directory (%s) was not a directory. It is not removed "
-"and no home directories are created.\n"
-msgstr ""
-"%s: Den tidigare hemkatalogen (%s) var inte en katalog. Den tas inte bort "
-"och inga hemkataloger skapas.\n"
+msgid "%s: The previous home directory (%s) was not a directory. It is not removed and no home directories are created.\n"
+msgstr "%s: Den tidigare hemkatalogen (%s) var inte en katalog. Den tas inte bort och inga hemkataloger skapas.\n"
 
 #: src/usermod.c:1801 src/usermod.c:2319
 #, c-format
@@ -3662,8 +3294,7 @@ msgstr "%s: fel: kan inte flytta delvolym från %s till %s – olika enheter\n"
 #: src/usermod.c:1827
 #, c-format
 msgid "%s: warning: failed to completely remove old home directory %s"
-msgstr ""
-"%s: varning: misslyckades med att ta bort hela den gamla hemkatalogen %s"
+msgstr "%s: varning: misslyckades med att ta bort hela den gamla hemkatalogen %s"
 
 #: src/usermod.c:1842
 #, c-format
@@ -3672,44 +3303,28 @@ msgstr "%s: kunde inte byta namn på katalogen %s till %s\n"
 
 #: src/usermod.c:1847
 #, c-format
-msgid ""
-"%s: The previous home directory (%s) does not exist or is inaccessible. Move "
-"cannot be completed.\n"
-msgstr ""
-"%s: Den tidigare hemkatalogen (%s) finns inte eller är inte åtkomlig. "
-"Flytten kan inte slutföras.\n"
+msgid "%s: The previous home directory (%s) does not exist or is inaccessible. Move cannot be completed.\n"
+msgstr "%s: Den tidigare hemkatalogen (%s) finns inte eller är inte åtkomlig. Flytten kan inte slutföras.\n"
 
 #: src/usermod.c:1882 src/usermod.c:1893 src/usermod.c:1908
-#, fuzzy, c-format
-#| msgid "%s: failed to copy the lastlog entry of user %lu to user %lu: %s\n"
+#, c-format
 msgid "%s: failed to copy the lastlog entry of user %lu to user %lu"
-msgstr ""
-"%s: misslyckades med att kopiera lastlog-posten för användaren %lu till "
-"användaren %lu: %s\n"
+msgstr "%s: misslyckades med att kopiera den senaste loggposten från användaren %lu till användaren %lu"
 
 #: src/usermod.c:1915
-#, fuzzy, c-format
-#| msgid "%s: failed to copy the lastlog entry of user %ju to user %ju: %s\n"
+#, c-format
 msgid "%s: failed to copy the lastlog entry of user %ju to user %ju"
-msgstr ""
-"%s: kunde inte kopiera lastlog-posten för användaren %ju till användaren "
-"%ju: %s\n"
+msgstr "%s: misslyckades med att kopiera den senaste loggposten från användaren %ju till användaren %ju"
 
 #: src/usermod.c:1942 src/usermod.c:1953 src/usermod.c:1968
-#, fuzzy, c-format
-#| msgid "%s: failed to copy the faillog entry of user %lu to user %lu: %s\n"
+#, c-format
 msgid "%s: failed to copy the faillog entry of user %lu to user %lu"
-msgstr ""
-"%s: misslyckades med att kopiera faillog-posten för användaren %lu till "
-"användaren %lu: %s\n"
+msgstr "%s: misslyckades med att kopiera felloggposten från användaren %lu till användaren %lu"
 
 #: src/usermod.c:1975
-#, fuzzy, c-format
-#| msgid "%s: failed to copy the faillog entry of user %ju to user %ju: %s\n"
+#, c-format
 msgid "%s: failed to copy the faillog entry of user %ju to user %ju"
-msgstr ""
-"%s: kunde inte kopiera faillog-posten för användaren %ju till användaren "
-"%ju: %s\n"
+msgstr "%s: misslyckades med att kopiera felloggposten från användaren %ju till användaren %ju"
 
 #: src/usermod.c:2034
 #, c-format
@@ -3725,16 +3340,14 @@ msgid "failed to rename mailbox"
 msgstr "kunde inte byta namn på postlådan"
 
 #: src/usermod.c:2157
-#, fuzzy, c-format
-#| msgid "%s: unable to find new subordinate uid range: %s\n"
+#, c-format
 msgid "%s: unable to find new subordinate uid range"
-msgstr "%s: kan inte hitta ett nytt intervall för underordnade UID:n: %s\n"
+msgstr "%s: kunde inte hitta ett nytt intervall för underordnade användar-ID:n"
 
 #: src/usermod.c:2162
-#, fuzzy, c-format
-#| msgid "%s: unable to find new subordinate gid range: %s\n"
+#, c-format
 msgid "%s: unable to find new subordinate gid range"
-msgstr "%s: kan inte hitta ett nytt intervall för underordnade GID:n: %s\n"
+msgstr "%s: kunde inte hitta nytt underordnat gid-intervall"
 
 #: src/usermod.c:2175
 #, c-format
@@ -3777,14 +3390,11 @@ msgstr "  -p, --passwd                  redigera lösenordsdatabasen\n"
 
 #: src/vipw.c:96
 msgid "  -s, --shadow                  edit shadow or gshadow database\n"
-msgstr ""
-"  -s, --shadow                  redigera shadow- eller gshadow-databasen\n"
+msgstr "  -s, --shadow                  redigera shadow- eller gshadow-databasen\n"
 
 #: src/vipw.c:98
 msgid "  -u, --user                    which user's tcb shadow file to edit\n"
-msgstr ""
-"  -u, --user                    ange vilken användares tcb-shadowfil som ska "
-"redigeras\n"
+msgstr "  -u, --user                    ange vilken användares tcb-shadowfil som ska redigeras\n"
 
 #: src/vipw.c:100
 msgid "\n"
@@ -3854,10 +3464,9 @@ msgid "failed to create backup file"
 msgstr "kunde inte skapa en säkerhetskopia"
 
 #: src/vipw.c:444
-#, fuzzy, c-format
-#| msgid "%s: can't restore %s: %s (your changes are in %s)\n"
+#, c-format
 msgid "%s: can't restore %s (your changes are in %s)"
-msgstr "%s: kan inte återställa %s: %s (dina ändringar finns i %s)\n"
+msgstr "%s: kan inte återställa %s (dina ändringar finns i %s)"
 
 #: src/vipw.c:572
 #, c-format
@@ -3892,8 +3501,7 @@ msgstr "%s: kunde inte hitta tcb-katalogen för %s\n"
 #~ msgstr "%s: Kan inte öppna %s: %s\n"
 
 #~ msgid ""
-#~ "  -m, --mindays MIN_DAYS        set minimum number of days before "
-#~ "password\n"
+#~ "  -m, --mindays MIN_DAYS        set minimum number of days before password\n"
 #~ "                                change to MIN_DAYS\n"
 #~ msgstr ""
 #~ "  -m, --mindays MIN_DAGAR       ställ in minsta antalet dagar före\n"
@@ -3910,24 +3518,18 @@ msgstr "%s: kunde inte hitta tcb-katalogen för %s\n"
 #~ msgid "%s: cannot open %s: %s\n"
 #~ msgstr "%s: kan inte öppna %s: %s\n"
 
-#~ msgid ""
-#~ "  -o, --non-unique              allow to use a duplicate (non-unique) "
-#~ "GID\n"
-#~ msgstr ""
-#~ "  -o, --non-unique              tillåt användning av ett duplicerat (icke-"
-#~ "unikt) GID\n"
+#~ msgid "  -o, --non-unique              allow to use a duplicate (non-unique) GID\n"
+#~ msgstr "  -o, --non-unique              tillåt användning av ett duplicerat (icke-unikt) GID\n"
 
 #, c-format
 #~ msgid "%s: failure forking: %s\n"
 #~ msgstr "%s: kunde inte skapa underprocess: %s\n"
 
 #~ msgid ""
-#~ "  -n, --mindays MIN_DAYS        set minimum number of days before "
-#~ "password\n"
+#~ "  -n, --mindays MIN_DAYS        set minimum number of days before password\n"
 #~ "                                change to MIN_DAYS\n"
 #~ msgstr ""
-#~ "  -n, --mindays MIN_DAGAR       ställ in minsta antal dagar innan "
-#~ "lösenordet får\n"
+#~ "  -n, --mindays MIN_DAGAR       ställ in minsta antal dagar innan lösenordet får\n"
 #~ "                                ändras till MIN_DAGAR\n"
 
 #, c-format
@@ -3981,8 +3583,7 @@ msgstr "%s: kunde inte hitta tcb-katalogen för %s\n"
 #~| "  -m, -p,\n"
 #~| "  --preserve-environment        do not reset environment variables, and\n"
 #~| "                                keep the same shell\n"
-#~| "  -s, --shell SHELL             use SHELL instead of the default in "
-#~| "passwd\n"
+#~| "  -s, --shell SHELL             use SHELL instead of the default in passwd\n"
 #~| "\n"
 #~ msgid ""
 #~ "Usage: su [options] [-] [username [args]]\n"
@@ -3994,8 +3595,7 @@ msgstr "%s: kunde inte hitta tcb-katalogen för %s\n"
 #~ "  -m, -p,\n"
 #~ "  --preserve-environment        do not reset environment variables, and\n"
 #~ "                                keep the same shell\n"
-#~ "  -s, --shell SHELL             use SHELL instead of the default in "
-#~ "passwd\n"
+#~ "  -s, --shell SHELL             use SHELL instead of the default in passwd\n"
 #~ "\n"
 #~ "If no username is given, assume root.\n"
 #~ msgstr ""
@@ -4008,8 +3608,7 @@ msgstr "%s: kunde inte hitta tcb-katalogen för %s\n"
 #~ "  -m, -p,\n"
 #~ "  --preserve-environment        återställ inte miljövariabler och behåll\n"
 #~ "                                samma skal\n"
-#~ "  -s, --shell SKAL              använd SKAL istället för det angivna i "
-#~ "passwd\n"
+#~ "  -s, --shell SKAL              använd SKAL istället för det angivna i passwd\n"
 #~ "\n"
 
 #, fuzzy, c-format
@@ -4042,33 +3641,23 @@ msgstr "%s: kunde inte hitta tcb-katalogen för %s\n"
 #~ "Flaggor:\n"
 
 #~ msgid ""
-#~ "  -g, --group groupname         change groupname instead of the user's "
-#~ "group\n"
+#~ "  -g, --group groupname         change groupname instead of the user's group\n"
 #~ "                                (root only)\n"
 #~ msgstr ""
-#~ "  -g, --group gruppnamn         ändra gruppnamn istället för användarens "
-#~ "grupp\n"
+#~ "  -g, --group gruppnamn         ändra gruppnamn istället för användarens grupp\n"
 #~ "                                (endast root)\n"
 
 #~ msgid "Actions:\n"
 #~ msgstr "Åtgärder:\n"
 
-#~ msgid ""
-#~ "  -a, --add username            add username to the members of the group\n"
-#~ msgstr ""
-#~ "  -a, --add användarnamn        lägg till användarnamn till medlemmarna "
-#~ "av gruppen\n"
+#~ msgid "  -a, --add username            add username to the members of the group\n"
+#~ msgstr "  -a, --add användarnamn        lägg till användarnamn till medlemmarna av gruppen\n"
 
-#~ msgid ""
-#~ "  -d, --delete username         remove username from the members of the "
-#~ "group\n"
-#~ msgstr ""
-#~ "  -d, --delete användarnamn     ta bort användarnamn från medlemmarna av "
-#~ "gruppen\n"
+#~ msgid "  -d, --delete username         remove username from the members of the group\n"
+#~ msgstr "  -d, --delete användarnamn     ta bort användarnamn från medlemmarna av gruppen\n"
 
 #~ msgid "  -p, --purge                   purge all members from the group\n"
-#~ msgstr ""
-#~ "  -p, --purge                   ta bort alla medlemmar från gruppen\n"
+#~ msgstr "  -p, --purge                   ta bort alla medlemmar från gruppen\n"
 
 #~ msgid "  -l, --list                    list the members of the group\n"
 #~ msgstr "  -l, --list                    lista medlemmarna av gruppen\n"
@@ -4163,8 +3752,7 @@ msgstr "%s: kunde inte hitta tcb-katalogen för %s\n"
 #~ msgstr "för enkelt"
 
 #~ msgid "No utmp entry.  You must exec \"login\" from the lowest level \"sh\""
-#~ msgstr ""
-#~ "Ingen utmp post.  Du måste köra \"login\" från den lägsta nivån \"sh\""
+#~ msgstr "Ingen utmp post.  Du måste köra \"login\" från den lägsta nivån \"sh\""
 
 #, fuzzy, c-format
 #~| msgid "%s: failed to find tcb directory for %s\n"
@@ -4204,19 +3792,15 @@ msgstr "%s: kunde inte hitta tcb-katalogen för %s\n"
 #~ "Usage: chage [options] [LOGIN]\n"
 #~ "\n"
 #~ "Options:\n"
-#~ "  -d, --lastday LAST_DAY        set date of last password change to "
-#~ "LAST_DAY\n"
-#~ "  -E, --expiredate EXPIRE_DATE  set account expiration date to "
-#~ "EXPIRE_DATE\n"
+#~ "  -d, --lastday LAST_DAY        set date of last password change to LAST_DAY\n"
+#~ "  -E, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
 #~ "  -h, --help                    display this help message and exit\n"
 #~ "  -I, --inactive INACTIVE       set password inactive after expiration\n"
 #~ "                                to INACTIVE\n"
 #~ "  -l, --list                    show account aging information\n"
-#~ "  -m, --mindays MIN_DAYS        set minimum number of days before "
-#~ "password\n"
+#~ "  -m, --mindays MIN_DAYS        set minimum number of days before password\n"
 #~ "                                change to MIN_DAYS\n"
-#~ "  -M, --maxdays MAX_DAYS        set maximim number of days before "
-#~ "password\n"
+#~ "  -M, --maxdays MAX_DAYS        set maximim number of days before password\n"
 #~ "                                change to MAX_DAYS\n"
 #~ "  -W, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
 #~ "\n"
@@ -4224,23 +3808,17 @@ msgstr "%s: kunde inte hitta tcb-katalogen för %s\n"
 #~ "Användning: chage [flaggor] [INLOGGNINGSNAMN]\n"
 #~ "\n"
 #~ "Flaggor:\n"
-#~ "  -d, --lastday SISTA_DAG       ställ in datum för sista lösenordsändring "
-#~ "till SISTA_DAG\n"
-#~ "  -E, --expiredate UTGÅNGSDATUM ställ in kontots utgångsdatum till "
-#~ "UTGÅNGSDATUM\n"
+#~ "  -d, --lastday SISTA_DAG       ställ in datum för sista lösenordsändring till SISTA_DAG\n"
+#~ "  -E, --expiredate UTGÅNGSDATUM ställ in kontots utgångsdatum till UTGÅNGSDATUM\n"
 #~ "  -h, --help                    visa detta hjälpmeddelande och avsluta\n"
-#~ "  -I, --inactive INAKTIV        ställ in lösenordet till inaktivt efter "
-#~ "utgång\n"
+#~ "  -I, --inactive INAKTIV        ställ in lösenordet till inaktivt efter utgång\n"
 #~ "                                till INAKTIV\n"
 #~ "  -l, --list                    visa åldringsinformation om kontot\n"
-#~ "  -m, --mindays MIN_DAGAR       ställ in minimum antal dagar innan "
-#~ "lösenords-\n"
+#~ "  -m, --mindays MIN_DAGAR       ställ in minimum antal dagar innan lösenords-\n"
 #~ "                                ändring till MIN_DAGAR\n"
-#~ "  -M, --maxdays MAX_DAGAR       ställ in maximalt antal dagar innan "
-#~ "lösenords-\n"
+#~ "  -M, --maxdays MAX_DAGAR       ställ in maximalt antal dagar innan lösenords-\n"
 #~ "                                ändring till MAX_DAGAR\n"
-#~ "  -W, --warndays VARN_DAGAR     ställ in dagar för utgångsvarning till "
-#~ "VARN_DAGAR\n"
+#~ "  -W, --warndays VARN_DAGAR     ställ in dagar för utgångsvarning till VARN_DAGAR\n"
 #~ "\n"
 
 #~ msgid "%s: PAM authentication failed\n"
@@ -4254,8 +3832,7 @@ msgstr "%s: kunde inte hitta tcb-katalogen för %s\n"
 #~ "\t[-h hem_tel] [-o annat] [användare]\n"
 
 #~ msgid "Usage: %s [-f full_name] [-r room_no] [-w work_ph] [-h home_ph]\n"
-#~ msgstr ""
-#~ "Användning: %s [-f fullt_namn] [-r rums_nr] [-w arb_tel] [-h hem_tel]\n"
+#~ msgstr "Användning: %s [-f fullt_namn] [-r rums_nr] [-w arb_tel] [-h hem_tel]\n"
 
 #~ msgid ""
 #~ "Usage: %s [options]\n"
@@ -4324,23 +3901,18 @@ msgstr "%s: kunde inte hitta tcb-katalogen för %s\n"
 #~ "Usage: lastlog [options]\n"
 #~ "\n"
 #~ "Options:\n"
-#~ "  -b, --before DAYS             print only lastlog records older than "
-#~ "DAYS\n"
+#~ "  -b, --before DAYS             print only lastlog records older than DAYS\n"
 #~ "  -h, --help                    display this help message and exit\n"
-#~ "  -t, --time DAYS               print only lastlog records more recent "
-#~ "than DAYS\n"
-#~ "  -u, --user LOGIN              print lastlog record of the specified "
-#~ "LOGIN\n"
+#~ "  -t, --time DAYS               print only lastlog records more recent than DAYS\n"
+#~ "  -u, --user LOGIN              print lastlog record of the specified LOGIN\n"
 #~ "\n"
 #~ msgstr ""
 #~ "Användning: lastlog [flaggor]\n"
 #~ "\n"
 #~ "Flaggor:\n"
-#~ "  -b, --before DAGAR    skriv endast ut lastlog information äldre än "
-#~ "DAGAR\n"
+#~ "  -b, --before DAGAR    skriv endast ut lastlog information äldre än DAGAR\n"
 #~ "  -h, --help            visa detta hjälpmeddelande och avsluta\n"
-#~ "  -t, --time DAGAR      skriv endast ut lastlog information senare än "
-#~ "DAGAR\n"
+#~ "  -t, --time DAGAR      skriv endast ut lastlog information senare än DAGAR\n"
 #~ "  -u, --user LOGIN      skriv ut lastlog information för användare\n"
 #~ "                        angiven med LOGIN\n"
 #~ "\n"
@@ -4350,56 +3922,43 @@ msgstr "%s: kunde inte hitta tcb-katalogen för %s\n"
 #~ "\n"
 #~ "Options:\n"
 #~ "  -a, --all                     report password status on all accounts\n"
-#~ "  -d, --delete                  delete the password for the named "
-#~ "account\n"
-#~ "  -e, --expire                  force expire the password for the named "
-#~ "account\n"
+#~ "  -d, --delete                  delete the password for the named account\n"
+#~ "  -e, --expire                  force expire the password for the named account\n"
 #~ "  -h, --help                    display this help message and exit\n"
 #~ "  -k, --keep-tokens             change password only if expired\n"
 #~ "  -i, --inactive INACTIVE       set password inactive after expiration\n"
 #~ "                                to INACTIVE\n"
 #~ "  -l, --lock                    lock the password of the named account\n"
-#~ "  -n, --mindays MIN_DAYS        set minimum number of days before "
-#~ "password\n"
+#~ "  -n, --mindays MIN_DAYS        set minimum number of days before password\n"
 #~ "                                change to MIN_DAYS\n"
 #~ "  -q, --quiet                   quiet mode\n"
 #~ "  -r, --repository REPOSITORY   change password in REPOSITORY repository\n"
-#~ "  -S, --status                  report password status on the named "
-#~ "account\n"
+#~ "  -S, --status                  report password status on the named account\n"
 #~ "  -u, --unlock                  unlock the password of the named account\n"
 #~ "  -w, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
-#~ "  -x, --maxdays MAX_DAYS        set maximum number of days before "
-#~ "password\n"
+#~ "  -x, --maxdays MAX_DAYS        set maximum number of days before password\n"
 #~ "                                change to MAX_DAYS\n"
 #~ "\n"
 #~ msgstr ""
 #~ "Användning: passwd [flaggor] [INLOGGNINGSNAMN]\n"
 #~ "\n"
 #~ "Flaggor:\n"
-#~ "  -a, --all                     rapportera lösenordsstatus för alla "
-#~ "konton\n"
+#~ "  -a, --all                     rapportera lösenordsstatus för alla konton\n"
 #~ "  -d, --delete                  ta bort lösenordet för angivet konto\n"
-#~ "  -e, --expire                  tvinga utgång för lösenordet för det "
-#~ "angivna kontot\n"
+#~ "  -e, --expire                  tvinga utgång för lösenordet för det angivna kontot\n"
 #~ "  -h, --help                    visa detta hjälpmeddelande och avsluta\n"
 #~ "  -k, --keep-tokens             ändra lösenord endast om utgånget\n"
-#~ "  -i, --inactive INAKTIV        ställ in lösenordet som inaktivt efter "
-#~ "utgång\n"
+#~ "  -i, --inactive INAKTIV        ställ in lösenordet som inaktivt efter utgång\n"
 #~ "                                till INAKTIV\n"
 #~ "  -l, --lock                    lås lösenordet för det angivna kontot\n"
-#~ "  -n, --mindays MIN_DAGAR       ställ in minsta antal dagar innan "
-#~ "lösenords-\n"
+#~ "  -n, --mindays MIN_DAGAR       ställ in minsta antal dagar innan lösenords-\n"
 #~ "                                ändring till MIN_DAGAR\n"
 #~ "  -q, --quiet                   tyst läge\n"
 #~ "  -r, --repository FÖRRÅD       ändra lösenord i förrådet FÖRRÅD\n"
-#~ "  -S, --status                  rapportera lösenordsstatus för det "
-#~ "angivna kontot\n"
-#~ "  -u, --unlock                  lås upp lösenordet för det angivna "
-#~ "kontot\n"
-#~ "  -w, --warndays VARN_DAGAR     ställ in dagar för utgångsvarning till "
-#~ "VARN_DAGAR\n"
-#~ "  -x, --maxdays MAX_DAGAR       ställ in maximalt antal dagar innan "
-#~ "lösenords-\n"
+#~ "  -S, --status                  rapportera lösenordsstatus för det angivna kontot\n"
+#~ "  -u, --unlock                  lås upp lösenordet för det angivna kontot\n"
+#~ "  -w, --warndays VARN_DAGAR     ställ in dagar för utgångsvarning till VARN_DAGAR\n"
+#~ "  -x, --maxdays MAX_DAGAR       ställ in maximalt antal dagar innan lösenords-\n"
 #~ "                                ändring till MAX_DAGAR\n"
 #~ "\n"
 
@@ -4446,26 +4005,21 @@ msgstr "%s: kunde inte hitta tcb-katalogen för %s\n"
 #~ "Options:\n"
 #~ "  -c, --comment COMMENT         new value of the GECOS field\n"
 #~ "  -d, --home HOME_DIR           new home directory for the user account\n"
-#~ "  -e, --expiredate EXPIRE_DATE  set account expiration date to "
-#~ "EXPIRE_DATE\n"
+#~ "  -e, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
 #~ "  -f, --inactive INACTIVE       set password inactive after expiration\n"
 #~ "                                to INACTIVE\n"
 #~ "  -g, --gid GROUP               force use GROUP as new primary group\n"
 #~ "  -G, --groups GROUPS           new list of supplementary GROUPS\n"
-#~ "  -a, --append                  append the user to the supplemental "
-#~ "GROUPS\n"
-#~ "                                mentioned by the -G option without "
-#~ "removing\n"
+#~ "  -a, --append                  append the user to the supplemental GROUPS\n"
+#~ "                                mentioned by the -G option without removing\n"
 #~ "                                the user from other groups\n"
 #~ "  -h, --help                    display this help message and exit\n"
 #~ "  -l, --login NEW_LOGIN         new value of the login name\n"
 #~ "  -L, --lock                    lock the user account\n"
-#~ "  -m, --move-home               move contents of the home directory to "
-#~ "the\n"
+#~ "  -m, --move-home               move contents of the home directory to the\n"
 #~ "                                new location (use only with -d)\n"
 #~ "  -o, --non-unique              allow using duplicate (non-unique) UID\n"
-#~ "  -p, --password PASSWORD       use encrypted password for the new "
-#~ "password\n"
+#~ "  -p, --password PASSWORD       use encrypted password for the new password\n"
 #~ "  -s, --shell SHELL             new login shell for the user account\n"
 #~ "  -u, --uid UID                 new UID for the user account\n"
 #~ "  -U, --unlock                  unlock the user account\n"
@@ -4480,11 +4034,9 @@ msgstr "%s: kunde inte hitta tcb-katalogen för %s\n"
 #~ "                                till UTGÅNGSDATUM\n"
 #~ "  -f, --inactive INAKTIV        ställ in lösenordet som inaktivt efter\n"
 #~ "                                utgångsdatum till INAKTIV\n"
-#~ "  -g, --gid GRUPP               tvinga användning av GRUPP som ny "
-#~ "primärgrupp\n"
+#~ "  -g, --gid GRUPP               tvinga användning av GRUPP som ny primärgrupp\n"
 #~ "  -G, --groups GRUPPER         ny lista över ytterligare GRUPPER\n"
-#~ "  -a, --append                  lägg till användaren till ytterligare "
-#~ "GRUPPER\n"
+#~ "  -a, --append                  lägg till användaren till ytterligare GRUPPER\n"
 #~ "                                som nämns av flaggan -G utan att ta bort\n"
 #~ "                                honom/henne från andra grupper\n"
 #~ "  -h, --help                    visa detta hjälpmeddelande och avsluta\n"
@@ -4492,10 +4044,8 @@ msgstr "%s: kunde inte hitta tcb-katalogen för %s\n"
 #~ "  -L, --lock                    lås användarkontot\n"
 #~ "  -m, --move-home               flytta innehållet i hemkatalogen till\n"
 #~ "                                en ny plats (använd endast med -d)\n"
-#~ "  -o, --non-unique              tillåt användning av dubbletta (icke-"
-#~ "unika) UID\n"
-#~ "  -p, --password LÖSENORD       använd krypterat lösenord som nytt "
-#~ "lösenord\n"
+#~ "  -o, --non-unique              tillåt användning av dubbletta (icke-unika) UID\n"
+#~ "  -p, --password LÖSENORD       använd krypterat lösenord som nytt lösenord\n"
 #~ "  -s, --shell SKAL              nytt inloggningsskal för användarkontot\n"
 #~ "  -u, --uid UID                 nytt UID för användarkontot\n"
 #~ "  -U, --unlock                  lås upp användarkontot\n"
@@ -4507,12 +4057,8 @@ msgstr "%s: kunde inte hitta tcb-katalogen för %s\n"
 #~ msgid "%s: %s is an invalid shell.\n"
 #~ msgstr "%s: %s är ett ogiltigt skal.\n"
 
-#~ msgid ""
-#~ "  -l, --lock-time SEC           after failed login lock account for SEC "
-#~ "seconds\n"
-#~ msgstr ""
-#~ "  -l, --lock-time S             efter misslyckad inloggning lås kontot i "
-#~ "S sekunder\n"
+#~ msgid "  -l, --lock-time SEC           after failed login lock account for SEC seconds\n"
+#~ msgstr "  -l, --lock-time S             efter misslyckad inloggning lås kontot i S sekunder\n"
 
 #~ msgid ""
 #~ "Usage: %s [option] GROUP\n"
@@ -4532,8 +4078,7 @@ msgstr "%s: kunde inte hitta tcb-katalogen för %s\n"
 #~ "  -a, --add ANVÄNDARE           lägg till ANVÄNDARE till GRUPP\n"
 #~ "  -d, --delete ANVÄNDARE        ta bort ANVÄNDARE från GRUPP\n"
 #~ "  -r, --remove-password         ta bort GRUPPens lösenord\n"
-#~ "  -R, --restrict                begränsa åtkomst till GRUPP till dess "
-#~ "medlemmar\n"
+#~ "  -R, --restrict                begränsa åtkomst till GRUPP till dess medlemmar\n"
 #~ "  -M, --members ANVÄNDARE,...   ställ in listan över medlemmar för GRUPP\n"
 #~ "%s\n"
 #~ "\n"
@@ -4544,22 +4089,19 @@ msgstr "%s: kunde inte hitta tcb-katalogen för %s\n"
 #~ "Except for the -A and -M options, the options cannot be combined.\n"
 #~ msgstr ""
 #~ "  -A, --administrators ADMIN,...\n"
-#~ "                                ställ in listan över administratörer för "
-#~ "GRUPP\n"
+#~ "                                ställ in listan över administratörer för GRUPP\n"
 #~ "Förutom för flaggorna -A och -M, flaggorna kan inte kombineras.\n"
 
 #~ msgid ""
 #~ "Usage: groupmems [options] [action]\n"
 #~ "\n"
 #~ "Options:\n"
-#~ "  -g, --group groupname         change groupname instead of the user's "
-#~ "group\n"
+#~ "  -g, --group groupname         change groupname instead of the user's group\n"
 #~ "                                (root only)\n"
 #~ "\n"
 #~ "Actions:\n"
 #~ "  -a, --add username            add username to the members of the group\n"
-#~ "  -d, --delete username         remove username from the members of the "
-#~ "group\n"
+#~ "  -d, --delete username         remove username from the members of the group\n"
 #~ "  -p, --purge                   purge all members from the group\n"
 #~ "  -l, --list                    list the members of the group\n"
 #~ "\n"
@@ -4567,15 +4109,12 @@ msgstr "%s: kunde inte hitta tcb-katalogen för %s\n"
 #~ "Användning: groupmems [flaggor] [åtgärd]\n"
 #~ "\n"
 #~ "Flaggor:\n"
-#~ "  -g, --group gruppnamn         ändra gruppnamn istället för användarens "
-#~ "grupp\n"
+#~ "  -g, --group gruppnamn         ändra gruppnamn istället för användarens grupp\n"
 #~ "                                (endast root)\n"
 #~ "\n"
 #~ "Åtgärder:\n"
-#~ "  -a, --add användarnamn        lägg till användarnamn till medlemmar av "
-#~ "gruppen\n"
-#~ "  -d, --delete användarnamn     ta bort användarnamn från medlemmar av "
-#~ "gruppen\n"
+#~ "  -a, --add användarnamn        lägg till användarnamn till medlemmar av gruppen\n"
+#~ "  -d, --delete användarnamn     ta bort användarnamn från medlemmar av gruppen\n"
 #~ "  -p, --purge                   ta bort alla medlemmar från gruppen\n"
 #~ "  -l, --list                    lista medlemmarna i gruppen\n"
 #~ "\n"
@@ -4613,6 +4152,5 @@ msgstr "%s: kunde inte hitta tcb-katalogen för %s\n"
 #~ "  -h, --help                    visa detta hjälpmeddelande och avsluta\n"
 #~ "  -p, --passwd                  redigera lösenordsdatabas\n"
 #~ "  -q, --quiet                   tyst läge\n"
-#~ "  -s, --shadow                  redigera databaserna shadow eller "
-#~ "gshadow\n"
+#~ "  -s, --shadow                  redigera databaserna shadow eller gshadow\n"
 #~ "\n"
