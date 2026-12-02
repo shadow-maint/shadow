@@ -153,7 +153,6 @@ extern void __gr_set_changed (void);
 
 /* groupmem.c */
 extern /*@null@*/ /*@only@*/struct group *__gr_dup (const struct group *grent);
-extern void gr_free_members (struct group *grent);
 extern void gr_free(/*@only@*/struct group *grent);
 
 /* hushed.c */
