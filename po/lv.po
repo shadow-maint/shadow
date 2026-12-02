@@ -5,19 +5,18 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: shadow 4.20.0-rc2\n"
+"Project-Id-Version: shadow 4.21.0-rc1\n"
 "Report-Msgid-Bugs-To: pkg-shadow-devel@lists.alioth.debian.org\n"
-"POT-Creation-Date: 2026-11-28 15:16+0100\n"
-"PO-Revision-Date: 2026-11-07 20:26+0200\n"
+"POT-Creation-Date: 2026-11-30 21:49+0100\n"
+"PO-Revision-Date: 2026-12-02 21:20+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : n%10==1 && n%100!=11 ? 1 : 2);\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : "
-"n%10==1 && n%100!=11 ? 1 : 2);\n"
 "X-Generator: Poedit 3.10\n"
 
 #: lib/addgrps.c:64
@@ -67,10 +66,8 @@ msgid "Cannot open audit interface - aborting.\n"
 msgstr "Neizdevās atvērt audita saskarni - darbība pārtraukta.\n"
 
 #: lib/chowntty.c:60
-#, fuzzy
-#| msgid "Unable to change owner or mode of tty stdin: %s"
 msgid "Unable to change owner or mode of tty stdin"
-msgstr "Neizdevās mainīt tty stdin īpašnieku vai režīmu: %s"
+msgstr "Neizdevās mainīt tty stdin īpašnieku vai režīmu"
 
 #: lib/cleanup_group.c:178 lib/cleanup_group.c:200 lib/cleanup_user.c:101
 #: lib/cleanup_user.c:122 src/chage.c:98 src/chage.c:105 src/chage.c:541
@@ -108,11 +105,8 @@ msgstr "%s: Nav teksta fails.\n"
 
 #: lib/commonio.c:1012 lib/commonio.c:1117
 #, c-format
-msgid ""
-"Multiple entries named '%s' in %s. Please fix this with pwck or grpck.\n"
-msgstr ""
-"Vairāki ieraksti ar nosaukumu '%s' failā %s. Lūdzu, izlabojiet to ar pwck "
-"vai grpck.\n"
+msgid "Multiple entries named '%s' in %s. Please fix this with pwck or grpck.\n"
+msgstr "Vairāki ieraksti ar nosaukumu '%s' failā %s. Lūdzu, izlabojiet to ar pwck vai grpck.\n"
 
 #: lib/copydir.c:109
 #, c-format
@@ -149,12 +143,8 @@ msgstr[2] ""
 
 #: lib/find_new_gid.c:62
 #, c-format
-msgid ""
-"%s: Invalid configuration: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX "
-"(%lu)\n"
-msgstr ""
-"%s: Nederīga konfigurācija: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX "
-"(%lu)\n"
+msgid "%s: Invalid configuration: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX (%lu)\n"
+msgstr "%s: Nederīga konfigurācija: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX (%lu)\n"
 
 #: lib/find_new_gid.c:92
 #, c-format
@@ -167,24 +157,19 @@ msgid "%s: Encountered error attempting to use preferred GID: %s\n"
 msgstr "%s: Radusies kļūda, mēģinot izmantot vēlamo GID: %s\n"
 
 #: lib/find_new_gid.c:243 lib/find_new_uid.c:242 src/usermod.c:375
-#, fuzzy, c-format
-#| msgid "%s: failed to allocate memory: %s\n"
+#, c-format
 msgid "%s: failed to allocate memory"
-msgstr "%s: neizdevās piešķirt atmiņu: %s\n"
+msgstr "%s: neizdevās piešķirt atmiņu"
 
 #: lib/find_new_gid.c:325 lib/find_new_gid.c:371
 #, c-format
-msgid ""
-"%s: Can't get unique system GID (%s). Suppressing additional messages.\n"
-msgstr ""
-"%s: Neizdevās iegūt unikālu sistēmas GID (%s). Papildu ziņojumi tiek "
-"apspiesti.\n"
+msgid "%s: Can't get unique system GID (%s). Suppressing additional messages.\n"
+msgstr "%s: Neizdevās iegūt unikālu sistēmas GID (%s). Papildu ziņojumi tiek apspiesti.\n"
 
 #: lib/find_new_gid.c:434 lib/find_new_gid.c:480
 #, c-format
 msgid "%s: Can't get unique GID (%s). Suppressing additional messages.\n"
-msgstr ""
-"%s: Neizdevās iegūt unikālu GID (%s). Papildu ziņojumi tiek apspiesti.\n"
+msgstr "%s: Neizdevās iegūt unikālu GID (%s). Papildu ziņojumi tiek apspiesti.\n"
 
 #: lib/find_new_gid.c:499
 #, c-format
@@ -193,21 +178,13 @@ msgstr "%s: Neizdevās iegūt unikālu GID (vairs nav pieejamu GID)\n"
 
 #: lib/find_new_sub_gids.c:78
 #, c-format
-msgid ""
-"%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic "
-"subordinate GIDs\n"
-msgstr ""
-"%s: UID %ju ir mazāks par UID_MIN %lu, nav iespējams aprēķināt "
-"deterministiskos pakārtotos GID\n"
+msgid "%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic subordinate GIDs\n"
+msgstr "%s: UID %ju ir mazāks par UID_MIN %lu, nav iespējams aprēķināt deterministiskos pakārtotos GID\n"
 
 #: lib/find_new_sub_gids.c:87
 #, c-format
-msgid ""
-"%s: Invalid configuration: SUB_GID_MIN (%lu), SUB_GID_MAX (%lu), "
-"SUB_GID_COUNT (%lu)\n"
-msgstr ""
-"%s: Nederīga konfigurācija: SUB_GID_MIN (%lu), SUB_GID_MAX (%lu), "
-"SUB_GID_COUNT (%lu)\n"
+msgid "%s: Invalid configuration: SUB_GID_MIN (%lu), SUB_GID_MAX (%lu), SUB_GID_COUNT (%lu)\n"
+msgstr "%s: Nederīga konfigurācija: SUB_GID_MIN (%lu), SUB_GID_MAX (%lu), SUB_GID_COUNT (%lu)\n"
 
 #: lib/find_new_sub_gids.c:96
 #, c-format
@@ -216,39 +193,23 @@ msgstr "%s: SUB_GID diapazons [%lu, %lu] ir pārāk liels, lai to attēlotu\n"
 
 #: lib/find_new_sub_gids.c:105
 #, c-format
-msgid ""
-"%s: Not enough space for any subordinate GIDs (SUB_GID_MIN=%lu, "
-"SUB_GID_MAX=%lu, SUB_GID_COUNT=%lu)\n"
-msgstr ""
-"%s: Nepietiek vietas pakārtotajiem GID (SUB_GID_MIN=%lu, SUB_GID_MAX=%lu, "
-"SUB_GID_COUNT=%lu)\n"
+msgid "%s: Not enough space for any subordinate GIDs (SUB_GID_MIN=%lu, SUB_GID_MAX=%lu, SUB_GID_COUNT=%lu)\n"
+msgstr "%s: Nepietiek vietas pakārtotajiem GID (SUB_GID_MIN=%lu, SUB_GID_MAX=%lu, SUB_GID_COUNT=%lu)\n"
 
 #: lib/find_new_sub_gids.c:122
 #, c-format
-msgid ""
-"%s: Deterministic subordinate GID range for UID %ju exceeds SUB_GID_MAX "
-"(%lu)\n"
-msgstr ""
-"%s: Deterministiskais pakārtoto GID diapazons UID %ju pārsniedz SUB_GID_MAX "
-"(%lu)\n"
+msgid "%s: Deterministic subordinate GID range for UID %ju exceeds SUB_GID_MAX (%lu)\n"
+msgstr "%s: Deterministiskais pakārtoto GID diapazons UID %ju pārsniedz SUB_GID_MAX (%lu)\n"
 
 #: lib/find_new_sub_uids.c:78
 #, c-format
-msgid ""
-"%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic "
-"subordinate UIDs\n"
-msgstr ""
-"%s: UID %ju ir mazāks par UID_MIN %lu, nav iespējams aprēķināt "
-"deterministiskos pakārtotos UID\n"
+msgid "%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic subordinate UIDs\n"
+msgstr "%s: UID %ju ir mazāks par UID_MIN %lu, nav iespējams aprēķināt deterministiskos pakārtotos UID\n"
 
 #: lib/find_new_sub_uids.c:87
 #, c-format
-msgid ""
-"%s: Invalid configuration: SUB_UID_MIN (%lu), SUB_UID_MAX (%lu), "
-"SUB_UID_COUNT (%lu)\n"
-msgstr ""
-"%s: Nederīga konfigurācija: SUB_UID_MIN (%lu), SUB_UID_MAX (%lu), "
-"SUB_UID_COUNT (%lu)\n"
+msgid "%s: Invalid configuration: SUB_UID_MIN (%lu), SUB_UID_MAX (%lu), SUB_UID_COUNT (%lu)\n"
+msgstr "%s: Nederīga konfigurācija: SUB_UID_MIN (%lu), SUB_UID_MAX (%lu), SUB_UID_COUNT (%lu)\n"
 
 #: lib/find_new_sub_uids.c:96
 #, c-format
@@ -257,30 +218,18 @@ msgstr "%s: SUB_UID diapazons [%lu, %lu] ir pārāk liels, lai to attēlotu\n"
 
 #: lib/find_new_sub_uids.c:105
 #, c-format
-msgid ""
-"%s: Not enough space for any subordinate UIDs (SUB_UID_MIN=%lu, "
-"SUB_UID_MAX=%lu, SUB_UID_COUNT=%lu)\n"
-msgstr ""
-"%s: Nepietiek vietas pakārtotajiem UID (SUB_UID_MIN=%lu, SUB_UID_MAX=%lu, "
-"SUB_UID_COUNT=%lu)\n"
+msgid "%s: Not enough space for any subordinate UIDs (SUB_UID_MIN=%lu, SUB_UID_MAX=%lu, SUB_UID_COUNT=%lu)\n"
+msgstr "%s: Nepietiek vietas pakārtotajiem UID (SUB_UID_MIN=%lu, SUB_UID_MAX=%lu, SUB_UID_COUNT=%lu)\n"
 
 #: lib/find_new_sub_uids.c:122
 #, c-format
-msgid ""
-"%s: Deterministic subordinate UID range for UID %ju exceeds SUB_UID_MAX "
-"(%lu)\n"
-msgstr ""
-"%s: Deterministiskais pakārtoto UID diapazons UID %ju pārsniedz SUB_UID_MAX "
-"(%lu)\n"
+msgid "%s: Deterministic subordinate UID range for UID %ju exceeds SUB_UID_MAX (%lu)\n"
+msgstr "%s: Deterministiskais pakārtoto UID diapazons UID %ju pārsniedz SUB_UID_MAX (%lu)\n"
 
 #: lib/find_new_uid.c:61
 #, c-format
-msgid ""
-"%s: Invalid configuration: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX "
-"(%lu)\n"
-msgstr ""
-"%s: Nederīga konfigurācija: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX "
-"(%lu)\n"
+msgid "%s: Invalid configuration: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX (%lu)\n"
+msgstr "%s: Nederīga konfigurācija: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX (%lu)\n"
 
 #: lib/find_new_uid.c:91
 #, c-format
@@ -294,17 +243,13 @@ msgstr "%s: Radusies kļūda, mēģinot izmantot vēlamo UID: %s\n"
 
 #: lib/find_new_uid.c:324 lib/find_new_uid.c:370
 #, c-format
-msgid ""
-"%s: Can't get unique system UID (%s). Suppressing additional messages.\n"
-msgstr ""
-"%s: Neizdevās iegūt unikālu sistēmas UID (%s). Papildu ziņojumi tiek "
-"apspiesti.\n"
+msgid "%s: Can't get unique system UID (%s). Suppressing additional messages.\n"
+msgstr "%s: Neizdevās iegūt unikālu sistēmas UID (%s). Papildu ziņojumi tiek apspiesti.\n"
 
 #: lib/find_new_uid.c:433 lib/find_new_uid.c:479
 #, c-format
 msgid "%s: Can't get unique UID (%s). Suppressing additional messages.\n"
-msgstr ""
-"%s: Neizdevās iegūt unikālu UID (%s). Papildu ziņojumi tiek apspiesti.\n"
+msgstr "%s: Neizdevās iegūt unikālu UID (%s). Papildu ziņojumi tiek apspiesti.\n"
 
 #: lib/find_new_uid.c:498
 #, c-format
@@ -323,8 +268,7 @@ msgstr "Neizdevās piešķirt atmiņu konfigurācijas informācijai.\n"
 #: lib/getdef.c:444
 #, c-format
 msgid "configuration error - unknown item '%s' (notify administrator)\n"
-msgstr ""
-"konfigurācijas kļūda - nezināms elements '%s' (paziņojiet administratoram)\n"
+msgstr "konfigurācijas kļūda - nezināms elements '%s' (paziņojiet administratoram)\n"
 
 #: lib/idmapping.c:51
 #, c-format
@@ -362,22 +306,19 @@ msgid "%s: seprintf failed!\n"
 msgstr "%s: seprintf neizdevās!\n"
 
 #: lib/idmapping.c:213
-#, fuzzy, c-format
-#| msgid "%s: open of %s failed: %s\n"
+#, c-format
 msgid "%s: open of %s failed"
-msgstr "%s: %s atvēršana neizdevās: %s\n"
+msgstr "%s: %s atvēršana neizdevās"
 
 #: lib/idmapping.c:218
-#, fuzzy, c-format
-#| msgid "%s: write to %s failed: %s\n"
+#, c-format
 msgid "%s: write to %s failed"
-msgstr "%s: neizdevās ierakstīt %s: %s\n"
+msgstr "%s: neizdevās ierakstīt %s"
 
 #: lib/idmapping.c:223
-#, fuzzy, c-format
-#| msgid "%s: closing %s failed: %s\n"
+#, c-format
 msgid "%s: closing %s failed"
-msgstr "%s: %s aizvēršana neizdevās: %s\n"
+msgstr "%s: %s aizvēršana neizdevās"
 
 #: lib/limits.c:463
 msgid "Too many logins.\n"
@@ -511,10 +452,9 @@ msgid "%s: option '%s' requires an argument\n"
 msgstr "%s: opcijai '%s' nepieciešams arguments\n"
 
 #: lib/root_flag.c:78 src/chage.c:728
-#, fuzzy, c-format
-#| msgid "failed to drop privileges"
+#, c-format
 msgid "%s: failed to drop privileges"
-msgstr "neizdevās atteikties no privilēģijām"
+msgstr "%s: neizdevās atteikties no privilēģijām"
 
 #: lib/root_flag.c:85
 #, c-format
@@ -522,54 +462,42 @@ msgid "%s: invalid chroot path '%s', only absolute paths are supported.\n"
 msgstr "%s: nederīgs chroot ceļš '%s', tiek atbalstīti tikai absolūtie ceļi.\n"
 
 #: lib/root_flag.c:91
-#, fuzzy, c-format
-#| msgid "%s: cannot access chroot directory %s: %s\n"
+#, c-format
 msgid "%s: cannot access chroot directory %s"
-msgstr "%s: neizdevās piekļūt chroot direktorijai %s: %s\n"
+msgstr "%s: neizdevās piekļūt chroot direktorijai %s"
 
 #: lib/root_flag.c:97
-#, fuzzy, c-format
-#| msgid "%s: unable to chroot to directory %s: %s\n"
+#, c-format
 msgid "%s: unable to chroot to directory %s"
-msgstr "%s: neizdevās veikt chroot uz direktoriju %s: %s\n"
+msgstr "%s: neizdevās veikt chroot uz direktoriju %s"
 
 #: lib/root_flag.c:103
-#, fuzzy, c-format
-#| msgid "%s: cannot chdir in chroot directory %s: %s\n"
+#, c-format
 msgid "%s: cannot chdir in chroot directory %s"
-msgstr "%s: neizdevās nomainīt darba direktoriju chroot direktorijā %s: %s\n"
+msgstr "%s: neizdevās nomainīt darba direktoriju chroot direktorijā %s"
 
 #: lib/salt.c:400
-#, fuzzy, c-format
-#| msgid ""
-#| "Invalid ENCRYPT_METHOD value: '%s'.\n"
-#| "Defaulting to DES.\n"
+#, c-format
 msgid ""
 "Invalid ENCRYPT_METHOD value: '%s'.\n"
 "Defaulting to SHA512.\n"
 msgstr ""
 "Nederīga ENCRYPT_METHOD vērtība: '%s'.\n"
-"Pēc noklusējuma tiek izmantots DES.\n"
+"Pēc noklusējuma tiek izmantots SHA512.\n"
 
 #: lib/salt.c:415
 #, c-format
-msgid ""
-"Unable to generate a salt from setting \"%s\", check your settings in "
-"ENCRYPT_METHOD and the corresponding configuration for your selected hash "
-"method.\n"
-msgstr ""
-"Neizdevās ģenerēt sāli no iestatījuma \"%s\", pārbaudiet ENCRYPT_METHOD "
-"iestatījumus un izvēlētās hešēšanas metodes atbilstošo konfigurāciju.\n"
+msgid "Unable to generate a salt from setting \"%s\", check your settings in ENCRYPT_METHOD and the corresponding configuration for your selected hash method.\n"
+msgstr "Neizdevās ģenerēt sāli no iestatījuma \"%s\", pārbaudiet ENCRYPT_METHOD iestatījumus un izvēlētās hešēšanas metodes atbilstošo konfigurāciju.\n"
 
 #: lib/selinux.c:141
 msgid "Cannot open audit interface.\n"
 msgstr "Neizdevās atvērt audita saskarni.\n"
 
 #: lib/selinux.c:195
-#, fuzzy, c-format
-#| msgid "%s: can not get previous SELinux process context: %s\n"
+#, c-format
 msgid "%s: can not get previous SELinux process context"
-msgstr "%s: neizdevās iegūt iepriekšējo SELinux procesa kontekstu: %s\n"
+msgstr "%s: neizdevās iegūt iepriekšējo SELinux procesa kontekstu"
 
 #: lib/semanage.c:47
 #, c-format
@@ -674,9 +602,7 @@ msgstr "Neizdevās izpildīt SELinux transakciju\n"
 #: lib/semanage.c:321
 #, c-format
 msgid "Login mapping for %s is not defined, OK if default mapping was used\n"
-msgstr ""
-"Pieteikšanās kartējums %s nav definēts; tas ir pieņemami, ja tika izmantots "
-"noklusējuma kartējums\n"
+msgstr "Pieteikšanās kartējums %s nav definēts; tas ir pieņemami, ja tika izmantots noklusējuma kartējums\n"
 
 #: lib/semanage.c:336
 #, c-format
@@ -724,10 +650,9 @@ msgstr "%s: nepietiek atmiņas\n"
 
 #: lib/tcbfuncs.c:105 lib/tcbfuncs.c:186 lib/tcbfuncs.c:300 lib/tcbfuncs.c:462
 #: lib/tcbfuncs.c:539
-#, fuzzy, c-format
-#| msgid "%s: Cannot stat %s: %s\n"
+#, c-format
 msgid "%s: Cannot stat %s"
-msgstr "%s: Neizdevās iegūt informāciju par %s: %s\n"
+msgstr "%s: Neizdevās iegūt informāciju par %s"
 
 #: lib/tcbfuncs.c:120
 #, c-format
@@ -735,66 +660,56 @@ msgid "%s: %s is neither a directory, nor a symlink.\n"
 msgstr "%s: %s nav ne direktorija, ne simboliskā saite.\n"
 
 #: lib/tcbfuncs.c:126
-#, fuzzy, c-format
-#| msgid "%s: Cannot read symbolic link %s: %s\n"
+#, c-format
 msgid "%s: Cannot read symbolic link %s"
-msgstr "%s: Neizdevās nolasīt simbolisko saiti %s: %s\n"
+msgstr "%s: Neizdevās nolasīt simbolisko saiti %s"
 
 #: lib/tcbfuncs.c:198
-#, fuzzy, c-format
-#| msgid "%s: cannot create directory %s\n"
+#, c-format
 msgid "%s: Cannot create directory %s"
-msgstr "%s: neizdevās izveidot direktoriju %s\n"
+msgstr "%s: Neizdevās izveidot direktoriju %s"
 
 #: lib/tcbfuncs.c:203 lib/tcbfuncs.c:496 lib/tcbfuncs.c:510 lib/tcbfuncs.c:573
 #: lib/tcbfuncs.c:583
-#, fuzzy, c-format
-#| msgid "%s: Cannot change owner of %s: %s\n"
+#, c-format
 msgid "%s: Cannot change owner of %s"
-msgstr "%s: Neizdevās mainīt %s īpašnieku: %s\n"
+msgstr "%s: Neizdevās mainīt %s īpašnieku"
 
 #: lib/tcbfuncs.c:208 lib/tcbfuncs.c:472 lib/tcbfuncs.c:501 lib/tcbfuncs.c:515
 #: lib/tcbfuncs.c:578 lib/tcbfuncs.c:588
-#, fuzzy, c-format
-#| msgid "%s: Cannot change mode of %s: %s\n"
+#, c-format
 msgid "%s: Cannot change mode of %s"
-msgstr "%s: Neizdevās mainīt %s režīmu: %s\n"
+msgstr "%s: Neizdevās mainīt %s režīmu"
 
 #: lib/tcbfuncs.c:267
-#, fuzzy, c-format
-#| msgid "%s: Cannot remove directory %s: %s\n"
+#, c-format
 msgid "%s: Cannot remove directory %s"
-msgstr "%s: Neizdevās noņemt direktoriju %s: %s\n"
+msgstr "%s: Neizdevās noņemt direktoriju %s"
 
 #: lib/tcbfuncs.c:326
-#, fuzzy, c-format
-#| msgid "%s: Cannot rename %s to %s: %s\n"
+#, c-format
 msgid "%s: Cannot rename %s to %s"
-msgstr "%s: Neizdevās pārdēvēt %s par %s: %s\n"
+msgstr "%s: Neizdevās pārdēvēt %s par %s"
 
 #: lib/tcbfuncs.c:334
-#, fuzzy, c-format
-#| msgid "%s: Cannot remove %s: %s\n"
+#, c-format
 msgid "%s: Cannot remove %s"
-msgstr "%s: Neizdevās noņemt %s: %s\n"
+msgstr "%s: Neizdevās noņemt %s"
 
 #: lib/tcbfuncs.c:348
-#, fuzzy, c-format
-#| msgid "%s: Cannot create symbolic link %s: %s\n"
+#, c-format
 msgid "%s: Cannot create symbolic link %s"
-msgstr "%s: Neizdevās izveidot simbolisko saiti %s: %s\n"
+msgstr "%s: Neizdevās izveidot simbolisko saiti %s"
 
 #: lib/tcbfuncs.c:467
-#, fuzzy, c-format
-#| msgid "%s: Cannot change owners of %s: %s\n"
+#, c-format
 msgid "%s: Cannot change owners of %s"
-msgstr "%s: Neizdevās mainīt %s īpašniekus: %s\n"
+msgstr "%s: Neizdevās mainīt %s īpašniekus"
 
 #: lib/tcbfuncs.c:478
-#, fuzzy, c-format
-#| msgid "%s: Cannot lstat %s: %s\n"
+#, c-format
 msgid "%s: Cannot lstat %s"
-msgstr "%s: Neizdevās iegūt informāciju par %s: %s\n"
+msgstr "%s: Neizdevās iegūt informāciju par %s"
 
 #: lib/tcbfuncs.c:483
 #, c-format
@@ -811,10 +726,9 @@ msgstr ""
 "Konts ir atstāts bloķēts.\n"
 
 #: lib/tcbfuncs.c:568 src/faillog.c:631
-#, fuzzy, c-format
-#| msgid "%s: cannot open %s\n"
+#, c-format
 msgid "%s: Cannot open %s"
-msgstr "%s: nevar atvērt %s\n"
+msgstr "%s: Neizdevās atvērt %s"
 
 #: lib/user_busy.c:84
 #, c-format
@@ -846,16 +760,13 @@ msgstr ""
 "Opcijas:\n"
 
 #: src/chage.c:135
-msgid ""
-"  -d, --lastday LAST_DAY        set date of last password change to "
-"LAST_DAY\n"
+msgid "  -d, --lastday LAST_DAY        set date of last password change to LAST_DAY\n"
 msgstr ""
 "  -d, --lastday PĒDĒJĀ_DIENA    iestatīt pēdējās paroles maiņas datumu uz\n"
 "                                PĒDĒJĀ_DIENA\n"
 
 #: src/chage.c:136
-msgid ""
-"  -E, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
+msgid "  -E, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
 msgstr ""
 "  -E, --expiredate BEIGU_DATUMS\n"
 "                                iestatīt konta beigu datumu uz BEIGU_DATUMS\n"
@@ -867,35 +778,30 @@ msgstr ""
 #: src/pwconv.c:118 src/pwunconv.c:78 src/su.c:452 src/useradd.c:917
 #: src/userdel.c:149 src/usermod.c:435 src/vipw.c:92
 msgid "  -h, --help                    display this help message and exit\n"
-msgstr ""
-"  -h, --help                    parādīt šo palīdzības paziņojumu un iziet\n"
+msgstr "  -h, --help                    parādīt šo palīdzības paziņojumu un iziet\n"
 
 #: src/chage.c:138
 msgid "  -i, --iso8601                 use YYYY-MM-DD when printing dates\n"
-msgstr ""
-"  -i, --iso8601                 izmantot GGGG-MM-DD, drukājot datumus\n"
+msgstr "  -i, --iso8601                 izmantot GGGG-MM-DD, drukājot datumus\n"
 
 #: src/chage.c:139
 msgid ""
 "  -I, --inactive INACTIVE       set password inactive after expiration\n"
 "                                to INACTIVE\n"
 msgstr ""
-"  -I, --inactive NEAKTĪVS       iestatīt paroli kā neaktīvu pēc termiņa "
-"beigām\n"
+"  -I, --inactive NEAKTĪVS       iestatīt paroli kā neaktīvu pēc termiņa beigām\n"
 "                                uz NEAKTĪVS\n"
 
 #: src/chage.c:141
 msgid "  -l, --list                    show account aging information\n"
-msgstr ""
-"  -l, --list                    parādīt konta novecošanas informāciju\n"
+msgstr "  -l, --list                    parādīt konta novecošanas informāciju\n"
 
 #: src/chage.c:142
 msgid ""
 "  -M, --maxdays MAX_DAYS        set maximum number of days before password\n"
 "                                change to MAX_DAYS\n"
 msgstr ""
-"  -M, --maxdays MAKS_DIENAS     iestatīt maksimālo dienu skaitu pirms "
-"paroles\n"
+"  -M, --maxdays MAKS_DIENAS     iestatīt maksimālo dienu skaitu pirms paroles\n"
 "                                maiņas uz MAKS_DIENAS\n"
 
 #: src/chage.c:144 src/chfn.c:116 src/chgpasswd.c:128 src/chpasswd.c:130
@@ -912,8 +818,7 @@ msgid "  -P, --prefix PREFIX_DIR       directory prefix\n"
 msgstr "  -P, --prefix PRIEDĒKĻA_DIR    direktorijas priedēklis\n"
 
 #: src/chage.c:146
-msgid ""
-"  -W, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
+msgid "  -W, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
 msgstr ""
 "  -W, --warndays BRĪDINĀJUMA_DIENAS\n"
 "                                iestatīt derīguma brīdinājuma dienas uz\n"
@@ -921,7 +826,7 @@ msgstr ""
 
 #: src/chage.c:164 src/chfn.c:181 src/chsh.c:126
 msgid "Enter the new value, or press ENTER for the default"
-msgstr "Ievadiet jauno vērtību vai nospiediet ENTER, lai izmantotu noklusēto"
+msgstr "Ievadiet jauno vērtību vai nospiediet ENTER, lai izmantotu noklusējuma vērtību"
 
 #: src/chage.c:168
 msgid "Maximum Password Age"
@@ -1119,8 +1024,7 @@ msgstr ""
 
 #: src/chfn.c:114
 msgid "  -o, --other OTHER_INFO        change user's other GECOS information\n"
-msgstr ""
-"  -o, --other CITS_INFO         mainīt lietotāja citu GECOS informāciju\n"
+msgstr "  -o, --other CITS_INFO         mainīt lietotāja citu GECOS informāciju\n"
 
 #: src/chfn.c:115
 msgid "  -r, --room ROOM_NUMBER        change user's room number\n"
@@ -1128,8 +1032,7 @@ msgstr "  -r, --room TELPAS_NR          mainīt lietotāja telpas numuru\n"
 
 #: src/chfn.c:117
 msgid "  -u, --help                    display this help message and exit\n"
-msgstr ""
-"  -u, --help                    parādīt šo palīdzības ziņojumu un iziet\n"
+msgstr "  -u, --help                    parādīt šo palīdzības ziņojumu un iziet\n"
 
 #: src/chfn.c:118
 msgid "  -w, --work-phone WORK_PHONE   change user's office phone number\n"
@@ -1139,7 +1042,7 @@ msgstr ""
 
 #: src/chfn.c:184 src/chfn.c:186
 msgid "Full Name"
-msgstr "Pilnais vārds"
+msgstr "Pilns vārds"
 
 #: src/chfn.c:186 src/chfn.c:192 src/chfn.c:198 src/chfn.c:204
 #, c-format
@@ -1303,10 +1206,9 @@ msgstr "%s: rinda %jd: trūkst jaunās paroles\n"
 
 #: src/chgpasswd.c:423 src/chpasswd.c:480 src/gpasswd.c:831 src/newusers.c:441
 #: src/newusers.c:512 src/newusers.c:562 src/passwd.c:331
-#, fuzzy, c-format
-#| msgid "%s: failed to crypt password with salt '%s': %s\n"
+#, c-format
 msgid "%s: failed to crypt password with salt '%s'"
-msgstr "%s: neizdevās šifrēt paroli ar sāli '%s': %s\n"
+msgstr "%s: neizdevās šifrēt paroli ar sāli '%s'"
 
 #: src/chgpasswd.c:435
 #, c-format
@@ -1341,8 +1243,7 @@ msgstr "%s: rinda %jd: lietotājs '%s' neeksistē\n"
 
 #: src/chsh.c:113 src/usermod.c:447
 msgid "  -s, --shell SHELL             new login shell for the user account\n"
-msgstr ""
-"  -s, --shell ČAULA             jauna pieteikšanās čaula lietotāja kontam\n"
+msgstr "  -s, --shell ČAULA             jauna pieteikšanās čaula lietotāja kontam\n"
 
 #: src/chsh.c:127
 msgid "Login Shell"
@@ -1396,36 +1297,27 @@ msgstr "%s: Brīdinājums: %s nav izpildāms\n"
 #: src/faillog.c:80
 msgid "  -a, --all                     display faillog records for all users\n"
 msgstr ""
-"  -a, --all                     parādīt visu lietotāju neveiksmīgu "
-"pieteikšanos\n"
+"  -a, --all                     parādīt visu lietotāju neveiksmīgu pieteikšanos\n"
 "                                ierakstus\n"
 
 #: src/faillog.c:82
-msgid ""
-"  -l, --lock-secs SEC           after failed login lock account for SEC "
-"seconds\n"
+msgid "  -l, --lock-secs SEC           after failed login lock account for SEC seconds\n"
 msgstr ""
-"  -l, --lock-secs SEK           pēc neveiksmīgas pieteikšanās bloķēt kontu "
-"uz\n"
+"  -l, --lock-secs SEK           pēc neveiksmīgas pieteikšanās bloķēt kontu uz\n"
 "                                SEK sekundēm\n"
 
 #: src/faillog.c:83
-msgid ""
-"  -m, --maximum MAX             set maximum failed login counters to MAX\n"
+msgid "  -m, --maximum MAX             set maximum failed login counters to MAX\n"
 msgstr ""
 "  -m, --maximum MAX             iestatīt maksimālo neveiksmīgo pieteikšanās\n"
 "                                reižu skaitu uz MAX\n"
 
 #: src/faillog.c:84
 msgid "  -r, --reset                   reset the counters of login failures\n"
-msgstr ""
-"  -r, --reset                   atiestatīt pieteikšanās neveiksmju "
-"skaitītājus\n"
+msgstr "  -r, --reset                   atiestatīt pieteikšanās neveiksmju skaitītājus\n"
 
 #: src/faillog.c:86
-msgid ""
-"  -t, --time DAYS               display faillog records more recent than "
-"DAYS\n"
+msgid "  -t, --time DAYS               display faillog records more recent than DAYS\n"
 msgstr ""
 "  -t, --time DIENAS             parādīt neveiksmju žurnāla ierakstus, kas\n"
 "                                jaunāki par DIENAS dienām\n"
@@ -1437,8 +1329,7 @@ msgid ""
 "                                or -l) only for the specified LOGIN(s)\n"
 msgstr ""
 "  -u, --user LIETOTĀJS/DIAPAZONS\n"
-"                                parādīt faillog ierakstu vai uzturēt "
-"nesekmīgo\n"
+"                                parādīt faillog ierakstu vai uzturēt nesekmīgo\n"
 "                                mēģinājumu skaitītājus un ierobežojumus (ja\n"
 "                                izmanto ar -r, -m vai -l) tikai\n"
 "                                norādītajam(-iem) LIETOTĀJAM(-IEM)\n"
@@ -1488,16 +1379,14 @@ msgid "%s: unexpected argument: %s\n"
 msgstr "%s: negaidīts arguments: %s\n"
 
 #: src/faillog.c:637 src/lastlog.c:433
-#, fuzzy, c-format
-#| msgid "%s: Cannot get the size of %s: %s\n"
+#, c-format
 msgid "%s: Cannot get the size of %s"
-msgstr "%s: Neizdevās iegūt %s izmēru: %s\n"
+msgstr "%s: Neizdevās iegūt %s izmēru"
 
 #: src/faillog.c:662
-#, fuzzy, c-format
-#| msgid "%s: Failed to write %s: %s\n"
+#, c-format
 msgid "%s: Failed to write %s"
-msgstr "%s: Neizdevās ierakstīt %s: %s\n"
+msgstr "%s: Neizdevās ierakstīt %s"
 
 #: src/gpasswd.c:128
 #, c-format
@@ -1527,11 +1416,9 @@ msgid "  -r, --remove-password         remove the GROUP's password\n"
 msgstr "  -r, --remove-password         noņemt GRUPAS paroli\n"
 
 #: src/gpasswd.c:137
-msgid ""
-"  -R, --restrict                restrict access to GROUP to its members\n"
+msgid "  -R, --restrict                restrict access to GROUP to its members\n"
 msgstr ""
-"  -R, --restrict                ierobežot piekļuvi GRUPAI, atļaujot to tikai "
-"tās\n"
+"  -R, --restrict                ierobežot piekļuvi GRUPAI, atļaujot to tikai tās\n"
 "                                locekļiem\n"
 
 #: src/gpasswd.c:138
@@ -1624,8 +1511,7 @@ msgstr ""
 
 #: src/groupadd.c:110
 msgid ""
-"  -f, --force                   exit successfully if the group already "
-"exists,\n"
+"  -f, --force                   exit successfully if the group already exists,\n"
 "                                and cancel -g if the GID is already used\n"
 msgstr ""
 "  -f, --force                   veiksmīgi beigt darbu, ja grupa jau pastāv,\n"
@@ -1637,9 +1523,7 @@ msgstr "  -g, --gid GID                 izmantot GID jaunajai grupai\n"
 
 #: src/groupadd.c:114 src/useradd.c:919
 msgid "  -K, --key KEY=VALUE           override /etc/login.defs defaults\n"
-msgstr ""
-"  -K, --key ATSLĒGA=VĒRTĪBA     aizstāt /etc/login.defs noklusējuma "
-"vērtības\n"
+msgstr "  -K, --key ATSLĒGA=VĒRTĪBA     aizstāt /etc/login.defs noklusējuma vērtības\n"
 
 #: src/groupadd.c:115
 msgid ""
@@ -1650,11 +1534,8 @@ msgstr ""
 "                                (neunikālu) GID\n"
 
 #: src/groupadd.c:117
-msgid ""
-"  -p, --password PASSWORD       use this encrypted password for the new "
-"group\n"
-msgstr ""
-"  -p, --password PAROLE         izmantot šo šifrēto paroli jaunajai grupai\n"
+msgid "  -p, --password PASSWORD       use this encrypted password for the new group\n"
+msgstr "  -p, --password PAROLE         izmantot šo šifrēto paroli jaunajai grupai\n"
 
 #: src/groupadd.c:118
 msgid "  -r, --system                  create a system group\n"
@@ -1681,10 +1562,9 @@ msgstr "%s: '%s' nav derīgs grupas nosaukums\n"
 
 #: src/groupadd.c:374 src/groupadd.c:382 src/newgidmap.c:200
 #: src/newuidmap.c:135
-#, fuzzy, c-format
-#| msgid "%s: cannot open %s\n"
+#, c-format
 msgid "%s: cannot open %s"
-msgstr "%s: nevar atvērt %s\n"
+msgstr "%s: neizdevās atvērt %s"
 
 #: src/groupadd.c:433 src/groupmod.c:440 src/newusers.c:246 src/newusers.c:263
 #, c-format
@@ -1713,20 +1593,12 @@ msgstr "%s: Neizdevās iestatīt tīrīšanas pakalpojumu.\n"
 
 #: src/groupdel.c:87 src/groupmod.c:134 src/useradd.c:933 src/userdel.c:152
 #: src/usermod.c:442
-msgid ""
-"  -P, --prefix PREFIX_DIR       prefix directory where are located the /etc/"
-"* files\n"
-msgstr ""
-"  -P, --prefix PRIEDĒKĻA_DIR    priedēkļa direktorija, kurā atrodas /etc/* "
-"faili\n"
+msgid "  -P, --prefix PREFIX_DIR       prefix directory where are located the /etc/* files\n"
+msgstr "  -P, --prefix PRIEDĒKĻA_DIR    priedēkļa direktorija, kurā atrodas /etc/* faili\n"
 
 #: src/groupdel.c:88
-msgid ""
-"  -f, --force                   delete group even if it is the primary group "
-"of a user\n"
-msgstr ""
-"  -f, --force                   dzēst grupu pat tad, ja tā ir kāda lietotāja "
-"primārā grupa\n"
+msgid "  -f, --force                   delete group even if it is the primary group of a user\n"
+msgstr "  -f, --force                   dzēst grupu pat tad, ja tā ir kāda lietotāja primārā grupa\n"
 
 #: src/groupdel.c:125 src/groupdel.c:136 src/groupmod.c:309 src/groupmod.c:328
 #: src/grpconv.c:193 src/pwconv.c:225 src/userdel.c:346 src/userdel.c:363
@@ -1748,12 +1620,10 @@ msgstr "%s: grupa '%s' neeksistē\n"
 
 #: src/groupmod.c:125
 msgid ""
-"  -a, --append                  append the users mentioned by -U option to "
-"the group \n"
+"  -a, --append                  append the users mentioned by -U option to the group \n"
 "                                without removing existing user members\n"
 msgstr ""
-"  -a, --append                  pievienot grupai ar -U norādītos "
-"lietotājus,\n"
+"  -a, --append                  pievienot grupai ar -U norādītos lietotājus,\n"
 "                                nenoņemot esošos locekļus\n"
 
 #: src/groupmod.c:127
@@ -1765,13 +1635,8 @@ msgid "  -n, --new-name NEW_GROUP      change the name to NEW_GROUP\n"
 msgstr "  -n, --new-name JAUNĀ_GRUPA    nomainīt nosaukumu uz JAUNĀ_GRUPA\n"
 
 #: src/groupmod.c:130
-#, fuzzy
-#| msgid ""
-#| "  -o, --non-unique              allow using duplicate (non-unique) UID\n"
-msgid ""
-"  -o, --non-unique              allow using a duplicate (non-unique) GID\n"
-msgstr ""
-"  -o, --non-unique              atļaut izmantot dublētu (neunikālu) UID\n"
+msgid "  -o, --non-unique              allow using a duplicate (non-unique) GID\n"
+msgstr "  -o, --non-unique              atļaut izmantot dublētu (neunikālu) GID\n"
 
 #: src/groupmod.c:131
 msgid ""
@@ -1829,11 +1694,8 @@ msgid "  -s, --sort                    sort entries by UID\n"
 msgstr "  -s, --sort                    kārtot ierakstus pēc UID\n"
 
 #: src/grpck.c:156
-msgid ""
-"  -S, --silence-warnings        silence controversial/paranoid warnings\n"
-msgstr ""
-"  -S, --silence-warnings        neparādīt strīdīgos/paranoiskos "
-"brīdinājumus\n"
+msgid "  -S, --silence-warnings        silence controversial/paranoid warnings\n"
+msgstr "  -S, --silence-warnings        neparādīt strīdīgos/paranoiskos brīdinājumus\n"
 
 #: src/grpck.c:231 src/pwck.c:206
 #, c-format
@@ -1887,11 +1749,8 @@ msgstr "pievienot grupu '%s' failā %s? "
 
 #: src/grpck.c:668
 #, c-format
-msgid ""
-"group %s has an entry in %s, but its password field in %s is not set to 'x'\n"
-msgstr ""
-"grupai %s ir ieraksts failā %s, bet tās paroles lauks failā %s nav iestatīts "
-"uz 'x'\n"
+msgid "group %s has an entry in %s, but its password field in %s is not set to 'x'\n"
+msgstr "grupai %s ir ieraksts failā %s, bet tās paroles lauks failā %s nav iestatīts uz 'x'\n"
 
 #: src/grpck.c:705
 msgid "invalid shadow group file entry"
@@ -1932,52 +1791,32 @@ msgid "%s: cannot delete %s\n"
 msgstr "%s: neizdevās dzēst %s\n"
 
 #: src/lastlog.c:75
-msgid ""
-"  -b, --before DAYS             print only lastlog records older than DAYS\n"
+msgid "  -b, --before DAYS             print only lastlog records older than DAYS\n"
 msgstr ""
-"  -b, --before DIENAS           izvadīt tikai lastlog ierakstus, kas ir "
-"vecāki\n"
+"  -b, --before DIENAS           izvadīt tikai lastlog ierakstus, kas ir vecāki\n"
 "                                par DIENAS dienām\n"
 
 #: src/lastlog.c:76
-msgid ""
-"  -C, --clear                   clear lastlog record of a user (usable only "
-"with -u)\n"
-msgstr ""
-"  -C, --clear                   notīrīt lietotāja lastlog ierakstu "
-"(izmantojams tikai ar -u)\n"
+msgid "  -C, --clear                   clear lastlog record of a user (usable only with -u)\n"
+msgstr "  -C, --clear                   notīrīt lietotāja lastlog ierakstu (izmantojams tikai ar -u)\n"
 
 #: src/lastlog.c:79
-msgid ""
-"  -S, --set                     set lastlog record to current time (usable "
-"only with -u)\n"
-msgstr ""
-"  -S, --set                     iestatīt lastlog ierakstu uz pašreizējo "
-"laiku (izmantojams tikai ar -u)\n"
+msgid "  -S, --set                     set lastlog record to current time (usable only with -u)\n"
+msgstr "  -S, --set                     iestatīt lastlog ierakstu uz pašreizējo laiku (izmantojams tikai ar -u)\n"
 
 #: src/lastlog.c:80
-msgid ""
-"  -t, --time DAYS               print only lastlog records more recent than "
-"DAYS\n"
+msgid "  -t, --time DAYS               print only lastlog records more recent than DAYS\n"
 msgstr ""
-"  -t, --time DIENAS             izvadīt tikai lastlog ierakstus, kas ir "
-"jaunāki\n"
+"  -t, --time DIENAS             izvadīt tikai lastlog ierakstus, kas ir jaunāki\n"
 "                                par DIENAS dienām\n"
 
 #: src/lastlog.c:81
-msgid ""
-"  -u, --user LOGIN              print lastlog record of the specified LOGIN\n"
-msgstr ""
-"  -u, --user LIETOTĀJVĀRDS      izvadīt norādītā LIETOTĀJVĀRDA lastlog "
-"ierakstu\n"
+msgid "  -u, --user LOGIN              print lastlog record of the specified LOGIN\n"
+msgstr "  -u, --user LIETOTĀJVĀRDS      izvadīt norādītā LIETOTĀJVĀRDA lastlog ierakstu\n"
 
 #: src/lastlog.c:82
-msgid ""
-"  -a, --active                  print lastlog excluding '**Never logged "
-"in**' users"
-msgstr ""
-"  -a, --active                  izvadīt lastlog, izslēdzot lietotājus ar "
-"'**Nekad nav pieteicies**'"
+msgid "  -a, --active                  print lastlog excluding '**Never logged in**' users"
+msgstr "  -a, --active                  izvadīt lastlog, izslēdzot lietotājus ar '**Nekad nav pieteicies**'"
 
 #: src/lastlog.c:150
 #, c-format
@@ -2065,12 +1904,12 @@ msgstr ""
 "\n"
 "[Atvienošana apieta — root pieteikšanās atļauta.]"
 
-#: src/login.c:497
+#: src/login.c:499
 #, c-format
 msgid "%s: Cannot possibly work without effective root\n"
 msgstr "%s: Darbība nav iespējama bez root tiesībām\n"
 
-#: src/login.c:606
+#: src/login.c:608
 #, c-format
 msgid ""
 "\n"
@@ -2079,59 +1918,58 @@ msgstr ""
 "\n"
 "Pieteikšanās laiks beidzies pēc %u sekundēm.\n"
 
-#: src/login.c:619
+#: src/login.c:621
 #, c-format
 msgid "login: PAM Failure, aborting: %s\n"
 msgstr "pieteikšanās: PAM kļūme, darbība tiek pārtraukta: %s\n"
 
-#: src/login.c:649
+#: src/login.c:651
 #, c-format
 msgid "%s login: "
 msgstr "%s pieteikšanās: "
 
-#: src/login.c:651
+#: src/login.c:653
 msgid "login: "
 msgstr "pieteikšanās: "
 
-#: src/login.c:694 src/login.c:737
+#: src/login.c:696 src/login.c:739
 #, c-format
 msgid "Maximum number of tries exceeded (%u)\n"
 msgstr "Maksimālais mēģinājumu skaits pārsniegts (%u)\n"
 
-#: src/login.c:700
+#: src/login.c:702
 msgid "login: abort requested by PAM\n"
 msgstr "pieteikšanās: PAM pieprasīja pārtraukšanu\n"
 
-#: src/login.c:731 src/login.c:978 src/sulogin.c:174
+#: src/login.c:733 src/login.c:980 src/sulogin.c:174
 msgid "Login incorrect"
 msgstr "Pieteikšanās neveiksmīga"
 
-#: src/login.c:777
+#: src/login.c:779
 #, c-format
 msgid "Cannot find user (%s)\n"
 msgstr "Neizdevās atrast lietotāju (%s)\n"
 
-#: src/login.c:1090 src/newgrp.c:297
-#, fuzzy, c-format
-#| msgid "%s: failure forking: %s"
+#: src/login.c:1094 src/newgrp.c:297
+#, c-format
 msgid "%s: failure forking"
-msgstr "%s: neizdevās izveidot atzaru (fork): %s"
+msgstr "%s: neizdevās izveidot atzaru (fork)"
 
-#: src/login.c:1111
+#: src/login.c:1115
 #, c-format
 msgid "TIOCSCTTY failed on %s"
 msgstr "TIOCSCTTY neizdevās ierīcei %s"
 
-#: src/login.c:1185
+#: src/login.c:1189
 msgid "Warning: login re-enabled after temporary lockout."
 msgstr "Brīdinājums: pieteikšanās atkal iespējota pēc īslaicīgas bloķēšanas."
 
-#: src/login.c:1201
+#: src/login.c:1205
 #, c-format
 msgid "Last login: %s on %s"
 msgstr "Pēdējā pieteikšanās: %s ierīcē %s"
 
-#: src/login.c:1205
+#: src/login.c:1209
 #, c-format
 msgid " from %.*s"
 msgstr " no %.*s"
@@ -2142,15 +1980,9 @@ msgid "%s: gid range [%lu-%lu) -> [%lu-%lu) not allowed\n"
 msgstr "%s: gid diapazons [%lu-%lu) -> [%lu-%lu) nav atļauts\n"
 
 #: src/newgidmap.c:77
-#, fuzzy, c-format
-#| msgid ""
-#| "usage: %s [<pid|fd:<pidfd>] <gid> <lowergid> <count> [ <gid> <lowergid> "
-#| "<count> ] ... \n"
-msgid ""
-"usage: %s <pid> <gid> <lowergid> <count> [ <gid> <lowergid> <count> ] ... \n"
-msgstr ""
-"lietošana: %s [<pid|fd:<pidfd>] <gid> <lowergid> <skaits> [ <gid> <lowergid> "
-"<skaits> ] ... \n"
+#, c-format
+msgid "usage: %s <pid> <gid> <lowergid> <count> [ <gid> <lowergid> <count> ] ... \n"
+msgstr "lietošana: %s <pid> <gid> <lowergid> <skaits> [ <gid> <lowergid> <skaits> ] ... \n"
 
 #: src/newgidmap.c:104
 #, c-format
@@ -2158,43 +1990,34 @@ msgid "%s: kernel doesn't support setgroups restrictions\n"
 msgstr "%s: kodols neatbalsta setgroups ierobežojumus\n"
 
 #: src/newgidmap.c:107
-#, fuzzy, c-format
-#| msgid "%s: couldn't open process setgroups: %s\n"
+#, c-format
 msgid "%s: couldn't open process setgroups"
-msgstr "%s: neizdevās atvērt procesa setgroups: %s\n"
+msgstr "%s: neizdevās atvērt procesa setgroups"
 
 #: src/newgidmap.c:117
-#, fuzzy, c-format
-#| msgid "%s: failed to read setgroups: %s\n"
+#, c-format
 msgid "%s: failed to read setgroups"
-msgstr "%s: neizdevās nolasīt setgroups: %s\n"
+msgstr "%s: neizdevās nolasīt setgroups"
 
 #: src/newgidmap.c:125
-#, fuzzy, c-format
-#| msgid "%s: failed to seek setgroups: %s\n"
+#, c-format
 msgid "%s: failed to seek setgroups"
-msgstr "%s: neizdevās pārvietoties setgroups: %s\n"
+msgstr "%s: neizdevās pārvietoties setgroups"
 
 #: src/newgidmap.c:129
-#, fuzzy, c-format
-#| msgid "%s: failed to setgroups %s policy: %s\n"
+#, c-format
 msgid "%s: failed to setgroups %s policy"
-msgstr "%s: neizdevās iestatīt setgroups %s politiku: %s\n"
+msgstr "%s: neizdevās iestatīt setgroups %s politiku"
 
 #: src/newgidmap.c:180 src/newuidmap.c:115
-#, fuzzy, c-format
-#| msgid "%s: Could not stat directory for target process: %s\n"
+#, c-format
 msgid "%s: Could not stat directory for target process"
-msgstr "%s: neizdevās izpildīt stat mērķa procesa direktorijai: %s\n"
+msgstr "%s: neizdevās izpildīt stat mērķa procesa direktorijai"
 
 #: src/newgidmap.c:192 src/newuidmap.c:127
 #, c-format
-msgid ""
-"%s: Target process is owned by a different user: uid:%lu pw_uid:%lu st_uid:"
-"%lu, gid:%lu pw_gid:%lu st_gid:%lu\n"
-msgstr ""
-"%s: mērķa process pieder citam lietotājam: uid:%lu pw_uid:%lu st_uid:%lu, "
-"gid:%lu pw_gid:%lu st_gid:%lu\n"
+msgid "%s: Target process is owned by a different user: uid:%lu pw_uid:%lu st_uid:%lu, gid:%lu pw_gid:%lu st_gid:%lu\n"
+msgstr "%s: mērķa process pieder citam lietotājam: uid:%lu pw_uid:%lu st_uid:%lu, gid:%lu pw_gid:%lu st_gid:%lu\n"
 
 #: src/newgrp.c:74
 msgid "Usage: newgrp [-] [group]\n"
@@ -2205,10 +2028,9 @@ msgid "Usage: sg [-] group [[-c] command]\n"
 msgstr "Lietošana: sg [-] grupa [[-c] komanda]\n"
 
 #: src/newgrp.c:191 src/passwd.c:211
-#, fuzzy, c-format
-#| msgid "%s: failed to crypt password with previous salt: %s\n"
+#, c-format
 msgid "%s: failed to crypt password with previous salt"
-msgstr "%s: neizdevās šifrēt paroli ar iepriekšējo sāli: %s\n"
+msgstr "%s: neizdevās šifrēt paroli ar iepriekšējo sāli"
 
 #: src/newgrp.c:211
 msgid "Invalid password.\n"
@@ -2230,15 +2052,9 @@ msgid "%s: uid range [%lu-%lu) -> [%lu-%lu) not allowed\n"
 msgstr "%s: UID diapazons [%lu-%lu) -> [%lu-%lu) nav atļauts\n"
 
 #: src/newuidmap.c:70
-#, fuzzy, c-format
-#| msgid ""
-#| "usage: %s [<pid>|fd:<pidfd>] <uid> <loweruid> <count> [ <uid> <loweruid> "
-#| "<count> ] ... \n"
-msgid ""
-"usage: %s <pid> <uid> <loweruid> <count> [ <uid> <loweruid> <count> ] ... \n"
-msgstr ""
-"lietošana: %s [<pid>|fd:<pidfd>] <uid> <loweruid> <skaits> [ <uid> "
-"<loweruid> <skaits> ] ... \n"
+#, c-format
+msgid "usage: %s <pid> <uid> <loweruid> <count> [ <uid> <loweruid> <count> ] ... \n"
+msgstr "lietošana: %s <pid> <uid> <loweruid> <skaits> [ <uid> <loweruid> <skaits> ] ... \n"
 
 #: src/newusers.c:131 src/pwck.c:141 src/usermod.c:427
 msgid "  -b, --badname                 allow bad names\n"
@@ -2299,10 +2115,9 @@ msgid "%s: line %jd: user '%s' does not exist in %s\n"
 msgstr "%s: rinda %jd: lietotājs '%s' neeksistē %s\n"
 
 #: src/newusers.c:1058
-#, fuzzy, c-format
-#| msgid "%s: line %jd: %s\n"
+#, c-format
 msgid "%s: line %jd"
-msgstr "%s: rinda %jd: %s\n"
+msgstr "%s: rinda %jd"
 
 #: src/newusers.c:1066
 #, c-format
@@ -2315,16 +2130,14 @@ msgid "%s: line %jd: homedir must be an absolute path\n"
 msgstr "%s: rinda %jd: mājas direktorijai jābūt absolūtam ceļam\n"
 
 #: src/newusers.c:1093
-#, fuzzy, c-format
-#| msgid "%s: line %jd: mkdir %s failed: %s\n"
+#, c-format
 msgid "%s: line %jd: mkdir %s failed"
-msgstr "%s: rinda %jd: mkdir %s neizdevās: %s\n"
+msgstr "%s: rinda %jd: mkdir %s neizdevās"
 
 #: src/newusers.c:1101
-#, fuzzy, c-format
-#| msgid "%s: line %jd: chown %s failed: %s\n"
+#, c-format
 msgid "%s: line %jd: chown %s failed"
-msgstr "%s: rinda %jd: chown %s neizdevās: %s\n"
+msgstr "%s: rinda %jd: chown %s neizdevās"
 
 #: src/newusers.c:1111
 #, c-format
@@ -2332,10 +2145,9 @@ msgid "%s: line %jd: can't update entry\n"
 msgstr "%s: rinda %jd: neizdevās atjaunināt ierakstu\n"
 
 #: src/newusers.c:1125
-#, fuzzy, c-format
-#| msgid "%s: can't find subordinate user range: %s\n"
+#, c-format
 msgid "%s: can't find subordinate user range"
-msgstr "%s: neizdevās atrast pakārtoto lietotāju diapazonu: %s\n"
+msgstr "%s: neizdevās atrast pakārtoto lietotāju diapazonu"
 
 #: src/newusers.c:1131 src/newusers.c:1149
 #, c-format
@@ -2343,36 +2155,28 @@ msgid "%s: failed to prepare new %s entry\n"
 msgstr "%s: neizdevās sagatavot jaunu %s ierakstu\n"
 
 #: src/newusers.c:1144
-#, fuzzy, c-format
-#| msgid "%s: can't find subordinate group range: %s\n"
+#, c-format
 msgid "%s: can't find subordinate group range"
-msgstr "%s: neizdevās atrast pakārtoto grupu diapazonu: %s\n"
+msgstr "%s: neizdevās atrast pakārtoto grupu diapazonu"
 
 #: src/passwd.c:157
-msgid ""
-"  -a, --all                     report password status on all accounts\n"
-msgstr ""
-"  -a, --all                     ziņot par paroles statusu visiem kontiem\n"
+msgid "  -a, --all                     report password status on all accounts\n"
+msgstr "  -a, --all                     ziņot par paroles statusu visiem kontiem\n"
 
 #: src/passwd.c:158
-msgid ""
-"  -d, --delete                  delete the password for the named account\n"
+msgid "  -d, --delete                  delete the password for the named account\n"
 msgstr "  -d, --delete                  dzēst norādītā konta paroli\n"
 
 #: src/passwd.c:159
-msgid ""
-"  -e, --expire                  force expire the password for the named "
-"account\n"
+msgid "  -e, --expire                  force expire the password for the named account\n"
 msgstr ""
-"  -e, --expire                  piespiedu kārtā beigt norādītā konta "
-"paroles\n"
+"  -e, --expire                  piespiedu kārtā beigt norādītā konta paroles\n"
 "                                derīgumu\n"
 
 #: src/passwd.c:161
 msgid "  -k, --keep-tokens             change password only if expired\n"
 msgstr ""
-"  -k, --keep-tokens             mainīt paroli tikai tad, ja tās derīguma "
-"termiņš\n"
+"  -k, --keep-tokens             mainīt paroli tikai tad, ja tās derīguma termiņš\n"
 "                                ir beidzies\n"
 
 #: src/passwd.c:162
@@ -2384,8 +2188,7 @@ msgstr ""
 "                                pēc derīguma termiņa beigām uz NEAKTĪVS\n"
 
 #: src/passwd.c:164
-msgid ""
-"  -l, --lock                    lock the password of the named account\n"
+msgid "  -l, --lock                    lock the password of the named account\n"
 msgstr "  -l, --lock                    bloķēt norādītā konta paroli\n"
 
 #: src/passwd.c:165 src/vipw.c:94
@@ -2393,28 +2196,22 @@ msgid "  -q, --quiet                   quiet mode\n"
 msgstr "  -q, --quiet                   klusais režīms\n"
 
 #: src/passwd.c:166
-msgid ""
-"  -r, --repository REPOSITORY   change password in REPOSITORY repository\n"
+msgid "  -r, --repository REPOSITORY   change password in REPOSITORY repository\n"
 msgstr "  -r, --repository KRĀTUVE      nomainīt paroli krātuvē KRĀTUVE\n"
 
 #: src/passwd.c:169
-msgid ""
-"  -S, --status                  report password status on the named account\n"
-msgstr ""
-"  -S, --status                  ziņot par norādītā konta paroles statusu\n"
+msgid "  -S, --status                  report password status on the named account\n"
+msgstr "  -S, --status                  ziņot par norādītā konta paroles statusu\n"
 
 #: src/passwd.c:170
-msgid ""
-"  -u, --unlock                  unlock the password of the named account\n"
+msgid "  -u, --unlock                  unlock the password of the named account\n"
 msgstr "  -u, --unlock                  atbloķēt norādītā konta paroli\n"
 
 #: src/passwd.c:171
-msgid ""
-"  -w, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
+msgid "  -w, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
 msgstr ""
 "  -w, --warndays BRĪDINĀJUMA_DIENAS\n"
-"                                iestatīt brīdinājuma dienu skaitu pirms "
-"derīguma\n"
+"                                iestatīt brīdinājuma dienu skaitu pirms derīguma\n"
 "                                termiņa beigām uz BRĪDINĀJUMA_DIENAS\n"
 
 #: src/passwd.c:172
@@ -2422,8 +2219,7 @@ msgid ""
 "  -x, --maxdays MAX_DAYS        set maximum number of days before password\n"
 "                                change to MAX_DAYS\n"
 msgstr ""
-"  -x, --maxdays MAKS_DIENAS     iestatīt maksimālo dienu skaitu pirms "
-"paroles\n"
+"  -x, --maxdays MAKS_DIENAS     iestatīt maksimālo dienu skaitu pirms paroles\n"
 "                                maiņas uz MAKS_DIENAS\n"
 
 #: src/passwd.c:174
@@ -2435,15 +2231,12 @@ msgid "Old password: "
 msgstr "Vecā parole: "
 
 #: src/passwd.c:243
-#, fuzzy, c-format
-#| msgid ""
-#| "Enter the new password (minimum of %d characters)\n"
-#| "Please use a combination of upper and lower case letters and numbers.\n"
+#, c-format
 msgid ""
 "Enter the new password (minimum of %zu characters)\n"
 "Please use a combination of upper and lower case letters and numbers.\n"
 msgstr ""
-"Ievadiet jauno paroli (vismaz %d rakstzīmes)\n"
+"Ievadiet jauno paroli (vismaz %zu rakstzīmes)\n"
 "Lūdzu, izmantojiet lielo un mazo burtu un ciparu kombināciju.\n"
 
 #: src/passwd.c:259 src/passwd.c:278
@@ -2484,8 +2277,7 @@ msgstr "%s: iegūti nekorekti paroles dati lietotājam %s\n"
 #, c-format
 msgid ""
 "%s: unlocking the password would result in a passwordless account.\n"
-"You should set a password with usermod -p to unlock the password of this "
-"account.\n"
+"You should set a password with usermod -p to unlock the password of this account.\n"
 msgstr ""
 "%s: paroles atbloķēšana radītu kontu bez paroles.\n"
 "Lai atbloķētu šī konta paroli, iestatiet paroli ar usermod -p.\n"
@@ -2626,11 +2418,8 @@ msgstr "pievienot lietotāju '%s' failā %s? "
 
 #: src/pwck.c:649
 #, c-format
-msgid ""
-"user %s has an entry in %s, but its password field in %s is not set to 'x'\n"
-msgstr ""
-"lietotājam %s ir ieraksts failā %s, bet tā paroles lauks failā %s nav "
-"iestatīts uz 'x'\n"
+msgid "user %s has an entry in %s, but its password field in %s is not set to 'x'\n"
+msgstr "lietotājam %s ir ieraksts failā %s, bet tā paroles lauks failā %s nav iestatīts uz 'x'\n"
 
 #: src/pwck.c:721
 msgid "invalid shadow password file entry"
@@ -2734,8 +2523,7 @@ msgstr ""
 "                                saglabāt to pašu čaulu\n"
 
 #: src/su.c:457
-msgid ""
-"  -s, --shell SHELL             use SHELL instead of the default in passwd\n"
+msgid "  -s, --shell SHELL             use SHELL instead of the default in passwd\n"
 msgstr ""
 "  -s, --shell ČAULA             izmantot ČAULU, nevis passwd norādīto\n"
 "                                noklusējuma čaulu\n"
@@ -2829,7 +2617,7 @@ msgid ""
 "(or give root password for system maintenance):"
 msgstr ""
 "\n"
-"Nospiediet Control-D, lai turpinātu normālu palaišanu,\n"
+"Nospiediet Control-D, lai turpinātu parastu palaišanu,\n"
 "(vai ievadiet root paroli sistēmas uzturēšanai):"
 
 #: src/sulogin.c:181
@@ -2848,17 +2636,13 @@ msgstr "%s: %s= konfigurācija failā %s tiks ignorēta\n"
 
 #: src/useradd.c:388
 #, c-format
-msgid ""
-"%s: the '%s=' configuration in %s has an invalid group, ignoring the bad "
-"group\n"
-msgstr ""
-"%s: '%s=' konfigurācija failā %s satur nederīgu grupu, kas tiek ignorēta\n"
+msgid "%s: the '%s=' configuration in %s has an invalid group, ignoring the bad group\n"
+msgstr "%s: '%s=' konfigurācija failā %s satur nederīgu grupu, kas tiek ignorēta\n"
 
 #: src/useradd.c:557 src/useradd.c:564
-#, fuzzy, c-format
-#| msgid "%s: cannot create new defaults file: %s\n"
+#, c-format
 msgid "%s: cannot create new defaults file"
-msgstr "%s: neizdevās izveidot jaunu noklusējuma failu: %s\n"
+msgstr "%s: neizdevās izveidot jaunu noklusējuma failu"
 
 #: src/useradd.c:571 src/useradd.c:579
 #, c-format
@@ -2876,10 +2660,9 @@ msgid "%s: line too long in %s: %s..."
 msgstr "%s: rinda pārāk gara failā %s: %s..."
 
 #: src/useradd.c:724
-#, fuzzy, c-format
-#| msgid "%s: Cannot create backup file (%s): %s\n"
+#, c-format
 msgid "%s: Cannot create backup file (%s)"
-msgstr "%s: Neizdevās izveidot dublējumfailu (%s): %s\n"
+msgstr "%s: Neizdevās izveidot dublējumfailu (%s)"
 
 #: src/useradd.c:828 src/usermod.c:290
 #, c-format
@@ -2912,19 +2695,15 @@ msgstr "      --badname                 nepārbaudīt nepareizus nosaukumus\n"
 
 #: src/useradd.c:900
 msgid ""
-"  -b, --base-dir BASE_DIR       base directory for the home directory of "
-"the\n"
+"  -b, --base-dir BASE_DIR       base directory for the home directory of the\n"
 "                                new account\n"
 msgstr ""
 "  -b, --base-dir BĀZES_DIR      bāzes direktorija jaunā konta mājas\n"
 "                                direktorijai\n"
 
 #: src/useradd.c:903
-msgid ""
-"      --btrfs-subvolume-home    use BTRFS subvolume for home directory\n"
-msgstr ""
-"      --btrfs-subvolume-home    izmantot BTRFS apakšsējumu mājas "
-"direktorijai\n"
+msgid "      --btrfs-subvolume-home    use BTRFS subvolume for home directory\n"
+msgstr "      --btrfs-subvolume-home    izmantot BTRFS apakšsējumu mājas direktorijai\n"
 
 #: src/useradd.c:905
 msgid "  -c, --comment COMMENT         GECOS field of the new account\n"
@@ -2937,9 +2716,7 @@ msgstr ""
 "                                jaunā konta mājas direktorija\n"
 
 #: src/useradd.c:907
-msgid ""
-"  -D, --defaults                print or change default useradd "
-"configuration\n"
+msgid "  -D, --defaults                print or change default useradd configuration\n"
 msgstr ""
 "  -D, --defaults                parādīt vai mainīt useradd noklusējuma\n"
 "                                konfigurāciju\n"
@@ -2951,31 +2728,18 @@ msgstr ""
 "                                jaunā konta derīguma termiņa datums\n"
 
 #: src/useradd.c:909
-msgid ""
-"  -f, --inactive INACTIVE       password inactivity period of the new "
-"account\n"
-msgstr ""
-"  -f, --inactive NEAKTĪVS       jaunā konta paroles neaktivitātes periods\n"
+msgid "  -f, --inactive INACTIVE       password inactivity period of the new account\n"
+msgstr "  -f, --inactive NEAKTĪVS       jaunā konta paroles neaktivitātes periods\n"
 
 #: src/useradd.c:911
-#, fuzzy
-#| msgid ""
-#| "  -F, --add-subids-for-system   add entries to sub[ud]id even when adding "
-#| "a system user\n"
-msgid ""
-"  -F, --add-subids-for-system   add entries to sub[ug]id even when adding a "
-"system user\n"
-msgstr ""
-"  -F, --add-subids-for-system   pievienot ierakstus sub[ud]id, pat "
-"pievienojot sistēmas lietotāju\n"
+msgid "  -F, --add-subids-for-system   add entries to sub[ug]id even when adding a system user\n"
+msgstr "  -F, --add-subids-for-system   pievienot ierakstus sub[ug]id, pat pievienojot sistēmas lietotāju\n"
 
 #: src/useradd.c:913
 msgid ""
 "  -g, --gid GROUP               name or ID of the primary group of the new\n"
 "                                account\n"
-msgstr ""
-"  -g, --gid GRUPA               jaunā konta primārās grupas nosaukums vai "
-"ID\n"
+msgstr "  -g, --gid GRUPA               jaunā konta primārās grupas nosaukums vai ID\n"
 
 #: src/useradd.c:915
 msgid ""
@@ -2984,10 +2748,8 @@ msgid ""
 msgstr "  -G, --groups GRUPAS           jaunā konta papildu grupu saraksts\n"
 
 #: src/useradd.c:918
-msgid ""
-"  -k, --skel SKEL_DIR           use this alternative skeleton directory\n"
-msgstr ""
-"  -k, --skel SKEL_DIR           izmantot šo alternatīvo skeleta direktoriju\n"
+msgid "  -k, --skel SKEL_DIR           use this alternative skeleton directory\n"
+msgstr "  -k, --skel SKEL_DIR           izmantot šo alternatīvo skeleta direktoriju\n"
 
 #: src/useradd.c:921
 msgid ""
@@ -3002,10 +2764,8 @@ msgid "  -m, --create-home             create the user's home directory\n"
 msgstr "  -m, --create-home             izveidot lietotāja mājas direktoriju\n"
 
 #: src/useradd.c:925
-msgid ""
-"  -M, --no-create-home          do not create the user's home directory\n"
-msgstr ""
-"  -M, --no-create-home          neizveidot lietotāja mājas direktoriju\n"
+msgid "  -M, --no-create-home          do not create the user's home directory\n"
+msgstr "  -M, --no-create-home          neizveidot lietotāja mājas direktoriju\n"
 
 #: src/useradd.c:926
 msgid ""
@@ -3040,28 +2800,18 @@ msgid "  -u, --uid UID                 user ID of the new account\n"
 msgstr "  -u, --uid UID                 jaunā konta lietotāja ID\n"
 
 #: src/useradd.c:936
-msgid ""
-"  -U, --user-group              create a group with the same name as the "
-"user\n"
+msgid "  -U, --user-group              create a group with the same name as the user\n"
 msgstr ""
 "  -U, --user-group              izveidot grupu ar tādu pašu nosaukumu kā\n"
 "                                lietotājs\n"
 
 #: src/useradd.c:938
-msgid ""
-"  -Z, --selinux-user SEUSER     use a specific SEUSER for the SELinux user "
-"mapping\n"
-msgstr ""
-"  -Z, --selinux-user SEUSER     izmantot konkrētu SEUSER SELinux lietotāja "
-"kartēšanai\n"
+msgid "  -Z, --selinux-user SEUSER     use a specific SEUSER for the SELinux user mapping\n"
+msgstr "  -Z, --selinux-user SEUSER     izmantot konkrētu SEUSER SELinux lietotāja kartēšanai\n"
 
 #: src/useradd.c:939
-msgid ""
-"      --selinux-range SERANGE   use a specific MLS range for the SELinux "
-"user mapping\n"
-msgstr ""
-"      --selinux-range SERANGE   izmantot konkrētu MLS diapazonu SELinux "
-"lietotāja kartēšanai\n"
+msgid "      --selinux-range SERANGE   use a specific MLS range for the SELinux user mapping\n"
+msgstr "      --selinux-range SERANGE   izmantot konkrētu MLS diapazonu SELinux lietotāja kartēšanai\n"
 
 #: src/useradd.c:1042 src/useradd.c:1102 src/userdel.c:200 src/userdel.c:257
 #: src/usermod.c:765 src/usermod.c:900
@@ -3125,40 +2875,34 @@ msgid "%s: options %s and %s conflict\n"
 msgstr "%s: opcijas %s un %s ir pretrunā\n"
 
 #: src/useradd.c:1947
-#, fuzzy, c-format
-#| msgid "%s: failed to open the faillog file for UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to open the faillog file for UID %lu"
-msgstr "%s: neizdevās atvērt faillog failu UID %lu: %s\n"
+msgstr "%s: neizdevās atvērt faillog failu UID %lu"
 
 #: src/useradd.c:1955
-#, fuzzy, c-format
-#| msgid "%s: failed to reset the faillog entry of UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to reset the faillog entry of UID %lu"
-msgstr "%s: neizdevās atiestatīt faillog ierakstu UID %lu: %s\n"
+msgstr "%s: neizdevās atiestatīt faillog ierakstu UID %lu"
 
 #: src/useradd.c:1960
-#, fuzzy, c-format
-#| msgid "%s: failed to close the faillog file for UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to close the faillog file for UID %lu"
-msgstr "%s: neizdevās aizvērt faillog failu UID %lu: %s\n"
+msgstr "%s: neizdevās aizvērt faillog failu UID %lu"
 
 #: src/useradd.c:1989
-#, fuzzy, c-format
-#| msgid "%s: failed to open the lastlog file for UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to open the lastlog file for UID %lu"
-msgstr "%s: neizdevās atvērt lastlog failu UID %lu: %s\n"
+msgstr "%s: neizdevās atvērt lastlog failu UID %lu"
 
 #: src/useradd.c:1997
-#, fuzzy, c-format
-#| msgid "%s: failed to reset the lastlog entry of UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to reset the lastlog entry of UID %lu"
-msgstr "%s: neizdevās atiestatīt lastlog ierakstu UID %lu: %s\n"
+msgstr "%s: neizdevās atiestatīt lastlog ierakstu UID %lu"
 
 #: src/useradd.c:2003
-#, fuzzy, c-format
-#| msgid "%s: failed to close the lastlog file for UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to close the lastlog file for UID %lu"
-msgstr "%s: neizdevās aizvērt lastlog failu UID %lu: %s\n"
+msgstr "%s: neizdevās aizvērt lastlog failu UID %lu"
 
 #: src/useradd.c:2047
 #, c-format
@@ -3187,12 +2931,8 @@ msgstr "%s: kļūda, dublējot virkni BTRFS pārbaudē %s\n"
 
 #: src/useradd.c:2246
 #, c-format
-msgid ""
-"%s: warning: \"%s\" is not on BTRFS; creating regular directory instead of "
-"subvolume\n"
-msgstr ""
-"%s: brīdinājums: \"%s\" nav uz BTRFS; tiek izveidota parasta direktorija, "
-"nevis apakšsējums\n"
+msgid "%s: warning: \"%s\" is not on BTRFS; creating regular directory instead of subvolume\n"
+msgstr "%s: brīdinājums: \"%s\" nav uz BTRFS; tiek izveidota parasta direktorija, nevis apakšsējums\n"
 
 #: src/useradd.c:2250
 #, c-format
@@ -3206,7 +2946,7 @@ msgstr "%s: neizdevās izveidot direktoriju %s\n"
 
 #: src/useradd.c:2266 src/useradd.c:2268 src/useradd.c:2276
 msgid "warning"
-msgstr ""
+msgstr "brīdinājums"
 
 #: src/useradd.c:2287 src/useradd.c:2376
 #, c-format
@@ -3223,10 +2963,8 @@ msgid "Creating mailbox file"
 msgstr "Veido pastkastes failu"
 
 #: src/useradd.c:2351
-msgid ""
-"Group 'mail' not found. Creating the user mailbox file with 0600 mode.\n"
-msgstr ""
-"Grupa 'mail' nav atrasta. Veido lietotāja pastkastes failu ar 0600 režīmu.\n"
+msgid "Group 'mail' not found. Creating the user mailbox file with 0600 mode.\n"
+msgstr "Grupa 'mail' nav atrasta. Veido lietotāja pastkastes failu ar 0600 režīmu.\n"
 
 #: src/useradd.c:2363
 msgid "Setting mailbox file permissions"
@@ -3247,11 +2985,8 @@ msgstr "%s brīdinājums: lietotāja %s uid %d pārsniedz SYS_UID_MAX %d\n"
 
 #: src/useradd.c:2398
 #, c-format
-msgid ""
-"%s warning: %s's uid %d outside of the UID_MIN %d and UID_MAX %d range.\n"
-msgstr ""
-"%s brīdinājums: lietotāja %s uid %d atrodas ārpus UID_MIN %d un UID_MAX %d "
-"diapazona.\n"
+msgid "%s warning: %s's uid %d outside of the UID_MIN %d and UID_MAX %d range.\n"
+msgstr "%s brīdinājums: lietotāja %s uid %d atrodas ārpus UID_MIN %d un UID_MAX %d diapazona.\n"
 
 #: src/useradd.c:2533 src/usermod.c:1432
 #, c-format
@@ -3260,11 +2995,8 @@ msgstr "%s: lietotājs '%s' jau pastāv\n"
 
 #: src/useradd.c:2546
 #, c-format
-msgid ""
-"%s: group %s exists - if you want to add this user to that group, use -g.\n"
-msgstr ""
-"%s: grupa %s pastāv — ja vēlaties pievienot šo lietotāju šai grupai, "
-"izmantojiet -g.\n"
+msgid "%s: group %s exists - if you want to add this user to that group, use -g.\n"
+msgstr "%s: grupa %s pastāv — ja vēlaties pievienot šo lietotāju šai grupai, izmantojiet -g.\n"
 
 #: src/useradd.c:2569
 #, c-format
@@ -3287,22 +3019,19 @@ msgid "%s: can't create group\n"
 msgstr "%s: neizdevās izveidot grupu\n"
 
 #: src/useradd.c:2616
-#, fuzzy, c-format
-#| msgid "%s: can't create subordinate user IDs: %s\n"
+#, c-format
 msgid "%s: can't create subordinate user IDs"
-msgstr "%s: neizdevās izveidot pakārtotos lietotāju ID: %s\n"
+msgstr "%s: neizdevās izveidot pakārtotos lietotāju ID"
 
 #: src/useradd.c:2623
-#, fuzzy, c-format
-#| msgid "%s: can't create subordinate group IDs: %s\n"
+#, c-format
 msgid "%s: can't create subordinate group IDs"
-msgstr "%s: neizdevās izveidot pakārtotos grupu ID: %s\n"
+msgstr "%s: neizdevās izveidot pakārtotos grupu ID"
 
 #: src/useradd.c:2650 src/usermod.c:2250
 #, c-format
 msgid "%s: warning: the user name %s to %s SELinux user mapping failed.\n"
-msgstr ""
-"%s: brīdinājums: neizdevās kartēt lietotājvārdu %s uz SELinux lietotāju %s.\n"
+msgstr "%s: brīdinājums: neizdevās kartēt lietotājvārdu %s uz SELinux lietotāju %s.\n"
 
 #: src/useradd.c:2672
 #, c-format
@@ -3315,32 +3044,26 @@ msgstr ""
 
 #: src/userdel.c:145
 msgid ""
-"  -f, --force                   force some actions that would fail "
-"otherwise\n"
+"  -f, --force                   force some actions that would fail otherwise\n"
 "                                e.g. removal of user still logged in\n"
 "                                or files, even if not owned by the user\n"
 msgstr ""
-"  -f, --force                   piespiest veikt darbības, kas citādi "
-"neizdotos,\n"
+"  -f, --force                   piespiest veikt darbības, kas citādi neizdotos,\n"
 "                                piemēram, dzēst lietotāju, kurš joprojām ir\n"
 "                                pieteicies, vai failus, pat ja tie nepieder\n"
 "                                lietotājam\n"
 
 #: src/userdel.c:150
 msgid "  -r, --remove                  remove home directory and mail spool\n"
-msgstr ""
-"  -r, --remove                  dzēst mājas direktoriju un pasta krātuvi\n"
+msgstr "  -r, --remove                  dzēst mājas direktoriju un pasta krātuvi\n"
 
 #: src/userdel.c:154
-msgid ""
-"  -Z, --selinux-user            remove any SELinux user mapping for the "
-"user\n"
+msgid "  -Z, --selinux-user            remove any SELinux user mapping for the user\n"
 msgstr "  -Z, --selinux-user            noņemt lietotāja SELinux kartējumu\n"
 
 #: src/userdel.c:309
 #, c-format
-msgid ""
-"%s: group %s not removed because it is not the primary group of user %s.\n"
+msgid "%s: group %s not removed because it is not the primary group of user %s.\n"
 msgstr "%s: grupa %s netika noņemta, jo tā nav lietotāja %s primārā grupa.\n"
 
 #: src/userdel.c:316
@@ -3364,10 +3087,9 @@ msgid "%s: %s mail spool (%s) not found\n"
 msgstr "%s: %s pasta krātuve (%s) nav atrasta\n"
 
 #: src/userdel.c:748 src/userdel.c:762 src/userdel.c:800
-#, fuzzy, c-format
-#| msgid "%s: warning: can't remove %s: %s\n"
+#, c-format
 msgid "%s: warning: can't remove %s"
-msgstr "%s: brīdinājums: neizdevās noņemt %s: %s\n"
+msgstr "%s: brīdinājums: neizdevās noņemt %s"
 
 #: src/userdel.c:785 src/userdel.c:1040
 #, c-format
@@ -3377,27 +3099,22 @@ msgstr "%s: %s nepieder lietotājam %s, netiek dzēsts\n"
 #: src/userdel.c:834
 #, c-format
 msgid "%s: Can't allocate memory, tcb entry for %s not removed.\n"
-msgstr ""
-"%s: Neizdevās piešķirt atmiņu, tādēļ lietotāja %s tcb ieraksts netika "
-"noņemts.\n"
+msgstr "%s: Neizdevās piešķirt atmiņu, tādēļ lietotāja %s tcb ieraksts netika noņemts.\n"
 
 #: src/userdel.c:839
-#, fuzzy, c-format
-#| msgid "%s: Cannot drop privileges: %s\n"
+#, c-format
 msgid "%s: Cannot drop privileges"
-msgstr "%s: Neizdevās atteikties no privilēģijām: %s\n"
+msgstr "%s: Neizdevās atteikties no privilēģijām"
 
 #: src/userdel.c:848
-#, fuzzy, c-format
-#| msgid "%s: Cannot remove the content of %s: %s\n"
+#, c-format
 msgid "%s: Cannot remove the content of %s"
-msgstr "%s: Neizdevās dzēst %s saturu: %s\n"
+msgstr "%s: Neizdevās dzēst %s saturu"
 
 #: src/userdel.c:856
-#, fuzzy, c-format
-#| msgid "%s: Cannot remove tcb files for %s: %s\n"
+#, c-format
 msgid "%s: Cannot remove tcb files for %s"
-msgstr "%s: Neizdevās dzēst lietotāja %s tcb failus: %s\n"
+msgstr "%s: Neizdevās dzēst lietotāja %s tcb failus"
 
 #: src/userdel.c:1036
 #, c-format
@@ -3407,9 +3124,7 @@ msgstr "%s: lietotāja %s mājas direktorija (%s) nav atrasta\n"
 #: src/userdel.c:1065
 #, c-format
 msgid "%s: not removing directory %s (would remove home of user %s)\n"
-msgstr ""
-"%s: netiek dzēsta direktorija %s (tas dzēstu lietotāja %s mājas "
-"direktoriju)\n"
+msgstr "%s: netiek dzēsta direktorija %s (tas dzēstu lietotāja %s mājas direktoriju)\n"
 
 #: src/userdel.c:1086
 #, c-format
@@ -3424,8 +3139,7 @@ msgstr "%s: kļūda, dzēšot direktoriju %s\n"
 #: src/userdel.c:1121 src/usermod.c:2262
 #, c-format
 msgid "%s: warning: the user name %s to SELinux user mapping removal failed.\n"
-msgstr ""
-"%s: brīdinājums: neizdevās noņemt SELinux kartējumu lietotājvārdam %s.\n"
+msgstr "%s: brīdinājums: neizdevās noņemt SELinux kartējumu lietotājvārdam %s.\n"
 
 #: src/usermod.c:424
 msgid ""
@@ -3442,15 +3156,13 @@ msgid "  -c, --comment COMMENT         new value of the GECOS field\n"
 msgstr "  -c, --comment KOMENTĀRS       GECOS lauka jaunā vērtība\n"
 
 #: src/usermod.c:429
-msgid ""
-"  -d, --home HOME_DIR           new home directory for the user account\n"
+msgid "  -d, --home HOME_DIR           new home directory for the user account\n"
 msgstr ""
 "  -d, --home MĀJAS_DIREKTORIJA\n"
 "                                jauna mājas direktorija lietotāja kontam\n"
 
 #: src/usermod.c:430
-msgid ""
-"  -e, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
+msgid "  -e, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
 msgstr ""
 "  -e, --expiredate DERĪGUMA_DATUMS\n"
 "                                iestatīt konta derīguma termiņu uz\n"
@@ -3489,21 +3201,16 @@ msgstr ""
 "                                jauno atrašanās vietu (lietot tikai ar -d)\n"
 
 #: src/usermod.c:440
-msgid ""
-"  -o, --non-unique              allow using duplicate (non-unique) UID\n"
-msgstr ""
-"  -o, --non-unique              atļaut izmantot dublētu (neunikālu) UID\n"
+msgid "  -o, --non-unique              allow using duplicate (non-unique) UID\n"
+msgstr "  -o, --non-unique              atļaut izmantot dublētu (neunikālu) UID\n"
 
 #: src/usermod.c:441
-msgid ""
-"  -p, --password PASSWORD       use encrypted password for the new password\n"
-msgstr ""
-"  -p, --password PAROLE         izmantot šifrētu paroli kā jauno paroli\n"
+msgid "  -p, --password PASSWORD       use encrypted password for the new password\n"
+msgstr "  -p, --password PAROLE         izmantot šifrētu paroli kā jauno paroli\n"
 
 #: src/usermod.c:443
 msgid ""
-"  -r, --remove                  remove the user from only the supplemental "
-"GROUPS\n"
+"  -r, --remove                  remove the user from only the supplemental GROUPS\n"
 "                                mentioned by the -G option without removing\n"
 "                                the user from other groups\n"
 msgstr ""
@@ -3544,31 +3251,18 @@ msgstr ""
 "                                noņemt pakārtoto GID diapazonu\n"
 
 #: src/usermod.c:455
-#, fuzzy
-#| msgid ""
-#| "  -S, --add-subids              add entries to sub[ud]id based on system "
-#| "defaults\n"
-msgid ""
-"  -S, --add-subids              add entries to sub[ug]id based on system "
-"defaults\n"
-msgstr ""
-"  -S, --add-subids              pievienot ierakstus sub[ud]id, pamatojoties "
-"uz sistēmas noklusējuma iestatījumiem\n"
+msgid "  -S, --add-subids              add entries to sub[ug]id based on system defaults\n"
+msgstr "  -S, --add-subids              pievienot ierakstus sub[ug]id, pamatojoties uz sistēmas noklusējuma iestatījumiem\n"
 
 #: src/usermod.c:458
-msgid ""
-"  -Z, --selinux-user SEUSER     new SELinux user mapping for the user "
-"account\n"
+msgid "  -Z, --selinux-user SEUSER     new SELinux user mapping for the user account\n"
 msgstr ""
 "  -Z, --selinux-user SEUSER     jauna SELinux lietotāja kartēšana lietotāja\n"
 "                                kontam\n"
 
 #: src/usermod.c:459
-msgid ""
-"      --selinux-range SERANGE   new SELinux MLS range for the user account\n"
-msgstr ""
-"      --selinux-range SERANGE   jauns SELinux MLS diapazons lietotāja "
-"kontam\n"
+msgid "      --selinux-range SERANGE   new SELinux MLS range for the user account\n"
+msgstr "      --selinux-range SERANGE   jauns SELinux MLS diapazons lietotāja kontam\n"
 
 #: src/usermod.c:481
 #, c-format
@@ -3636,12 +3330,8 @@ msgstr "%s: direktorija %s eksistē\n"
 
 #: src/usermod.c:1779
 #, c-format
-msgid ""
-"%s: The previous home directory (%s) was not a directory. It is not removed "
-"and no home directories are created.\n"
-msgstr ""
-"%s: Iepriekšējā mājas direktorija (%s) nebija direktorija. Tā netika noņemta "
-"un nav izveidotas jaunas mājas direktorijas.\n"
+msgid "%s: The previous home directory (%s) was not a directory. It is not removed and no home directories are created.\n"
+msgstr "%s: Iepriekšējā mājas direktorija (%s) nebija direktorija. Tā netika noņemta un nav izveidotas jaunas mājas direktorijas.\n"
 
 #: src/usermod.c:1801 src/usermod.c:2319
 #, c-format
@@ -3651,8 +3341,7 @@ msgstr "%s: Neizdevās mainīt mājas direktorijas īpašnieku"
 #: src/usermod.c:1815
 #, c-format
 msgid "%s: error: cannot move subvolume from %s to %s - different device\n"
-msgstr ""
-"%s: kļūda: nevar pārvietot apakšsējumu no %s uz %s - atšķirīga ierīce\n"
+msgstr "%s: kļūda: nevar pārvietot apakšsējumu no %s uz %s - atšķirīga ierīce\n"
 
 #: src/usermod.c:1827
 #, c-format
@@ -3666,40 +3355,28 @@ msgstr "%s: nevar pārdēvēt direktoriju %s uz %s\n"
 
 #: src/usermod.c:1847
 #, c-format
-msgid ""
-"%s: The previous home directory (%s) does not exist or is inaccessible. Move "
-"cannot be completed.\n"
-msgstr ""
-"%s: Iepriekšējā mājas direktorija (%s) neeksistē vai nav pieejama. "
-"Pārvietošanu nevar pabeigt.\n"
+msgid "%s: The previous home directory (%s) does not exist or is inaccessible. Move cannot be completed.\n"
+msgstr "%s: Iepriekšējā mājas direktorija (%s) neeksistē vai nav pieejama. Pārvietošanu nevar pabeigt.\n"
 
 #: src/usermod.c:1882 src/usermod.c:1893 src/usermod.c:1908
-#, fuzzy, c-format
-#| msgid "%s: failed to copy the lastlog entry of user %lu to user %lu: %s\n"
+#, c-format
 msgid "%s: failed to copy the lastlog entry of user %lu to user %lu"
-msgstr ""
-"%s: neizdevās nokopēt lietotāja %lu lastlog ierakstu lietotājam %lu: %s\n"
+msgstr "%s: neizdevās nokopēt lietotāja %lu lastlog ierakstu lietotājam %lu"
 
 #: src/usermod.c:1915
-#, fuzzy, c-format
-#| msgid "%s: failed to copy the lastlog entry of user %ju to user %ju: %s\n"
+#, c-format
 msgid "%s: failed to copy the lastlog entry of user %ju to user %ju"
-msgstr ""
-"%s: neizdevās nokopēt lietotāja %ju lastlog ierakstu lietotājam %ju: %s\n"
+msgstr "%s: neizdevās nokopēt lietotāja %ju lastlog ierakstu lietotājam %ju"
 
 #: src/usermod.c:1942 src/usermod.c:1953 src/usermod.c:1968
-#, fuzzy, c-format
-#| msgid "%s: failed to copy the faillog entry of user %lu to user %lu: %s\n"
+#, c-format
 msgid "%s: failed to copy the faillog entry of user %lu to user %lu"
-msgstr ""
-"%s: neizdevās nokopēt lietotāja %lu faillog ierakstu lietotājam %lu: %s\n"
+msgstr "%s: neizdevās nokopēt lietotāja %lu faillog ierakstu lietotājam %lu"
 
 #: src/usermod.c:1975
-#, fuzzy, c-format
-#| msgid "%s: failed to copy the faillog entry of user %ju to user %ju: %s\n"
+#, c-format
 msgid "%s: failed to copy the faillog entry of user %ju to user %ju"
-msgstr ""
-"%s: neizdevās nokopēt lietotāja %ju faillog ierakstu lietotājam %ju: %s\n"
+msgstr "%s: neizdevās nokopēt lietotāja %ju faillog ierakstu lietotājam %ju"
 
 #: src/usermod.c:2034
 #, c-format
@@ -3715,16 +3392,14 @@ msgid "failed to rename mailbox"
 msgstr "neizdevās pārdēvēt pastkasti"
 
 #: src/usermod.c:2157
-#, fuzzy, c-format
-#| msgid "%s: unable to find new subordinate uid range: %s\n"
+#, c-format
 msgid "%s: unable to find new subordinate uid range"
-msgstr "%s: neizdevās atrast jaunu pakārtoto UID diapazonu: %s\n"
+msgstr "%s: neizdevās atrast jaunu pakārtoto UID diapazonu"
 
 #: src/usermod.c:2162
-#, fuzzy, c-format
-#| msgid "%s: unable to find new subordinate gid range: %s\n"
+#, c-format
 msgid "%s: unable to find new subordinate gid range"
-msgstr "%s: neizdevās atrast jaunu pakārtoto GID diapazonu: %s\n"
+msgstr "%s: neizdevās atrast jaunu pakārtoto GID diapazonu"
 
 #: src/usermod.c:2175
 #, c-format
@@ -3771,9 +3446,7 @@ msgstr "  -s, --shadow                  rediģēt shadow vai gshadow datubāzi\n
 
 #: src/vipw.c:98
 msgid "  -u, --user                    which user's tcb shadow file to edit\n"
-msgstr ""
-"  -u, --user                    norāda lietotāju, kura tcb shadow failu "
-"rediģēt\n"
+msgstr "  -u, --user                    norāda lietotāju, kura tcb shadow failu rediģēt\n"
 
 #: src/vipw.c:100
 msgid "\n"
@@ -3843,10 +3516,9 @@ msgid "failed to create backup file"
 msgstr "neizdevās izveidot dublējumfailu"
 
 #: src/vipw.c:444
-#, fuzzy, c-format
-#| msgid "%s: can't restore %s: %s (your changes are in %s)\n"
+#, c-format
 msgid "%s: can't restore %s (your changes are in %s)"
-msgstr "%s: neizdevās atjaunot %s: %s (jūsu izmaiņas ir %s)\n"
+msgstr "%s: neizdevās atjaunot %s (jūsu izmaiņas ir %s)"
 
 #: src/vipw.c:572
 #, c-format
@@ -3877,12 +3549,10 @@ msgstr "%s: neizdevās atrast tcb direktoriju lietotājam %s\n"
 #~ msgstr "%s: Neizdevās atvērt %s: %s\n"
 
 #~ msgid ""
-#~ "  -m, --mindays MIN_DAYS        set minimum number of days before "
-#~ "password\n"
+#~ "  -m, --mindays MIN_DAYS        set minimum number of days before password\n"
 #~ "                                change to MIN_DAYS\n"
 #~ msgstr ""
-#~ "  -m, --mindays MIN_DIENAS      iestatīt minimālo dienu skaitu pirms "
-#~ "paroles\n"
+#~ "  -m, --mindays MIN_DIENAS      iestatīt minimālo dienu skaitu pirms paroles\n"
 #~ "                                maiņas uz MIN_DIENAS\n"
 
 #~ msgid "Minimum Password Age"
@@ -3896,23 +3566,18 @@ msgstr "%s: neizdevās atrast tcb direktoriju lietotājam %s\n"
 #~ msgid "%s: cannot open %s: %s\n"
 #~ msgstr "%s: neizdevās atvērt %s: %s\n"
 
-#~ msgid ""
-#~ "  -o, --non-unique              allow to use a duplicate (non-unique) "
-#~ "GID\n"
-#~ msgstr ""
-#~ "  -o, --non-unique              atļaut izmantot dublētu (neunikālu) GID\n"
+#~ msgid "  -o, --non-unique              allow to use a duplicate (non-unique) GID\n"
+#~ msgstr "  -o, --non-unique              atļaut izmantot dublētu (neunikālu) GID\n"
 
 #, c-format
 #~ msgid "%s: failure forking: %s\n"
 #~ msgstr "%s: neizdevās izveidot atzaru (fork): %s\n"
 
 #~ msgid ""
-#~ "  -n, --mindays MIN_DAYS        set minimum number of days before "
-#~ "password\n"
+#~ "  -n, --mindays MIN_DAYS        set minimum number of days before password\n"
 #~ "                                change to MIN_DAYS\n"
 #~ msgstr ""
-#~ "  -n, --mindays MIN_DIENAS      iestatīt minimālo dienu skaitu pirms "
-#~ "paroles\n"
+#~ "  -n, --mindays MIN_DIENAS      iestatīt minimālo dienu skaitu pirms paroles\n"
 #~ "                                maiņas uz MIN_DIENAS\n"
 
 #, c-format
