@@ -249,13 +249,15 @@ int gr_sort ()
 static int group_open_hook (void)
 {
 	unsigned int max_members = getdef_unum("MAX_MEMBERS_PER_GROUP", 0);
-	struct commonio_entry *gr1, *gr2;
+	struct commonio_entry  *gr1;
 
 	if (0 == max_members) {
 		return 1;
 	}
 
 	for (gr1 = group_db.head; NULL != gr1; gr1 = gr1->next) {
+		struct commonio_entry  *gr2;
+
 		for (gr2 = gr1->next; NULL != gr2; gr2 = gr2->next) {
 			struct group *g1 = gr1->eptr;
 			struct group *g2 = gr2->eptr;

@@ -189,7 +189,6 @@ static int new_password (const struct passwd *pw)
 	char *cp;		/* Pointer to agetpass() response */
 	char orig[PASS_MAX + 1];	/* Original password */
 	char pass[PASS_MAX + 1];	/* New password */
-	int i;			/* Counter for retries */
 	int ret;
 	bool warned;
 
@@ -261,8 +260,10 @@ static int new_password (const struct passwd *pw)
 			return -1;
 		}
 	} else {
+		int  i;	  // Counter for retries
+
 		warned = false;
-		for (i = getdef_num ("PASS_CHANGE_TRIES", 5); i > 0; i--) {
+		for (i = getdef_num("PASS_CHANGE_TRIES", 5); i > 0; i--) {
 			cp = agetpass (_("New password: "));
 			if (NULL == cp) {
 				memzero_explicit_a(orig);

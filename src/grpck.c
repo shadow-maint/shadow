@@ -449,9 +449,11 @@ static void compare_members_lists (const char *groupname,
                                    const char *file,
                                    const char *other_file)
 {
-	char **pmem, **other_pmem;
+	char  **pmem;
 
 	for (pmem = members; NULL != *pmem; pmem++) {
+		char  **other_pmem;
+
 		for (other_pmem = other_members; NULL != *other_pmem; other_pmem++) {
 			if (streq(*pmem, *other_pmem)) {
 				break;
@@ -471,7 +473,7 @@ static void compare_members_lists (const char *groupname,
  */
 static void check_grp_file(bool *errors, bool *changed, const struct option_flags *flags)
 {
-	struct commonio_entry *gre, *tgre;
+	struct commonio_entry  *gre;
 	struct group *grp;
 #ifdef SHADOWGRP
 	const struct sgrp *sgr;
@@ -483,7 +485,9 @@ static void check_grp_file(bool *errors, bool *changed, const struct option_flag
 	/*
 	 * Loop through the entire group file.
 	 */
-	for (gre = __gr_get_head (); NULL != gre; gre = gre->next) {
+	for (gre = __gr_get_head(); NULL != gre; gre = gre->next) {
+		struct commonio_entry  *tgre;
+
 		/*
 		 * Skip all NIS entries.
 		 */
@@ -536,7 +540,7 @@ static void check_grp_file(bool *errors, bool *changed, const struct option_flag
 		/*
 		 * Make sure this entry has a unique name.
 		 */
-		for (tgre = __gr_get_head (); NULL != tgre; tgre = tgre->next) {
+		for (tgre = __gr_get_head(); NULL != tgre; tgre = tgre->next) {
 
 			const struct group *ent = tgre->eptr;
 
@@ -683,13 +687,14 @@ static void check_grp_file(bool *errors, bool *changed, const struct option_flag
 static void check_sgr_file (bool *errors, bool *changed)
 {
 	const struct group *grp;
-	struct commonio_entry *sge, *tsge;
+	struct commonio_entry  *sge;
 	struct sgrp *sgr;
 
 	/*
 	 * Loop through the entire shadow group file.
 	 */
-	for (sge = __sgr_get_head (); NULL != sge; sge = sge->next) {
+	for (sge = __sgr_get_head(); NULL != sge; sge = sge->next) {
+		struct commonio_entry  *tsge;
 
 		/*
 		 * Start with the entries that are completely corrupt. They
@@ -735,7 +740,7 @@ static void check_sgr_file (bool *errors, bool *changed)
 		/*
 		 * Make sure this entry has a unique name.
 		 */
-		for (tsge = __sgr_get_head (); NULL != tsge; tsge = tsge->next) {
+		for (tsge = __sgr_get_head(); NULL != tsge; tsge = tsge->next) {
 
 			const struct sgrp *ent = tsge->eptr;
 
