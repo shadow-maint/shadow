@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: shadow 4.21.0-rc1\n"
 "Report-Msgid-Bugs-To: pkg-shadow-devel@lists.alioth.debian.org\n"
 "POT-Creation-Date: 2026-11-30 21:49+0100\n"
-"PO-Revision-Date: 2026-12-02 16:08+0100\n"
+"PO-Revision-Date: 2026-12-02 17:04+0100\n"
 "Last-Translator: Luna Jernberg <droidbittin@gmail.com>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
@@ -133,11 +133,11 @@ msgid_plural ""
 "%d failures since last login.\n"
 "Last was %s on %s.\n"
 msgstr[0] ""
-"%d misslyckat inloggningsförsök sedan senaste inloggningen.\n"
-"Det senaste var %s på %s.\n"
+"%d inloggningsfel sedan föregående inloggning.\n"
+"Senast var %s den %s.\n"
 msgstr[1] ""
-"%d misslyckade inloggningsförsök sedan senaste inloggningen.\n"
-"Det senaste var %s på %s.\n"
+"%d flera inloggningsfel sedan föregående inloggningen.\n"
+"Senast var %s den %s.\n"
 
 #: lib/find_new_gid.c:62
 #, c-format
@@ -311,7 +311,7 @@ msgstr "%s: öppning av %s misslyckades"
 #: lib/idmapping.c:218
 #, c-format
 msgid "%s: write to %s failed"
-msgstr "%s skrivning till %s misslyckades"
+msgstr "%s :skrivning till %s misslyckades"
 
 #: lib/idmapping.c:223
 #, c-format
@@ -480,7 +480,7 @@ msgid ""
 "Invalid ENCRYPT_METHOD value: '%s'.\n"
 "Defaulting to SHA512.\n"
 msgstr ""
-"OgiltigtENCRYPT_METHOD värde \"%s\".\n"
+"Ogiltigt ENCRYPT_METHOD värde \"%s\".\n"
 "Faller tillbaka på SHA512.\n"
 
 #: lib/salt.c:415
@@ -753,7 +753,7 @@ msgid ""
 "\n"
 "Options:\n"
 msgstr ""
-"Användning: %s [flaggor] ANVÄNDARNAMN\n"
+"Användning: %s [flaggor] INLOGGNING\n"
 "\n"
 "Flaggor:\n"
 
@@ -763,7 +763,7 @@ msgstr "  -d, --lastday SENASTE_DAG     ställ in datumet för senaste lösenord
 
 #: src/chage.c:136
 msgid "  -E, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
-msgstr "  -E, --expiredate UTGÅNGSDATUM ställ in kontots utgångsdatum till UTGÅNGSDATUM\n"
+msgstr "  -E, --expiredate UTGÅNGS_DATUM ställ in kontots utgångsdatum till UTGÅNGS_DATUM\n"
 
 #: src/chage.c:137 src/chgpasswd.c:127 src/chpasswd.c:129 src/chsh.c:111
 #: src/faillog.c:81 src/gpasswd.c:134 src/groupadd.c:113 src/groupdel.c:85
@@ -813,9 +813,7 @@ msgstr "  -P, --prefix PREFIX_KATALOG   katalogprefix\n"
 
 #: src/chage.c:146
 msgid "  -W, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
-msgstr ""
-"  -W, --warndays VARN_DAGAR     ställ in antal dagar för varning före utgång\n"
-"                                till VARN_DAGAR\n"
+msgstr "  -W, --warndays VARN_DAGAR     ställ in antal dagar för varning före utgång till VARN_DAGAR\n"
 
 #: src/chage.c:164 src/chfn.c:181 src/chsh.c:126
 msgid "Enter the new value, or press ENTER for the default"
@@ -1001,7 +999,7 @@ msgid ""
 "\n"
 "Options:\n"
 msgstr ""
-"Användning: %s [flaggor] [ANVÄNDARNAMN]\n"
+"Användning: %s [flaggor] [INLOGGNING]\n"
 "\n"
 "Flaggor:\n"
 
@@ -1309,10 +1307,9 @@ msgid ""
 "                                counters and limits (if used with -r, -m,\n"
 "                                or -l) only for the specified LOGIN(s)\n"
 msgstr ""
-"  -u, --user ANVÄNDARNAMN/INTERVALL\n"
-"                                visa faillog-posten eller underhåll räknare och\n"
-"                                gränser för misslyckanden (med -r, -m eller -l)\n"
-"                                endast för angivna ANVÄNDARNAMN\n"
+"  -u, --user INLOGGNING/INTERVALL        visa faillog-posten samt uppdatera räknare eller gränser\n"
+"                                räknare och gränser (om de används med -r, -m,\n"
+"                                eller -l) endast för angiven/angivna INLOGGNING(ar)\n"
 
 #: src/faillog.c:104 src/faillog.c:119 src/lastlog.c:125
 #, c-format
@@ -1785,7 +1782,7 @@ msgstr "  -t, --time DAGAR              skriv endast ut lastlog-information frå
 
 #: src/lastlog.c:81
 msgid "  -u, --user LOGIN              print lastlog record of the specified LOGIN\n"
-msgstr "  -u, --user ANVÄNDARNAMN              skriv ut lastlog-information för angivet ANVÄNDARNAMN\n"
+msgstr "  -u, --user ANVÄNDARNAMN              skriv ut lastlog-information för angiven INLOGGNING\n"
 
 #: src/lastlog.c:82
 msgid "  -a, --active                  print lastlog excluding '**Never logged in**' users"
@@ -1899,11 +1896,11 @@ msgstr "login: PAM-fel, avbryter: %s\n"
 #: src/login.c:651
 #, c-format
 msgid "%s login: "
-msgstr "%s användarnamn: "
+msgstr "%s inloggning: "
 
 #: src/login.c:653
 msgid "login: "
-msgstr "användarnamn: "
+msgstr "inloggning: "
 
 #: src/login.c:696 src/login.c:739
 #, c-format
@@ -1956,7 +1953,7 @@ msgstr "%s: GID-intervall [%lu-%lu) -> [%lu-%lu) tillåts inte\n"
 #, c-format
 msgid "usage: %s <pid> <gid> <lowergid> <count> [ <gid> <lowergid> <count> ] ... \n"
 msgstr ""
-"användning: %s <pid> <gid> <lägregid> <beräkna> [ <gid> <lägregid> <beräkna> ] ... \n"
+"användning: %s <pid> <gid> <LÄGRE_GID> <ANTAL> [ <gid> <lägregid> <LÄGRE_GID> ] ... \n"
 "\n"
 
 #: src/newgidmap.c:104
@@ -2030,7 +2027,7 @@ msgstr "%s: UID-intervall [%lu-%lu) -> [%lu-%lu) tillåts inte\n"
 #, c-format
 msgid "usage: %s <pid> <uid> <loweruid> <count> [ <uid> <loweruid> <count> ] ... \n"
 msgstr ""
-"användning: %s <pid> <uid> <lägreuid> <beräkna> [ <uid> <lägreuid> <beräkna> ] ... \n"
+"användning: %s <pid> <uid> <LÄGRE_GID> <ANTAL> [ <uid> <LÄGRE_UID> <ANTAL> ] ... \n"
 "\n"
 
 #: src/newusers.c:131 src/pwck.c:141 src/usermod.c:427
@@ -2651,7 +2648,7 @@ msgid ""
 "\n"
 "Options:\n"
 msgstr ""
-"Användning: %s [flaggor] ANVÄNDARNAMN\n"
+"Användning: %s [flaggor] INLOGGNING\n"
 "            %s -D\n"
 "            %s -D [flaggor]\n"
 "\n"
@@ -2666,7 +2663,7 @@ msgid ""
 "  -b, --base-dir BASE_DIR       base directory for the home directory of the\n"
 "                                new account\n"
 msgstr ""
-"  -b, --base-dir BASKATALOG     baskatalog för hemkatalogen för\n"
+"  -b, --base-dir BAS_KATALOG     baskatalog för hemkatalogen för\n"
 "                                det nya kontot\n"
 
 #: src/useradd.c:903
@@ -2687,7 +2684,7 @@ msgstr "  -D, --defaults                skriv ut eller ändra standardkonfigurat
 
 #: src/useradd.c:908
 msgid "  -e, --expiredate EXPIRE_DATE  expiration date of the new account\n"
-msgstr "  -e, --expiredate UTGÅNGSDATUM utgångsdatum för det nya kontot\n"
+msgstr "  -e, --expiredate UTGÅNGS_DATUM utgångsdatum för det nya kontot\n"
 
 #: src/useradd.c:909
 msgid "  -f, --inactive INACTIVE       password inactivity period of the new account\n"
@@ -3124,7 +3121,7 @@ msgstr "  -d, --home HEM_KATALOG        ny hemkatalog för användarkontot\n"
 
 #: src/usermod.c:430
 msgid "  -e, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
-msgstr "  -e, --expiredate UTGÅNGSDATUM ställ in kontots utgångsdatum till UTGÅNGSDATUM\n"
+msgstr "  -e, --expiredate UTGÅNGS_DATUM ställ in kontots utgångsdatum till UTGÅNGS_DATUM\n"
 
 #: src/usermod.c:431
 msgid ""
