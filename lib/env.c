@@ -59,7 +59,6 @@ static const char *const noslash[] = {
 	"LANG=",
 	"LANGUAGE=",
 	"LC_",			/* anything with the LC_ prefix */
-	NULL
 };
 
 /*
@@ -201,7 +200,6 @@ next:
 void sanitize_env (void)
 {
 	char **envp = environ;
-	const char *const *bad;
 	char **cur;
 	char **move;
 
@@ -218,10 +216,10 @@ void sanitize_env (void)
 	}
 
 	for (cur = envp; NULL != *cur; cur++) {
-		for (bad = noslash; NULL != *bad; bad++) {
-			if (!strprefix(*cur, *bad)) {
+		for (size_t i = 0; i < countof(noslash); i++) {
+			if (!strprefix(*cur, noslash[i]))
 				continue;
-			}
+
 			if (!strchr(*cur, '/'))
 				continue;	/* OK */
 
