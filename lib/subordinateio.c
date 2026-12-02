@@ -949,8 +949,7 @@ static int append_uids(uid_t **uids, const char *owner, int n)
 	uid_t  owner_uid;
 
 	if (strisdigit_c(owner)) {
-		i = sscanf(owner, "%d", &owner_uid);
-		if (i != 1) {
+		if (sscanf(owner, "%d", &owner_uid) != 1) {
 			// should not happen
 			free(*uids);
 			*uids = NULL;
