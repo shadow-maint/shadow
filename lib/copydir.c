@@ -185,7 +185,7 @@ static /*@exposed@*/ /*@null@*/struct link_name *check_link (const char *name, c
 	assert (NULL != src_orig);
 	assert (NULL != dst_orig);
 
-	for (lp = links; NULL != lp; lp = lp->ln_next) {
+	for (struct link_name *lp = links; NULL != lp; lp = lp->ln_next) {
 		if ((lp->ln_dev == sb->st_dev) && (lp->ln_ino == sb->st_ino)) {
 			return lp;
 		}

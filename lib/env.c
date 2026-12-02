@@ -200,10 +200,9 @@ next:
 void sanitize_env (void)
 {
 	char **envp = environ;
-	char **cur;
 	char **move;
 
-	for (cur = envp; NULL != *cur; cur++) {
+	for (char **cur = envp; NULL != *cur; cur++) {
 		for (size_t i = 0; i < countof(forbid); i++) {
 			if (strprefix(*cur, forbid[i])) {
 				for (move = cur; NULL != *move; move++) {
@@ -215,7 +214,7 @@ void sanitize_env (void)
 		}
 	}
 
-	for (cur = envp; NULL != *cur; cur++) {
+	for (char **cur = envp; NULL != *cur; cur++) {
 		for (size_t i = 0; i < countof(noslash); i++) {
 			if (!strprefix(*cur, noslash[i]))
 				continue;

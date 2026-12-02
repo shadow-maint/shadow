@@ -444,8 +444,6 @@ static void setup_usergroups (const struct passwd *info)
 
 void setup_limits (const struct passwd *info)
 {
-	char *cp;
-
 	if (getdef_bool ("USERGROUPS_ENAB")) {
 		setup_usergroups (info);
 	}
@@ -464,7 +462,7 @@ void setup_limits (const struct passwd *info)
 				exit (EXIT_FAILURE);
 			}
 		}
-		for (cp = info->pw_gecos; cp != NULL; cp = strchr (cp, ',')) {
+		for (char *cp = info->pw_gecos; cp != NULL; cp = strchr (cp, ',')) {
 			char  *val;
 
 			cp = stpspn(cp, ",");

@@ -2185,7 +2185,7 @@ want_btrfs_subvolume(const char *path)
 static void create_home(const struct option_flags *flags)
 {
 	char    path[strlen(prefix_user_home) + 2];
-	char    *bhome, *cp;
+	char    *bhome;
 	mode_t  mode;
 	bool    process_selinux;
 
@@ -2216,7 +2216,7 @@ static void create_home(const struct option_flags *flags)
 	   exists. If not, create it with permissions 755 and
 	   owner root:root.
 	 */
-	for (cp = strtok(bhome, "/"); cp != NULL; cp = strtok(NULL, "/")) {
+	for (char *cp = strtok(bhome, "/"); cp != NULL; cp = strtok(NULL, "/")) {
 		bool  dir_created;
 
 		/* Avoid turning a relative path into an absolute path. */

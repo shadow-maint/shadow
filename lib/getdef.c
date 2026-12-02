@@ -419,24 +419,20 @@ int putdef_str (const char *name, const char *value, const char *srcfile)
 
 static /*@observer@*/ /*@null@*/struct itemdef *def_find (const char *name, const char *srcfile)
 {
-	struct itemdef *ptr;
-
 	/*
 	 * Search into the table.
 	 */
-
-	for (ptr = def_table; NULL != ptr->name; ptr++) {
-		if (streq(ptr->name, name)) {
-			return ptr;
+	for (struct itemdef *p = def_table; NULL != p->name; p++) {
+		if (streq(p->name, name)) {
+			return p;
 		}
 	}
 
 	/*
 	 * Item was never found.
 	 */
-
-	for (ptr = knowndef_table; NULL != ptr->name; ptr++) {
-		if (streq(ptr->name, name)) {
+	for (struct itemdef *p = knowndef_table; NULL != p->name; p++) {
+		if (streq(p->name, name)) {
 			goto out;
 		}
 	}
