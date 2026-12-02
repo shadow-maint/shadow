@@ -18,6 +18,7 @@
 #include "prototypes.h"
 #include "defines.h"
 #include "shadowlog.h"
+#include "sizeof.h"
 #include "string/sprintf/aprintf.h"
 #include "string/sprintf/stprintf.h"
 #include "string/strcmp/strprefix.h"
@@ -50,7 +51,6 @@ static const char *const forbid[] = {
 	"PATH=",
 	"SHELL=",
 	"SHLIB_PATH=",
-	NULL
 };
 
 /* these are allowed, but with no slashes inside
@@ -173,10 +173,8 @@ void set_env (int argc, char *const *argv)
 			noname++;
 			addenv (variable, *argv);
 		} else {
-			const char *const *p;
-
-			for (p = forbid; NULL != *p; p++) {
-				if (strprefix(*argv, *p)) {
+			for (size_t i = 0; i < countof(forbid); i++) {
+				if (strprefix(*argv, forbid[i])) {
 					stpcpy(mempcpy(variable, *argv, (size_t)(cp - *argv)), "");
 					printf (_("You may not change $%s\n"),
 						variable);
@@ -208,8 +206,8 @@ void sanitize_env (void)
 	char **move;
 
 	for (cur = envp; NULL != *cur; cur++) {
-		for (bad = forbid; NULL != *bad; bad++) {
-			if (strprefix(*cur, *bad)) {
+		for (size_t i = 0; i < countof(forbid); i++) {
+			if (strprefix(*cur, forbid[i])) {
 				for (move = cur; NULL != *move; move++) {
 					*move = *(move + 1);
 				}
