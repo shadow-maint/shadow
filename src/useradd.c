@@ -1024,7 +1024,7 @@ static void grp_update (bool process_selinux)
 	 *        were completed with the new user.
 	 */
 	gr_rewind();
-	for (grp = gr_next(); NULL != grp; grp = gr_next()) {
+	while (NULL != (grp = gr_next())) {
 
 		/*
 		 * See if the user specified this group as one of their
@@ -1077,7 +1077,7 @@ static void grp_update (bool process_selinux)
 	 * modified.
 	 */
 	sgr_rewind();
-	for (sgrp = sgr_next(); NULL != sgrp; sgrp = sgr_next()) {
+	while (NULL != (sgrp = sgr_next())) {
 
 		/*
 		 * See if the user specified this group as one of their

@@ -182,7 +182,7 @@ static void update_groups (bool process_selinux)
 	 * the user is a member of.
 	 */
 	gr_rewind();
-	for (grp = gr_next(); NULL != grp; grp = gr_next()) {
+	while (NULL != (grp = gr_next())) {
 
 		/*
 		 * See if the user specified this group as one of their
@@ -238,7 +238,7 @@ static void update_groups (bool process_selinux)
 	 * the ordinary membership list is checked.
 	 */
 	sgr_rewind();
-	for (sgrp = sgr_next(); NULL != sgrp; sgrp = sgr_next()) {
+	while (NULL != (sgrp = sgr_next())) {
 		bool was_member, was_admin;
 
 		/*

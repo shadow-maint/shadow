@@ -787,7 +787,7 @@ int commonio_sort_wrt (struct commonio_db *shadow,
 		head = spw_ptr;
 	}
 
-	for (spw_ptr = head; NULL != spw_ptr; spw_ptr = head) {
+	while (NULL != (spw_ptr = head)) {
 		head = head->next;
 
 		if (NULL != shadow->head) {
