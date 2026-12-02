@@ -147,9 +147,7 @@ dup_list(char *const *list)
 
 	assert (NULL != list);
 
-	for (i = 0; NULL != list[i]; i++);
-
-	tmp = xmalloc_T(i + 1, char *);
+	tmp = xmalloc_T(lslen(list) + 1, char *);
 
 	i = 0;
 	while (NULL != *list) {

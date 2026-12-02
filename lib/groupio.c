@@ -304,7 +304,7 @@ static /*@null@*/struct commonio_entry *merge_group_entries (
 	char          *new_line;
 	char          **new_members;
 	size_t        i;
-	size_t        members = 0;
+	size_t        members;
 	struct group  *gptr1;
 	struct group  *gptr2;
 
@@ -326,8 +326,7 @@ static /*@null@*/struct commonio_entry *merge_group_entries (
 		return NULL;
 
 	/* Concatenate the 2 list of members */
-	for (i=0; NULL != gptr1->gr_mem[i]; i++);
-	members += i;
+	members = lslen(gptr1->gr_mem);
 	for (i=0; NULL != gptr2->gr_mem[i]; i++) {
 		char **pmember = gptr1->gr_mem;
 		while (NULL != *pmember) {
@@ -350,7 +349,7 @@ static /*@null@*/struct commonio_entry *merge_group_entries (
 	}
 	/* NULL termination enforced by above calloc */
 
-	members = i;
+	members = lslen(gptr1->gr_mem);
 	for (i=0; NULL != gptr2->gr_mem[i]; i++) {
 		char **pmember = new_members;
 		while (NULL != *pmember) {
@@ -386,7 +385,6 @@ static int split_groups (unsigned int max_members)
 		struct group *gptr = gr->eptr;
 		struct commonio_entry *new;
 		struct group *new_gptr;
-		unsigned int members = 0;
 		unsigned int i;
 
 		/* Check if this group must be split */
@@ -396,10 +394,8 @@ static int split_groups (unsigned int max_members)
 		if (NULL == gptr) {
 			continue;
 		}
-		for (members = 0; NULL != gptr->gr_mem[members]; members++);
-		if (members <= max_members) {
+		if (lslen(gptr->gr_mem) <= max_members)
 			continue;
-		}
 
 		new = malloc_T(1, struct commonio_entry);
 		if (NULL == new) {
