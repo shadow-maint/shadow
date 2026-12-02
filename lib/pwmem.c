@@ -74,15 +74,15 @@
 void
 pw_free(/*@only@*/struct passwd *pwent)
 {
-	if (pwent != NULL) {
-		free (pwent->pw_name);
-		if (pwent->pw_passwd)
-			free(strzero(pwent->pw_passwd));
+	if (pwent == NULL)
+		return;
 
-		free (pwent->pw_gecos);
-		free (pwent->pw_dir);
-		free (pwent->pw_shell);
-		free (pwent);
-	}
+	free(pwent->pw_name);
+	if (pwent->pw_passwd)
+		free(strzero(pwent->pw_passwd));
+
+	free(pwent->pw_gecos);
+	free(pwent->pw_dir);
+	free(pwent->pw_shell);
+	free(pwent);
 }
-
