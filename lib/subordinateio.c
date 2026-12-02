@@ -77,6 +77,9 @@ subordinate_free(/*@only@*/void *ent)
 {
 	struct subordinate_range *rangeent = ent;
 
+	if (rangeent == NULL)
+		return;
+
 	free ((void *)(rangeent->owner));
 	free (rangeent);
 }

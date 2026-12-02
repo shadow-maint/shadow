@@ -133,6 +133,9 @@ sgr_free(/*@only@*/struct sgrp *sgent)
 {
 	size_t i;
 
+	if (NULL == sgent)
+		return;
+
 	free (sgent->sg_namp);
 	if (NULL != sgent->sg_passwd)
 		free(strzero(sgent->sg_passwd));

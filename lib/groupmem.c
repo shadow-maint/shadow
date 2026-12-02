@@ -73,6 +73,9 @@ static void gr_free_members(struct group *grent);
 void
 gr_free(/*@only@*/struct group *grent)
 {
+	if (NULL == grent)
+		return;
+
 	free (grent->gr_name);
 	if (NULL != grent->gr_passwd)
 		free(strzero(grent->gr_passwd));
