@@ -68,9 +68,8 @@
 	for (i = 0; NULL != sgent->sg_adm[i]; i++) {
 		sg->sg_adm[i] = strdup (sgent->sg_adm[i]);
 		if (NULL == sg->sg_adm[i]) {
-			for (i = 0; NULL != sg->sg_adm[i]; i++) {
-				free (sg->sg_adm[i]);
-			}
+			for (int j = 0; NULL != sg->sg_adm[j]; j++)
+				free(sg->sg_adm[j]);
 			free (sg->sg_adm);
 			free (sg->sg_passwd);
 			free (sg->sg_namp);
@@ -84,9 +83,8 @@
 	sg->sg_mem = malloc_T(lslen(sgent->sg_mem) + 1, char *);
 	/*@=mustfreeonly@*/
 	if (NULL == sg->sg_mem) {
-		for (i = 0; NULL != sg->sg_adm[i]; i++) {
-			free (sg->sg_adm[i]);
-		}
+		for (int j = 0; NULL != sg->sg_adm[j]; j++) {
+			free(sg->sg_adm[j]);
 		free (sg->sg_adm);
 		free (sg->sg_passwd);
 		free (sg->sg_namp);
@@ -96,13 +94,11 @@
 	for (i = 0; NULL != sgent->sg_mem[i]; i++) {
 		sg->sg_mem[i] = strdup (sgent->sg_mem[i]);
 		if (NULL == sg->sg_mem[i]) {
-			for (i = 0; NULL != sg->sg_mem[i]; i++) {
-				free (sg->sg_mem[i]);
-			}
+			for (int j = 0; NULL != sg->sg_mem[j]; j++) {
+				free(sg->sg_mem[j]);
 			free (sg->sg_mem);
-			for (i = 0; NULL != sg->sg_adm[i]; i++) {
-				free (sg->sg_adm[i]);
-			}
+			for (int j = 0; NULL != sg->sg_adm[j]; j++)
+				free(sg->sg_adm[j]);
 			free (sg->sg_adm);
 			free (sg->sg_passwd);
 			free (sg->sg_namp);
