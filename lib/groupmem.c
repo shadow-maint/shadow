@@ -20,6 +20,9 @@
 #include "string/strzero/strzero.h"
 
 
+static void gr_free_members(struct group *grent);
+
+
 /*@null@*/ /*@only@*/struct group *__gr_dup (const struct group *grent)
 {
 	struct group *gr;
@@ -67,7 +70,20 @@
 	return gr;
 }
 
-void gr_free_members (struct group *grent)
+void
+gr_free(/*@only@*/struct group *grent)
+{
+	free (grent->gr_name);
+	if (NULL != grent->gr_passwd)
+		free(strzero(grent->gr_passwd));
+
+	gr_free_members(grent);
+	free (grent);
+}
+
+
+static void
+gr_free_members(struct group *grent)
 {
 	size_t i;
 
@@ -78,15 +94,4 @@ void gr_free_members (struct group *grent)
 		free(grent->gr_mem[i]);
 	free(grent->gr_mem);
 	grent->gr_mem = NULL;
-}
-
-void
-gr_free(/*@only@*/struct group *grent)
-{
-	free (grent->gr_name);
-	if (NULL != grent->gr_passwd)
-		free(strzero(grent->gr_passwd));
-
-	gr_free_members(grent);
-	free (grent);
 }
