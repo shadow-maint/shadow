@@ -177,19 +177,17 @@ void set_env (int argc, char *const *argv)
 
 			for (p = forbid; NULL != *p; p++) {
 				if (strprefix(*argv, *p)) {
-					break;
+					stpcpy(mempcpy(variable, *argv, (size_t)(cp - *argv)), "");
+					printf (_("You may not change $%s\n"),
+						variable);
+					goto next;
 				}
-			}
-
-			if (NULL != *p) {
-				stpcpy(mempcpy(variable, *argv, (size_t)(cp - *argv)), "");
-				printf (_("You may not change $%s\n"),
-					variable);
-				continue;
 			}
 
 			addenv (*argv, NULL);
 		}
+next:
+		continue;
 	}
 }
 
