@@ -181,7 +181,8 @@ static void update_groups (bool process_selinux)
 	 * Scan through the entire group file looking for the groups that
 	 * the user is a member of.
 	 */
-	for (gr_rewind (), grp = gr_next (); NULL != grp; grp = gr_next ()) {
+	gr_rewind();
+	for (grp = gr_next(); NULL != grp; grp = gr_next()) {
 
 		/*
 		 * See if the user specified this group as one of their
@@ -236,9 +237,8 @@ static void update_groups (bool process_selinux)
 	 * that the user is a member of. Both the administrative list and
 	 * the ordinary membership list is checked.
 	 */
-	for (sgr_rewind (), sgrp = sgr_next ();
-	     NULL != sgrp;
-	     sgrp = sgr_next ()) {
+	sgr_rewind();
+	for (sgrp = sgr_next(); NULL != sgrp; sgrp = sgr_next()) {
 		bool was_member, was_admin;
 
 		/*

@@ -1023,7 +1023,8 @@ static void grp_update (bool process_selinux)
 	 * FIXME: we currently do not check that all groups of user_groups
 	 *        were completed with the new user.
 	 */
-	for (gr_rewind (), grp = gr_next (); NULL != grp; grp = gr_next ()) {
+	gr_rewind();
+	for (grp = gr_next(); NULL != grp; grp = gr_next()) {
 
 		/*
 		 * See if the user specified this group as one of their
@@ -1075,7 +1076,8 @@ static void grp_update (bool process_selinux)
 	 * that the user is a member of. The administrative list isn't
 	 * modified.
 	 */
-	for (sgr_rewind (), sgrp = sgr_next (); NULL != sgrp; sgrp = sgr_next ()) {
+	sgr_rewind();
+	for (sgrp = sgr_next(); NULL != sgrp; sgrp = sgr_next()) {
 
 		/*
 		 * See if the user specified this group as one of their
