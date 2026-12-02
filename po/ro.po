@@ -16,24 +16,24 @@
 # Actualizare a traducerii pentru versiunea 4.20.0-rc2, făcută de R-GC, iun-2026.
 # Diverse corectări: reformatări și reformulări de șiruri, remedieri de „typos”,
 # schimbarea literelor cu „sedilă” în cu „virgulă”, făcute de R-GC, iun-2026.
+# Actualizare a traducerii pentru versiunea 4.21.0-rc1, făcută de R-GC, dec-2026.
 # Actualizare a traducerii pentru versiunea Y, făcută de X, Y(luna-anul).
 # NOTĂ: de investigat care sunt versiunile traduse/actualizate de SB!
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: shadow 4.20.0-rc2\n"
+"Project-Id-Version: shadow 4.21.0-rc1\n"
 "Report-Msgid-Bugs-To: pkg-shadow-devel@lists.alioth.debian.org\n"
-"POT-Creation-Date: 2026-11-28 15:16+0100\n"
-"PO-Revision-Date: 2026-06-27 11:12+0200\n"
+"POT-Creation-Date: 2026-11-30 21:49+0100\n"
+"PO-Revision-Date: 2026-12-02 20:45+0100\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <translation-team-ro@lists.sourceforge.net>\n"
 "Language: ro\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n==0 || (n!=1 && n%100>=1 && n%100<=19) ? 1 : 2);\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n==0 || (n!=1 && n%100>=1 && "
-"n%100<=19) ? 1 : 2);\n"
 "X-Generator: Poedit 3.8\n"
 
 #: lib/addgrps.c:64
@@ -83,12 +83,8 @@ msgid "Cannot open audit interface - aborting.\n"
 msgstr "Nu se poate deschide interfața de auditare - se renunță.\n"
 
 #: lib/chowntty.c:60
-#, fuzzy
-#| msgid "Unable to change owner or mode of tty stdin: %s"
 msgid "Unable to change owner or mode of tty stdin"
-msgstr ""
-"Nu se poate modifica proprietarul sau modul intrării standard a terminalului "
-"tty: %s"
+msgstr "Nu se poate modifica proprietarul sau modul intrării standard a terminalului tty"
 
 #: lib/cleanup_group.c:178 lib/cleanup_group.c:200 lib/cleanup_user.c:101
 #: lib/cleanup_user.c:122 src/chage.c:98 src/chage.c:105 src/chage.c:541
@@ -126,11 +122,8 @@ msgstr "%s: Fișier non-text.\n"
 
 #: lib/commonio.c:1012 lib/commonio.c:1117
 #, c-format
-msgid ""
-"Multiple entries named '%s' in %s. Please fix this with pwck or grpck.\n"
-msgstr ""
-"Multiple intrări numite „%s” în %s. Remediați acest lucru cu «pwck» sau "
-"«grpck».\n"
+msgid "Multiple entries named '%s' in %s. Please fix this with pwck or grpck.\n"
+msgstr "Multiple intrări numite „%s” în %s. Remediați acest lucru cu «pwck» sau «grpck».\n"
 
 #: lib/copydir.c:109
 #, c-format
@@ -167,12 +160,8 @@ msgstr[2] ""
 
 #: lib/find_new_gid.c:62
 #, c-format
-msgid ""
-"%s: Invalid configuration: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX "
-"(%lu)\n"
-msgstr ""
-"%s: Configurație nevalidă: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX "
-"(%lu)\n"
+msgid "%s: Invalid configuration: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX (%lu)\n"
+msgstr "%s: Configurație nevalidă: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX (%lu)\n"
 
 #: lib/find_new_gid.c:92
 #, c-format
@@ -182,129 +171,82 @@ msgstr "%s: Configurație nevalidă: GID_MIN (%lu), GID_MAX (%lu)\n"
 #: lib/find_new_gid.c:214
 #, c-format
 msgid "%s: Encountered error attempting to use preferred GID: %s\n"
-msgstr ""
-"%s: A apărut o eroare la încercarea de a folosi identificatorul de grup "
-"preferat: %s\n"
+msgstr "%s: A apărut o eroare la încercarea de a folosi identificatorul de grup preferat: %s\n"
 
 #: lib/find_new_gid.c:243 lib/find_new_uid.c:242 src/usermod.c:375
-#, fuzzy, c-format
+#, c-format
 msgid "%s: failed to allocate memory"
-msgstr "eşuare în schimbarea proprietarului căsuţei poştale"
+msgstr "%s: alocarea memoriei a eșuat"
 
 #: lib/find_new_gid.c:325 lib/find_new_gid.c:371
 #, c-format
-msgid ""
-"%s: Can't get unique system GID (%s). Suppressing additional messages.\n"
-msgstr ""
-"%s: Nu se poate obține un GID de sistem unic (%s). Se suprimă mesajele "
-"adiționale.\n"
+msgid "%s: Can't get unique system GID (%s). Suppressing additional messages.\n"
+msgstr "%s: Nu se poate obține un GID de sistem unic (%s). Se suprimă mesajele adiționale.\n"
 
 #: lib/find_new_gid.c:434 lib/find_new_gid.c:480
 #, c-format
 msgid "%s: Can't get unique GID (%s). Suppressing additional messages.\n"
-msgstr ""
-"%s: Nu se poate obține un GID unic (%s). Se suprimă mesajele adiționale.\n"
+msgstr "%s: Nu se poate obține un GID unic (%s). Se suprimă mesajele adiționale.\n"
 
 #: lib/find_new_gid.c:499
 #, c-format
 msgid "%s: Can't get unique GID (no more available GIDs)\n"
-msgstr ""
-"%s: Nu se poate obține un GID unic (nu mai există GID-uri disponibile).\n"
+msgstr "%s: Nu se poate obține un GID unic (nu mai există GID-uri disponibile).\n"
 
 #: lib/find_new_sub_gids.c:78
 #, c-format
-msgid ""
-"%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic "
-"subordinate GIDs\n"
-msgstr ""
-"%s: UID-ul %ju este mai mic decât UID_MIN %lu; nu se pot calcula GID-urile "
-"subordonate deterministe\n"
+msgid "%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic subordinate GIDs\n"
+msgstr "%s: UID-ul %ju este mai mic decât UID_MIN %lu; nu se pot calcula GID-urile subordonate deterministe\n"
 
 #: lib/find_new_sub_gids.c:87
 #, c-format
-msgid ""
-"%s: Invalid configuration: SUB_GID_MIN (%lu), SUB_GID_MAX (%lu), "
-"SUB_GID_COUNT (%lu)\n"
-msgstr ""
-"%s: Configurație nevalidă: SUB_GID_MIN (%lu), SUB_GID_MAX (%lu), "
-"SUB_GID_COUNT (%lu)\n"
+msgid "%s: Invalid configuration: SUB_GID_MIN (%lu), SUB_GID_MAX (%lu), SUB_GID_COUNT (%lu)\n"
+msgstr "%s: Configurație nevalidă: SUB_GID_MIN (%lu), SUB_GID_MAX (%lu), SUB_GID_COUNT (%lu)\n"
 
 #: lib/find_new_sub_gids.c:96
 #, c-format
 msgid "%s: SUB_GID range [%lu, %lu] is too large to represent\n"
-msgstr ""
-"%s: Intervalul SUB_GID [%lu, %lu] este prea mare pentru a putea fi "
-"reprezentat\n"
+msgstr "%s: Intervalul SUB_GID [%lu, %lu] este prea mare pentru a putea fi reprezentat\n"
 
 #: lib/find_new_sub_gids.c:105
 #, c-format
-msgid ""
-"%s: Not enough space for any subordinate GIDs (SUB_GID_MIN=%lu, "
-"SUB_GID_MAX=%lu, SUB_GID_COUNT=%lu)\n"
-msgstr ""
-"%s: Spațiu insuficient pentru orice GID-uri subordonate (SUB_GID_MIN=%lu, "
-"SUB_GID_MAX=%lu, SUB_GID_COUNT=%lu)\n"
+msgid "%s: Not enough space for any subordinate GIDs (SUB_GID_MIN=%lu, SUB_GID_MAX=%lu, SUB_GID_COUNT=%lu)\n"
+msgstr "%s: Spațiu insuficient pentru orice GID-uri subordonate (SUB_GID_MIN=%lu, SUB_GID_MAX=%lu, SUB_GID_COUNT=%lu)\n"
 
 #: lib/find_new_sub_gids.c:122
 #, c-format
-msgid ""
-"%s: Deterministic subordinate GID range for UID %ju exceeds SUB_GID_MAX "
-"(%lu)\n"
-msgstr ""
-"%s: Intervalul determinist de GID-uri subordonate pentru UID-ul %ju "
-"depășește SUB_GID_MAX (%lu)\n"
+msgid "%s: Deterministic subordinate GID range for UID %ju exceeds SUB_GID_MAX (%lu)\n"
+msgstr "%s: Intervalul determinist de GID-uri subordonate pentru UID-ul %ju depășește SUB_GID_MAX (%lu)\n"
 
 #: lib/find_new_sub_uids.c:78
 #, c-format
-msgid ""
-"%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic "
-"subordinate UIDs\n"
-msgstr ""
-"%s: UID-ul %ju este mai mic decât UID_MIN %lu; nu se pot calcula UID-urile "
-"subordonate deterministe\n"
+msgid "%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic subordinate UIDs\n"
+msgstr "%s: UID-ul %ju este mai mic decât UID_MIN %lu; nu se pot calcula UID-urile subordonate deterministe\n"
 
 #: lib/find_new_sub_uids.c:87
 #, c-format
-msgid ""
-"%s: Invalid configuration: SUB_UID_MIN (%lu), SUB_UID_MAX (%lu), "
-"SUB_UID_COUNT (%lu)\n"
-msgstr ""
-"%s: Configurație nevalidă: SUB_UID_MIN (%lu), SUB_UID_MAX (%lu), "
-"SUB_UID_COUNT (%lu)\n"
+msgid "%s: Invalid configuration: SUB_UID_MIN (%lu), SUB_UID_MAX (%lu), SUB_UID_COUNT (%lu)\n"
+msgstr "%s: Configurație nevalidă: SUB_UID_MIN (%lu), SUB_UID_MAX (%lu), SUB_UID_COUNT (%lu)\n"
 
 #: lib/find_new_sub_uids.c:96
 #, c-format
 msgid "%s: SUB_UID range [%lu, %lu] is too large to represent\n"
-msgstr ""
-"%s: Intervalul SUB_UID [%lu, %lu] este prea mare pentru a putea fi "
-"reprezentat\n"
+msgstr "%s: Intervalul SUB_UID [%lu, %lu] este prea mare pentru a putea fi reprezentat\n"
 
 #: lib/find_new_sub_uids.c:105
 #, c-format
-msgid ""
-"%s: Not enough space for any subordinate UIDs (SUB_UID_MIN=%lu, "
-"SUB_UID_MAX=%lu, SUB_UID_COUNT=%lu)\n"
-msgstr ""
-"%s: Spațiu insuficient pentru orice UID-uri subordonate (SUB_UID_MIN=%lu, "
-"SUB_UID_MAX=%lu, SUB_UID_COUNT=%lu)\n"
+msgid "%s: Not enough space for any subordinate UIDs (SUB_UID_MIN=%lu, SUB_UID_MAX=%lu, SUB_UID_COUNT=%lu)\n"
+msgstr "%s: Spațiu insuficient pentru orice UID-uri subordonate (SUB_UID_MIN=%lu, SUB_UID_MAX=%lu, SUB_UID_COUNT=%lu)\n"
 
 #: lib/find_new_sub_uids.c:122
 #, c-format
-msgid ""
-"%s: Deterministic subordinate UID range for UID %ju exceeds SUB_UID_MAX "
-"(%lu)\n"
-msgstr ""
-"%s: Intervalul determinist de UID-uri subordonate pentru UID-ul %ju "
-"depășește SUB_UID_MAX (%lu)\n"
+msgid "%s: Deterministic subordinate UID range for UID %ju exceeds SUB_UID_MAX (%lu)\n"
+msgstr "%s: Intervalul determinist de UID-uri subordonate pentru UID-ul %ju depășește SUB_UID_MAX (%lu)\n"
 
 #: lib/find_new_uid.c:61
 #, c-format
-msgid ""
-"%s: Invalid configuration: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX "
-"(%lu)\n"
-msgstr ""
-"%s: Configurație nevalidă: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX "
-"(%lu)\n"
+msgid "%s: Invalid configuration: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX (%lu)\n"
+msgstr "%s: Configurație nevalidă: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX (%lu)\n"
 
 #: lib/find_new_uid.c:91
 #, c-format
@@ -314,29 +256,22 @@ msgstr "%s: Configurație nevalidă: UID_MIN (%lu), UID_MAX (%lu)\n"
 #: lib/find_new_uid.c:213
 #, c-format
 msgid "%s: Encountered error attempting to use preferred UID: %s\n"
-msgstr ""
-"%s: A apărut o eroare la încercarea de a utiliza identificatorul de "
-"utilizator preferat: %s\n"
+msgstr "%s: A apărut o eroare la încercarea de a utiliza identificatorul de utilizator preferat: %s\n"
 
 #: lib/find_new_uid.c:324 lib/find_new_uid.c:370
 #, c-format
-msgid ""
-"%s: Can't get unique system UID (%s). Suppressing additional messages.\n"
-msgstr ""
-"%s: Nu se poate obține un UID de sistem unic (%s). Se suprimă mesajele "
-"adiționale\n"
+msgid "%s: Can't get unique system UID (%s). Suppressing additional messages.\n"
+msgstr "%s: Nu se poate obține un UID de sistem unic (%s). Se suprimă mesajele adiționale\n"
 
 #: lib/find_new_uid.c:433 lib/find_new_uid.c:479
 #, c-format
 msgid "%s: Can't get unique UID (%s). Suppressing additional messages.\n"
-msgstr ""
-"%s: Nu se poate obține un UID unic (%s). Se suprimă mesajele adiționale\n"
+msgstr "%s: Nu se poate obține un UID unic (%s). Se suprimă mesajele adiționale\n"
 
 #: lib/find_new_uid.c:498
 #, c-format
 msgid "%s: Can't get unique UID (no more available UIDs)\n"
-msgstr ""
-"%s: Nu se poate obține un UID unic (nu mai există UID-uri disponibile).\n"
+msgstr "%s: Nu se poate obține un UID unic (nu mai există UID-uri disponibile).\n"
 
 #: lib/getdef.c:264 lib/getdef.c:298 lib/getdef.c:331 lib/getdef.c:363
 #, c-format
@@ -350,8 +285,7 @@ msgstr "Nu se poate aloca spațiu pentru informațiile de configurare.\n"
 #: lib/getdef.c:444
 #, c-format
 msgid "configuration error - unknown item '%s' (notify administrator)\n"
-msgstr ""
-"eroare de configurare - element necunoscut „%s” (anunțați administratorul)\n"
+msgstr "eroare de configurare - element necunoscut „%s” (anunțați administratorul)\n"
 
 #: lib/idmapping.c:51
 #, c-format
@@ -389,22 +323,19 @@ msgid "%s: seprintf failed!\n"
 msgstr "%s: seprintf() a eșuat!\n"
 
 #: lib/idmapping.c:213
-#, fuzzy, c-format
-#| msgid "%s: open of %s failed: %s\n"
+#, c-format
 msgid "%s: open of %s failed"
-msgstr "%s: deschiderea lui %s a eșuat: %s\n"
+msgstr "%s: deschiderea lui %s a eșuat"
 
 #: lib/idmapping.c:218
-#, fuzzy, c-format
-#| msgid "%s: write to %s failed: %s\n"
+#, c-format
 msgid "%s: write to %s failed"
-msgstr "%s: scrierea în %s a eșuat: %s\n"
+msgstr "%s: scrierea în %s a eșuat"
 
 #: lib/idmapping.c:223
-#, fuzzy, c-format
-#| msgid "%s: closing %s failed: %s\n"
+#, c-format
 msgid "%s: closing %s failed"
-msgstr "%s: închiderea %s a eșuat: %s\n"
+msgstr "%s: închiderea %s a eșuat"
 
 #: lib/limits.c:463
 msgid "Too many logins.\n"
@@ -538,10 +469,9 @@ msgid "%s: option '%s' requires an argument\n"
 msgstr "%s: opțiunea „%s” necesită un argument\n"
 
 #: lib/root_flag.c:78 src/chage.c:728
-#, fuzzy, c-format
-#| msgid "failed to drop privileges"
+#, c-format
 msgid "%s: failed to drop privileges"
-msgstr "abandonarea privilegiilor a eșuat"
+msgstr "%s: abandonarea privilegiilor a eșuat"
 
 #: lib/root_flag.c:85
 #, c-format
@@ -549,55 +479,42 @@ msgid "%s: invalid chroot path '%s', only absolute paths are supported.\n"
 msgstr "%s: rută chroot nevalidă „%s”, sunt acceptate numai rute absolute.\n"
 
 #: lib/root_flag.c:91
-#, fuzzy, c-format
-#| msgid "%s: cannot access chroot directory %s: %s\n"
+#, c-format
 msgid "%s: cannot access chroot directory %s"
-msgstr "%s: nu se poate accesa directorul chroot %s: %s\n"
+msgstr "%s: nu se poate accesa directorul chroot %s"
 
 #: lib/root_flag.c:97
-#, fuzzy, c-format
-#| msgid "%s: unable to chroot to directory %s: %s\n"
+#, c-format
 msgid "%s: unable to chroot to directory %s"
-msgstr "%s: nu se poate executa «chroot» în directorul %s: %s\n"
+msgstr "%s: nu se poate executa «chroot» în directorul %s"
 
 #: lib/root_flag.c:103
-#, fuzzy, c-format
-#| msgid "%s: cannot chdir in chroot directory %s: %s\n"
+#, c-format
 msgid "%s: cannot chdir in chroot directory %s"
-msgstr "%s: nu se poate efectua «chdir» în directorul de chroot %s: %s\n"
+msgstr "%s: nu se poate efectua «chdir» în directorul de chroot %s"
 
 #: lib/salt.c:400
-#, fuzzy, c-format
-#| msgid ""
-#| "Invalid ENCRYPT_METHOD value: '%s'.\n"
-#| "Defaulting to DES.\n"
+#, c-format
 msgid ""
 "Invalid ENCRYPT_METHOD value: '%s'.\n"
 "Defaulting to SHA512.\n"
 msgstr ""
 "Valoare ENCRYPT_METHOD nevalidă: „%s”.\n"
-"Se utilizează valoarea implicită DES.\n"
+"Se utilizează valoarea implicită SHA512.\n"
 
 #: lib/salt.c:415
 #, c-format
-msgid ""
-"Unable to generate a salt from setting \"%s\", check your settings in "
-"ENCRYPT_METHOD and the corresponding configuration for your selected hash "
-"method.\n"
-msgstr ""
-"Nu s-a putut crea baza aleatorie din parametrul „%s”, verificați parametrii "
-"din ENCRYPT_METHOD și configurația corespunzătoare pentru metoda de generare "
-"a sumelor de control selectată.\n"
+msgid "Unable to generate a salt from setting \"%s\", check your settings in ENCRYPT_METHOD and the corresponding configuration for your selected hash method.\n"
+msgstr "Nu s-a putut crea baza aleatorie din parametrul „%s”, verificați parametrii din ENCRYPT_METHOD și configurația corespunzătoare pentru metoda de generare a sumelor de control selectată.\n"
 
 #: lib/selinux.c:141
 msgid "Cannot open audit interface.\n"
 msgstr "Nu se poate deschide interfața de auditare.\n"
 
 #: lib/selinux.c:195
-#, fuzzy, c-format
-#| msgid "%s: can not get previous SELinux process context: %s\n"
+#, c-format
 msgid "%s: can not get previous SELinux process context"
-msgstr "%s: nu se poate obține contextul procesului SELinux anterior: %s\n"
+msgstr "%s: nu se poate obține contextul procesului SELinux anterior"
 
 #: lib/semanage.c:47
 #, c-format
@@ -687,14 +604,12 @@ msgstr "Nu se poate verifica utilizatorul SELinux\n"
 #: lib/semanage.c:258
 #, c-format
 msgid "Cannot modify SELinux user mapping\n"
-msgstr ""
-"Nu se poate modifica asocierea de autentificare a utilizatorului SELinux\n"
+msgstr "Nu se poate modifica asocierea de autentificare a utilizatorului SELinux\n"
 
 #: lib/semanage.c:266
 #, c-format
 msgid "Cannot add SELinux user mapping\n"
-msgstr ""
-"Nu se poate adăuga asocierea de autentificare a utilizatorului SELinux\n"
+msgstr "Nu se poate adăuga asocierea de autentificare a utilizatorului SELinux\n"
 
 #: lib/semanage.c:274 lib/semanage.c:353
 #, c-format
@@ -704,16 +619,12 @@ msgstr "Nu se poate efectua tranzacția SELinux\n"
 #: lib/semanage.c:321
 #, c-format
 msgid "Login mapping for %s is not defined, OK if default mapping was used\n"
-msgstr ""
-"Asocierea de autentificare pentru %s nu este definită, Ok dacă a fost "
-"utilizată asocierea implicită\n"
+msgstr "Asocierea de autentificare pentru %s nu este definită, Ok dacă a fost utilizată asocierea implicită\n"
 
 #: lib/semanage.c:336
 #, c-format
 msgid "Login mapping for %s is defined in policy, cannot be deleted\n"
-msgstr ""
-"Asocierea de autentificare pentru %s este definită în politică, nu poate fi "
-"ștearsă\n"
+msgstr "Asocierea de autentificare pentru %s este definită în politică, nu poate fi ștearsă\n"
 
 #: lib/semanage.c:345
 #, c-format
@@ -756,10 +667,9 @@ msgstr "%s: nu mai este memorie\n"
 
 #: lib/tcbfuncs.c:105 lib/tcbfuncs.c:186 lib/tcbfuncs.c:300 lib/tcbfuncs.c:462
 #: lib/tcbfuncs.c:539
-#, fuzzy, c-format
-#| msgid "%s: Cannot stat %s: %s\n"
+#, c-format
 msgid "%s: Cannot stat %s"
-msgstr "%s: Nu se poate obține starea lui %s: %s\n"
+msgstr "%s: nu se poate obține starea lui %s"
 
 #: lib/tcbfuncs.c:120
 #, c-format
@@ -767,66 +677,56 @@ msgid "%s: %s is neither a directory, nor a symlink.\n"
 msgstr "%s: %s nu este nici un director, nici o legătură simbolică.\n"
 
 #: lib/tcbfuncs.c:126
-#, fuzzy, c-format
-#| msgid "%s: Cannot read symbolic link %s: %s\n"
+#, c-format
 msgid "%s: Cannot read symbolic link %s"
-msgstr "%s: Nu se poate citi legătura simbolică %s: %s\n"
+msgstr "%s: nu se poate citi legătura simbolică %s"
 
 #: lib/tcbfuncs.c:198
-#, fuzzy, c-format
-#| msgid "%s: cannot create directory %s\n"
+#, c-format
 msgid "%s: Cannot create directory %s"
-msgstr "%s: nu se poate crea directorul %s\n"
+msgstr "%s: nu se poate crea directorul %s"
 
 #: lib/tcbfuncs.c:203 lib/tcbfuncs.c:496 lib/tcbfuncs.c:510 lib/tcbfuncs.c:573
 #: lib/tcbfuncs.c:583
-#, fuzzy, c-format
-#| msgid "%s: Cannot change owner of %s: %s\n"
+#, c-format
 msgid "%s: Cannot change owner of %s"
-msgstr "%s: Nu se poate schimba proprietarul lui %s: %s\n"
+msgstr "%s: nu se poate schimba proprietarul lui %s"
 
 #: lib/tcbfuncs.c:208 lib/tcbfuncs.c:472 lib/tcbfuncs.c:501 lib/tcbfuncs.c:515
 #: lib/tcbfuncs.c:578 lib/tcbfuncs.c:588
-#, fuzzy, c-format
-#| msgid "%s: Cannot change mode of %s: %s\n"
+#, c-format
 msgid "%s: Cannot change mode of %s"
-msgstr "%s: Nu se poate schimba modul (permisiunile) pentru %s: %s\n"
+msgstr "%s: nu se poate schimba modul (permisiunile) pentru %s"
 
 #: lib/tcbfuncs.c:267
-#, fuzzy, c-format
-#| msgid "%s: Cannot remove directory %s: %s\n"
+#, c-format
 msgid "%s: Cannot remove directory %s"
-msgstr "%s: Nu se poate elimina directorul %s: %s\n"
+msgstr "%s: nu se poate elimina directorul %s"
 
 #: lib/tcbfuncs.c:326
-#, fuzzy, c-format
-#| msgid "%s: Cannot rename %s to %s: %s\n"
+#, c-format
 msgid "%s: Cannot rename %s to %s"
-msgstr "%s: Nu se poate redenumi %s în %s: %s\n"
+msgstr "%s: nu se poate redenumi %s în %s"
 
 #: lib/tcbfuncs.c:334
-#, fuzzy, c-format
-#| msgid "%s: Cannot remove %s: %s\n"
+#, c-format
 msgid "%s: Cannot remove %s"
-msgstr "%s: Nu se poate elimina %s: %s\n"
+msgstr "%s: nu se poate elimina %s"
 
 #: lib/tcbfuncs.c:348
-#, fuzzy, c-format
-#| msgid "%s: Cannot create symbolic link %s: %s\n"
+#, c-format
 msgid "%s: Cannot create symbolic link %s"
-msgstr "%s: Nu se poate crea legătura simbolică %s: %s\n"
+msgstr "%s: nu se poate crea legătura simbolică %s"
 
 #: lib/tcbfuncs.c:467
-#, fuzzy, c-format
-#| msgid "%s: Cannot change owners of %s: %s\n"
+#, c-format
 msgid "%s: Cannot change owners of %s"
-msgstr "%s: Nu se pot schimba proprietarii de %s: %s\n"
+msgstr "%s: nu se pot schimba proprietarii de %s"
 
 #: lib/tcbfuncs.c:478
-#, fuzzy, c-format
-#| msgid "%s: Cannot lstat %s: %s\n"
+#, c-format
 msgid "%s: Cannot lstat %s"
-msgstr "%s: Nu se poate obține starea legăturii %s: %s\n"
+msgstr "%s: nu se poate obține starea legăturii %s"
 
 #: lib/tcbfuncs.c:483
 #, c-format
@@ -839,15 +739,13 @@ msgid ""
 "%s: Emergency: %s's tcb shadow is not a regular file with st_nlink=1.\n"
 "The account is left locked.\n"
 msgstr ""
-"%s: Urgență: fișierul shadow tcb al lui %s nu este un fișier obișnuit cu "
-"st_nlink=1.\n"
+"%s: Urgență: fișierul shadow tcb al lui %s nu este un fișier obișnuit cu st_nlink=1.\n"
 "Contul rămâne blocat.\n"
 
 #: lib/tcbfuncs.c:568 src/faillog.c:631
-#, fuzzy, c-format
-#| msgid "%s: cannot open %s\n"
+#, c-format
 msgid "%s: Cannot open %s"
-msgstr "%s: nu se poate deschide %s\n"
+msgstr "%s: nu se poate deschide %s"
 
 #: lib/user_busy.c:84
 #, c-format
@@ -879,16 +777,13 @@ msgstr ""
 "Opțiuni:\n"
 
 #: src/chage.c:135
-msgid ""
-"  -d, --lastday LAST_DAY        set date of last password change to "
-"LAST_DAY\n"
+msgid "  -d, --lastday LAST_DAY        set date of last password change to LAST_DAY\n"
 msgstr ""
 "  -d, --lastday ULTIMA_ZI       stabilește ultima schimbare de parolă\n"
 "                                la ULTIMA_ZI\n"
 
 #: src/chage.c:136
-msgid ""
-"  -E, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
+msgid "  -E, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
 msgstr ""
 "  -E, --expiredate DATA_EXPIRARE\n"
 "                                stabilește data expirării contului la\n"
@@ -901,14 +796,12 @@ msgstr ""
 #: src/pwconv.c:118 src/pwunconv.c:78 src/su.c:452 src/useradd.c:917
 #: src/userdel.c:149 src/usermod.c:435 src/vipw.c:92
 msgid "  -h, --help                    display this help message and exit\n"
-msgstr ""
-"  -h, --help                    afișează acest mesaj de ajutor și iese\n"
+msgstr "  -h, --help                    afișează acest mesaj de ajutor și iese\n"
 
 #: src/chage.c:138
 msgid "  -i, --iso8601                 use YYYY-MM-DD when printing dates\n"
 msgstr ""
-"  -i, --iso8601                 utilizează formatul „AAAA-LL-ZZ” la "
-"afișarea\n"
+"  -i, --iso8601                 utilizează formatul „AAAA-LL-ZZ” la afișarea\n"
 "                                datelor\n"
 
 #: src/chage.c:139
@@ -923,8 +816,7 @@ msgstr ""
 #: src/chage.c:141
 msgid "  -l, --list                    show account aging information\n"
 msgstr ""
-"  -l, --list                    afișează informații despre datele de "
-"vechime\n"
+"  -l, --list                    afișează informații despre datele de vechime\n"
 "                                ale contului\n"
 
 #: src/chage.c:142
@@ -942,29 +834,22 @@ msgstr ""
 #: src/pwconv.c:119 src/pwunconv.c:79 src/useradd.c:932 src/userdel.c:151
 #: src/usermod.c:446 src/vipw.c:95
 msgid "  -R, --root CHROOT_DIR         directory to chroot into\n"
-msgstr ""
-"  -R, --root DIR_CHROOT         stabilește directorul în care se face "
-"chroot\n"
+msgstr "  -R, --root DIR_CHROOT         stabilește directorul în care se face chroot\n"
 
 #: src/chage.c:145 src/chpasswd.c:131 src/groupadd.c:120 src/passwd.c:168
 msgid "  -P, --prefix PREFIX_DIR       directory prefix\n"
-msgstr ""
-"  -P, --prefix DIR_PREFIX       directorul prefix al fișierelor de "
-"configurare\n"
+msgstr "  -P, --prefix DIR_PREFIX       directorul prefix al fișierelor de configurare\n"
 
 #: src/chage.c:146
-msgid ""
-"  -W, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
+msgid "  -W, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
 msgstr ""
 "  -W, --warndays AVERTIZARE_ZILE\n"
-"                                stabilește numărul de zile de avertizare "
-"pentru\n"
+"                                stabilește numărul de zile de avertizare pentru\n"
 "                                expirare, la AVERTIZARE_ZILE\n"
 
 #: src/chage.c:164 src/chfn.c:181 src/chsh.c:126
 msgid "Enter the new value, or press ENTER for the default"
-msgstr ""
-"Introduceți noua valoare, sau apăsați tasta «ENTER» pentru cea implicită"
+msgstr "Introduceți noua valoare, sau apăsați tasta «ENTER» pentru cea implicită"
 
 #: src/chage.c:168
 msgid "Maximum Password Age"
@@ -1152,8 +1037,7 @@ msgstr ""
 
 #: src/chfn.c:112
 msgid "  -f, --full-name FULL_NAME     change user's full name\n"
-msgstr ""
-"  -f, --full-name NUME_COMPLET  modifică numele complet al utilizatorului\n"
+msgstr "  -f, --full-name NUME_COMPLET  modifică numele complet al utilizatorului\n"
 
 #: src/chfn.c:113
 msgid "  -h, --home-phone HOME_PHONE   change user's home phone number\n"
@@ -1163,19 +1047,15 @@ msgstr ""
 
 #: src/chfn.c:114
 msgid "  -o, --other OTHER_INFO        change user's other GECOS information\n"
-msgstr ""
-"  -o, --other ALTE_INFO         modifică alte informații GECOS ale "
-"utilizatorului\n"
+msgstr "  -o, --other ALTE_INFO         modifică alte informații GECOS ale utilizatorului\n"
 
 #: src/chfn.c:115
 msgid "  -r, --room ROOM_NUMBER        change user's room number\n"
-msgstr ""
-"  -r, --room NUMĂR_CAMERĂ       modifică numărul camerei utilizatorului\n"
+msgstr "  -r, --room NUMĂR_CAMERĂ       modifică numărul camerei utilizatorului\n"
 
 #: src/chfn.c:117
 msgid "  -u, --help                    display this help message and exit\n"
-msgstr ""
-"  -u, --help                    afișează acest mesaj de ajutor și iese\n"
+msgstr "  -u, --help                    afișează acest mesaj de ajutor și iese\n"
 
 #: src/chfn.c:118
 msgid "  -w, --work-phone WORK_PHONE   change user's office phone number\n"
@@ -1314,8 +1194,7 @@ msgid ""
 "  -s, --sha-rounds              number of rounds for the SHA, BCRYPT\n"
 "                                or YESCRYPT crypt algorithms\n"
 msgstr ""
-"  -s, --sha-rounds              numărul de runde pentru algoritmii de "
-"criptare\n"
+"  -s, --sha-rounds              numărul de runde pentru algoritmii de criptare\n"
 "                                SHA, BCRYPT sau YESCRYPT\n"
 
 #: src/chgpasswd.c:174
@@ -1352,11 +1231,9 @@ msgstr "%s: linia %jd: lipsește noua parolă\n"
 
 #: src/chgpasswd.c:423 src/chpasswd.c:480 src/gpasswd.c:831 src/newusers.c:441
 #: src/newusers.c:512 src/newusers.c:562 src/passwd.c:331
-#, fuzzy, c-format
-#| msgid "%s: failed to crypt password with salt '%s': %s\n"
+#, c-format
 msgid "%s: failed to crypt password with salt '%s'"
-msgstr ""
-"%s: nu s-a reușit să se cripteze parola cu baza aleatorie „salt” „%s”: %s\n"
+msgstr "%s: nu s-a reușit să se cripteze parola cu baza aleatorie „salt” „%s”"
 
 #: src/chgpasswd.c:435
 #, c-format
@@ -1382,9 +1259,7 @@ msgstr "%s: (linia %jd, utilizatorul %s) parola nu a fost schimbată\n"
 #: src/chpasswd.c:466
 #, c-format
 msgid "%s: (line %jd, user %s) invalid password hash\n"
-msgstr ""
-"%s: (linia %jd, utilizatorul %s) suma de control (hash) a parolei nu este "
-"validă\n"
+msgstr "%s: (linia %jd, utilizatorul %s) suma de control (hash) a parolei nu este validă\n"
 
 #: src/chpasswd.c:492
 #, c-format
@@ -1453,35 +1328,25 @@ msgstr ""
 "                                toți utilizatorii\n"
 
 #: src/faillog.c:82
-msgid ""
-"  -l, --lock-secs SEC           after failed login lock account for SEC "
-"seconds\n"
+msgid "  -l, --lock-secs SEC           after failed login lock account for SEC seconds\n"
 msgstr ""
-"  -l, --lock-secs SEC           după o autentificare eșuată blochează "
-"contul\n"
+"  -l, --lock-secs SEC           după o autentificare eșuată blochează contul\n"
 "                                timp de SEC secunde\n"
 
 #: src/faillog.c:83
-msgid ""
-"  -m, --maximum MAX             set maximum failed login counters to MAX\n"
+msgid "  -m, --maximum MAX             set maximum failed login counters to MAX\n"
 msgstr ""
-"  -m, --maximum MAX             stabilește contoarele maxime de "
-"autentificare\n"
+"  -m, --maximum MAX             stabilește contoarele maxime de autentificare\n"
 "                                eșuată la MAX\n"
 
 #: src/faillog.c:84
 msgid "  -r, --reset                   reset the counters of login failures\n"
-msgstr ""
-"  -r, --reset                   reinițiază contoarele de eșecuri la "
-"autentificare\n"
+msgstr "  -r, --reset                   reinițiază contoarele de eșecuri la autentificare\n"
 
 #: src/faillog.c:86
-msgid ""
-"  -t, --time DAYS               display faillog records more recent than "
-"DAYS\n"
+msgid "  -t, --time DAYS               display faillog records more recent than DAYS\n"
 msgstr ""
-"  -t, --time ZILE               afișează înregistrările «faillog» mai "
-"recente\n"
+"  -t, --time ZILE               afișează înregistrările «faillog» mai recente\n"
 "                                decât ZILE\n"
 
 #: src/faillog.c:87
@@ -1492,10 +1357,8 @@ msgid ""
 msgstr ""
 "  -u, --user UTILIZATOR/INTERVAL_UID-uri\n"
 "                                afișează înregistrarea faillog sau menține\n"
-"                                contoarele de eșecuri și limitele (dacă "
-"este\n"
-"                                utilizată cu „-r”, „-m” sau „-l”) numai "
-"pentru\n"
+"                                contoarele de eșecuri și limitele (dacă este\n"
+"                                utilizată cu „-r”, „-m” sau „-l”) numai pentru\n"
 "                                UTILIZATORII specificați\n"
 
 #: src/faillog.c:104 src/faillog.c:119 src/lastlog.c:125
@@ -1520,9 +1383,7 @@ msgstr " [%lds blocări]"
 #: src/faillog.c:252
 #, c-format
 msgid "%s: Failed to reset fail count for UID %lu\n"
-msgstr ""
-"%s: Operația de reinițiere a contorului de eșecuri pentru UID-ul %lu a "
-"eșuat\n"
+msgstr "%s: Operația de reinițiere a contorului de eșecuri pentru UID-ul %lu a eșuat\n"
 
 #: src/faillog.c:347
 #, c-format
@@ -1532,8 +1393,7 @@ msgstr "%s: Operația de stabilire a valorii maxime pentru UID-ul %lu a eșuat\n
 #: src/faillog.c:444
 #, c-format
 msgid "%s: Failed to set locktime for UID %lu\n"
-msgstr ""
-"%s: Nu s-a reușit să se stabilească timpul de blocare pentru UID-ul %lu\n"
+msgstr "%s: Nu s-a reușit să se stabilească timpul de blocare pentru UID-ul %lu\n"
 
 #: src/faillog.c:601 src/lastlog.c:391
 #, c-format
@@ -1546,16 +1406,14 @@ msgid "%s: unexpected argument: %s\n"
 msgstr "%s: argument neașteptat: %s\n"
 
 #: src/faillog.c:637 src/lastlog.c:433
-#, fuzzy, c-format
-#| msgid "%s: Cannot get the size of %s: %s\n"
+#, c-format
 msgid "%s: Cannot get the size of %s"
-msgstr "%s: Nu se poate obține dimensiunea lui %s: %s\n"
+msgstr "%s: nu se poate obține dimensiunea lui %s"
 
 #: src/faillog.c:662
-#, fuzzy, c-format
-#| msgid "%s: Failed to write %s: %s\n"
+#, c-format
 msgid "%s: Failed to write %s"
-msgstr "%s: A eșuat scrierea %s: %s\n"
+msgstr "%s: a eșuat scrierea %s"
 
 #: src/gpasswd.c:128
 #, c-format
@@ -1578,24 +1436,19 @@ msgstr "  -d, --delete UTILIZATOR       elimină UTILIZATORUL din GRUP\n"
 
 #: src/gpasswd.c:135
 msgid "  -Q, --root CHROOT_DIR         directory to chroot into\n"
-msgstr ""
-"  -Q, --root DIR_CHROOT         directorul în care să se facă „chroot”\n"
+msgstr "  -Q, --root DIR_CHROOT         directorul în care să se facă „chroot”\n"
 
 #: src/gpasswd.c:136
 msgid "  -r, --remove-password         remove the GROUP's password\n"
 msgstr "  -r, --remove-password         elimină parola GRUPULUI\n"
 
 #: src/gpasswd.c:137
-msgid ""
-"  -R, --restrict                restrict access to GROUP to its members\n"
-msgstr ""
-"  -R, --restrict                restricționează accesul la GRUP pentru "
-"membrii săi\n"
+msgid "  -R, --restrict                restrict access to GROUP to its members\n"
+msgstr "  -R, --restrict                restricționează accesul la GRUP pentru membrii săi\n"
 
 #: src/gpasswd.c:138
 msgid "  -M, --members USER,...        set the list of members of GROUP\n"
-msgstr ""
-"  -M, --members UTILIZATOR,...  stabilește lista de membri ai GRUPULUI\n"
+msgstr "  -M, --members UTILIZATOR,...  stabilește lista de membri ai GRUPULUI\n"
 
 #: src/gpasswd.c:140
 msgid ""
@@ -1603,8 +1456,7 @@ msgid ""
 "                                set the list of administrators for GROUP\n"
 msgstr ""
 "  -A, --administrators ADMIN,...\n"
-"                                stabilește lista de administratori pentru "
-"GRUP\n"
+"                                stabilește lista de administratori pentru GRUP\n"
 
 #: src/gpasswd.c:142
 msgid "Except for the -A and -M options, the options cannot be combined.\n"
@@ -1684,13 +1536,11 @@ msgstr ""
 
 #: src/groupadd.c:110
 msgid ""
-"  -f, --force                   exit successfully if the group already "
-"exists,\n"
+"  -f, --force                   exit successfully if the group already exists,\n"
 "                                and cancel -g if the GID is already used\n"
 msgstr ""
 "  -f, --force                   iese cu succes dacă grupul există deja,\n"
-"                                și anulează „-g” dacă GID este deja "
-"utilizat\n"
+"                                și anulează „-g” dacă GID este deja utilizat\n"
 
 #: src/groupadd.c:112
 msgid "  -g, --gid GID                 use GID for the new group\n"
@@ -1711,12 +1561,9 @@ msgstr ""
 "                                (non-unic)\n"
 
 #: src/groupadd.c:117
-msgid ""
-"  -p, --password PASSWORD       use this encrypted password for the new "
-"group\n"
+msgid "  -p, --password PASSWORD       use this encrypted password for the new group\n"
 msgstr ""
-"  -p, --password PAROLA         utilizează această parolă criptată pentru "
-"noul\n"
+"  -p, --password PAROLA         utilizează această parolă criptată pentru noul\n"
 "                                grup\n"
 
 #: src/groupadd.c:118
@@ -1728,10 +1575,8 @@ msgid ""
 "  -U, --users USERS             comma-separated list of users to add as\n"
 "\t                         members of this group\n"
 msgstr ""
-"  -U, --users UTILIZATORI       listă de utilizatori separați prin virgule, "
-"care\n"
-"                                urmează să fie adăugați ca membri ai acestui "
-"grup\n"
+"  -U, --users UTILIZATORI       listă de utilizatori separați prin virgule, care\n"
+"                                urmează să fie adăugați ca membri ai acestui grup\n"
 
 #: src/groupadd.c:219 src/groupmod.c:287
 #, c-format
@@ -1745,10 +1590,9 @@ msgstr "%s: „%s” nu este un nume de grup valid\n"
 
 #: src/groupadd.c:374 src/groupadd.c:382 src/newgidmap.c:200
 #: src/newuidmap.c:135
-#, fuzzy, c-format
-#| msgid "%s: cannot open %s\n"
+#, c-format
 msgid "%s: cannot open %s"
-msgstr "%s: nu se poate deschide %s\n"
+msgstr "%s: nu se poate deschide %s"
 
 #: src/groupadd.c:433 src/groupmod.c:440 src/newusers.c:246 src/newusers.c:263
 #, c-format
@@ -1777,17 +1621,13 @@ msgstr "%s: Nu se poate configura serviciul de curățare.\n"
 
 #: src/groupdel.c:87 src/groupmod.c:134 src/useradd.c:933 src/userdel.c:152
 #: src/usermod.c:442
-msgid ""
-"  -P, --prefix PREFIX_DIR       prefix directory where are located the /etc/"
-"* files\n"
+msgid "  -P, --prefix PREFIX_DIR       prefix directory where are located the /etc/* files\n"
 msgstr ""
 "  -P, --prefix DIR_PREFIX       directorul prefix în care sunt localizate\n"
 "                                fișierele „/etc/*”\n"
 
 #: src/groupdel.c:88
-msgid ""
-"  -f, --force                   delete group even if it is the primary group "
-"of a user\n"
+msgid "  -f, --force                   delete group even if it is the primary group of a user\n"
 msgstr ""
 "  -f, --force                   șterge grupul chiar dacă acesta este grupul\n"
 "                                primar al unui utilizator\n"
@@ -1812,53 +1652,37 @@ msgstr "%s: grupul „%s” nu există\n"
 
 #: src/groupmod.c:125
 msgid ""
-"  -a, --append                  append the users mentioned by -U option to "
-"the group \n"
+"  -a, --append                  append the users mentioned by -U option to the group \n"
 "                                without removing existing user members\n"
 msgstr ""
-"  -a, --append                  adaugă utilizatorii menționați de opțiunea „-"
-"U” la\n"
-"                                grup fără a elimina utilizatorii membri "
-"existenți\n"
+"  -a, --append                  adaugă utilizatorii menționați de opțiunea „-U” la\n"
+"                                grup fără a elimina utilizatorii membri existenți\n"
 
 #: src/groupmod.c:127
 msgid "  -g, --gid GID                 change the group ID to GID\n"
-msgstr ""
-"  -g, --gid GID                 schimbă ID-ul grupului în GID-ul furnizat\n"
+msgstr "  -g, --gid GID                 schimbă ID-ul grupului în GID-ul furnizat\n"
 
 #: src/groupmod.c:129
 msgid "  -n, --new-name NEW_GROUP      change the name to NEW_GROUP\n"
-msgstr ""
-"  -n, --new-name GRUP_NOU       schimbă numele actual al grupului în "
-"GRUP_NOU\n"
+msgstr "  -n, --new-name GRUP_NOU       schimbă numele actual al grupului în GRUP_NOU\n"
 
 #: src/groupmod.c:130
-#, fuzzy
-#| msgid ""
-#| "  -o, --non-unique              allow using duplicate (non-unique) UID\n"
-msgid ""
-"  -o, --non-unique              allow using a duplicate (non-unique) GID\n"
-msgstr ""
-"  -o, --non-unique              permite utilizarea unui UID duplicat (non-"
-"unic)\n"
+msgid "  -o, --non-unique              allow using a duplicate (non-unique) GID\n"
+msgstr "  -o, --non-unique              permite utilizarea unui GID duplicat (non-unic)\n"
 
 #: src/groupmod.c:131
 msgid ""
 "  -p, --password PASSWORD       change the password to this (encrypted)\n"
 "                                PASSWORD\n"
-msgstr ""
-"  -p, --password PAROLA         schimbă parola în această parolă (criptată) "
-"PAROLA\n"
+msgstr "  -p, --password PAROLA         schimbă parola în această parolă (criptată) PAROLA\n"
 
 #: src/groupmod.c:135
 msgid ""
 "  -U, --users USERS             comma-separated list of users to add as\n"
 "                                members of this group\n"
 msgstr ""
-"  -U, --users UTILIZATORI       listă de utilizatori separați prin virgule, "
-"care\n"
-"                                urmează să fie adăugați ca membri ai acestui "
-"grup\n"
+"  -U, --users UTILIZATORI       listă de utilizatori separați prin virgule, care\n"
+"                                urmează să fie adăugați ca membri ai acestui grup\n"
 
 #: src/groupmod.c:395 src/newusers.c:288
 #, c-format
@@ -1892,8 +1716,7 @@ msgid ""
 "  -r, --read-only               display errors and warnings\n"
 "                                but do not change files\n"
 msgstr ""
-"  -r, --read-only               afișează erori și avertismente, dar nu "
-"modifică\n"
+"  -r, --read-only               afișează erori și avertismente, dar nu modifică\n"
 "                                fișierele\n"
 
 #: src/grpck.c:155 src/pwck.c:151
@@ -1901,11 +1724,8 @@ msgid "  -s, --sort                    sort entries by UID\n"
 msgstr "  -s, --sort                    sortează intrările după UID\n"
 
 #: src/grpck.c:156
-msgid ""
-"  -S, --silence-warnings        silence controversial/paranoid warnings\n"
-msgstr ""
-"  -S, --silence-warnings        silențiază avertismentele controversate/"
-"paranoice\n"
+msgid "  -S, --silence-warnings        silence controversial/paranoid warnings\n"
+msgstr "  -S, --silence-warnings        silențiază avertismentele controversate/paranoice\n"
 
 #: src/grpck.c:231 src/pwck.c:206
 #, c-format
@@ -1959,11 +1779,8 @@ msgstr "adăugați grupul „%s” în %s? "
 
 #: src/grpck.c:668
 #, c-format
-msgid ""
-"group %s has an entry in %s, but its password field in %s is not set to 'x'\n"
-msgstr ""
-"grupul %s are o intrare în %s, dar câmpul parolei sale din %s nu este "
-"stabilit la „x”\n"
+msgid "group %s has an entry in %s, but its password field in %s is not set to 'x'\n"
+msgstr "grupul %s are o intrare în %s, dar câmpul parolei sale din %s nu este stabilit la „x”\n"
 
 #: src/grpck.c:705
 msgid "invalid shadow group file entry"
@@ -2004,54 +1821,39 @@ msgid "%s: cannot delete %s\n"
 msgstr "%s: nu se poate șterge: %s\n"
 
 #: src/lastlog.c:75
-msgid ""
-"  -b, --before DAYS             print only lastlog records older than DAYS\n"
+msgid "  -b, --before DAYS             print only lastlog records older than DAYS\n"
 msgstr ""
 "  -b, --before ZILE             afișează numai înregistrările «lastlog» mai\n"
 "                                vechi de ZILE\n"
 
 #: src/lastlog.c:76
-msgid ""
-"  -C, --clear                   clear lastlog record of a user (usable only "
-"with -u)\n"
+msgid "  -C, --clear                   clear lastlog record of a user (usable only with -u)\n"
 msgstr ""
-"  -C, --clear                   șterge ultima înregistrare de «lastlog» a "
-"unui\n"
-"                                utilizator (utilizabilă numai cu opțiunea „-"
-"u”)\n"
+"  -C, --clear                   șterge ultima înregistrare de «lastlog» a unui\n"
+"                                utilizator (utilizabilă numai cu opțiunea „-u”)\n"
 
 #: src/lastlog.c:79
-msgid ""
-"  -S, --set                     set lastlog record to current time (usable "
-"only with -u)\n"
+msgid "  -S, --set                     set lastlog record to current time (usable only with -u)\n"
 msgstr ""
-"  -S, --set                     stabilește ultima înregistrare de «lastlog» "
-"la\n"
-"                                ora curentă (utilizabilă numai cu opțiunea „-"
-"u”)\n"
+"  -S, --set                     stabilește ultima înregistrare de «lastlog» la\n"
+"                                ora curentă (utilizabilă numai cu opțiunea „-u”)\n"
 
 #: src/lastlog.c:80
-msgid ""
-"  -t, --time DAYS               print only lastlog records more recent than "
-"DAYS\n"
+msgid "  -t, --time DAYS               print only lastlog records more recent than DAYS\n"
 msgstr ""
 "  -t, --time ZILE               afișează numai înregistrările «lastlog» mai\n"
 "                                recente decât numărul de ZILE specificat\n"
 
 #: src/lastlog.c:81
-msgid ""
-"  -u, --user LOGIN              print lastlog record of the specified LOGIN\n"
+msgid "  -u, --user LOGIN              print lastlog record of the specified LOGIN\n"
 msgstr ""
 "  -u, --user UTILIZATOR         imprimă ultima înregistrare de «lastlog» a\n"
 "                                UTILIZATORULUI specificat\n"
 
 #: src/lastlog.c:82
-msgid ""
-"  -a, --active                  print lastlog excluding '**Never logged "
-"in**' users"
+msgid "  -a, --active                  print lastlog excluding '**Never logged in**' users"
 msgstr ""
-"  -a, --active                  imprimă lastlog excluzând utilizatorii cu "
-"au\n"
+"  -a, --active                  imprimă lastlog excluzând utilizatorii cu au\n"
 "                                marcajul „**Nu s-a autentificat niciodată**”"
 
 #: src/lastlog.c:150
@@ -2103,9 +1905,7 @@ msgstr "%s: Opțiunea „-C” nu poate fi utilizată împreună cu opțiunea �
 #: src/lastlog.c:419
 #, c-format
 msgid "%s: Options -C and -S require option -u to specify the user\n"
-msgstr ""
-"%s: Opțiunile „-C” și „-S” necesită opțiunea „-u” pentru a specifica "
-"utilizatorul\n"
+msgstr "%s: Opțiunile „-C” și „-S” necesită opțiunea „-u” pentru a specifica utilizatorul\n"
 
 #: src/login.c:139
 #, c-format
@@ -2142,12 +1942,12 @@ msgstr ""
 "\n"
 "[Deconectare ocolită -- autentificare permisă pentru root.]"
 
-#: src/login.c:497
+#: src/login.c:499
 #, c-format
 msgid "%s: Cannot possibly work without effective root\n"
 msgstr "%s: Nu se poate lucra fără root efectiv\n"
 
-#: src/login.c:606
+#: src/login.c:608
 #, c-format
 msgid ""
 "\n"
@@ -2156,59 +1956,58 @@ msgstr ""
 "\n"
 "Timpul de autentificare a expirat după %u secunde.\n"
 
-#: src/login.c:619
+#: src/login.c:621
 #, c-format
 msgid "login: PAM Failure, aborting: %s\n"
 msgstr "login: Eșec PAM, se abandonează: %sn\n"
 
-#: src/login.c:649
+#: src/login.c:651
 #, c-format
 msgid "%s login: "
 msgstr "autentificare %s: "
 
-#: src/login.c:651
+#: src/login.c:653
 msgid "login: "
 msgstr "autentificare: "
 
-#: src/login.c:694 src/login.c:737
+#: src/login.c:696 src/login.c:739
 #, c-format
 msgid "Maximum number of tries exceeded (%u)\n"
 msgstr "Numărul maxim de încercări a fost depășit (%u)\n"
 
-#: src/login.c:700
+#: src/login.c:702
 msgid "login: abort requested by PAM\n"
 msgstr "autentificare: renunțare cerută de PAM\n"
 
-#: src/login.c:731 src/login.c:978 src/sulogin.c:174
+#: src/login.c:733 src/login.c:980 src/sulogin.c:174
 msgid "Login incorrect"
 msgstr "Autentificare incorectă"
 
-#: src/login.c:777
+#: src/login.c:779
 #, c-format
 msgid "Cannot find user (%s)\n"
 msgstr "Nu se poate găsii utilizatorul (%s)\n"
 
-#: src/login.c:1090 src/newgrp.c:297
-#, fuzzy, c-format
-#| msgid "%s: failure forking: %s"
+#: src/login.c:1094 src/newgrp.c:297
+#, c-format
 msgid "%s: failure forking"
-msgstr "%s: eșuare la bifurcare: %s"
+msgstr "%s: eșuare la bifurcare"
 
-#: src/login.c:1111
+#: src/login.c:1115
 #, c-format
 msgid "TIOCSCTTY failed on %s"
 msgstr "TIOCSCTTY a eșuat la %s"
 
-#: src/login.c:1185
+#: src/login.c:1189
 msgid "Warning: login re-enabled after temporary lockout."
 msgstr "Avertisment: autentificarea a fost reactivată după blocarea temporară."
 
-#: src/login.c:1201
+#: src/login.c:1205
 #, c-format
 msgid "Last login: %s on %s"
 msgstr "Ultima autentificare: %s în %s"
 
-#: src/login.c:1205
+#: src/login.c:1209
 #, c-format
 msgid " from %.*s"
 msgstr " de la %.*s"
@@ -2219,15 +2018,9 @@ msgid "%s: gid range [%lu-%lu) -> [%lu-%lu) not allowed\n"
 msgstr "%s: intervalul gid [%lu-%lu) -> [%lu-%lu) nu este permis\n"
 
 #: src/newgidmap.c:77
-#, fuzzy, c-format
-#| msgid ""
-#| "usage: %s [<pid|fd:<pidfd>] <gid> <lowergid> <count> [ <gid> <lowergid> "
-#| "<count> ] ... \n"
-msgid ""
-"usage: %s <pid> <gid> <lowergid> <count> [ <gid> <lowergid> <count> ] ... \n"
-msgstr ""
-"utilizare: %s [<pid|fd:<pidfd>] <gid> <gid-inferior> <număr> [ <gid> <gid-"
-"inferior> <număr> ] ... \n"
+#, c-format
+msgid "usage: %s <pid> <gid> <lowergid> <count> [ <gid> <lowergid> <count> ] ... \n"
+msgstr "utilizare: %s <pid> <gid> <gid-inferior> <număr> [ <gid> <gid-inferior> <număr> ] ... \n"
 
 #: src/newgidmap.c:104
 #, c-format
@@ -2235,44 +2028,34 @@ msgid "%s: kernel doesn't support setgroups restrictions\n"
 msgstr "%s: nucleul nu acceptă restricțiile «setgroups»\n"
 
 #: src/newgidmap.c:107
-#, fuzzy, c-format
-#| msgid "%s: couldn't open process setgroups: %s\n"
+#, c-format
 msgid "%s: couldn't open process setgroups"
-msgstr "%s: nu s-a putut deschide procesul setgroups: %s\n"
+msgstr "%s: nu s-a putut deschide procesul setgroups"
 
 #: src/newgidmap.c:117
-#, fuzzy, c-format
-#| msgid "%s: failed to read setgroups: %s\n"
+#, c-format
 msgid "%s: failed to read setgroups"
-msgstr "%s: nu s-a putut citi setgroups: %s\n"
+msgstr "%s: nu s-a putut citi setgroups"
 
 #: src/newgidmap.c:125
-#, fuzzy, c-format
-#| msgid "%s: failed to seek setgroups: %s\n"
+#, c-format
 msgid "%s: failed to seek setgroups"
-msgstr "%s: a eșuat căutarea setgroups: %s\n"
+msgstr "%s: a eșuat căutarea setgroups"
 
 #: src/newgidmap.c:129
-#, fuzzy, c-format
-#| msgid "%s: failed to setgroups %s policy: %s\n"
+#, c-format
 msgid "%s: failed to setgroups %s policy"
-msgstr "%s: eșec al politicii setgroups %s: %s\n"
+msgstr "%s: eșec al politicii setgroups %s"
 
 #: src/newgidmap.c:180 src/newuidmap.c:115
-#, fuzzy, c-format
-#| msgid "%s: Could not stat directory for target process: %s\n"
+#, c-format
 msgid "%s: Could not stat directory for target process"
-msgstr ""
-"%s: Nu s-a putut obține starea directorului pentru procesul țintă: %s\n"
+msgstr "%s: nu s-a putut obține starea directorului pentru procesul țintă"
 
 #: src/newgidmap.c:192 src/newuidmap.c:127
 #, c-format
-msgid ""
-"%s: Target process is owned by a different user: uid:%lu pw_uid:%lu st_uid:"
-"%lu, gid:%lu pw_gid:%lu st_gid:%lu\n"
-msgstr ""
-"%s: Procesul țintă este deținut de un alt utilizator: uid:%lu pw_uid:%lu "
-"st_uid:%lu, gid:%lu pw_gid:%lu st_gid:%lu\n"
+msgid "%s: Target process is owned by a different user: uid:%lu pw_uid:%lu st_uid:%lu, gid:%lu pw_gid:%lu st_gid:%lu\n"
+msgstr "%s: Procesul țintă este deținut de un alt utilizator: uid:%lu pw_uid:%lu st_uid:%lu, gid:%lu pw_gid:%lu st_gid:%lu\n"
 
 #: src/newgrp.c:74
 msgid "Usage: newgrp [-] [group]\n"
@@ -2283,12 +2066,9 @@ msgid "Usage: sg [-] group [[-c] command]\n"
 msgstr "Utilizare: sg [-] grup [[-c] comanda]\n"
 
 #: src/newgrp.c:191 src/passwd.c:211
-#, fuzzy, c-format
-#| msgid "%s: failed to crypt password with previous salt: %s\n"
+#, c-format
 msgid "%s: failed to crypt password with previous salt"
-msgstr ""
-"%s: nu s-a reușit să se cripteze parola cu baza aleatorie „salt” anterioară: "
-"%s\n"
+msgstr "%s: nu s-a reușit să se cripteze parola cu baza aleatorie „salt” anterioară"
 
 #: src/newgrp.c:211
 msgid "Invalid password.\n"
@@ -2310,15 +2090,9 @@ msgid "%s: uid range [%lu-%lu) -> [%lu-%lu) not allowed\n"
 msgstr "%s: intervalul uid [%lu-%lu) -> [%lu-%lu) nu este permis\n"
 
 #: src/newuidmap.c:70
-#, fuzzy, c-format
-#| msgid ""
-#| "usage: %s [<pid>|fd:<pidfd>] <uid> <loweruid> <count> [ <uid> <loweruid> "
-#| "<count> ] ... \n"
-msgid ""
-"usage: %s <pid> <uid> <loweruid> <count> [ <uid> <loweruid> <count> ] ... \n"
-msgstr ""
-"utilizare: %s [<pid>|fd:<pidfd>] <uid> <uid-inferior> <număr> [ <uid> <uid-"
-"inferior> <număr> ] ... \n"
+#, c-format
+msgid "usage: %s <pid> <uid> <loweruid> <count> [ <uid> <loweruid> <count> ] ... \n"
+msgstr "utilizare: %s <pid> <uid> <uid-inferior> <număr> [ <uid> <uid-inferior> <număr> ] ... \n"
 
 #: src/newusers.c:131 src/pwck.c:141 src/usermod.c:427
 msgid "  -b, --badname                 allow bad names\n"
@@ -2341,9 +2115,7 @@ msgstr "%s: ID de utilizator nevalid „%s”\n"
 #: src/newusers.c:380 src/useradd.c:1496 src/usermod.c:1146
 #, c-format
 msgid "%s: invalid user name '%s': use --badname to ignore\n"
-msgstr ""
-"%s: nume de utilizator nevalid „%s”: utilizați „--badname” pentru a-l "
-"ignora\n"
+msgstr "%s: nume de utilizator nevalid „%s”: utilizați „--badname” pentru a-l ignora\n"
 
 #: src/newusers.c:383 src/useradd.c:1499 src/usermod.c:1149
 #, c-format
@@ -2363,9 +2135,7 @@ msgstr "%s: linia %jd: linie nevalidă\n"
 #: src/newusers.c:995
 #, c-format
 msgid "%s: cannot update the entry of user %s (not in the passwd database)\n"
-msgstr ""
-"%s: nu se poate actualiza intrarea utilizatorului %s (nu se află în baza de "
-"date passwd)\n"
+msgstr "%s: nu se poate actualiza intrarea utilizatorului %s (nu se află în baza de date passwd)\n"
 
 #: src/newusers.c:1001 src/newusers.c:1034
 #, c-format
@@ -2383,10 +2153,9 @@ msgid "%s: line %jd: user '%s' does not exist in %s\n"
 msgstr "%s: linia %jd: utilizatorul „%s” nu există în %s\n"
 
 #: src/newusers.c:1058
-#, fuzzy, c-format
-#| msgid "%s: line %jd: %s\n"
+#, c-format
 msgid "%s: line %jd"
-msgstr "%s: linia %jd: %s\n"
+msgstr "%s: linia %jd"
 
 #: src/newusers.c:1066
 #, c-format
@@ -2399,16 +2168,14 @@ msgid "%s: line %jd: homedir must be an absolute path\n"
 msgstr "%s: linia %jd: directorul personal trebuie să fie o rută absolută\n"
 
 #: src/newusers.c:1093
-#, fuzzy, c-format
-#| msgid "%s: line %jd: mkdir %s failed: %s\n"
+#, c-format
 msgid "%s: line %jd: mkdir %s failed"
-msgstr "%s: linia %jd: «mkdir» %s a eșuat: %s\n"
+msgstr "%s: linia %jd: «mkdir» %s a eșuat"
 
 #: src/newusers.c:1101
-#, fuzzy, c-format
-#| msgid "%s: line %jd: chown %s failed: %s\n"
+#, c-format
 msgid "%s: line %jd: chown %s failed"
-msgstr "%s: linia %jd: «chown» %s a eșuat: %s\n"
+msgstr "%s: linia %jd: «chown» %s a eșuat"
 
 #: src/newusers.c:1111
 #, c-format
@@ -2416,10 +2183,9 @@ msgid "%s: line %jd: can't update entry\n"
 msgstr "%s: linia %jd: nu se poate actualiza intrarea\n"
 
 #: src/newusers.c:1125
-#, fuzzy, c-format
-#| msgid "%s: can't find subordinate user range: %s\n"
+#, c-format
 msgid "%s: can't find subordinate user range"
-msgstr "%s: nu se poate găsi intervalul de utilizatori subordonați: %s\n"
+msgstr "%s: nu se poate găsi intervalul de utilizatori subordonați"
 
 #: src/newusers.c:1131 src/newusers.c:1149
 #, c-format
@@ -2427,30 +2193,21 @@ msgid "%s: failed to prepare new %s entry\n"
 msgstr "%s: pregătirea noii intrări %s a eșuat\n"
 
 #: src/newusers.c:1144
-#, fuzzy, c-format
-#| msgid "%s: can't find subordinate group range: %s\n"
+#, c-format
 msgid "%s: can't find subordinate group range"
-msgstr "%s: nu se poate găsi intervalul grupului subordonat: %s\n"
+msgstr "%s: nu se poate găsi intervalul grupului subordonat"
 
 #: src/passwd.c:157
-msgid ""
-"  -a, --all                     report password status on all accounts\n"
-msgstr ""
-"  -a, --all                     raportează starea parolelor pentru toate "
-"conturile\n"
+msgid "  -a, --all                     report password status on all accounts\n"
+msgstr "  -a, --all                     raportează starea parolelor pentru toate conturile\n"
 
 #: src/passwd.c:158
-msgid ""
-"  -d, --delete                  delete the password for the named account\n"
+msgid "  -d, --delete                  delete the password for the named account\n"
 msgstr "  -d, --delete                  șterge parola pentru contul numit\n"
 
 #: src/passwd.c:159
-msgid ""
-"  -e, --expire                  force expire the password for the named "
-"account\n"
-msgstr ""
-"  -e, --expire                  forțează expirarea parolei pentru contul "
-"numit\n"
+msgid "  -e, --expire                  force expire the password for the named account\n"
+msgstr "  -e, --expire                  forțează expirarea parolei pentru contul numit\n"
 
 #: src/passwd.c:161
 msgid "  -k, --keep-tokens             change password only if expired\n"
@@ -2465,8 +2222,7 @@ msgstr ""
 "                                perioadei de INACTIVĂ\n"
 
 #: src/passwd.c:164
-msgid ""
-"  -l, --lock                    lock the password of the named account\n"
+msgid "  -l, --lock                    lock the password of the named account\n"
 msgstr "  -l, --lock                    blochează parola contului numit\n"
 
 #: src/passwd.c:165 src/vipw.c:94
@@ -2474,31 +2230,22 @@ msgid "  -q, --quiet                   quiet mode\n"
 msgstr "  -q, --quiet                   trece în modul silențios\n"
 
 #: src/passwd.c:166
-msgid ""
-"  -r, --repository REPOSITORY   change password in REPOSITORY repository\n"
-msgstr ""
-"  -r, --repository REPERTORIU   schimbă parola din repertoriul REPERTORIU\n"
+msgid "  -r, --repository REPOSITORY   change password in REPOSITORY repository\n"
+msgstr "  -r, --repository REPERTORIU   schimbă parola din repertoriul REPERTORIU\n"
 
 #: src/passwd.c:169
-msgid ""
-"  -S, --status                  report password status on the named account\n"
-msgstr ""
-"  -S, --status                  raportează starea parolei pentru contul "
-"specificat\n"
+msgid "  -S, --status                  report password status on the named account\n"
+msgstr "  -S, --status                  raportează starea parolei pentru contul specificat\n"
 
 #: src/passwd.c:170
-msgid ""
-"  -u, --unlock                  unlock the password of the named account\n"
-msgstr ""
-"  -u, --unlock                  deblochează parola contului specificat\n"
+msgid "  -u, --unlock                  unlock the password of the named account\n"
+msgstr "  -u, --unlock                  deblochează parola contului specificat\n"
 
 #: src/passwd.c:171
-msgid ""
-"  -w, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
+msgid "  -w, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
 msgstr ""
 "  -w, --warndays ZILE_AVERTIZARE\n"
-"                                stabilește numărul de zile de avertizare "
-"pentru\n"
+"                                stabilește numărul de zile de avertizare pentru\n"
 "                                expirare la ZILE_AVERTIZARE\n"
 
 #: src/passwd.c:172
@@ -2511,26 +2258,20 @@ msgstr ""
 
 #: src/passwd.c:174
 msgid "  -s, --stdin                   read new token from stdin\n"
-msgstr ""
-"  -s, --stdin                   citește un nou jeton (parolă) de la intrarea "
-"standard\n"
+msgstr "  -s, --stdin                   citește un nou jeton (parolă) de la intrarea standard\n"
 
 #: src/passwd.c:202
 msgid "Old password: "
 msgstr "Parola veche: "
 
 #: src/passwd.c:243
-#, fuzzy, c-format
-#| msgid ""
-#| "Enter the new password (minimum of %d characters)\n"
-#| "Please use a combination of upper and lower case letters and numbers.\n"
+#, c-format
 msgid ""
 "Enter the new password (minimum of %zu characters)\n"
 "Please use a combination of upper and lower case letters and numbers.\n"
 msgstr ""
-"Introduceți noua parolă (minimum %d caractere)\n"
-"Vă rugăm să folosiți o combinație de litere majuscule și minuscule și "
-"cifre.\n"
+"Introduceți noua parolă (minimum %zu caractere)\n"
+"Vă rugăm să folosiți o combinație de litere majuscule și minuscule și cifre.\n"
 
 #: src/passwd.c:259 src/passwd.c:278
 msgid "Password is too long.\n"
@@ -2570,12 +2311,10 @@ msgstr "%s: date de parolă incorecte obținute pentru utilizatorul %s\n"
 #, c-format
 msgid ""
 "%s: unlocking the password would result in a passwordless account.\n"
-"You should set a password with usermod -p to unlock the password of this "
-"account.\n"
+"You should set a password with usermod -p to unlock the password of this account.\n"
 msgstr ""
 "%s: deblocarea parolei ar avea ca rezultat un cont fără parolă.\n"
-"Trebuie să stabiliți o parolă cu «usermod -p» pentru a debloca parola "
-"acestui cont.\n"
+"Trebuie să stabiliți o parolă cu «usermod -p» pentru a debloca parola acestui cont.\n"
 
 #: src/passwd.c:838
 #, c-format
@@ -2595,8 +2334,7 @@ msgstr "%s: root nu este autorizat de SELinux să schimbe parola lui %s\n"
 #: src/passwd.c:1013
 #, c-format
 msgid "%s: You may not view or modify password information for %s.\n"
-msgstr ""
-"%s: Nu puteți vizualiza sau modifica informațiile despre parola pentru %s.\n"
+msgstr "%s: Nu puteți vizualiza sau modifica informațiile despre parola pentru %s.\n"
 
 #: src/passwd.c:1059
 #, c-format
@@ -2642,9 +2380,7 @@ msgstr "  -q, --quiet                   raportează numai erorile\n"
 #: src/pwck.c:228
 #, c-format
 msgid "%s: no alternative shadow file allowed when USE_TCB is enabled.\n"
-msgstr ""
-"%s: nu este permis niciun fișier shadow alternativ atunci când USE_TCB este "
-"activat.\n"
+msgstr "%s: nu este permis niciun fișier shadow alternativ atunci când USE_TCB este activat.\n"
 
 #: src/pwck.c:404
 msgid "invalid password file entry"
@@ -2657,8 +2393,7 @@ msgstr "intrare de parolă duplicată"
 #: src/pwck.c:483
 #, c-format
 msgid "invalid user name '%s': use --badname to ignore\n"
-msgstr ""
-"nume de utilizator nevalid „%s”: utilizați „--badname” pentru a-l ignora\n"
+msgstr "nume de utilizator nevalid „%s”: utilizați „--badname” pentru a-l ignora\n"
 
 #: src/pwck.c:486
 #, c-format
@@ -2708,8 +2443,7 @@ msgstr "%s: nu se poate bloca %s.\n"
 #: src/pwck.c:601 src/pwck.c:803
 #, c-format
 msgid "no matching password file entry in %s\n"
-msgstr ""
-"nu există nicio intrare care să se potrivească în fișierul de parole în %s\n"
+msgstr "nu există nicio intrare care să se potrivească în fișierul de parole în %s\n"
 
 #: src/pwck.c:603
 #, c-format
@@ -2718,11 +2452,8 @@ msgstr "se adaugă utilizatorul „%s” în %s? "
 
 #: src/pwck.c:649
 #, c-format
-msgid ""
-"user %s has an entry in %s, but its password field in %s is not set to 'x'\n"
-msgstr ""
-"utilizatorul %s are o intrare în %s, dar câmpul parolei sale din %s nu este "
-"stabilit la „x”\n"
+msgid "user %s has an entry in %s, but its password field in %s is not set to 'x'\n"
+msgstr "utilizatorul %s are o intrare în %s, dar câmpul parolei sale din %s nu este stabilit la „x”\n"
 
 #: src/pwck.c:721
 msgid "invalid shadow password file entry"
@@ -2809,13 +2540,11 @@ msgstr ""
 
 #: src/su.c:451
 msgid "  -c, --command COMMAND         pass COMMAND to the invoked shell\n"
-msgstr ""
-"  -c, --command COMANDA         transmite comanda către shell-ul invocat\n"
+msgstr "  -c, --command COMANDA         transmite comanda către shell-ul invocat\n"
 
 #: src/su.c:453
 msgid "  -, -l, --login                make the shell a login shell\n"
-msgstr ""
-"  -, -l, --login                face shell-ul un shell de autentificare\n"
+msgstr "  -, -l, --login                face shell-ul un shell de autentificare\n"
 
 #: src/su.c:454
 msgid ""
@@ -2828,17 +2557,14 @@ msgstr ""
 "                                păstrează același shell\n"
 
 #: src/su.c:457
-msgid ""
-"  -s, --shell SHELL             use SHELL instead of the default in passwd\n"
+msgid "  -s, --shell SHELL             use SHELL instead of the default in passwd\n"
 msgstr ""
-"  -s, --shell SHELL             utilizează SHELL în locul valorii implicite "
-"din\n"
+"  -s, --shell SHELL             utilizează SHELL în locul valorii implicite din\n"
 "                                fișierul „passwd”\n"
 
 #: src/su.c:459
 msgid "If no username is given, assume root.\n"
-msgstr ""
-"Dacă nu se specifică niciun nume de utilizator, se consideră că este root.\n"
+msgstr "Dacă nu se specifică niciun nume de utilizator, se consideră că este root.\n"
 
 #: src/su.c:479
 #, c-format
@@ -2851,13 +2577,11 @@ msgstr ""
 
 #: src/su.c:517
 msgid "Password field is empty, this is forbidden for all accounts.\n"
-msgstr ""
-"Câmpul parolei este gol, acest lucru este interzis pentru toate conturile.\n"
+msgstr "Câmpul parolei este gol, acest lucru este interzis pentru toate conturile.\n"
 
 #: src/su.c:521
 msgid "Password field is empty, this is forbidden for super-user.\n"
-msgstr ""
-"Câmpul parolei este gol, acest lucru este interzis pentru super-utilizator.\n"
+msgstr "Câmpul parolei este gol, acest lucru este interzis pentru super-utilizator.\n"
 
 #: src/su.c:547 src/su.c:569
 #, c-format
@@ -2946,23 +2670,18 @@ msgstr "%s: configurația %s= din %s va fi ignorată\n"
 
 #: src/useradd.c:388
 #, c-format
-msgid ""
-"%s: the '%s=' configuration in %s has an invalid group, ignoring the bad "
-"group\n"
-msgstr ""
-"%s: configurația „%s=” din %s are un grup nevalid, se ignoră grupul nevalid\n"
+msgid "%s: the '%s=' configuration in %s has an invalid group, ignoring the bad group\n"
+msgstr "%s: configurația „%s=” din %s are un grup nevalid, se ignoră grupul nevalid\n"
 
 #: src/useradd.c:557 src/useradd.c:564
-#, fuzzy, c-format
-#| msgid "%s: cannot create new defaults file\n"
+#, c-format
 msgid "%s: cannot create new defaults file"
-msgstr "%s: nu pot crea noile fişiere implicite\n"
+msgstr "%s: nu pot crea noile fișiere implicite"
 
 #: src/useradd.c:571 src/useradd.c:579
 #, c-format
 msgid "%s: cannot create directory for defaults file\n"
-msgstr ""
-"%s: Nu s-a putut crea directorul pentru fișierul cu valorile implicite\n"
+msgstr "%s: Nu s-a putut crea directorul pentru fișierul cu valorile implicite\n"
 
 #: src/useradd.c:589
 #, c-format
@@ -2975,10 +2694,9 @@ msgid "%s: line too long in %s: %s..."
 msgstr "%s: linie prea lungă în %s: %s..."
 
 #: src/useradd.c:724
-#, fuzzy, c-format
-#| msgid "%s: Cannot create backup file (%s): %s\n"
+#, c-format
 msgid "%s: Cannot create backup file (%s)"
-msgstr "%s: Nu se poate crea fișierul de rezervă (%s): %s\n"
+msgstr "%s: nu se poate crea fișierul de rezervă (%s)"
 
 #: src/useradd.c:828 src/usermod.c:290
 #, c-format
@@ -3007,25 +2725,20 @@ msgstr ""
 
 #: src/useradd.c:899
 msgid "      --badname                 do not check for bad names\n"
-msgstr ""
-"      --badname                 nu verifică dacă există nume prost alese\n"
+msgstr "      --badname                 nu verifică dacă există nume prost alese\n"
 
 #: src/useradd.c:900
 msgid ""
-"  -b, --base-dir BASE_DIR       base directory for the home directory of "
-"the\n"
+"  -b, --base-dir BASE_DIR       base directory for the home directory of the\n"
 "                                new account\n"
 msgstr ""
-"  -b, --base-dir DIR_BAZĂ       directorul de bază pentru directorul "
-"personal\n"
+"  -b, --base-dir DIR_BAZĂ       directorul de bază pentru directorul personal\n"
 "                                al noului cont\n"
 
 #: src/useradd.c:903
-msgid ""
-"      --btrfs-subvolume-home    use BTRFS subvolume for home directory\n"
+msgid "      --btrfs-subvolume-home    use BTRFS subvolume for home directory\n"
 msgstr ""
-"      --btrfs-subvolume-home    utilizează subvolumul BTRFS pentru "
-"directorul\n"
+"      --btrfs-subvolume-home    utilizează subvolumul BTRFS pentru directorul\n"
 "                                personal\n"
 
 #: src/useradd.c:905
@@ -3037,12 +2750,9 @@ msgid "  -d, --home-dir HOME_DIR       home directory of the new account\n"
 msgstr "  -d, --home-dir DIR_PERSONAL   directorul personal al noului cont\n"
 
 #: src/useradd.c:907
-msgid ""
-"  -D, --defaults                print or change default useradd "
-"configuration\n"
+msgid "  -D, --defaults                print or change default useradd configuration\n"
 msgstr ""
-"  -D, --defaults                afișează sau modifică configurația "
-"implicită\n"
+"  -D, --defaults                afișează sau modifică configurația implicită\n"
 "                                a «useradd»\n"
 
 #: src/useradd.c:908
@@ -3050,48 +2760,30 @@ msgid "  -e, --expiredate EXPIRE_DATE  expiration date of the new account\n"
 msgstr "  -e, --expiredate DATĂ_EXP     data de expirare a noului cont\n"
 
 #: src/useradd.c:909
-msgid ""
-"  -f, --inactive INACTIVE       password inactivity period of the new "
-"account\n"
-msgstr ""
-"  -f, --inactive INACTIVĂ       perioada de inactivitate a parolei noului "
-"cont\n"
+msgid "  -f, --inactive INACTIVE       password inactivity period of the new account\n"
+msgstr "  -f, --inactive INACTIVĂ       perioada de inactivitate a parolei noului cont\n"
 
 #: src/useradd.c:911
-#, fuzzy
-#| msgid ""
-#| "  -F, --add-subids-for-system   add entries to sub[ud]id even when adding "
-#| "a system user\n"
-msgid ""
-"  -F, --add-subids-for-system   add entries to sub[ug]id even when adding a "
-"system user\n"
+msgid "  -F, --add-subids-for-system   add entries to sub[ug]id even when adding a system user\n"
 msgstr ""
-"  -F, --add-subids-for-system   adaugă intrări la sub[ud]id chiar și atunci "
-"când\n"
+"  -F, --add-subids-for-system   adaugă intrări la sub[ug]id chiar și atunci când\n"
 "                                se adaugă un utilizator de sistem\n"
 
 #: src/useradd.c:913
 msgid ""
 "  -g, --gid GROUP               name or ID of the primary group of the new\n"
 "                                account\n"
-msgstr ""
-"  -g, --gid GRUP                numele sau ID-ul grupului primar al noului "
-"cont\n"
+msgstr "  -g, --gid GRUP                numele sau ID-ul grupului primar al noului cont\n"
 
 #: src/useradd.c:915
 msgid ""
 "  -G, --groups GROUPS           list of supplementary groups of the new\n"
 "                                account\n"
-msgstr ""
-"  -G, --groups GRUPURI          lista grupurilor suplimentare ale noului "
-"cont\n"
+msgstr "  -G, --groups GRUPURI          lista grupurilor suplimentare ale noului cont\n"
 
 #: src/useradd.c:918
-msgid ""
-"  -k, --skel SKEL_DIR           use this alternative skeleton directory\n"
-msgstr ""
-"  -k, --skel DIR_SKEL           utilizează acest director alternativ de "
-"schelet\n"
+msgid "  -k, --skel SKEL_DIR           use this alternative skeleton directory\n"
+msgstr "  -k, --skel DIR_SKEL           utilizează acest director alternativ de schelet\n"
 
 #: src/useradd.c:921
 msgid ""
@@ -3103,16 +2795,11 @@ msgstr ""
 
 #: src/useradd.c:924
 msgid "  -m, --create-home             create the user's home directory\n"
-msgstr ""
-"  -m, --create-home             creează directorul personal al "
-"utilizatorului\n"
+msgstr "  -m, --create-home             creează directorul personal al utilizatorului\n"
 
 #: src/useradd.c:925
-msgid ""
-"  -M, --no-create-home          do not create the user's home directory\n"
-msgstr ""
-"  -M, --no-create-home          nu creează directorul personal al "
-"utilizatorului\n"
+msgid "  -M, --no-create-home          do not create the user's home directory\n"
+msgstr "  -M, --no-create-home          nu creează directorul personal al utilizatorului\n"
 
 #: src/useradd.c:926
 msgid ""
@@ -3127,8 +2814,7 @@ msgid ""
 "  -o, --non-unique              allow to create users with duplicate\n"
 "                                (non-unique) UID\n"
 msgstr ""
-"  -o, --non-unique              permite crearea de utilizatori cu UID "
-"duplicat\n"
+"  -o, --non-unique              permite crearea de utilizatori cu UID duplicat\n"
 "                                (non-unic)\n"
 
 #: src/useradd.c:930
@@ -3141,35 +2827,27 @@ msgstr "  -r, --system                  creează un cont de sistem\n"
 
 #: src/useradd.c:934
 msgid "  -s, --shell SHELL             login shell of the new account\n"
-msgstr ""
-"  -s, --shell SHELL             shell-ul de autentificare al noului cont\n"
+msgstr "  -s, --shell SHELL             shell-ul de autentificare al noului cont\n"
 
 #: src/useradd.c:935
 msgid "  -u, --uid UID                 user ID of the new account\n"
 msgstr "  -u, --uid UID                 ID-ul de utilizator al noului cont\n"
 
 #: src/useradd.c:936
-msgid ""
-"  -U, --user-group              create a group with the same name as the "
-"user\n"
+msgid "  -U, --user-group              create a group with the same name as the user\n"
 msgstr ""
 "  -U, --user-group              creează un grup cu același nume ca al\n"
 "                                utilizatorului\n"
 
 #: src/useradd.c:938
-msgid ""
-"  -Z, --selinux-user SEUSER     use a specific SEUSER for the SELinux user "
-"mapping\n"
+msgid "  -Z, --selinux-user SEUSER     use a specific SEUSER for the SELinux user mapping\n"
 msgstr ""
 "  -Z, --selinux-user UTILIZATOR_SELinux\n"
-"                                utilizează UTILIZATORUL_SELinux specificat "
-"pentru\n"
+"                                utilizează UTILIZATORUL_SELinux specificat pentru\n"
 "                                al asocia utilizatorului SELinux\n"
 
 #: src/useradd.c:939
-msgid ""
-"      --selinux-range SERANGE   use a specific MLS range for the SELinux "
-"user mapping\n"
+msgid "      --selinux-range SERANGE   use a specific MLS range for the SELinux user mapping\n"
 msgstr ""
 "      --selinux-range INTERVAL_SELinux\n"
 "                                utilizează intervalul MLS specificat pentru\n"
@@ -3237,51 +2915,39 @@ msgid "%s: options %s and %s conflict\n"
 msgstr "%s: opțiunile „%s” și „%s” sunt în conflict\n"
 
 #: src/useradd.c:1947
-#, fuzzy, c-format
-#| msgid "%s: failed to open the faillog file for UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to open the faillog file for UID %lu"
-msgstr ""
-"%s: nu s-a reușit să se deschidă fișierul „faillog” pentru UID %lu: %s\n"
+msgstr "%s: nu s-a reușit să se deschidă fișierul „faillog” pentru UID %lu"
 
 #: src/useradd.c:1955
-#, fuzzy, c-format
-#| msgid "%s: failed to reset the faillog entry of UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to reset the faillog entry of UID %lu"
-msgstr "%s: nu s-a reușit să se reinițieze intrarea „faillog” a UID %lu: %s\n"
+msgstr "%s: nu s-a reușit să se reinițieze intrarea „faillog” a UID %lu"
 
 #: src/useradd.c:1960
-#, fuzzy, c-format
-#| msgid "%s: failed to close the faillog file for UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to close the faillog file for UID %lu"
-msgstr ""
-"%s: nu s-a reușit să se închidă fișierul „faillog” pentru UID %lu: %s\n"
+msgstr "%s: nu s-a reușit să se închidă fișierul „faillog” pentru UID %lu"
 
 #: src/useradd.c:1989
-#, fuzzy, c-format
-#| msgid "%s: failed to open the lastlog file for UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to open the lastlog file for UID %lu"
-msgstr ""
-"%s: nu s-a reușit să se deschidă fișierul „faillog” pentru UID %lu: %s\n"
+msgstr "%s: nu s-a reușit să se deschidă fișierul „faillog” pentru UID %lu"
 
 #: src/useradd.c:1997
-#, fuzzy, c-format
-#| msgid "%s: failed to reset the lastlog entry of UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to reset the lastlog entry of UID %lu"
-msgstr "%s: nu s-a reușit să se reinițieze intrarea „lastlog” a UID %lu: %s\n"
+msgstr "%s: nu s-a reușit să se reinițieze intrarea „lastlog” a UID %lu"
 
 #: src/useradd.c:2003
-#, fuzzy, c-format
-#| msgid "%s: failed to close the lastlog file for UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to close the lastlog file for UID %lu"
-msgstr ""
-"%s: nu s-a reușit să se închidă fișierul „lastlog” pentru UID %lu: %s\n"
+msgstr "%s: nu s-a reușit să se închidă fișierul „lastlog” pentru UID %lu"
 
 #: src/useradd.c:2047
 #, c-format
 msgid "%s: failed to reset the tallylog entry of user \"%s\"\n"
-msgstr ""
-"%s: nu s-a reușit să se reinițieze intrarea „tallylog” a utilizatorului "
-"„%s”\n"
+msgstr "%s: nu s-a reușit să se reinițieze intrarea „tallylog” a utilizatorului „%s”\n"
 
 #: src/useradd.c:2124 src/useradd.c:2130
 #, c-format
@@ -3296,8 +2962,7 @@ msgstr "%s: eroare în timpul duplicării șirului %s\n"
 #: src/useradd.c:2206
 #, c-format
 msgid "%s: cannot set SELinux context for home directory %s\n"
-msgstr ""
-"%s: nu se poate defini contextul SELinux pentru directorul personal %s\n"
+msgstr "%s: nu se poate defini contextul SELinux pentru directorul personal %s\n"
 
 #: src/useradd.c:2236
 #, c-format
@@ -3306,12 +2971,8 @@ msgstr "%s: eroare în timpul duplicării șirului la verificarea BTRFS %s\n"
 
 #: src/useradd.c:2246
 #, c-format
-msgid ""
-"%s: warning: \"%s\" is not on BTRFS; creating regular directory instead of "
-"subvolume\n"
-msgstr ""
-"%s: avertisment: „%s” nu se află pe BTRFS; se creează un director obișnuit "
-"în locul unui sub-volum\n"
+msgid "%s: warning: \"%s\" is not on BTRFS; creating regular directory instead of subvolume\n"
+msgstr "%s: avertisment: „%s” nu se află pe BTRFS; se creează un director obișnuit în locul unui sub-volum\n"
 
 #: src/useradd.c:2250
 #, c-format
@@ -3325,7 +2986,7 @@ msgstr "%s: nu se poate crea directorul %s\n"
 
 #: src/useradd.c:2266 src/useradd.c:2268 src/useradd.c:2276
 msgid "warning"
-msgstr ""
+msgstr "avertisment"
 
 #: src/useradd.c:2287 src/useradd.c:2376
 #, c-format
@@ -3335,19 +2996,15 @@ msgstr "%s: nu se poate reiniția contextul de creare a fișierelor SELinux\n"
 #: src/useradd.c:2334
 #, c-format
 msgid "%s: cannot set SELinux context for mailbox file %s\n"
-msgstr ""
-"%s: nu se poate defini contextul SELinux pentru fișierul căsuței poștale %s\n"
+msgstr "%s: nu se poate defini contextul SELinux pentru fișierul căsuței poștale %s\n"
 
 #: src/useradd.c:2345
 msgid "Creating mailbox file"
 msgstr "Se creează fișierul căsuței poștale"
 
 #: src/useradd.c:2351
-msgid ""
-"Group 'mail' not found. Creating the user mailbox file with 0600 mode.\n"
-msgstr ""
-"Grupul „mail” nu a fost găsit. Se creează fișierul căsuței poștale a "
-"utilizatorului cu modul 0600.\n"
+msgid "Group 'mail' not found. Creating the user mailbox file with 0600 mode.\n"
+msgstr "Grupul „mail” nu a fost găsit. Se creează fișierul căsuței poștale a utilizatorului cu modul 0600.\n"
 
 #: src/useradd.c:2363
 msgid "Setting mailbox file permissions"
@@ -3364,16 +3021,12 @@ msgstr "Se închide fișierul căsuței poștale"
 #: src/useradd.c:2391
 #, c-format
 msgid "%s warning: %s's uid %d is greater than SYS_UID_MAX %d\n"
-msgstr ""
-"%1$s avertizare: uid %3$d al lui %2$s este mai mare decât SYS_UID_MAX %4$d\n"
+msgstr "%1$s avertizare: uid %3$d al lui %2$s este mai mare decât SYS_UID_MAX %4$d\n"
 
 #: src/useradd.c:2398
 #, c-format
-msgid ""
-"%s warning: %s's uid %d outside of the UID_MIN %d and UID_MAX %d range.\n"
-msgstr ""
-"%1$s avertizare: uid %3$d al lui %2$s se află în afara intervalului UID_MIN "
-"%4$d și UID_MAX %5$d.\n"
+msgid "%s warning: %s's uid %d outside of the UID_MIN %d and UID_MAX %d range.\n"
+msgstr "%1$s avertizare: uid %3$d al lui %2$s se află în afara intervalului UID_MIN %4$d și UID_MAX %5$d.\n"
 
 #: src/useradd.c:2533 src/usermod.c:1432
 #, c-format
@@ -3382,11 +3035,8 @@ msgstr "%s: utilizatorul „%s” există deja\n"
 
 #: src/useradd.c:2546
 #, c-format
-msgid ""
-"%s: group %s exists - if you want to add this user to that group, use -g.\n"
-msgstr ""
-"%s: grupul %s există - dacă vreți să adăugați un utilizator la acest grup, "
-"folosiți opțiunea „-g”.\n"
+msgid "%s: group %s exists - if you want to add this user to that group, use -g.\n"
+msgstr "%s: grupul %s există - dacă vreți să adăugați un utilizator la acest grup, folosiți opțiunea „-g”.\n"
 
 #: src/useradd.c:2569
 #, c-format
@@ -3409,23 +3059,19 @@ msgid "%s: can't create group\n"
 msgstr "%s: nu se poate crea grupul\n"
 
 #: src/useradd.c:2616
-#, fuzzy, c-format
-#| msgid "%s: can't create subordinate user IDs: %s\n"
+#, c-format
 msgid "%s: can't create subordinate user IDs"
-msgstr "%s: nu se pot crea ID-uri de utilizator subordonate: %s\n"
+msgstr "%s: nu se pot crea ID-uri de utilizator subordonate"
 
 #: src/useradd.c:2623
-#, fuzzy, c-format
-#| msgid "%s: can't create subordinate group IDs: %s\n"
+#, c-format
 msgid "%s: can't create subordinate group IDs"
-msgstr "%s: nu se pot crea ID-uri de grup subordonate: %s\n"
+msgstr "%s: nu se pot crea ID-uri de grup subordonate"
 
 #: src/useradd.c:2650 src/usermod.c:2250
 #, c-format
 msgid "%s: warning: the user name %s to %s SELinux user mapping failed.\n"
-msgstr ""
-"%s: avertisment: asocierea utilizatorului SELinux de la numele de utilizator "
-"%s la %s a eșuat.\n"
+msgstr "%s: avertisment: asocierea utilizatorului SELinux de la numele de utilizator %s la %s a eșuat.\n"
 
 #: src/useradd.c:2672
 #, c-format
@@ -3438,42 +3084,31 @@ msgstr ""
 
 #: src/userdel.c:145
 msgid ""
-"  -f, --force                   force some actions that would fail "
-"otherwise\n"
+"  -f, --force                   force some actions that would fail otherwise\n"
 "                                e.g. removal of user still logged in\n"
 "                                or files, even if not owned by the user\n"
 msgstr ""
-"  -f, --force                   forțează unele acțiuni care altfel ar eșua, "
-"de\n"
-"                                exemplu eliminarea utilizatorului încă "
-"conectat\n"
-"                                sau a fișierelor, chiar dacă nu sunt "
-"deținute\n"
+"  -f, --force                   forțează unele acțiuni care altfel ar eșua, de\n"
+"                                exemplu eliminarea utilizatorului încă conectat\n"
+"                                sau a fișierelor, chiar dacă nu sunt deținute\n"
 "                                de utilizator\n"
 
 #: src/userdel.c:150
 msgid "  -r, --remove                  remove home directory and mail spool\n"
 msgstr ""
-"  -r, --remove                  elimină directorul personal și fișierul/"
-"directorul\n"
+"  -r, --remove                  elimină directorul personal și fișierul/directorul\n"
 "                                căsuței poștale (mail spool)\n"
 
 #: src/userdel.c:154
-msgid ""
-"  -Z, --selinux-user            remove any SELinux user mapping for the "
-"user\n"
+msgid "  -Z, --selinux-user            remove any SELinux user mapping for the user\n"
 msgstr ""
-"  -Z, --selinux-user            elimină orice asociere de utilizator "
-"SELinux\n"
+"  -Z, --selinux-user            elimină orice asociere de utilizator SELinux\n"
 "                                pentru utilizator\n"
 
 #: src/userdel.c:309
 #, c-format
-msgid ""
-"%s: group %s not removed because it is not the primary group of user %s.\n"
-msgstr ""
-"%s: grupul %s nu a fost eliminat deoarece nu este grupul primar al "
-"utilizatorului %s.\n"
+msgid "%s: group %s not removed because it is not the primary group of user %s.\n"
+msgstr "%s: grupul %s nu a fost eliminat deoarece nu este grupul primar al utilizatorului %s.\n"
 
 #: src/userdel.c:316
 #, c-format
@@ -3483,9 +3118,7 @@ msgstr "%s: grupul %s nu poate fi eliminat deoarece are alți membri.\n"
 #: src/userdel.c:332
 #, c-format
 msgid "%s: group %s is the primary group of another user and is not removed.\n"
-msgstr ""
-"%s: grupul %s este grupul primar al unui alt utilizator și nu este "
-"eliminat.\n"
+msgstr "%s: grupul %s este grupul primar al unui alt utilizator și nu este eliminat.\n"
 
 #: src/userdel.c:644 src/userdel.c:649
 #, c-format
@@ -3495,15 +3128,12 @@ msgstr "%s: nu se poate elimina intrarea %lu din %s\n"
 #: src/userdel.c:743
 #, c-format
 msgid "%s: %s mail spool (%s) not found\n"
-msgstr ""
-"%s: %s fișierul/directorul căsuței poștale „mail spool” (%s) nu a fost "
-"găsit\n"
+msgstr "%s: %s fișierul/directorul căsuței poștale „mail spool” (%s) nu a fost găsit\n"
 
 #: src/userdel.c:748 src/userdel.c:762 src/userdel.c:800
-#, fuzzy, c-format
-#| msgid "%s: warning: can't remove %s: %s\n"
+#, c-format
 msgid "%s: warning: can't remove %s"
-msgstr "%s: avertisment: nu se poate elimina %s: %s\n"
+msgstr "%s: avertisment: nu se poate elimina %s"
 
 #: src/userdel.c:785 src/userdel.c:1040
 #, c-format
@@ -3513,26 +3143,22 @@ msgstr "%s: %s nu este deținut de %s, nu se elimină\n"
 #: src/userdel.c:834
 #, c-format
 msgid "%s: Can't allocate memory, tcb entry for %s not removed.\n"
-msgstr ""
-"%s: Nu se poate aloca memorie, intrarea tcb pentru %s nu a fost eliminată.\n"
+msgstr "%s: Nu se poate aloca memorie, intrarea tcb pentru %s nu a fost eliminată.\n"
 
 #: src/userdel.c:839
-#, fuzzy, c-format
-#| msgid "%s: Cannot drop privileges: %s\n"
+#, c-format
 msgid "%s: Cannot drop privileges"
-msgstr "%s: Privilegiile nu pot fi eliminate: %s\n"
+msgstr "%s: privilegiile nu pot fi eliminate"
 
 #: src/userdel.c:848
-#, fuzzy, c-format
-#| msgid "%s: Cannot remove the content of %s: %s\n"
+#, c-format
 msgid "%s: Cannot remove the content of %s"
-msgstr "%s: Nu se poate elimina conținutul din %s: %s\n"
+msgstr "%s: nu se poate elimina conținutul din %s"
 
 #: src/userdel.c:856
-#, fuzzy, c-format
-#| msgid "%s: Cannot remove tcb files for %s: %s\n"
+#, c-format
 msgid "%s: Cannot remove tcb files for %s"
-msgstr "%s: Nu se pot elimina fișierele tcb pentru %s: %s\n"
+msgstr "%s: nu se pot elimina fișierele tcb pentru %s"
 
 #: src/userdel.c:1036
 #, c-format
@@ -3542,9 +3168,7 @@ msgstr "%s: %s directorul personal (%s) nu a fost găsit\n"
 #: src/userdel.c:1065
 #, c-format
 msgid "%s: not removing directory %s (would remove home of user %s)\n"
-msgstr ""
-"%s: nu se elimină directorul %s (ar elimina directorul personal al "
-"utilizatorului %s)\n"
+msgstr "%s: nu se elimină directorul %s (ar elimina directorul personal al utilizatorului %s)\n"
 
 #: src/userdel.c:1086
 #, c-format
@@ -3559,9 +3183,7 @@ msgstr "%s: eroare la eliminarea directorului %s\n"
 #: src/userdel.c:1121 src/usermod.c:2262
 #, c-format
 msgid "%s: warning: the user name %s to SELinux user mapping removal failed.\n"
-msgstr ""
-"%s: avertisment: eliminarea corespondenței dintre numele de utilizator %s și "
-"utilizatorul SELinux a eșuat.\n"
+msgstr "%s: avertisment: eliminarea corespondenței dintre numele de utilizator %s și utilizatorul SELinux a eșuat.\n"
 
 #: src/usermod.c:424
 msgid ""
@@ -3569,8 +3191,7 @@ msgid ""
 "                                mentioned by the -G option without removing\n"
 "                                the user from other groups\n"
 msgstr ""
-"  -a, --append                  adaugă utilizatorul la GRUPURILE "
-"suplimentare\n"
+"  -a, --append                  adaugă utilizatorul la GRUPURILE suplimentare\n"
 "                                menționate de opțiunea „-G” fără a elimina\n"
 "                                utilizatorul din alte grupuri\n"
 
@@ -3579,33 +3200,24 @@ msgid "  -c, --comment COMMENT         new value of the GECOS field\n"
 msgstr "  -c, --comment COMENTARIU      noua valoare a câmpului GECOS\n"
 
 #: src/usermod.c:429
-msgid ""
-"  -d, --home HOME_DIR           new home directory for the user account\n"
-msgstr ""
-"  -d, --home DIR_PERSONAL       noul director personal pentru contul de "
-"utilizator\n"
+msgid "  -d, --home HOME_DIR           new home directory for the user account\n"
+msgstr "  -d, --home DIR_PERSONAL       noul director personal pentru contul de utilizator\n"
 
 #: src/usermod.c:430
-msgid ""
-"  -e, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
+msgid "  -e, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
 msgstr ""
 "  -e, --expiredate DATA_EXPIRARE\n"
-"                                stabilește data expirării contului la "
-"DATA_EXPIRARE\n"
+"                                stabilește data expirării contului la DATA_EXPIRARE\n"
 
 #: src/usermod.c:431
 msgid ""
 "  -f, --inactive INACTIVE       set password inactive after expiration\n"
 "                                to INACTIVE\n"
-msgstr ""
-"  -f, --inactive INACTIVĂ       stabilește parola inactivă după expirare la "
-"INACTIVĂ\n"
+msgstr "  -f, --inactive INACTIVĂ       stabilește parola inactivă după expirare la INACTIVĂ\n"
 
 #: src/usermod.c:433
 msgid "  -g, --gid GROUP               force use GROUP as new primary group\n"
-msgstr ""
-"  -g, --gid GRUP                forțează utilizarea GRUPULUI ca nou grup "
-"primar\n"
+msgstr "  -g, --gid GRUP                forțează utilizarea GRUPULUI ca nou grup primar\n"
 
 #: src/usermod.c:434
 msgid "  -G, --groups GROUPS           new list of supplementary GROUPS\n"
@@ -3624,36 +3236,26 @@ msgid ""
 "  -m, --move-home               move contents of the home directory to the\n"
 "                                new location (use only with -d)\n"
 msgstr ""
-"  -m, --move-home               mută conținutul directorului personal în "
-"noua\n"
-"                                locație (se utilizează numai cu opțiunea „-"
-"d”)\n"
+"  -m, --move-home               mută conținutul directorului personal în noua\n"
+"                                locație (se utilizează numai cu opțiunea „-d”)\n"
 
 #: src/usermod.c:440
-msgid ""
-"  -o, --non-unique              allow using duplicate (non-unique) UID\n"
-msgstr ""
-"  -o, --non-unique              permite utilizarea unui UID duplicat (non-"
-"unic)\n"
+msgid "  -o, --non-unique              allow using duplicate (non-unique) UID\n"
+msgstr "  -o, --non-unique              permite utilizarea unui UID duplicat (non-unic)\n"
 
 #: src/usermod.c:441
-msgid ""
-"  -p, --password PASSWORD       use encrypted password for the new password\n"
-msgstr ""
-"  -p, --password PAROLA         utilizează parolă criptată pentru noua "
-"parolă\n"
+msgid "  -p, --password PASSWORD       use encrypted password for the new password\n"
+msgstr "  -p, --password PAROLA         utilizează parolă criptată pentru noua parolă\n"
 
 #: src/usermod.c:443
 msgid ""
-"  -r, --remove                  remove the user from only the supplemental "
-"GROUPS\n"
+"  -r, --remove                  remove the user from only the supplemental GROUPS\n"
 "                                mentioned by the -G option without removing\n"
 "                                the user from other groups\n"
 msgstr ""
 "  -r, --remove                  elimină utilizatorul doar din GRUPURILE\n"
 "                                suplimentare menționate de opțiunea „-G”,\n"
-"                                fără a elimina utilizatorul din alte "
-"grupuri\n"
+"                                fără a elimina utilizatorul din alte grupuri\n"
 
 #: src/usermod.c:448
 msgid "  -u, --uid UID                 new UID for the user account\n"
@@ -3688,35 +3290,23 @@ msgstr ""
 "                                elimină un interval de gid-uri subordonate\n"
 
 #: src/usermod.c:455
-#, fuzzy
-#| msgid ""
-#| "  -S, --add-subids              add entries to sub[ud]id based on system "
-#| "defaults\n"
-msgid ""
-"  -S, --add-subids              add entries to sub[ug]id based on system "
-"defaults\n"
+msgid "  -S, --add-subids              add entries to sub[ug]id based on system defaults\n"
 msgstr ""
-"  -S, --add-subids              adaugă intrări în sub[ud]id pe baza "
-"valorilor\n"
+"  -S, --add-subids              adaugă intrări în sub[ug]id pe baza valorilor\n"
 "                                implicite ale sistemului\n"
 
 #: src/usermod.c:458
-msgid ""
-"  -Z, --selinux-user SEUSER     new SELinux user mapping for the user "
-"account\n"
+msgid "  -Z, --selinux-user SEUSER     new SELinux user mapping for the user account\n"
 msgstr ""
 "  -Z, --selinux-user UTILIZATOR_SELinux\n"
-"                                noua corespondență de utilizator SELinux "
-"pentru\n"
+"                                noua corespondență de utilizator SELinux pentru\n"
 "                                contul de utilizator\n"
 
 #: src/usermod.c:459
-msgid ""
-"      --selinux-range SERANGE   new SELinux MLS range for the user account\n"
+msgid "      --selinux-range SERANGE   new SELinux MLS range for the user account\n"
 msgstr ""
 "      --selinux-range INTERVAL_SELinux\n"
-"                                noul interval SELinux MLS pentru contul de "
-"utilizator\n"
+"                                noul interval SELinux MLS pentru contul de utilizator\n"
 
 #: src/usermod.c:481
 #, c-format
@@ -3725,8 +3315,7 @@ msgid ""
 "You should set a password with usermod -p to unlock this user's password.\n"
 msgstr ""
 "%s: deblocarea parolei utilizatorului ar duce la un cont fără parolă.\n"
-"Trebuie să stabiliți o parolă cu «usermod -p» pentru a debloca parola "
-"acestui utilizator.\n"
+"Trebuie să stabiliți o parolă cu «usermod -p» pentru a debloca parola acestui utilizator.\n"
 
 #: src/usermod.c:518 src/usermod.c:603
 #, c-format
@@ -3785,12 +3374,8 @@ msgstr "%s: directorul %s există\n"
 
 #: src/usermod.c:1779
 #, c-format
-msgid ""
-"%s: The previous home directory (%s) was not a directory. It is not removed "
-"and no home directories are created.\n"
-msgstr ""
-"%s: Directorul personal anterior (%s) nu era un director. Acesta nu este "
-"eliminat și nu sunt create directoare personale.\n"
+msgid "%s: The previous home directory (%s) was not a directory. It is not removed and no home directories are created.\n"
+msgstr "%s: Directorul personal anterior (%s) nu era un director. Acesta nu este eliminat și nu sunt create directoare personale.\n"
 
 #: src/usermod.c:1801 src/usermod.c:2319
 #, c-format
@@ -3800,15 +3385,12 @@ msgstr "%s: Schimbarea proprietarului directorului personal a eșuat"
 #: src/usermod.c:1815
 #, c-format
 msgid "%s: error: cannot move subvolume from %s to %s - different device\n"
-msgstr ""
-"%s: eroare: nu se poate muta subvolumul de la %s la %s - dispozitiv diferit\n"
+msgstr "%s: eroare: nu se poate muta subvolumul de la %s la %s - dispozitiv diferit\n"
 
 #: src/usermod.c:1827
 #, c-format
 msgid "%s: warning: failed to completely remove old home directory %s"
-msgstr ""
-"%s: avertisment: nu s-a reușit să se elimine complet vechiul director "
-"personal %s"
+msgstr "%s: avertisment: nu s-a reușit să se elimine complet vechiul director personal %s"
 
 #: src/usermod.c:1842
 #, c-format
@@ -3817,44 +3399,28 @@ msgstr "%s: nu se poate redenumi directorul %s în %s\n"
 
 #: src/usermod.c:1847
 #, c-format
-msgid ""
-"%s: The previous home directory (%s) does not exist or is inaccessible. Move "
-"cannot be completed.\n"
-msgstr ""
-"%s: Directorul personal anterior (%s) nu există sau este inaccesibil. "
-"Mutarea nu poate fi finalizată.\n"
+msgid "%s: The previous home directory (%s) does not exist or is inaccessible. Move cannot be completed.\n"
+msgstr "%s: directorul personal anterior (%s) nu există sau este inaccesibil; mutarea nu poate fi finalizată.\n"
 
 #: src/usermod.c:1882 src/usermod.c:1893 src/usermod.c:1908
-#, fuzzy, c-format
-#| msgid "%s: failed to copy the lastlog entry of user %lu to user %lu: %s\n"
+#, c-format
 msgid "%s: failed to copy the lastlog entry of user %lu to user %lu"
-msgstr ""
-"%s: copierea intrării „lastlog” de la utilizatorul %lu la utilizatorul %lu: "
-"%s a eșuat\n"
+msgstr "%s: copierea intrării „lastlog” de la utilizatorul %lu la utilizatorul %lu"
 
 #: src/usermod.c:1915
-#, fuzzy, c-format
-#| msgid "%s: failed to copy the lastlog entry of user %ju to user %ju: %s\n"
+#, c-format
 msgid "%s: failed to copy the lastlog entry of user %ju to user %ju"
-msgstr ""
-"%s: copierea intrării „lastlog” de la utilizatorul %ju la utilizatorul %ju: "
-"%s a eșuat\n"
+msgstr "%s: copierea intrării „lastlog” de la utilizatorul %ju la utilizatorul %ju"
 
 #: src/usermod.c:1942 src/usermod.c:1953 src/usermod.c:1968
-#, fuzzy, c-format
-#| msgid "%s: failed to copy the faillog entry of user %lu to user %lu: %s\n"
+#, c-format
 msgid "%s: failed to copy the faillog entry of user %lu to user %lu"
-msgstr ""
-"%s: copierea intrării „failtlog” de la utilizatorul %lu la utilizatorul %lu: "
-"%s a eșuat\n"
+msgstr "%s: copierea intrării „failtlog” de la utilizatorul %lu la utilizatorul %lu"
 
 #: src/usermod.c:1975
-#, fuzzy, c-format
-#| msgid "%s: failed to copy the faillog entry of user %ju to user %ju: %s\n"
+#, c-format
 msgid "%s: failed to copy the faillog entry of user %ju to user %ju"
-msgstr ""
-"%s: copierea intrării „faillog” de la utilizatorul %ju la utilizatorul %ju: "
-"%s a eșua\n"
+msgstr "%s: copierea intrării „faillog” de la utilizatorul %ju la utilizatorul %ju"
 
 #: src/usermod.c:2034
 #, c-format
@@ -3870,16 +3436,14 @@ msgid "failed to rename mailbox"
 msgstr "redenumirea căsuței poștale a eșuat"
 
 #: src/usermod.c:2157
-#, fuzzy, c-format
-#| msgid "%s: unable to find new subordinate uid range: %s\n"
+#, c-format
 msgid "%s: unable to find new subordinate uid range"
-msgstr "%s: nu s-a putut găsi noul interval de uid-uri subordonate: %s\n"
+msgstr "%s: nu s-a putut găsi noul interval de uid-uri subordonate"
 
 #: src/usermod.c:2162
-#, fuzzy, c-format
-#| msgid "%s: unable to find new subordinate gid range: %s\n"
+#, c-format
 msgid "%s: unable to find new subordinate gid range"
-msgstr "%s: nu s-a putut găsi noul interval de gid-uri subordonate: %s\n"
+msgstr "%s: nu s-a putut găsi noul interval de gid-uri subordonate"
 
 #: src/usermod.c:2175
 #, c-format
@@ -3922,14 +3486,11 @@ msgstr "  -p, --passwd                  editează baza de date passwd\n"
 
 #: src/vipw.c:96
 msgid "  -s, --shadow                  edit shadow or gshadow database\n"
-msgstr ""
-"  -s, --shadow                  editează baza de date shadow sau gshadow\n"
+msgstr "  -s, --shadow                  editează baza de date shadow sau gshadow\n"
 
 #: src/vipw.c:98
 msgid "  -u, --user                    which user's tcb shadow file to edit\n"
-msgstr ""
-"  -u, --user                    ce fișier shadow tcb al utilizatorului să "
-"fie editat\n"
+msgstr "  -u, --user                    ce fișier shadow tcb al utilizatorului să fie editat\n"
 
 #: src/vipw.c:100
 msgid "\n"
@@ -3999,10 +3560,9 @@ msgid "failed to create backup file"
 msgstr "nu s-a reușit să se creeze fișierul de rezervă"
 
 #: src/vipw.c:444
-#, fuzzy, c-format
-#| msgid "%s: can't restore %s: %s (your changes are in %s)\n"
+#, c-format
 msgid "%s: can't restore %s (your changes are in %s)"
-msgstr "%s: nu se poate restaura %s: %s (modificările dvs. sunt în %s)\n"
+msgstr "%s: nu se poate restaura %s (modificările dvs. sunt în %s)"
 
 #: src/vipw.c:572
 #, c-format
@@ -4037,12 +3597,10 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ msgstr "%s: Nu se poate deschide %s: %s\n"
 
 #~ msgid ""
-#~ "  -m, --mindays MIN_DAYS        set minimum number of days before "
-#~ "password\n"
+#~ "  -m, --mindays MIN_DAYS        set minimum number of days before password\n"
 #~ "                                change to MIN_DAYS\n"
 #~ msgstr ""
-#~ "  -m, --mindays MIN_ZILE        stabilește numărul minim de zile înainde "
-#~ "de\n"
+#~ "  -m, --mindays MIN_ZILE        stabilește numărul minim de zile înainde de\n"
 #~ "                                schimbarea parolei, la MIN_ZILE\n"
 
 #~ msgid "Minimum Password Age"
@@ -4056,24 +3614,18 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ msgid "%s: cannot open %s: %s\n"
 #~ msgstr "%s: nu se poate deschide %s: %s\n"
 
-#~ msgid ""
-#~ "  -o, --non-unique              allow to use a duplicate (non-unique) "
-#~ "GID\n"
-#~ msgstr ""
-#~ "  -o, --non-unique              permite utilizarea unui GID duplicat (non-"
-#~ "unic)\n"
+#~ msgid "  -o, --non-unique              allow to use a duplicate (non-unique) GID\n"
+#~ msgstr "  -o, --non-unique              permite utilizarea unui GID duplicat (non-unic)\n"
 
 #, c-format
 #~ msgid "%s: failure forking: %s\n"
 #~ msgstr "%s: eșec la bifurcare: %s\n"
 
 #~ msgid ""
-#~ "  -n, --mindays MIN_DAYS        set minimum number of days before "
-#~ "password\n"
+#~ "  -n, --mindays MIN_DAYS        set minimum number of days before password\n"
 #~ "                                change to MIN_DAYS\n"
 #~ msgstr ""
-#~ "  -n, --mindays MIN_ZILE        stabilește numărul minim de zile înainte "
-#~ "de\n"
+#~ "  -n, --mindays MIN_ZILE        stabilește numărul minim de zile înainte de\n"
 #~ "                                schimbarea parolei la MIN_ZILE\n"
 
 #, c-format
@@ -4082,8 +3634,7 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ "Please use a combination of upper and lower case letters and numbers.\n"
 #~ msgstr ""
 #~ "Introduceți noua parolă (minimum %d, maximum %d caractere)\n"
-#~ "Vă rugăm să folosiți o combinație de litere majuscule și minuscule și "
-#~ "cifre.\n"
+#~ "Vă rugăm să folosiți o combinație de litere majuscule și minuscule și cifre.\n"
 
 #, c-format
 #~ msgid "The password for %s cannot be changed yet.\n"
@@ -4099,21 +3650,15 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 
 #, c-format
 #~ msgid "%s: warning: chown on `%s' failed: %m\n"
-#~ msgstr ""
-#~ "%s: avertisment: «chown» asupra „%s” (schimbarea proprietarului) a eșuat: "
-#~ "%m\n"
+#~ msgstr "%s: avertisment: «chown» asupra „%s” (schimbarea proprietarului) a eșuat: %m\n"
 
 #, c-format
 #~ msgid "%s: warning: chmod on `%s' failed: %m\n"
-#~ msgstr ""
-#~ "%s: avertisment: «chmod» asupra „%s” (schimbarea permisiunilor) a eșuat: "
-#~ "%m\n"
+#~ msgstr "%s: avertisment: «chmod» asupra „%s” (schimbarea permisiunilor) a eșuat: %m\n"
 
 #, c-format
 #~ msgid "%s: warning: chown on '%s' failed: %m\n"
-#~ msgstr ""
-#~ "%s: avertisment: «chown» asupra „%s” (schimbarea proprietarului) a eșuat: "
-#~ "%m\n"
+#~ msgstr "%s: avertisment: «chown» asupra „%s” (schimbarea proprietarului) a eșuat: %m\n"
 
 #, c-format
 #~ msgid "%s: %s: %s\n"
@@ -4133,8 +3678,7 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ "  -m, -p,\n"
 #~ "  --preserve-environment        do not reset environment variables, and\n"
 #~ "                                keep the same shell\n"
-#~ "  -s, --shell SHELL             use SHELL instead of the default in "
-#~ "passwd\n"
+#~ "  -s, --shell SHELL             use SHELL instead of the default in passwd\n"
 #~ "\n"
 #~ "If no username is given, assume root.\n"
 #~ msgstr ""
@@ -4145,15 +3689,12 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ "  -h, --help                    afișează acest mesaj de ajutor și iese\n"
 #~ "  -, -l, --login                face din shell un shell de autentificare\n"
 #~ "  -m, -p,\n"
-#~ "  --preserve-environment        nu reinițializează variabilele de mediu, "
-#~ "și\n"
+#~ "  --preserve-environment        nu reinițializează variabilele de mediu, și\n"
 #~ "                                păstrează același shell\n"
-#~ "  -s, --shell SHELL             folosește SHELL-ul specificat în locul "
-#~ "celui\n"
+#~ "  -s, --shell SHELL             folosește SHELL-ul specificat în locul celui\n"
 #~ "                                implicit în «passwd»\n"
 #~ "\n"
-#~ "Dacă nu este specificat niciun nume de utilizator, se presupune că este "
-#~ "„root”.\n"
+#~ "Dacă nu este specificat niciun nume de utilizator, se presupune că este „root”.\n"
 
 #, c-format
 #~ msgid "%s: Can't get unique subordinate GID range\n"
@@ -4170,15 +3711,11 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ "  -m, --md5                     criptează parola în text clar utilizând\n"
 #~ "                                algoritmul MD5\n"
 
-#~ msgid ""
-#~ "  -c, --check                   check the user's password expiration\n"
-#~ msgstr ""
-#~ "  -c, --check                   verifică expirarea parolei "
-#~ "utilizatorului\n"
+#~ msgid "  -c, --check                   check the user's password expiration\n"
+#~ msgstr "  -c, --check                   verifică expirarea parolei utilizatorului\n"
 
 #~ msgid ""
-#~ "  -f, --force                   force password change if the user's "
-#~ "password\n"
+#~ "  -f, --force                   force password change if the user's password\n"
 #~ "                                is expired\n"
 #~ msgstr ""
 #~ "  -f, --force                   forțează schimbarea parolei dacă parola\n"
@@ -4199,8 +3736,7 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ "Opțiuni:\n"
 
 #~ msgid ""
-#~ "  -g, --group groupname         change groupname instead of the user's "
-#~ "group\n"
+#~ "  -g, --group groupname         change groupname instead of the user's group\n"
 #~ "                                (root only)\n"
 #~ msgstr ""
 #~ "  -g, --group nume-grup         schimbă numele grupului în loc de grupul\n"
@@ -4209,30 +3745,21 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ msgid "Actions:\n"
 #~ msgstr "Acțiuni:\n"
 
-#~ msgid ""
-#~ "  -a, --add username            add username to the members of the group\n"
-#~ msgstr ""
-#~ "  -a, --add nume-utilizator     adaugă numele de utilizator la membrii "
-#~ "grupului\n"
+#~ msgid "  -a, --add username            add username to the members of the group\n"
+#~ msgstr "  -a, --add nume-utilizator     adaugă numele de utilizator la membrii grupului\n"
 
-#~ msgid ""
-#~ "  -d, --delete username         remove username from the members of the "
-#~ "group\n"
-#~ msgstr ""
-#~ "  -d, --delete nume-utilizator  elimină numele de utilizator dintre "
-#~ "membrii grupului\n"
+#~ msgid "  -d, --delete username         remove username from the members of the group\n"
+#~ msgstr "  -d, --delete nume-utilizator  elimină numele de utilizator dintre membrii grupului\n"
 
 #~ msgid "  -p, --purge                   purge all members from the group\n"
 #~ msgstr "  -p, --purge                   elimină toți membrii din grup\n"
 
 #~ msgid "  -l, --list                    list the members of the group\n"
-#~ msgstr ""
-#~ "  -l, --list                    afișează lista cu membrii grupului\n"
+#~ msgstr "  -l, --list                    afișează lista cu membrii grupului\n"
 
 #, c-format
 #~ msgid "%s: your groupname does not match your username\n"
-#~ msgstr ""
-#~ "%s: numele dvs. de grup nu se potrivește cu numele dvs. de utilizator\n"
+#~ msgstr "%s: numele dvs. de grup nu se potrivește cu numele dvs. de utilizator\n"
 
 #, c-format
 #~ msgid "%s: only root can use the -g/--group option\n"
@@ -4318,9 +3845,7 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ msgstr "prea simplu"
 
 #~ msgid "No utmp entry.  You must exec \"login\" from the lowest level \"sh\""
-#~ msgstr ""
-#~ "Nici o intrare utmp. Trebuie să executaţi \"login\" de la nivelul cel mai "
-#~ "de jos \"sh\""
+#~ msgstr "Nici o intrare utmp. Trebuie să executaţi \"login\" de la nivelul cel mai de jos \"sh\""
 
 #, fuzzy, c-format
 #~ msgid "%s: Could not open proc directory for target %u\n"
@@ -4356,19 +3881,15 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ "Usage: chage [options] [LOGIN]\n"
 #~ "\n"
 #~ "Options:\n"
-#~ "  -d, --lastday LAST_DAY        set date of last password change to "
-#~ "LAST_DAY\n"
-#~ "  -E, --expiredate EXPIRE_DATE  set account expiration date to "
-#~ "EXPIRE_DATE\n"
+#~ "  -d, --lastday LAST_DAY        set date of last password change to LAST_DAY\n"
+#~ "  -E, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
 #~ "  -h, --help                    display this help message and exit\n"
 #~ "  -I, --inactive INACTIVE       set password inactive after expiration\n"
 #~ "                                to INACTIVE\n"
 #~ "  -l, --list                    show account aging information\n"
-#~ "  -m, --mindays MIN_DAYS        set minimum number of days before "
-#~ "password\n"
+#~ "  -m, --mindays MIN_DAYS        set minimum number of days before password\n"
 #~ "                                change to MIN_DAYS\n"
-#~ "  -M, --maxdays MAX_DAYS        set maximim number of days before "
-#~ "password\n"
+#~ "  -M, --maxdays MAX_DAYS        set maximim number of days before password\n"
 #~ "                                change to MAX_DAYS\n"
 #~ "  -W, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
 #~ "\n"
@@ -4385,11 +3906,9 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ "                                 la INACTIVĂ\n"
 #~ "  -l, --list                     arată informaţiile de temporalitate ale\n"
 #~ "                                 contului\n"
-#~ "  -m, --mindays MIN_ZILE         setează numărul minim de zile înainde "
-#~ "de\n"
+#~ "  -m, --mindays MIN_ZILE         setează numărul minim de zile înainde de\n"
 #~ "                                 schimbarea parolei to MIN_ZILE\n"
-#~ "  -M, --maxdays MAX_ZILE         setează numărul maxim de zile înainte "
-#~ "de\n"
+#~ "  -M, --maxdays MAX_ZILE         setează numărul maxim de zile înainte de\n"
 #~ "                                 schimbarea parolei la MAX_ZILE\n"
 #~ "  -W, --warndays AVERTIZ_ZILE    setează zilele de avertisment pentru\n"
 #~ "                                 expirare la AVERTIZ_ZILE\n"
@@ -4406,9 +3925,7 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ "\t[-h cale_acasă] [-o altele] [utilizator]\n"
 
 #~ msgid "Usage: %s [-f full_name] [-r room_no] [-w work_ph] [-h home_ph]\n"
-#~ msgstr ""
-#~ "Utilizare: %s [-f nume_complet] [-r nr_cameră] [-w cale_lucru] [-h "
-#~ "cale_acasă]\n"
+#~ msgstr "Utilizare: %s [-f nume_complet] [-r nr_cameră] [-w cale_lucru] [-h cale_acasă]\n"
 
 #, fuzzy
 #~ msgid ""
@@ -4427,8 +3944,7 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ "Opţiuni:\n"
 #~ "  -e, --encrypted               parolele oferite sunt criptate\n"
 #~ "  -h, --help                    afişează acest mesaj de ajutor şi ieşi\n"
-#~ "  -m, --md5                     foloseşte criptarea MD5 în loc de DES "
-#~ "atunci\n"
+#~ "  -m, --md5                     foloseşte criptarea MD5 în loc de DES atunci\n"
 #~ "                                când parolele oferite nu sunt criptate\n"
 #~ "%s\n"
 
@@ -4447,8 +3963,7 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ "  -f, --force                   forţează ştergerea fişierelor, chiar\n"
 #~ "                                dacă nu sunt proprietatea utilizatorului\n"
 #~ "  -h, --help                    afişează acest mesaj de ajutor şi ieşi\n"
-#~ "  -r, --remove                  şterge directorul personal şi cel pentru "
-#~ "mesaje\n"
+#~ "  -r, --remove                  şterge directorul personal şi cel pentru mesaje\n"
 #~ "\n"
 
 #~ msgid "Usage: expiry {-f|-c}\n"
@@ -4485,13 +4000,10 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ "Usage: lastlog [options]\n"
 #~ "\n"
 #~ "Options:\n"
-#~ "  -b, --before DAYS             print only lastlog records older than "
-#~ "DAYS\n"
+#~ "  -b, --before DAYS             print only lastlog records older than DAYS\n"
 #~ "  -h, --help                    display this help message and exit\n"
-#~ "  -t, --time DAYS               print only lastlog records more recent "
-#~ "than DAYS\n"
-#~ "  -u, --user LOGIN              print lastlog record of the specified "
-#~ "LOGIN\n"
+#~ "  -t, --time DAYS               print only lastlog records more recent than DAYS\n"
+#~ "  -u, --user LOGIN              print lastlog record of the specified LOGIN\n"
 #~ "\n"
 #~ msgstr ""
 #~ "Utilizaree: lastlog [opţiuni]\n"
@@ -4502,10 +4014,8 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ "  -h, --help                    afişează acest mesaj de ajutor şi ieşi\n"
 #~ "  -t, --time ZILE               afişează doar înregistrările ultimului\n"
 #~ "                                jurnal mai recente de ZILE\n"
-#~ "  -u, --user LOGIN              afişează înregistrarea ultimului jurnal "
-#~ "pentru\n"
-#~ "                                utilizatorul cu autentificarea "
-#~ "specificată\n"
+#~ "  -u, --user LOGIN              afişează înregistrarea ultimului jurnal pentru\n"
+#~ "                                utilizatorul cu autentificarea specificată\n"
 #~ "\n"
 
 #, fuzzy
@@ -4514,53 +4024,43 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ "\n"
 #~ "Options:\n"
 #~ "  -a, --all                     report password status on all accounts\n"
-#~ "  -d, --delete                  delete the password for the named "
-#~ "account\n"
-#~ "  -e, --expire                  force expire the password for the named "
-#~ "account\n"
+#~ "  -d, --delete                  delete the password for the named account\n"
+#~ "  -e, --expire                  force expire the password for the named account\n"
 #~ "  -h, --help                    display this help message and exit\n"
 #~ "  -k, --keep-tokens             change password only if expired\n"
 #~ "  -i, --inactive INACTIVE       set password inactive after expiration\n"
 #~ "                                to INACTIVE\n"
 #~ "  -l, --lock                    lock the password of the named account\n"
-#~ "  -n, --mindays MIN_DAYS        set minimum number of days before "
-#~ "password\n"
+#~ "  -n, --mindays MIN_DAYS        set minimum number of days before password\n"
 #~ "                                change to MIN_DAYS\n"
 #~ "  -q, --quiet                   quiet mode\n"
 #~ "  -r, --repository REPOSITORY   change password in REPOSITORY repository\n"
-#~ "  -S, --status                  report password status on the named "
-#~ "account\n"
+#~ "  -S, --status                  report password status on the named account\n"
 #~ "  -u, --unlock                  unlock the password of the named account\n"
 #~ "  -w, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
-#~ "  -x, --maxdays MAX_DAYS        set maximum number of days before "
-#~ "password\n"
+#~ "  -x, --maxdays MAX_DAYS        set maximum number of days before password\n"
 #~ "                                change to MAX_DAYS\n"
 #~ "\n"
 #~ msgstr ""
 #~ "Utilizare: passwd [opţiuni] [nume_cont]\n"
 #~ "\n"
 #~ "Opţiuni:\n"
-#~ "  -a, --all                     afişează starea parolelor din toate "
-#~ "conturile\n"
+#~ "  -a, --all                     afişează starea parolelor din toate conturile\n"
 #~ "  -d, --delete                  şterge parola respectivului cont\n"
 #~ "  -e, --expire                  forţează expirarea parolei pentru\n"
 #~ "                                respectivul cont\n"
 #~ "  -h, --help                    afisează acest mesaj de ajutor şi ieşi\n"
 #~ "  -k, --keep-tokens             schimbă parola doar dacă este expirată\n"
-#~ "  -i, --inactive INACTIV        fixează durata de inactivitate a parolei "
-#~ "la\n"
+#~ "  -i, --inactive INACTIV        fixează durata de inactivitate a parolei la\n"
 #~ "                                INACTIV după expirarea sa\n"
 #~ "  -l, --lock                    blochează respectivul cont\n"
-#~ "  -n, --mindays ZILE_MIN        fixează numărul minim de zile la "
-#~ "ZILE_MIN\n"
+#~ "  -n, --mindays ZILE_MIN        fixează numărul minim de zile la ZILE_MIN\n"
 #~ "                                înainte de schimbarea parolei\n"
 #~ "  -q, --quiet                   modul silenţios\n"
 #~ "  -r, --repository DEPOZIT      schimbă parola în depozitul DEPOZIT\n"
-#~ "  -S, --status                  raportează starea parolei respectivului "
-#~ "cont\n"
+#~ "  -S, --status                  raportează starea parolei respectivului cont\n"
 #~ "  -u, --unlock                  deblochează respectivul cont\n"
-#~ "  -w, --warndays ZILE_AVERT     fixează numărul de zile de avertisment "
-#~ "de\n"
+#~ "  -w, --warndays ZILE_AVERT     fixează numărul de zile de avertisment de\n"
 #~ "                                expirare la ZILE_AVERT\n"
 #~ "  -x, --maxdays ZILE__MAX       fixează numărul maxim de zile înainde de\n"
 #~ "                                schimbarea parolei la ZILE_MAX\n"
@@ -4603,12 +4103,10 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ "Folosire: userdel [opţiuni] NUME\n"
 #~ "\n"
 #~ "Opţiuni:\n"
-#~ "  -f, --force                   forţează ştergerea fişierelor, chiar "
-#~ "dacă\n"
+#~ "  -f, --force                   forţează ştergerea fişierelor, chiar dacă\n"
 #~ "                                nu sunt proprietatea utilizatorului\n"
 #~ "  -h, --help                    afişează acest mesaj de ajutor şi ieşi\n"
-#~ "  -r, --remove                  şterge directorul personal şi cel pentru "
-#~ "mesaje\n"
+#~ "  -r, --remove                  şterge directorul personal şi cel pentru mesaje\n"
 #~ "\n"
 
 #, fuzzy
@@ -4618,26 +4116,21 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ "Options:\n"
 #~ "  -c, --comment COMMENT         new value of the GECOS field\n"
 #~ "  -d, --home HOME_DIR           new home directory for the user account\n"
-#~ "  -e, --expiredate EXPIRE_DATE  set account expiration date to "
-#~ "EXPIRE_DATE\n"
+#~ "  -e, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
 #~ "  -f, --inactive INACTIVE       set password inactive after expiration\n"
 #~ "                                to INACTIVE\n"
 #~ "  -g, --gid GROUP               force use GROUP as new primary group\n"
 #~ "  -G, --groups GROUPS           new list of supplementary GROUPS\n"
-#~ "  -a, --append                  append the user to the supplemental "
-#~ "GROUPS\n"
-#~ "                                mentioned by the -G option without "
-#~ "removing\n"
+#~ "  -a, --append                  append the user to the supplemental GROUPS\n"
+#~ "                                mentioned by the -G option without removing\n"
 #~ "                                the user from other groups\n"
 #~ "  -h, --help                    display this help message and exit\n"
 #~ "  -l, --login NEW_LOGIN         new value of the login name\n"
 #~ "  -L, --lock                    lock the user account\n"
-#~ "  -m, --move-home               move contents of the home directory to "
-#~ "the\n"
+#~ "  -m, --move-home               move contents of the home directory to the\n"
 #~ "                                new location (use only with -d)\n"
 #~ "  -o, --non-unique              allow using duplicate (non-unique) UID\n"
-#~ "  -p, --password PASSWORD       use encrypted password for the new "
-#~ "password\n"
+#~ "  -p, --password PASSWORD       use encrypted password for the new password\n"
 #~ "  -s, --shell SHELL             new login shell for the user account\n"
 #~ "  -u, --uid UID                 new UID for the user account\n"
 #~ "  -U, --unlock                  unlock the user account\n"
@@ -4646,25 +4139,20 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ "Folosire: usermod [opţiuni] NUME\n"
 #~ "\n"
 #~ "Opţiuni:\n"
-#~ "  -a, --append GRUP               tadaugă utilizatorul în GRUPUL "
-#~ "suplimentar\n"
+#~ "  -a, --append GRUP               tadaugă utilizatorul în GRUPUL suplimentar\n"
 #~ "  -c, --comment COMENTARIU        valoarea nouă a câmpului GECOS\n"
-#~ "  -d, --home DIR_ACASA            noul director personal pentru noul "
-#~ "cont\n"
+#~ "  -d, --home DIR_ACASA            noul director personal pentru noul cont\n"
 #~ "  -e, --expiredate DATA_EXPIRĂRII setează data expirării contului la\n"
 #~ "                                  DATA_EXPIRĂRII\n"
 #~ "  -f, --inactive INACTIVĂ         setează parola inactivă după expirare\n"
 #~ "                                  la INACTIVĂ\n"
 #~ "  -g, --gid GRUP                  forţează folosirea GRUPULUI ca nou\n"
 #~ "                                  iniţial grup\n"
-#~ "  -G, --groups GRUPURI            afişează grupurile suplimentare "
-#~ "GRUPURI\n"
+#~ "  -G, --groups GRUPURI            afişează grupurile suplimentare GRUPURI\n"
 #~ "  -h, --help                      afişează acest mesaj de ajutor şi ieşi\n"
-#~ "  -l, --login NUME_NOU            noua valoare a numelui de "
-#~ "autentificare\n"
+#~ "  -l, --login NUME_NOU            noua valoare a numelui de autentificare\n"
 #~ "  -L, --lock                      blochează contul\n"
-#~ "  -m, --move-home                 mută conţinutul directorului personal "
-#~ "în\n"
+#~ "  -m, --move-home                 mută conţinutul directorului personal în\n"
 #~ "                                  noua locaţie (foloseşte doar cu -d)\n"
 #~ "  -o, --non-unique                permite folosirea UID-urilor duplicate\n"
 #~ "                                  (non-unice)\n"
@@ -4732,17 +4220,12 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~| "Options:\n"
 #~| "  -a, --all                     display faillog records for all users\n"
 #~| "  -h, --help                    display this help message and exit\n"
-#~| "  -l, --lock-time SEC           after failed login lock accout to SEC "
-#~| "seconds\n"
-#~| "  -m, --maximum MAX             set maximum failed login counters to "
-#~| "MAX\n"
+#~| "  -l, --lock-time SEC           after failed login lock accout to SEC seconds\n"
+#~| "  -m, --maximum MAX             set maximum failed login counters to MAX\n"
 #~| "  -r, --reset                   reset the counters of login failures\n"
-#~| "  -t, --time DAYS               display faillog records more recent than "
-#~| "DAYS\n"
-#~| "  -u, --user LOGIN              display faillog record or maintains "
-#~| "failure\n"
-#~| "                                counters and limits (if used with -r, -m "
-#~| "or -l\n"
+#~| "  -t, --time DAYS               display faillog records more recent than DAYS\n"
+#~| "  -u, --user LOGIN              display faillog record or maintains failure\n"
+#~| "                                counters and limits (if used with -r, -m or -l\n"
 #~| "                                options) only for user with LOGIN\n"
 #~| "\n"
 #~ msgid ""
@@ -4751,41 +4234,31 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ "Options:\n"
 #~ "  -a, --all                     display faillog records for all users\n"
 #~ "  -h, --help                    display this help message and exit\n"
-#~ "  -l, --lock-time SEC           after failed login lock account to SEC "
-#~ "seconds\n"
+#~ "  -l, --lock-time SEC           after failed login lock account to SEC seconds\n"
 #~ "  -m, --maximum MAX             set maximum failed login counters to MAX\n"
 #~ "  -r, --reset                   reset the counters of login failures\n"
-#~ "  -t, --time DAYS               display faillog records more recent than "
-#~ "DAYS\n"
-#~ "  -u, --user LOGIN              display faillog record or maintains "
-#~ "failure\n"
-#~ "                                counters and limits (if used with -r, -m "
-#~ "or -l\n"
+#~ "  -t, --time DAYS               display faillog records more recent than DAYS\n"
+#~ "  -u, --user LOGIN              display faillog record or maintains failure\n"
+#~ "                                counters and limits (if used with -r, -m or -l\n"
 #~ "                                options) only for user with LOGIN\n"
 #~ "\n"
 #~ msgstr ""
 #~ "Utilizare: faillog [opţiuni]\n"
 #~ "\n"
 #~ "Opţiuni:\n"
-#~ "  -a, --all                     afişează jurnalul înregistrărilor de "
-#~ "eşuări\n"
+#~ "  -a, --all                     afişează jurnalul înregistrărilor de eşuări\n"
 #~ "                                pentru toţi utilizatorii\n"
 #~ "  -h, --help                    afişează acest mesaj de ajutor şi ieşi\n"
 #~ "  -l, --lock-time SEC           blochează contul la SEC secunde după o\n"
 #~ "                                autentificare eşuată\n"
 #~ "  -m, --maximum MAX             setează numărul maxim de autentificări\n"
 #~ "                                eşuate la MAX\n"
-#~ "  -r, --reset                   resetează contorul de autentificări "
-#~ "eşuate\n"
-#~ "  -t, --time DAYS               afişează jurnalul înregistrărilor de "
-#~ "eşuări\n"
+#~ "  -r, --reset                   resetează contorul de autentificări eşuate\n"
+#~ "  -t, --time DAYS               afişează jurnalul înregistrărilor de eşuări\n"
 #~ "                                mai recente de DAYS zile\n"
-#~ "  -u, --user LOGIN              afişează jurnalul înregistrărilor de "
-#~ "eşuări\n"
-#~ "                                sau menţine contoarele de eşuări şi "
-#~ "limite\n"
-#~ "                                (dacă este folosit cu opţiunile -r, -m "
-#~ "sau\n"
+#~ "  -u, --user LOGIN              afişează jurnalul înregistrărilor de eşuări\n"
+#~ "                                sau menţine contoarele de eşuări şi limite\n"
+#~ "                                (dacă este folosit cu opţiunile -r, -m sau\n"
 #~ "                                -l) doar pentru utilizatorul LOGIN\n"
 #~ "\n"
 
@@ -4826,10 +4299,8 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ "  -g, --gid GID                 force use new GID by GROUP\n"
 #~ "  -h, --help                    display this help message and exit\n"
 #~ "  -n, --new-name NEW_GROUP      force use NEW_GROUP name by GROUP\n"
-#~ "  -o, --non-unique              allow using duplicate (non-unique) GID by "
-#~ "GROUP\n"
-#~ "  -p, --password PASSWORD       use encrypted password for the new "
-#~ "password\n"
+#~ "  -o, --non-unique              allow using duplicate (non-unique) GID by GROUP\n"
+#~ "  -p, --password PASSWORD       use encrypted password for the new password\n"
 #~ "\n"
 #~ msgstr ""
 #~ "Utilizare: groupadd [opţiuni] grup\n"
@@ -4839,8 +4310,7 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ "                        dacă grupul specificat există deja\n"
 #~ "  -g, --gid GID         foloseşte GID pentru noul grup\n"
 #~ "  -h, --help            afişează acest mesaj de ajutor şi ieşi\n"
-#~ "  -K, --key KEY=VALUE   înlocuieşte cu setările implicite /etc/"
-#~ "login.defs\n"
+#~ "  -K, --key KEY=VALUE   înlocuieşte cu setările implicite /etc/login.defs\n"
 #~ "  -o, --non-unique      permite crearea grupului cu GID duplicat\n"
 #~ "                        (ne-unic)\n"
 #~ "\n"
@@ -4852,13 +4322,11 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ "Options:\n"
 #~ "  -b, --base-dir BASE_DIR       base directory for the new user account\n"
 #~ "                                home directory\n"
-#~ "  -c, --comment COMMENT         set the GECOS field for the new user "
-#~ "account\n"
+#~ "  -c, --comment COMMENT         set the GECOS field for the new user account\n"
 #~ "  -d, --home-dir HOME_DIR       home directory for the new user account\n"
 #~ "  -D, --defaults                print or save modified default useradd\n"
 #~ "                                configuration\n"
-#~ "  -e, --expiredate EXPIRE_DATE  set account expiration date to "
-#~ "EXPIRE_DATE\n"
+#~ "  -e, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
 #~ "  -f, --inactive INACTIVE       set password inactive after expiration\n"
 #~ "                                to INACTIVE\n"
 #~ "  -g, --gid GROUP               force use GROUP for the new user account\n"
@@ -4873,8 +4341,7 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ "                                account\n"
 #~ "  -M, --no-create-home          do not create user's home directory\n"
 #~ "                                (overrides /etc/login.defs)\n"
-#~ "  -N, --no-user-group           do not create a group with the same name "
-#~ "as\n"
+#~ "  -N, --no-user-group           do not create a group with the same name as\n"
 #~ "                                the user\n"
 #~ "  -o, --non-unique              allow create user with duplicate\n"
 #~ "                                (non-unique) UID\n"
@@ -4882,10 +4349,8 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ "                                account\n"
 #~ "  -r, --system                  create a system account\n"
 #~ "  -s, --shell SHELL             the login shell for the new user account\n"
-#~ "  -u, --uid UID                 force use the UID for the new user "
-#~ "account\n"
-#~ "  -U, --user-group              create a group with the same name as the "
-#~ "user\n"
+#~ "  -u, --uid UID                 force use the UID for the new user account\n"
+#~ "  -U, --user-group              create a group with the same name as the user\n"
 #~ "%s\n"
 #~ msgstr ""
 #~ "Folosire: useradd [opţiuni] LOGIN\n"
@@ -4895,29 +4360,24 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ "                                  personal al contului\n"
 #~ "  -c, --comment COMENTARIU        setează câmpul GECOS pentru noul cont\n"
 #~ "  -d, --home-dir DIR_ACASA        directorul personal pentru noul cont\n"
-#~ "  -D, --defaults                  afişează sau salvează configuraţia "
-#~ "useradd\n"
+#~ "  -D, --defaults                  afişează sau salvează configuraţia useradd\n"
 #~ "                                  implicită modificată\n"
 #~ "  -e, --expiredate DATA_EXPIRĂRII setează data expirării contului la\n"
 #~ "                                  DATA_EXPIRĂRII\n"
 #~ "  -f, --inactive INACTIVĂ         setează parola inactivă după expirare\n"
 #~ "                                  la INACTIVĂ\n"
-#~ "  -g, --gid GRUP                  forţează folosirea GRUPULUI pentru noul "
-#~ "cont\n"
+#~ "  -g, --gid GRUP                  forţează folosirea GRUPULUI pentru noul cont\n"
 #~ "  -G, --groups GRUPURI            afişează grupurile suplimentare pentru\n"
 #~ "                                  noul cont utilizator\n"
 #~ "  -h, --help                      afişează acest mesaj de ajutor şi ieşi\n"
-#~ "  -k, --skel DIR_SKELET           specifică un schelet director "
-#~ "alternativ\n"
+#~ "  -k, --skel DIR_SKELET           specifică un schelet director alternativ\n"
 #~ "  -K, --key KEY=VALOARE           suprascrie valorile implicite ale\n"
 #~ "                                  /etc/login.defs\n"
 #~ "  -m, --create-home               crează directorul personal pentru noul\n"
 #~ "                                  cont utilizator\n"
-#~ "  -o, --non-unique                permite creare unui utilizator cu un "
-#~ "UID\n"
+#~ "  -o, --non-unique                permite creare unui utilizator cu un UID\n"
 #~ "                                  duplicat (non-unic)\n"
-#~ "  -p, --password PAROLA           foloseşte parola criptată pentru noul "
-#~ "cont\n"
+#~ "  -p, --password PAROLA           foloseşte parola criptată pentru noul cont\n"
 #~ "                                  utilizator\n"
 #~ "  -s, --shell SHELL               mediul de autentificare pentru noul\n"
 #~ "                                  cont utilizator\n"
@@ -5244,8 +4704,7 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ msgstr "%s: eroare la adăugarea unei noi intrări în shadow\n"
 
 #~ msgid "%s: warning: CREATE_HOME not supported, please use -m instead.\n"
-#~ msgstr ""
-#~ "%s: avertisment: CREATE_HOME nu este suportat, vă rog folosiţi -m.\n"
+#~ msgstr "%s: avertisment: CREATE_HOME nu este suportat, vă rog folosiţi -m.\n"
 
 #~ msgid "%s: error updating group entry\n"
 #~ msgstr "%s: eroare la actualizarea intrărilor de grupuri\n"
@@ -5312,8 +4771,7 @@ msgstr "%s: nu s-a reușit să se găsească directorul tcb pentru %s\n"
 #~ "Opţiuni:\n"
 #~ "  -e, --encrypted\tparolele oferite sunt criptate\n"
 #~ "  -h, --help\t\tafişează acest mesaj de ajutor şi ieşi\n"
-#~ "  -m, --md5\t\tfoloseşte criptarea MD5 în loc de DES atunci când "
-#~ "parolele\n"
+#~ "  -m, --md5\t\tfoloseşte criptarea MD5 în loc de DES atunci când parolele\n"
 #~ "\t\t\toferite nu sunt criptate\n"
 #~ "\n"
 
