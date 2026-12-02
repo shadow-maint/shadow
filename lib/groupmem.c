@@ -46,10 +46,8 @@
 		return NULL;
 	}
 
-	for (i = 0; grent->gr_mem[i]; i++);
-
 	/*@-mustfreeonly@*/
-	gr->gr_mem = malloc_T(i + 1, char *);
+	gr->gr_mem = malloc_T(lslen(grent->gr_mem) + 1, char *);
 	/*@=mustfreeonly@*/
 	if (NULL == gr->gr_mem) {
 		gr_free(gr);
