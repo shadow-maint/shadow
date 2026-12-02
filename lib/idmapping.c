@@ -94,14 +94,13 @@ get_map_ranges(int ranges, int argc, char **argv)
 
 static inline bool maps_lower_root(int cap, int ranges, const struct map_range *mappings)
 {
-	int idx;
 	const struct map_range *mapping;
 
 	if (cap != CAP_SETUID)
 		return false;
 
 	mapping = mappings;
-	for (idx = 0; idx < ranges; idx++, mapping++) {
+	for (int i = 0; i < ranges; i++, mapping++) {
 		if (mapping->lower == 0)
 			return true;
 	}
@@ -117,7 +116,6 @@ static inline int my_capset(cap_user_header_t hdrp, const cap_user_data_t datap)
 void write_mapping(int proc_dir_fd, int ranges, const struct map_range *mappings,
 	const char *map_file, MAYBE_UNUSED uid_t ruid)
 {
-	int idx;
 	const struct map_range *mapping;
 	size_t bufsize;
 	char *buf, *pos, *end;
@@ -195,7 +193,7 @@ void write_mapping(int proc_dir_fd, int ranges, const struct map_range *mappings
 
 	/* Build the mapping command */
 	mapping = mappings;
-	for (idx = 0; idx < ranges; idx++, mapping++) {
+	for (int i = 0; i < ranges; i++, mapping++) {
 		/* Append this range to the string that will be written */
 		pos = seprintf(pos, end, "%lu %lu %lu\n",
 		                 mapping->upper,

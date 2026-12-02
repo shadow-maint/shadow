@@ -20,7 +20,7 @@ NORETURN static void usage(void);
 
 int main(int argc, char *argv[])
 {
-	int    i, n;
+	int    n;
 	uid_t  u;
 	uid_t  *uids;
 
@@ -42,7 +42,7 @@ int main(int argc, char *argv[])
 		eprintf("No owners found\n");
 		exit(1);
 	}
-	for (i = 0; i < n; i++) {
+	for (int i = 0; i < n; i++) {
 		printf("%d\n", uids[i]);
 	}
 	free(uids);

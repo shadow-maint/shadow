@@ -398,13 +398,12 @@ static int check_members (const char *groupname,
                           const char *fmt_syslog,
                           bool *errors)
 {
-	int i;
 	int members_changed = 0;
 
 	/*
 	 * Make sure each member exists
 	 */
-	for (i = 0; NULL != members[i]; i++) {
+	for (int i = 0; NULL != members[i]; i++) {
 		/* local, no need for xgetpwnam */
 		if (getpwnam (members[i]) != NULL) {
 			continue;

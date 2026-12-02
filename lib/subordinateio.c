@@ -290,11 +290,9 @@ append_range(struct subid_range *ranges, const struct subordinate_range *new, in
 
 void free_subordinate_ranges(struct subordinate_range **ranges, int count)
 {
-	int i;
-
 	if (!ranges)
 		return;
-	for (i = 0; i < count; i++)
+	for (int i = 0; i < count; i++)
 		subordinate_free(ranges[i]);
 	free(ranges);
 }
@@ -945,7 +943,6 @@ out:
 
 static int append_uids(uid_t **uids, const char *owner, int n)
 {
-	int    i;
 	uid_t  owner_uid;
 
 	if (strisdigit_c(owner)) {
@@ -966,7 +963,7 @@ static int append_uids(uid_t **uids, const char *owner, int n)
 		owner_uid = pwd->pw_uid;
 	}
 
-	for (i = 0; i < n; i++) {
+	for (int i = 0; i < n; i++) {
 		if (owner_uid == (*uids)[i])
 			return n;
 	}

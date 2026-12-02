@@ -50,7 +50,6 @@ int run_parts(const char *directory, const char *name, const char *action)
 {
 	struct dirent **namelist;
 	int scanlist;
-	int n;
 	int execute_result = 0;
 
 	scanlist = scandir(directory, &namelist, NULL, alphasort);
@@ -58,15 +57,15 @@ int run_parts(const char *directory, const char *name, const char *action)
 		return (0);
 	}
 
-	for (n=0; n<scanlist; n++) {
+	for (int i = 0; i < scanlist; i++) {
 		char         *s;
 		struct stat  sb;
 
-		s = aprintf("%s/%s", directory, namelist[n]->d_name);
+		s = aprintf("%s/%s", directory, namelist[i]->d_name);
 		if (s == NULL) {
 			fprinte(log_get_logfd(), "aprintf");
-			for (; n<scanlist; n++) {
-				free(namelist[n]);
+			for (; i < scanlist; i++) {
+				free(namelist[i]);
 			}
 			free(namelist);
 			return (1);
@@ -76,8 +75,8 @@ int run_parts(const char *directory, const char *name, const char *action)
 		if (stat(s, &sb) == -1) {
 			fprinte(log_get_logfd(), "stat");
 			free(s);
-			for (; n<scanlist; n++) {
-				free(namelist[n]);
+			for (; i < scanlist; i++) {
+				free(namelist[i]);
 			}
 			free(namelist);
 			return (1);
@@ -92,14 +91,14 @@ int run_parts(const char *directory, const char *name, const char *action)
 		if (execute_result!=0) {
 			fprintf(log_get_logfd(),
 				"%s: did not exit cleanly.\n",
-			    namelist[n]->d_name);
-			for (; n<scanlist; n++) {
-				free(namelist[n]);
+			    namelist[i]->d_name);
+			for (; i < scanlist; i++) {
+				free(namelist[i]);
 			}
 			break;
 		}
 
-		free(namelist[n]);
+		free(namelist[i]);
 	}
 	free(namelist);
 

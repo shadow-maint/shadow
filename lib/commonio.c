@@ -353,8 +353,6 @@ cleanup_ENOMEM:
 
 int commonio_lock (struct commonio_db *db)
 {
-	int i;
-
 #ifdef HAVE_LCKPWDF
 	/*
 	 * Only if the system libc has a real lckpwdf() - the one from
@@ -397,7 +395,7 @@ int commonio_lock (struct commonio_db *db)
 #ifndef LOCK_SLEEP
 #define LOCK_SLEEP 1
 #endif
-	for (i = 0; i < LOCK_TRIES; i++) {
+	for (int i = 0; i < LOCK_TRIES; i++) {
 		if (i > 0) {
 			sleep (LOCK_SLEEP);	/* delay between retries */
 		}
@@ -675,7 +673,7 @@ int
 commonio_sort (struct commonio_db *db, int (*cmp) (const void *, const void *))
 {
 	struct commonio_entry **entries, *ptr;
-	size_t n = 0, i;
+	size_t n = 0;
 #if KEEP_NIS_AT_END
 	struct commonio_entry *nis = NULL;
 #endif
@@ -741,7 +739,7 @@ commonio_sort (struct commonio_db *db, int (*cmp) (const void *, const void *))
 #endif
 
 	/* Now other elements have prev and next entries */
-	for (i = 1; i < n; i++) {
+	for (int i = 1; i < n; i++) {
 		entries[i]->prev = entries[i - 1];
 		entries[i]->next = entries[i + 1];
 	}

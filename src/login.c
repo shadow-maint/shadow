@@ -256,7 +256,6 @@ static void check_nologin (bool login_to_root)
 
 static void process_flags (int argc, char *const *argv)
 {
-	int arg;
 	int flag;
 
 	/*
@@ -264,11 +263,11 @@ static void process_flags (int argc, char *const *argv)
 	 * "-" must be exactly two characters long. This closes all the
 	 * clever telnet, and getty holes.
 	 */
-	for (arg = 1; arg < argc; arg++) {
-		if (strprefix(argv[arg], "-") && strlen(argv[arg]) > 2) {
+	for (int i = 1; i < argc; i++) {
+		if (strprefix(argv[i], "-") && strlen(argv[i]) > 2) {
 			usage ();
 		}
-		if (streq(argv[arg], "--")) {
+		if (streq(argv[i], "--")) {
 			break; /* stop checking on a "--" */
 		}
 	}

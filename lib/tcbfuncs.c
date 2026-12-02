@@ -226,9 +226,8 @@ static shadowtcb_status unlink_suffs (const char *user)
 {
 	static char *suffs[] = { "+", "-", SHADOWTCB_LOCK_SUFFIX };
 	char *tmp;
-	int i;
 
-	for (i = 0; i < 3; i++) {
+	for (int i = 0; i < 3; i++) {
 		tmp = aprintf(TCB_FMT "%s", user, suffs[i]);
 		if (tmp == NULL) {
 			OUT_OF_MEMORY;

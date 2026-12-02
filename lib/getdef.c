@@ -599,13 +599,12 @@ static void def_load (void)
 #ifdef CKDEFS
 int main (int argc, char **argv)
 {
-	int i;
 	char *cp;
 	struct itemdef *d;
 
 	def_load ();
 
-	for (i = 0; i < countof(def_table); ++i) {
+	for (int i = 0; i < countof(def_table); ++i) {
 		d = def_find (def_table[i].name, NULL);
 		if (NULL == d) {
 			printf ("error - lookup '%s' failed\n",
@@ -614,7 +613,7 @@ int main (int argc, char **argv)
 			printf ("%4d %-24s %s\n", i + 1, d->name, d->value);
 		}
 	}
-	for (i = 1; i < argc; i++) {
+	for (int i = 1; i < argc; i++) {
 		cp = getdef_str (argv[1]);
 		if (NULL != cp) {
 			printf ("%s `%s'\n", argv[1], cp);

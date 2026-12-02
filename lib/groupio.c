@@ -70,8 +70,7 @@ static int group_put (const void *ent, FILE * file)
 
 	/* FIXME: fail also if gr->gr_mem == NULL ?*/
 	if (NULL != gr->gr_mem) {
-		size_t i;
-		for (i = 0; NULL != gr->gr_mem[i]; i++) {
+		for (size_t i = 0; NULL != gr->gr_mem[i]; i++) {
 			if (valid_field (gr->gr_mem[i], ",:\n") == -1) {
 				return -1;
 			}
@@ -305,7 +304,6 @@ static /*@null@*/struct commonio_entry *merge_group_entries (
 {
 	char          *new_line;
 	char          **new_members;
-	size_t        i;
 	size_t        members;
 	struct group  *gptr1;
 	struct group  *gptr2;
@@ -329,7 +327,7 @@ static /*@null@*/struct commonio_entry *merge_group_entries (
 
 	/* Concatenate the 2 list of members */
 	members = lslen(gptr1->gr_mem);
-	for (i=0; NULL != gptr2->gr_mem[i]; i++) {
+	for (size_t i = 0; NULL != gptr2->gr_mem[i]; i++) {
 		char **pmember = gptr1->gr_mem;
 		while (NULL != *pmember) {
 			if (streq(*pmember, gptr2->gr_mem[i])) {
@@ -346,13 +344,13 @@ static /*@null@*/struct commonio_entry *merge_group_entries (
 		free(new_line);
 		return NULL;
 	}
-	for (i=0; NULL != gptr1->gr_mem[i]; i++) {
+	for (size_t i = 0; NULL != gptr1->gr_mem[i]; i++) {
 		new_members[i] = gptr1->gr_mem[i];
 	}
 	/* NULL termination enforced by above calloc */
 
 	members = lslen(gptr1->gr_mem);
-	for (i=0; NULL != gptr2->gr_mem[i]; i++) {
+	for (size_t i = 0; NULL != gptr2->gr_mem[i]; i++) {
 		char **pmember = new_members;
 		while (NULL != *pmember) {
 			if (streq(*pmember, gptr2->gr_mem[i])) {
