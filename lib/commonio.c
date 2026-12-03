@@ -596,7 +596,8 @@ commonio_open(struct commonio_db *db, int mode)
 		return 0;
 	}
 
-	buf = NULL;
+	buf = malloc_T(0, char);
+	buflen = 0;
 	while (getline(&buf, &buflen, db->fp) != -1) {
 		struct commonio_entry  *p;
 
