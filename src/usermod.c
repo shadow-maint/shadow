@@ -40,6 +40,7 @@
 #include "groupio.h"
 #include "io/fprintf.h"
 #include "io/syslog.h"
+#include "macro/defer.h"
 #include "memory/memset/memzero.h"
 #include "nscd.h"
 #include "prototypes.h"
@@ -760,12 +761,13 @@ update_group(const struct group *grp, bool process_selinux)
 		is_member = !is_member;
 	}
 
-	ngrp = __gr_dup (grp);
+	ngrp = __gr_dup(grp);
 	if (NULL == ngrp) {
 		eprintf(_("%s: Out of memory. Cannot update %s.\n"),
 			 Prog, gr_dbname ());
 		fail_exit (E_GRP_UPDATE, process_selinux);
 	}
+	defer {gr_free(ngrp);}
 
 	if (was_member) {
 		if ((!Gflg) || is_member) {
@@ -825,7 +827,7 @@ update_group(const struct group *grp, bool process_selinux)
 			user_newname, ngrp->gr_name);
 	}
 	if (!changed)
-		goto free_ngrp;
+		return;
 
 	if (gr_update (ngrp) == 0) {
 		eprintf(_("%s: failed to prepare the new %s entry '%s'\n"),
@@ -833,9 +835,6 @@ update_group(const struct group *grp, bool process_selinux)
 		SYSLOG(LOG_WARN, "failed to prepare the new %s entry '%s'", gr_dbname(), ngrp->gr_name);
 		fail_exit (E_GRP_UPDATE, process_selinux);
 	}
-
-free_ngrp:
-	gr_free(ngrp);
 }
 
 
@@ -895,7 +894,8 @@ update_gshadow(const struct sgrp *sgrp, bool process_selinux)
 		is_member = !is_member;
 	}
 
-	nsgrp = __sgr_dup (sgrp);
+	nsgrp = __sgr_dup(sgrp);
+	defer {free(nsgrp);}
 	if (NULL == nsgrp) {
 		eprintf(_("%s: Out of memory. Cannot update %s.\n"),
 			 Prog, sgr_dbname ());
@@ -972,7 +972,7 @@ update_gshadow(const struct sgrp *sgrp, bool process_selinux)
 			user_newname, nsgrp->sg_namp);
 	}
 	if (!changed)
-		goto free_nsgrp;
+		return;
 
 	/*
 	 * Update the group entry to reflect the changes.
@@ -984,9 +984,6 @@ update_gshadow(const struct sgrp *sgrp, bool process_selinux)
 			sgr_dbname(), nsgrp->sg_namp);
 		fail_exit (E_GRP_UPDATE, process_selinux);
 	}
-
-free_nsgrp:
-	free (nsgrp);
 }
 #endif				/* SHADOWGRP */
 
@@ -1252,7 +1249,7 @@ process_flags(int argc, char **argv, struct option_flags *flags)
 #endif				/* ENABLE_SUBIDS */
 #ifdef WITH_SELINUX
 			case 'Z':
-				if (prefix[0]) {
+				if (!streq(prefix, "")) {
 					eprintf(_("%s: -Z cannot be used with --prefix\n"),
 					         Prog);
 					exit (E_BAD_ARG);
@@ -1311,7 +1308,7 @@ process_flags(int argc, char **argv, struct option_flags *flags)
 	if (!gflg) {
 		user_newgid = user_gid;
 	}
-	if (prefix[0]) {
+	if (!streq(prefix, "")) {
 		prefix_user_home = xaprintf("%s/%s", prefix, user_home);
 		if (user_newhome) {
 			prefix_user_newhome = xaprintf("%s/%s",
@@ -2008,7 +2005,7 @@ static void move_mailbox (void)
 	 * replacing /var/spool/mail/luser with a hard link to /etc/passwd
 	 * between stat and chown).  --marekm
 	 */
-	if (prefix[0]) {
+	if (!streq(prefix, "")) {
 		mailfile = xaprintf("%s/%s/%s", prefix, maildir, user_name);
 	} else {
 		mailfile = xaprintf("%s/%s", maildir, user_name);
@@ -2055,7 +2052,7 @@ static void move_mailbox (void)
 	if (lflg) {
 		char  *newmailfile;
 
-		if (prefix[0]) {
+		if (!streq(prefix, "")) {
 			newmailfile = xaprintf("%s/%s/%s",
 			                       prefix, maildir, user_newname);
 		} else {

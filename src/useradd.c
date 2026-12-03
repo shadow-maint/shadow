@@ -44,6 +44,7 @@
 #include "io/fgets/fgets.h"
 #include "io/fprintf.h"
 #include "io/syslog.h"
+#include "macro/defer.h"
 #include "memory/memset/memzero.h"
 #include "nscd.h"
 #include "prototypes.h"
@@ -334,25 +335,25 @@ static void
 get_defaults(const struct option_flags *flags)
 {
 	FILE        *fp;
-	char        *default_file = USER_DEFAULTS_FILE;
+	char        *default_file;
 	char        buf[1024];
 	char        *cp;
 	const char  *ccp;
 
-	if (prefix[0]) {
-		default_file = aprintf("%s/%s", prefix, USER_DEFAULTS_FILE);
-		if (default_file == NULL)
-			return;
-	}
+	default_file = aprintf("%s%s%s", prefix, streq(prefix,"")?"":"/",
+	                       USER_DEFAULTS_FILE);
+	defer {free(default_file);}
+	if (default_file == NULL)
+		return;
 
 	/*
 	 * Open the defaults file for reading.
 	 */
 
-	fp = fopen (default_file, "r");
-	if (NULL == fp) {
-		goto getdef_err;
-	}
+	fp = fopen(default_file, "r");
+	if (NULL == fp)
+		return;
+	defer {fclose(fp);}
 
 	/*
 	 * Read the file a line at a time. Only the lines that have relevant
@@ -434,7 +435,7 @@ get_defaults(const struct option_flags *flags)
 			if (streq(ccp, ""))
 				ccp = SKEL_DIR;
 
-			if (prefix[0])
+			if (!streq(prefix, ""))
 				def_template = xaprintf("%s/%s", prefix, ccp);
 			else
 				def_template = xstrdup(ccp);
@@ -447,7 +448,7 @@ get_defaults(const struct option_flags *flags)
 			if (streq(ccp, ""))
 				ccp = USRSKELDIR;
 
-			if (prefix[0]) {
+			if (!streq(prefix, "")) {
 				def_usrtemplate = xaprintf("%s/%s", prefix, ccp);
 			} else {
 				def_usrtemplate = xstrdup(ccp);
@@ -492,11 +493,6 @@ get_defaults(const struct option_flags *flags)
 			def_log_init = xstrdup(ccp);
 		}
 	}
-	(void) fclose (fp);
-     getdef_err:
-	if (prefix[0]) {
-		free(default_file);
-	}
 }
 
 /*
@@ -531,7 +527,6 @@ static void show_defaults (void)
 static int
 set_defaults(void)
 {
-	int   ret = -1;
 	bool  out_group = false;
 	bool  out_groups = false;
 	bool  out_home = false;
@@ -545,40 +540,39 @@ set_defaults(void)
 	bool  out_btrfs_subvolume_system = false;
 	bool  out_log_init = false;
 	char  buf[1024];
-	char  *new_file = NULL;
+	char  *new_file;
 	char  *new_file_dup = NULL;
-	char  *default_file = USER_DEFAULTS_FILE;
+	char  *default_file;
 	FILE  *ifp;
 	FILE  *ofp;
 
-
-	new_file = aprintf("%s%s%s", prefix, prefix[0]?"/":"", NEW_USER_FILE);
+	new_file = aprintf("%s%s%s", prefix, streq(prefix,"")?"":"/", NEW_USER_FILE);
+	defer {free(new_file);}
 	if (new_file == NULL) {
 		eprinte(_("%s: cannot create new defaults file"), Prog);
 		return -1;
 	}
 
-	if (prefix[0]) {
-		default_file = aprintf("%s/%s", prefix, USER_DEFAULTS_FILE);
-		if (default_file == NULL) {
-			eprinte(_("%s: cannot create new defaults file"), Prog);
-			goto err_free_new;
-		}
+	default_file = aprintf("%s%s%s", prefix, streq(prefix,"")?"":"/",
+	                       USER_DEFAULTS_FILE);
+	defer {free(default_file);}
+	if (default_file == NULL) {
+		eprinte(_("%s: cannot create new defaults file"), Prog);
+		return -1;
 	}
 
 	new_file_dup = strdup(new_file);
+	defer {free(new_file_dup);}
 	if (new_file_dup == NULL) {
 		eprintf(_("%s: cannot create directory for defaults file\n"),
 			Prog);
-		goto err_free_def;
+		return -1;
 	}
 
-	ret = mkdir(dirname(new_file_dup), 0755);
-	free(new_file_dup);
-	if (-1 == ret && EEXIST != errno) {
+	if (mkdir(dirname(new_file_dup), 0755) == -1 && EEXIST != errno) {
 		eprintf(_("%s: cannot create directory for defaults file\n"),
 			Prog);
-		goto err_free_def;
+		return -1;
 	}
 
 	/*
@@ -588,7 +582,7 @@ set_defaults(void)
 	if (NULL == ofp) {
 		eprintf(_("%s: cannot open new defaults file\n"),
 		         Prog);
-		goto err_free_def;
+		return -1;
 	}
 
 	/*
@@ -614,7 +608,7 @@ set_defaults(void)
 				         Prog, default_file, buf);
 				fclose(ifp);
 				fclose(ofp);
-				goto err_free_def;
+				return -1;
 			}
 		}
 
@@ -712,7 +706,7 @@ set_defaults(void)
 	    || (fclose (ofp) != 0))
 	{
 		unlink (new_file);
-		goto err_free_def;
+		return -1;
 	}
 
 	/*
@@ -723,7 +717,7 @@ set_defaults(void)
 	if ((link (default_file, buf) != 0) && (ENOENT != errno)) {
 		eprinte(_("%s: Cannot create backup file (%s)"), Prog, buf);
 		unlink (new_file);
-		goto err_free_def;
+		return -1;
 	}
 
 	/*
@@ -731,7 +725,7 @@ set_defaults(void)
 	 */
 	if (rename (new_file, default_file) != 0) {
 		eprinte("%s: rename: %s", Prog, new_file);
-		goto err_free_def;
+		return -1;
 	}
 #ifdef WITH_AUDIT
 	audit_logger (AUDIT_USYS_CONFIG,
@@ -745,15 +739,7 @@ set_defaults(void)
 	         (unsigned int) def_group, def_home, def_shell,
 	         def_inactive, def_expire, def_template,
 	         def_create_mail_spool, def_log_init);
-	ret = 0;
-
-err_free_def:
-	if (prefix[0])
-		free(default_file);
-err_free_new:
-	free(new_file);
-
-	return ret;
+	return 0;
 }
 
 /*
@@ -1403,7 +1389,7 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 				break;
 #ifdef WITH_SELINUX
 			case 'Z':
-				if (prefix[0]) {
+				if (!streq(prefix, "")) {
 					eprintf(_("%s: -Z cannot be used with --prefix\n"),
 					         Prog);
 					exit (E_BAD_ARG);
@@ -1510,7 +1496,7 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 		if (!dflg) {
 			user_home = xaprintf("%s/%s", def_home, user_name);
 		}
-		if (prefix[0]) {
+		if (!streq(prefix, "")) {
 			prefix_user_home = xaprintf("%s/%s", prefix, user_home);
 		} else {
 			prefix_user_home = user_home;
@@ -2323,7 +2309,7 @@ static void create_mail(MAYBE_UNUSED const struct option_flags *flags)
 	if (NULL == spool) {
 		return;
 	}
-	if (prefix[0])
+	if (!streq(prefix, ""))
 		file = xaprintf("%s/%s/%s", prefix, spool, user_name);
 	else
 		file = xaprintf("%s/%s", spool, user_name);

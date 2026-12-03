@@ -11,6 +11,7 @@
 
 #include "alloc/malloc.h"
 #include "io/fprintf.h"
+#include "macro/defer.h"
 #include "prototypes.h"
 #include "../libsubid/subid.h"
 #include "shadowlog.h"
@@ -52,7 +53,7 @@ static void nss_exit(void) {
 // nsswitch_path is an argument only to support testing.
 void
 nss_init(const char *nsswitch_path) {
-	char    *line = NULL, *p;
+	char    *line, *p;
 	char    libname[64];
 	FILE    *nssfp = NULL;
 	void    *h;
@@ -79,6 +80,9 @@ nss_init(const char *nsswitch_path) {
 		return;
 	}
 	p = NULL;
+	line = malloc_T(0, char);
+	defer {free(line);}
+	len = 0;
 	while (getline(&line, &len, nssfp) != -1) {
 		if (stpsep(line, "\n") == NULL) {
 			fprintf(log_get_logfd(), "%s: Non-text file.\n", nsswitch_path);
@@ -155,7 +159,6 @@ null_subid:
 
 done:
 	atomic_store(&nss_init_completed, true);
-	free(line);
 	if (nssfp) {
 		atexit(nss_exit);
 		fclose(nssfp);

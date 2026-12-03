@@ -26,6 +26,7 @@
 #include "defines.h"
 #include "fs/mkstemp/fmkomstemp.h"
 #include "io/fprintf.h"
+#include "macro/defer.h"
 #include "memory/memset/memzero.h"
 #include "nscd.h"
 #ifdef WITH_TCB
@@ -322,32 +323,29 @@ bool commonio_present (const struct commonio_db *db)
 
 int commonio_lock_nowait (struct commonio_db *db, bool log)
 {
-	int   err = 0;
-	char  *file = NULL;
-	char  *lock = NULL;
+	char  *file;
+	char  *lock;
 
 	if (db->locked) {
 		return 1;
 	}
 
 	file = aprintf("%s.%ju", db->filename, (uintmax_t) getpid());
+	defer {free(file);}
 	if (file == NULL)
-		goto cleanup_ENOMEM;
+		return 0;
 
 	lock = aprintf("%s.lock", db->filename);
+	defer {free(lock);}
 	if (lock == NULL)
-		goto cleanup_ENOMEM;
+		return 0;
 
 	if (do_lock_file (file, lock, log) != 0) {
 		db->locked = true;
 		lock_count++;
-		err = 1;
+		return 1;
 	}
-
-cleanup_ENOMEM:
-	free(file);
-	free(lock);
-	return err;
+	return 0;
 }
 
 
@@ -599,18 +597,20 @@ commonio_open(struct commonio_db *db, int mode)
 		return 0;
 	}
 
-	buf = NULL;
+	buf = malloc_T(0, char);
+	defer {free(buf);}
+	buflen = 0;
 	while (getline(&buf, &buflen, db->fp) != -1) {
 		struct commonio_entry  *p;
 
 		if (stpsep(buf, "\n") == NULL) {
 			fprintf(log_get_logfd(), _("%s: Non-text file.\n"), db->filename);
-			goto cleanup_buf;
+			goto cleanup_errno;
 		}
 
 		line = strdup (buf);
 		if (NULL == line) {
-			goto cleanup_buf;
+			goto cleanup_errno;
 		}
 
 		if (name_is_nis (line)) {
@@ -637,8 +637,6 @@ commonio_open(struct commonio_db *db, int mode)
 		add_one_entry (db, p);
 	}
 
-	free (buf);
-
 	if (ferror (db->fp) != 0) {
 		goto cleanup_errno;
 	}
@@ -655,9 +653,6 @@ commonio_open(struct commonio_db *db, int mode)
 		db->ops->cio_free(eptr);
       cleanup_line:
 	free (line);
-      cleanup_buf:
-	free (buf);
-	errno = ENOMEM;
       cleanup_errno:
 	saved_errno = errno;
 	free_linked_list (db);
@@ -847,24 +842,25 @@ commonio_close(struct commonio_db *db, MAYBE_UNUSED bool process_selinux)
 	}
 	db->isopen = false;
 
+	defer {free_linked_list(db);}
+
 	if (!db->changed || db->readonly) {
 		if (NULL != db->fp) {
 			(void) fclose (db->fp);
 			db->fp = NULL;
 		}
-		goto success;
+		return 1;
 	}
 
-	if ((NULL != db->ops->cio_close_hook) && (db->ops->cio_close_hook() == 0)) {
-		goto fail;
-	}
+	if ((NULL != db->ops->cio_close_hook) && (db->ops->cio_close_hook() == 0))
+		return 0;
 
 	memzero_explicit(&sb, sizeof(sb));
 	if (NULL != db->fp) {
 		if (fstat (fileno (db->fp), &sb) != 0) {
 			(void) fclose (db->fp);
 			db->fp = NULL;
-			goto fail;
+			return 0;
 		}
 
 		/*
@@ -893,7 +889,7 @@ commonio_close(struct commonio_db *db, MAYBE_UNUSED bool process_selinux)
 		}
 #endif
 		if (errors)
-			goto fail;
+			return 0;
 	} else {
 		/*
 		 * Default permissions for new [g]shadow files.
@@ -904,7 +900,7 @@ commonio_close(struct commonio_db *db, MAYBE_UNUSED bool process_selinux)
 	}
 
 	if (stprintf_a(tmpf, "%s.cioXXXXXX", db->filename) == -1)
-		goto fail;
+		return 0;
 
 #ifdef WITH_SELINUX
 	if (process_selinux
@@ -914,9 +910,8 @@ commonio_close(struct commonio_db *db, MAYBE_UNUSED bool process_selinux)
 #endif
 
 	db->fp = fmkstemp_set_perms(tmpf, &sb);
-	if (NULL == db->fp) {
-		goto fail;
-	}
+	if (NULL == db->fp)
+		return 0;
 
 	if (write_all (db) != 0) {
 		errors = true;
@@ -938,28 +933,19 @@ commonio_close(struct commonio_db *db, MAYBE_UNUSED bool process_selinux)
 
 	if (errors) {
 		unlink(tmpf);
-		goto fail;
+		return 0;
 	}
 
-	if (rename(tmpf, db->filename) != 0) {
-		goto fail;
-	}
+	if (rename(tmpf, db->filename) != 0)
+		return 0;
 
 #ifdef WITH_SELINUX
-	if (process_selinux
-	    && reset_selinux_file_context () != 0) {
-		goto fail;
-	}
+	if (process_selinux && reset_selinux_file_context() != 0)
+		return 0;
 #endif
 
 	nscd_need_reload = true;
-	goto success;
-      fail:
-	errors = true;
-      success:
-
-	free_linked_list (db);
-	return !errors;
+	return 1;
 }
 
 static /*@dependent@*/ /*@null@*/struct commonio_entry *next_entry_by_name (
