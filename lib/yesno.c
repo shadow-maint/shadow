@@ -15,6 +15,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+#include "alloc/malloc.h"
 #include "prototypes.h"
 #include "string/strcmp/strcaseprefix.h"
 
@@ -63,8 +64,8 @@ yes_or_no(bool read_only)
 
 	fflush(stdout);
 
-	buf = NULL;
 	ret = false;
+	buf = malloc_T(0, char);
 	size = 0;
 	if (getline(&buf, &size, stdin) != -1)
 		ret = rpmatch(buf) == 1;

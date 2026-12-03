@@ -42,7 +42,7 @@ fgetsgent(FILE *fp)
 		return NULL;
 	}
 
-	buf = NULL;
+	buf = malloc_T(0, char);
 	buflen = 0;
 	if (getline(&buf, &buflen, fp) == -1)
 		goto fail;
