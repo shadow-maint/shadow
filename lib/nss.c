@@ -52,11 +52,11 @@ static void nss_exit(void) {
 // nsswitch_path is an argument only to support testing.
 void
 nss_init(const char *nsswitch_path) {
-	char    *line = NULL, *p;
+	char    *line, *p;
 	char    libname[64];
 	FILE    *nssfp = NULL;
 	void    *h;
-	size_t  len = 0;
+	size_t  len;
 
 	if (atomic_flag_test_and_set(&nss_init_started)) {
 		// Another thread has started nss_init, wait for it to complete
@@ -78,7 +78,10 @@ nss_init(const char *nsswitch_path) {
 		atomic_store(&nss_init_completed, true);
 		return;
 	}
+
 	p = NULL;
+	line = malloc_T(0, char);
+	len = 0;
 	while (getline(&line, &len, nssfp) != -1) {
 		if (stpsep(line, "\n") == NULL) {
 			fprintf(log_get_logfd(), "%s: Non-text file.\n", nsswitch_path);
