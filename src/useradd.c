@@ -1023,7 +1023,8 @@ static void grp_update (bool process_selinux)
 	 * FIXME: we currently do not check that all groups of user_groups
 	 *        were completed with the new user.
 	 */
-	for (gr_rewind (), grp = gr_next (); NULL != grp; grp = gr_next ()) {
+	gr_rewind();
+	while (NULL != (grp = gr_next())) {
 
 		/*
 		 * See if the user specified this group as one of their
@@ -1075,7 +1076,8 @@ static void grp_update (bool process_selinux)
 	 * that the user is a member of. The administrative list isn't
 	 * modified.
 	 */
-	for (sgr_rewind (), sgrp = sgr_next (); NULL != sgrp; sgrp = sgr_next ()) {
+	sgr_rewind();
+	while (NULL != (sgrp = sgr_next())) {
 
 		/*
 		 * See if the user specified this group as one of their
@@ -2183,7 +2185,7 @@ want_btrfs_subvolume(const char *path)
 static void create_home(const struct option_flags *flags)
 {
 	char    path[strlen(prefix_user_home) + 2];
-	char    *bhome, *cp;
+	char    *bhome;
 	mode_t  mode;
 	bool    process_selinux;
 
@@ -2214,7 +2216,7 @@ static void create_home(const struct option_flags *flags)
 	   exists. If not, create it with permissions 755 and
 	   owner root:root.
 	 */
-	for (cp = strtok(bhome, "/"); cp != NULL; cp = strtok(NULL, "/")) {
+	for (char *cp = strtok(bhome, "/"); cp != NULL; cp = strtok(NULL, "/")) {
 		bool  dir_created;
 
 		/* Avoid turning a relative path into an absolute path. */

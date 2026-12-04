@@ -233,8 +233,7 @@ static bool user_match (char *tok, const char *string)
 		return true;
 	/* local, no need for xgetgrnam */
 	} else if ((group = getgrnam (tok)) != NULL) {	/* try group membership */
-		int i;
-		for (i = 0; NULL != group->gr_mem[i]; i++) {
+		for (int i = 0; NULL != group->gr_mem[i]; i++) {
 			if (strcaseeq(string, group->gr_mem[i])) {
 				return true;
 			}

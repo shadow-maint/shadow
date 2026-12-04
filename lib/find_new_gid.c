@@ -164,7 +164,6 @@ int find_new_gid (bool sys_group,
 	bool *used_gids;
 	const struct group *grp;
 	gid_t gid_min, gid_max, preferred_min;
-	gid_t id;
 	gid_t lowest_found, highest_found;
 	int result;
 	int nospam = 0;
@@ -300,7 +299,7 @@ int find_new_gid (bool sys_group,
 		}
 
 		/* Search through all of the IDs in the range */
-		for (id = lowest_found; id >= gid_min; id--) {
+		for (gid_t id = lowest_found; id >= gid_min; id--) {
 			result = check_gid (id, gid_min, gid_max, used_gids);
 			if (result == 0) {
 				/* This GID is available. Return it. */
@@ -346,7 +345,7 @@ int find_new_gid (bool sys_group,
 		 * network services such as LDAP.)
 		 */
 		if (lowest_found != gid_max) {
-			for (id = gid_max; id >= gid_min; id--) {
+			for (gid_t id = gid_max; id >= gid_min; id--) {
 				result = check_gid (id, gid_min, gid_max, used_gids);
 				if (result == 0) {
 					/* This GID is available. Return it. */
@@ -409,7 +408,7 @@ int find_new_gid (bool sys_group,
 		}
 
 		/* Search through all of the IDs in the range */
-		for (id = highest_found; id <= gid_max; id++) {
+		for (gid_t id = highest_found; id <= gid_max; id++) {
 			result = check_gid (id, gid_min, gid_max, used_gids);
 			if (result == 0) {
 				/* This GID is available. Return it. */
@@ -455,7 +454,7 @@ int find_new_gid (bool sys_group,
 		 * network services such as LDAP.)
 		 */
 		if (highest_found != gid_min) {
-			for (id = gid_min; id <= gid_max; id++) {
+			for (gid_t id = gid_min; id <= gid_max; id++) {
 				result = check_gid (id, gid_min, gid_max, used_gids);
 				if (result == 0) {
 					/* This GID is available. Return it. */

@@ -33,11 +33,11 @@
 static bool
 palindrome(const char *new)
 {
-	size_t i, j;
+	size_t i;
 
 	i = strlen (new);
 
-	for (j = 0; j < i; j++) {
+	for (size_t j = 0; j < i; j++) {
 		if (new[i - j - 1] != new[j]) {
 			return false;
 		}
