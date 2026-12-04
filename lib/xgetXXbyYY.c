@@ -49,31 +49,25 @@
 /*@null@*/ /*@only@*/LOOKUP_TYPE *XFUNCTION_NAME (ARG_TYPE ARG_NAME)
 {
 #if HAVE_FUNCTION_R
-	LOOKUP_TYPE *result=NULL;
+	LOOKUP_TYPE  result;
 	char *buffer=NULL;
 	/* we have to start with something */
 	size_t length = 0x100;
-
-	result = malloc_T(1, LOOKUP_TYPE);
-	if (NULL == result) {
-		goto oom;
-	}
 
 	while (true) {
 		int status;
 		LOOKUP_TYPE *resbuf = NULL;
 		buffer = xrealloc_T(buffer, length, char);
-		status = REENTRANT_NAME(ARG_NAME, result, buffer,
+		status = REENTRANT_NAME(ARG_NAME, &result, buffer,
 		                        length, &resbuf);
-		if ((0 == status) && (resbuf == result)) {
+		if ((0 == status) && (resbuf == &result)) {
 			/* Build a result structure that can be freed by
 			 * the shadow *_free functions. */
-			LOOKUP_TYPE *ret_result = DUP_FUNCTION(result);
+			LOOKUP_TYPE *ret_result = DUP_FUNCTION(&result);
 			if (NULL == ret_result) {
 				goto oom;
 			}
 			free(buffer);
-			free(result);
 			return ret_result;
 		}
 
@@ -89,7 +83,6 @@
 	}
 
 	free(buffer);
-	free(result);
 	return NULL;
 
 #else /* !HAVE_FUNCTION_R */
