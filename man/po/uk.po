@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: shadow-man 4.21.0-rc1\n"
 "Report-Msgid-Bugs-To: pkg-shadow-devel@lists.alioth.debian.org\n"
 "POT-Creation-Date: 2026-11-30 13:11+0100\n"
-"PO-Revision-Date: 2026-12-03 18:47+0200\n"
+"PO-Revision-Date: 2026-12-04 16:44+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -89,7 +89,7 @@ msgstr "shadow-utils"
 
 #. (itstool) path: refmeta/refmiscinfo
 msgid "4.21.0-rc1"
-msgstr ""
+msgstr "4.21.0-rc1"
 
 #. (itstool) path: refnamediv/refpurpose
 msgid "change user password expiry information"
@@ -149,10 +149,8 @@ msgid "0"
 msgstr "0"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "Set the number of days since January 1st, 1970 when the password was last changed. The date may also be expressed in the format YYYY-MM-DD (or the format more commonly used in your area). If the <_:replaceable-1/> is set to <_:emphasis-2/> the user is forced to change his password on the next log on."
 msgid "Set the date when the password was last changed. The value can be specified as a date in the YYYY-MM-DD format or as a number of days since 1970-01-01. The date is interpreted using the UTC timezone. If the <_:replaceable-1/> is set to <_:emphasis-2/>, the user is forced to change their password upon the next login."
-msgstr "Встановити кількість днів з 1 січня 1970 року, коли пароль було востаннє змінено. Дату може бути також вказано у форматі РРРР-ММ-ДД (або форматі, який поширений у вашій країні). Якщо для <_:replaceable-1/> встановлено значення <_:emphasis-2/>, користувачеві доведеться змінити пароль під час наступного входу до системи."
+msgstr "Встановити дату останньої зміни пароля. Значення можна вказати як дату у форматі РРРР-ММ-ДД або як кількість днів, що минули з 1970-01-01. Дата інтерпретується з використанням часового поясу UTC. Якщо для <_:replaceable-1/> встановлено значення <_:emphasis-2/>, користувач буде змушений змінити пароль під час наступного входу в систему."
 
 #. (itstool) path: para/emphasis
 #. (itstool) path: para/replaceable
@@ -160,10 +158,8 @@ msgid "-1"
 msgstr "-1"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "Passing the number <_:emphasis-1/> as <_:replaceable-2/> will remove checking a password's validity."
 msgid "Passing the value <_:emphasis-1/> or an empty string as the <_:replaceable-2/> clears the value and removes the password change requirement."
-msgstr "Передавання числа <_:emphasis-1/> у полі <_:replaceable-2/> призведе до вилучення перевірки чинності паролів."
+msgstr "Передавання значення <_:emphasis-1/> або порожнього рядка як <_:replaceable-2/> очищує значення та скасовує вимогу щодо зміни пароля."
 
 #. (itstool) path: term/option
 msgid "-E"
@@ -179,10 +175,8 @@ msgid "EXPIRE_DATE"
 msgstr "ДАТА_ЗАВЕРШЕННЯ_СТРОКУ_ДІЇ"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "Set the date or number of days since January 1, 1970 on which the user's account will no longer be accessible. The date may also be expressed in the format YYYY-MM-DD (or the format more commonly used in your area). A user whose account is locked must contact the system administrator before being able to use the system again."
 msgid "Set the date on which the user's password expires and their account will no longer be accessible. The value can be specified as a date in the YYYY-MM-DD format or as a number of days since 1970-01-01. The date is interpreted using the UTC timezone. If the password expires, the user must contact the system administrator to regain access to the system."
-msgstr "Встановити дату або кількість днів з 1 січня 1970 року, коли слід заборонити доступ до облікового запису користувача. Дату може бути також вказано у форматі РРРР-ММ-ДД (або форматі, який поширений у вашій країні). Користувач, чий обліковий запис заблоковано, має звернутися до адміністратора системи, перш ніж знову зможе користуватися системою."
+msgstr "Встановити дату, коли буде вичерпано строк дії пароля користувача, і його обліковий запис стане недоступним. Значення можна вказати як дату у форматі РРРР-ММ-ДД або як кількість днів з 1970-01-01. Дату буде оброблено за часовим поясом UTC. Якщо термін дії пароля завершується, користувач повинен звернутися до системного адміністратора, щоб відновити доступ до системи."
 
 #. (itstool) path: listitem/para
 msgid "For example, the following command sets an account to expire in 180 days:"
@@ -193,10 +187,8 @@ msgid "chage -E $(date -d +180days +%F)"
 msgstr "chage -E $(date -d +180days +%F)"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "Passing the number <_:emphasis-1/> as the <_:replaceable-2/> will remove an account expiration date."
 msgid "Passing the value <_:emphasis-1/> or an empty string as the <_:replaceable-2/> removes the account expiration date."
-msgstr "Передавання числа <_:emphasis-1/> у полі <_:replaceable-2/> призведе до вилучення дати завершення строку дії облікового запису."
+msgstr "Передавання значення <_:emphasis-1/> або порожнього рядка у полі <_:replaceable-2/> призведе до вилучення дати завершення строку дії облікового запису."
 
 #. (itstool) path: term/option
 #. (itstool) path: para/option
@@ -304,10 +296,8 @@ msgid "CHROOT_DIR"
 msgstr "КАТАЛОГ_CHROOT"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "Apply changes in the <_:replaceable-1/> directory and use the configuration files from the <_:replaceable-2/> directory."
 msgid "Apply changes in the <_:replaceable-1/> directory and use the configuration files from the <_:replaceable-2/> directory. Only absolute paths are supported. No SELINUX support."
-msgstr "Застосувати зміни у каталозі <_:replaceable-1/> і використати файли налаштувань з каталогу <_:replaceable-2/>."
+msgstr "Застосувати зміни у каталозі <_:replaceable-1/> і використати файли налаштувань з каталогу <_:replaceable-2/>. Підтримку передбачено лише для абсолютних шляхів. Підтримки SELINUX не передбачено."
 
 #. (itstool) path: term/option
 msgid "-P"
@@ -527,10 +517,8 @@ msgid "-o"
 msgstr "-o"
 
 #. (itstool) path: refsect1/para
-#, fuzzy
-#| msgid "The <_:command-1/> command changes user fullname, office room number, office phone number, and home phone number information for a user's account. This information is typically printed by <_:citerefentry-2/> and similar programs. A normal user may only change the fields for her own account, subject to the restrictions in <_:filename-3/>. (The default configuration is to prevent users from changing their fullname.) The superuser may change any field for any account. Additionally, only the superuser may use the <_:option-4/> option to change the undefined portions of the GECOS field."
 msgid "The <_:command-1/> command changes the user's full name, office room number, office phone number, and home phone number information for an account in the respective fields of <_:filename-2/>. This information is typically printed by <_:citerefentry-3/> and similar programs. A normal user may only change the fields for her own account, subject to the restrictions in <_:filename-4/>. (The default configuration is to prevent users from changing their fullname.) The superuser may change any field for any account. Additionally, only the superuser may use the <_:option-5/> option to change the undefined portions of the GECOS field."
-msgstr "Команда <_:command-1/> змінює повне ім'я користувача, номер кімнати в офісі, номер телефону в офісі і дані щодо домашнього телефону для облікового запису користувача. Ці дані, зазвичай, виводить <_:citerefentry-2/> та подібні програми. Звичайні користувачі можуть змінювати значення полів лише для власного облікового запису, відповідно до обмежень у <_:filename-3/>. (Типовими налаштуваннями користувачам заборонено змінювати власне повне ім'я.) Надкористувач може змінювати будь-яке поле будь-якого облікового запису. Крім того, лише надкористувач може використовувати параметр <_:option-4/> для зміни невизначених частин поля GECOS."
+msgstr "Команда <_:command-1/> змінює повне ім'я користувача, номер кімнати в офісі, номер телефону в офісі і дані щодо домашнього телефону для облікового запису користувача у відповідних полях <_:filename-2/>. Ці дані, зазвичай, виводить <_:citerefentry-3/> та подібні програми. Звичайні користувачі можуть змінювати значення полів лише для власного облікового запису, відповідно до обмежень у <_:filename-4/>. (Типовими налаштуваннями користувачам заборонено змінювати власне повне ім'я.) Надкористувач може змінювати будь-яке поле будь-якого облікового запису. Крім того, лише надкористувач може використовувати параметр <_:option-5/> для зміни невизначених частин поля GECOS."
 
 #. (itstool) path: para/emphasis
 msgid "other"
@@ -542,7 +530,7 @@ msgstr "Ці поля не повинні містити двокрапок. О�
 
 #. (itstool) path: refsect1/para
 msgid "If <_:replaceable-1/> is not specified, <_:command-2/> acts on the current user, and prompts for the current user's password."
-msgstr ""
+msgstr "Якщо <_:replaceable-1/> не вказано, <_:command-2/> діє від імені поточного користувача і запитує пароль поточного користувача."
 
 #. (itstool) path: term/option
 #. (itstool) path: cmdsynopsis/arg
@@ -813,7 +801,7 @@ msgstr "Скористатися для шифрування паролів вк
 #. (itstool) path: phrase/replaceable
 #. (itstool) path: para/replaceable
 msgid "BCRYPT"
-msgstr ""
+msgstr "BCRYPT"
 
 #. (itstool) path: para/phrase
 msgid "<_:replaceable-1/>,"
@@ -834,13 +822,11 @@ msgstr "YESCRYPT"
 
 #. (itstool) path: para/replaceable
 msgid "NONE"
-msgstr ""
+msgstr "NONE"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "Example: <_:option-1/> <_:replaceable-2/>=<_:replaceable-3/> <_:option-4/> <_:replaceable-5/>=<_:replaceable-6/>"
 msgid "The available methods are <_:phrase-1/> <_:replaceable-2/>, <_:replaceable-3/>, <_:phrase-4/> and <_:replaceable-5/> if your libc supports these methods."
-msgstr "Приклад: <_:option-1/> <_:replaceable-2/>=<_:replaceable-3/> <_:option-4/> <_:replaceable-5/>=<_:replaceable-6/>"
+msgstr "Доступними методами є <_:phrase-1/> <_:replaceable-2/>, <_:replaceable-3/>, <_:phrase-4/> і <_:replaceable-5/>, якщо у вашій libc передбачено підтримку цих методів."
 
 #. (itstool) path: term/option
 msgid "--encrypted"
@@ -865,43 +851,31 @@ msgstr "Використати вказану кількість циклів ш
 
 #. (itstool) path: listitem/para
 msgid "You can only use this option with crypt method: <_:phrase-1/> <_:replaceable-2/> <_:replaceable-3/> <_:phrase-4/>"
-msgstr ""
+msgstr "Цей параметр можна використовувати лише з такими методами шифрування: <_:phrase-1/> <_:replaceable-2/> <_:replaceable-3/> <_:phrase-4/>"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "By default, the number of rounds is defined by the SHA_CRYPT_MIN_ROUNDS and SHA_CRYPT_MAX_ROUNDS variables in <_:filename-1/>."
 msgid "By default, the number of rounds for BCRYPT is defined by the BCRYPT_MIN_ROUNDS and BCRYPT_MAX_ROUNDS variables in <_:filename-1/>."
-msgstr "Типово, кількість проходів визначається за допомогою змінних SHA_CRYPT_MIN_ROUNDS і SHA_CRYPT_MAX_ROUNDS у <_:filename-1/>."
+msgstr "Типово, кількість проходів для BCRYPT визначається за допомогою змінних BCRYPT_MIN_ROUNDS і BCRYPT_MAX_ROUNDS у <_:filename-1/>."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "A minimal value of 1000 and a maximal value of 999,999,999 will be enforced."
 msgid "A minimal value of 4 and a maximal value of 31 will be enforced for BCRYPT. The default number of rounds is 13."
-msgstr "Буде примусово встановлено мінімальне значення 1000 і максимальне значення 999999999."
+msgstr "Буде примусово встановлено мінімальне значення 4 і максимальне значення 31 для BCRYPT. Типова кількість проходів дорівнює 13."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "By default, the number of rounds is defined by the SHA_CRYPT_MIN_ROUNDS and SHA_CRYPT_MAX_ROUNDS variables in <_:filename-1/>."
 msgid "By default, the number of rounds for SHA256 or SHA512 is defined by the SHA_CRYPT_MIN_ROUNDS and SHA_CRYPT_MAX_ROUNDS variables in <_:filename-1/>."
-msgstr "Типово, кількість проходів визначається за допомогою змінних SHA_CRYPT_MIN_ROUNDS і SHA_CRYPT_MAX_ROUNDS у <_:filename-1/>."
+msgstr "Типово, кількість проходів для SHA256 або SHA512 визначається за допомогою змінних SHA_CRYPT_MIN_ROUNDS і SHA_CRYPT_MAX_ROUNDS у <_:filename-1/>."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "A minimal value of 1000 and a maximal value of 999,999,999 will be enforced."
 msgid "A minimal value of 1000 and a maximal value of 999,999,999 will be enforced for SHA256 and SHA512. The default number of rounds is 5000."
-msgstr "Буде примусово встановлено мінімальне значення 1000 і максимальне значення 999999999."
+msgstr "Буде примусово встановлено мінімальне значення 1000 і максимальне значення 999999999 для SHA256 і SHA512. Типовою кількістю проходів є 5000."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "By default, the number of rounds is defined by the SHA_CRYPT_MIN_ROUNDS and SHA_CRYPT_MAX_ROUNDS variables in <_:filename-1/>."
 msgid "By default, the number of rounds for YESCRYPT is defined by the YESCRYPT_COST_FACTOR in <_:filename-1/>."
-msgstr "Типово, кількість проходів визначається за допомогою змінних SHA_CRYPT_MIN_ROUNDS і SHA_CRYPT_MAX_ROUNDS у <_:filename-1/>."
+msgstr "Типово, кількість проходів для YESCRYPT визначається за допомогою змінної YESCRYPT_COST_FACTOR у <_:filename-1/>."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "A minimal value of 1000 and a maximal value of 999,999,999 will be enforced."
 msgid "A minimal value of 1 and a maximal value of 11 will be enforced for YESCRYPT. The default number of rounds is 5."
-msgstr "Буде примусово встановлено мінімальне значення 1000 і максимальне значення 999999999."
+msgstr "Буде примусово встановлено мінімальне значення 1 і максимальне значення 11 для YESCRYPT. Типовою кількістю проходів є 5."
 
 #. (itstool) path: refsect1/title
 msgid "CAVEATS"
@@ -963,10 +937,8 @@ msgid "crypt"
 msgstr "crypt"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "It can take one of these values: <_:replaceable-1/> (default), <_:replaceable-2/><_:phrase-3/>. MD5 and DES should not be used for new hashes, see <_:refentrytitle-4/><_:manvolnum-5/> for recommendations."
 msgid "It can take one of these values: <_:phrase-1/> <_:replaceable-2/>, <_:replaceable-3/> (default), <_:phrase-4/>. See <_:refentrytitle-5/><_:manvolnum-6/> for recommendations."
-msgstr "Може приймати одне з таких значень: <_:replaceable-1/> (типове), <_:replaceable-2/><_:phrase-3/>. MD5 і DES не слід використовувати для нових хешів, див. рекомендації у <_:refentrytitle-4/><_:manvolnum-5/>."
+msgstr "Може приймати одне з таких значень: <_:phrase-1/> <_:replaceable-2/>, <_:replaceable-3/> (типове), <_:phrase-4/>. Див. рекомендації у <_:refentrytitle-5/><_:manvolnum-6/>."
 
 #. (itstool) path: listitem/para
 msgid "Note: this only affects the generation of group passwords. The generation of user passwords is done by PAM and subject to the PAM configuration. It is recommended to set this variable consistently with the PAM configuration."
@@ -974,7 +946,7 @@ msgstr "Зауваження: це стосується лише створен�
 
 #. (itstool) path: listitem/para
 msgid "History: This variable is used by other programs, which may still default to unsafe algorithms such as DES. To avoid using unsafe algorithms, the variable should always be specified."
-msgstr ""
+msgstr "Історія: Ця змінна використовується іншими програмами, які типово можуть застосовувати ненадійні алгоритми, наприклад DES. Щоб уникнути використання ненадійних алгоритмів, значення цієї змінної слід вказувати завжди."
 
 #. (itstool) path: term/option
 #. (itstool) path: listitem/para
@@ -1033,25 +1005,19 @@ msgstr "Значення мають перебувати у діапазоні 1
 #. (itstool) path: term/option
 #. (itstool) path: para/phrase
 msgid "YESCRYPT_COST_FACTOR"
-msgstr ""
+msgstr "YESCRYPT_COST_FACTOR"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "When <_:option-1/> is set to <_:replaceable-2/> or <_:replaceable-3/>, this defines the number of SHA rounds used by the encryption algorithm by default (when the number of rounds is not specified on the command line)."
 msgid "When <_:option-1/> is set to <_:replaceable-2/>, this defines the cost factor used by the encryption algorithm by default (when the cost factor is not specified on the command line)."
-msgstr "Якщо для <_:option-1/> встановлено значення <_:replaceable-2/> або <_:replaceable-3/>, визначає кількість проходів SHA, яку буде типово використано алгоритмом шифрування (якщо кількість проходів не встановлено у рядку команди)."
+msgstr "Якщо для <_:option-1/> встановлено значення <_:replaceable-2/>, воно визначає коефіцієнт вартості, який бути типово використано алгоритмом шифрування (якщо коефіцієнт вартості не встановлено у рядку команди)."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "With a lot of rounds, it is more difficult to brute forcing the password. But note also that more CPU resources will be needed to authenticate users."
 msgid "With a high cost factor, it is more difficult to brute force the password. But note also that more CPU resources will be needed to authenticate users."
-msgstr "Зі збільшенням числа проходів зростає складність визначення пароля простим перебиранням. Але, слід також зауважити, зростає і навантаження на процесор при розпізнаванні користувачів."
+msgstr "Зі збільшенням коефіцієнта вартості зростає складність визначення пароля простим перебиранням. Але, слід також зауважити, зростає і навантаження на процесор при розпізнаванні користувачів."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "The values must be inside the 1000-999,999,999 range."
 msgid "The value must be inside the 1-11 range."
-msgstr "Значення мають перебувати у діапазоні 1000-999999999."
+msgstr "Значення має належати діапазону 1-11."
 
 #. (itstool) path: listitem/para
 msgid "Group account information."
@@ -1115,10 +1081,8 @@ msgid "By default the passwords must be supplied in clear-text, and are encrypte
 msgstr "Типово, паролі має бути надано простим текстом. Паролі буде зашифровано за допомогою <_:command-1/>. Також буде оновлено дані щодо віку пароля, якщо такі збережено."
 
 #. (itstool) path: refsect1/para
-#, fuzzy
-#| msgid "By default, passwords are encrypted by PAM, but (even if not recommended) you can select a different encryption method with the <_:option-1/>, <_:option-2/>, or <_:option-3/> options."
 msgid "By default, passwords are encrypted by PAM, but (even if not recommended) you can select a different encryption method with the <_:option-1/> or <_:option-2/> options."
-msgstr "Типово, паролі шифрує PAM, але (навіть якщо це не рекомендовано) ви можете вибрати інший метод шифрування за допомогою параметрів <_:option-1/>, <_:option-2/> або <_:option-3/>."
+msgstr "Типово, паролі шифрує PAM, але (навіть якщо це не рекомендовано) ви можете вибрати інший метод шифрування за допомогою параметрів <_:option-1/> або <_:option-2/>."
 
 #. (itstool) path: para/phrase
 msgid "Except when PAM is used to encrypt the passwords,"
@@ -1141,10 +1105,8 @@ msgid "By default, PAM is used to encrypt the passwords."
 msgstr "Типово, для шифрування паролів буде використано PAM."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "By default (if none of the <_:option-1/>, <_:option-2/>, or <_:option-3/> options are specified), the encryption method is defined by the <_:option-4/> or <_:option-5/> variables of <_:filename-6/>."
 msgid "By default (if none of the <_:option-1/> or <_:option-2/> options are specified), the encryption method is defined by the <_:option-3/> variable of <_:filename-4/>."
-msgstr "Типово, (якщо не вказано жодного з параметрів <_:option-1/>, <_:option-2/> або <_:option-3/>), метод шифрування буде визначено змінною <_:option-4/> або <_:option-5/> у <_:filename-6/>."
+msgstr "Типово, (якщо не вказано жодного з параметрів <_:option-1/> або <_:option-2/>), метод шифрування буде визначено змінною <_:option-3/> у <_:filename-4/>."
 
 #. (itstool) path: listitem/para
 msgid "Apply changes to configuration files under the root filesystem found under the directory <_:replaceable-1/>. This option does not chroot and is intended for preparing a cross-compilation target. Some limitations: NIS and LDAP users/groups are not verified. PAM authentication is using the host files. No SELINUX support."
@@ -1221,16 +1183,16 @@ msgstr "/etc/shells"
 
 #. (itstool) path: refsect1/para
 msgid "The only restriction placed on the login shell is that the command name must be listed in <_:filename-1/>."
-msgstr ""
+msgstr "Єдине обмеження, що накладається на командну оболонку входу до системи, полягає в тому, що назва команди має бути вказана у <_:filename-1/>."
 
 #. (itstool) path: para/filename
 #. (itstool) path: term/filename
 msgid "%vendordir%/shells"
-msgstr ""
+msgstr "%vendordir%/shells"
 
 #. (itstool) path: para/filename
 msgid "%vendordir%/shells.d/*"
-msgstr ""
+msgstr "%vendordir%/shells.d/*"
 
 #. (itstool) path: para/filename
 msgid "/etc/shells.d/*"
@@ -1246,17 +1208,15 @@ msgstr "%vendordir%/shells.d/@filename@"
 
 #. (itstool) path: refsect1/para
 msgid "If this file does not exist, the definitions are taken from the files <_:filename-1/>, <_:filename-2/> and <_:filename-3/> in that order. If <_:filename-4/> exists, then <_:filename-5/> will not be used."
-msgstr ""
+msgstr "Якщо цього файла не існує, визначення буде взято з файлів <_:filename-1/>, <_:filename-2/> та <_:filename-3/> — саме в такому порядку. Якщо існує файл <_:filename-4/>, то файл <_:filename-5/> використано не буде."
 
 #. (itstool) path: para/filename
 msgid "/bin/rsh"
 msgstr "/bin/rsh"
 
 #. (itstool) path: refsect1/para
-#, fuzzy
-#| msgid "The only restriction placed on the login shell is that the command name must be listed in <_:filename-1/>, unless the invoker is the superuser, and then any value may be added. An account with a restricted login shell may not change her login shell. For this reason, placing <_:filename-2/> in <_:filename-3/> is discouraged since accidentally changing to a restricted shell would prevent the user from ever changing her login shell back to its original value."
 msgid "If the invoker is the superuser any value may be added regardless what is defined in the configuration files. An account with a restricted login shell may not change her login shell. For this reason, placing <_:filename-1/> in <_:filename-2/> is discouraged since accidentally changing to a restricted shell would prevent the user from ever changing her login shell back to its original value."
-msgstr "Єдиним обмеженням, яке накладають на оболонку входу є те, що назва команди має бути частиною списку у <_:filename-1/>, якщо команду не викликано від імені надкористувача. Надкористувач може додавати будь-яке значення. Власники облікових записів із обмеженою оболонкою для входу не може змінювати власну оболонку. З цієї причини не варто додавати <_:filename-2/> у <_:filename-3/>, оскільки випадкова зміна обмеженої командної оболонки призведе до повної заборони для користувача змінювати оболонку входу та початкову."
+msgstr "Якщо команду викликано від імені надкористувача, може бути додано будь-яке значення, без врахування значення, яке визначено у файлах налаштувань. Власники облікових записів із обмеженою оболонкою для входу не може змінювати власну оболонку. З цієї причини не варто додавати <_:filename-1/> у <_:filename-2/>, оскільки випадкова зміна обмеженої командної оболонки призведе до повної заборони для користувача змінювати оболонку входу та початкову."
 
 #. (itstool) path: term/option
 msgid "CHSH_AUTH"
@@ -1267,34 +1227,28 @@ msgid "List of valid login shells."
 msgstr "Список чинних оболонок входу."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "List of valid login shells."
 msgid "User defined list of valid login shells."
-msgstr "Список чинних оболонок входу."
+msgstr "Визначений користувачем список чинних оболонок входу."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "The following configuration variables in <_:filename-1/> change the behavior of this tool:"
 msgid "Default configuration file if <_:filename-1/> does not exist."
-msgstr "Вказані нижче змінні налаштувань у <_:filename-1/> змінюють поведінку цього інструмента:"
+msgstr "Типовий файл налаштувань, якщо <_:filename-1/> не існує."
 
 #. (itstool) path: term/filename
 msgid "%vendordir%/shells.d"
-msgstr ""
+msgstr "%vendordir%/shells.d"
 
 #. (itstool) path: listitem/para
 msgid "Directory for additional vendor specific configuration files."
-msgstr ""
+msgstr "Каталог для додаткових файлів налаштувань, специфічних для постачальника."
 
 #. (itstool) path: term/filename
 msgid "/etc/shells.d"
 msgstr "/etc/shells.d"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "File Formats and Configuration Files"
 msgid "Directory for additional user defined configuration files."
-msgstr "Формати файлів і файли налаштувань"
+msgstr "Каталог для додаткових визначених користувачем файлів налаштувань."
 
 #. (itstool) path: author/contrib
 msgid "Creation, 1989"
@@ -1723,7 +1677,7 @@ msgstr "Команда <_:command-1/> створює обліковий запи
 
 #. (itstool) path: refsect1/para
 msgid "Groupnames may contain only lower and upper case letters, digits, underscores, dashes, or dots. They can end with a dollar sign. Dashes are not allowed at the beginning of the groupname. Fully numeric groupnames and groupnames . or .. are also disallowed."
-msgstr ""
+msgstr "Назви груп можуть містити лише літери (верхнього та нижнього регістрів), цифри, символи підкреслення, дефіси або крапки. Вони можуть закінчуватися знаком долара. Не можна використовувати дефіс на початку назви групи. Також заборонені назви груп, що складаються виключно з цифр, а також назви «.» або «..»."
 
 #. (itstool) path: refsect1/para
 msgid "Groupnames may only be up to 32 characters long."
@@ -2464,7 +2418,7 @@ msgstr "Вивести запис lastlog для вказаних користу
 
 #. (itstool) path: listitem/para
 msgid "Print the lastlog records of the users that have logged in at least once. Excludes records for users with '**Never logged in**'."
-msgstr ""
+msgstr "Вивести записи lastlog для користувачів, які входили в систему принаймні один раз. Записи для користувачів, які «**ніколи не входили в систему**», буде виключено."
 
 #. (itstool) path: para/emphasis
 msgid "** Never logged in**"
@@ -3270,10 +3224,8 @@ msgid "0600"
 msgstr "0600"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "By default, the ownership of the terminal is set to the user's primary group and the permissions are set to <_:replaceable-1/>."
 msgid "If TTYGROUP is not defined, then the group ownership of the terminal is set to the user's primary group. If TTYPERM is not defined, then the permissions are set to <_:replaceable-1/>."
-msgstr "Типово, власником термінала є основна група користувача, а типовими правами доступу є <_:replaceable-1/>."
+msgstr "Якщо TTYGROUP не визначено, власником термінала є основна група користувача. Якщо TTYPERM не визначено, правами доступу є <_:replaceable-1/>."
 
 #. (itstool) path: para/command
 msgid "write"
@@ -3501,10 +3453,8 @@ msgid "shadow password suite configuration"
 msgstr "Налаштування комплексу для роботи з прихованими паролями"
 
 #. (itstool) path: refsect1/para
-#, fuzzy
-#| msgid "This password supersedes any password specified in <_:filename-1/>."
 msgid "The configuration for the shadow password suite is defined by <_:filename-1/>."
-msgstr "Цей пароль має пріоритет над будь-яким паролем, який вказано у <_:filename-1/>."
+msgstr "Налаштування для комплексу роботи з паролями shadow визначаються у <_:filename-1/>."
 
 #. (itstool) path: para/literal
 msgid "libeconf"
@@ -3524,11 +3474,11 @@ msgstr "/etc/login.defs.d/"
 
 #. (itstool) path: refsect1/para
 msgid "Depending on compile-time configuration, the settings are either read from a single file (<_:filename-1/>), or merged hierarchically (if compiled with <_:literal-2/> support): from <_:filename-3/>, <_:filename-4/>, <_:filename-5/>, and drop-ins under <_:filename-6/>."
-msgstr ""
+msgstr "Залежно від налаштувань під час компіляції, налаштування або зчитуються з одного файла (<_:filename-1/>), або об'єднуються ієрархічно (якщо виконано компіляцію з підтримкою <_:literal-2/>): з файлів <_:filename-3/>, <_:filename-4/>, <_:filename-5/>, а також із додаткових файлів у каталозі <_:filename-6/>."
 
 #. (itstool) path: refsect1/para
 msgid "The merging follows the UAPI configuration file specification: https://uapi-group.org/specifications/specs/configuration_files_specification/"
-msgstr ""
+msgstr "Об'єднання відбувається відповідно до специфікації файла налаштувань UAPI: https://uapi-group.org/specifications/specs/configuration_files_specification/"
 
 #. (itstool) path: refsect1/para
 msgid "This file is a readable text file, each line of the file describing one configuration parameter. The lines consist of a configuration name and value, separated by whitespace. Blank lines and comment lines are ignored. Comments are introduced with a \"#\" pound sign and the pound sign must be the first non-white character of the line."
@@ -3544,7 +3494,7 @@ msgstr "Значення параметрів мають належати до �
 
 #. (itstool) path: refsect1/para
 msgid "This configuration file controls the behavior of system tools for user and group management. The parameters may be used by shadow-utils programs, PAM modules, and other system components. The actual behavior depends on the system configuration and which authentication mechanisms are enabled."
-msgstr ""
+msgstr "Цей файл налаштувань керує поведінкою системних інструментів для керування записами користувачів і груп. Параметри можуть використовуватися програмами з пакету shadow-utils, модулями PAM та іншими системними компонентами. Фактична поведінка залежить від налаштувань системи та того, які механізми розпізнавання користувачів активовано."
 
 #. (itstool) path: refsect1/para
 msgid "The following configuration items are provided:"
@@ -3566,11 +3516,11 @@ msgstr "Цей параметр не стосується загальносис
 
 #. (itstool) path: term/option
 msgid "FORCE_SHADOW"
-msgstr ""
+msgstr "FORCE_SHADOW"
 
 #. (itstool) path: listitem/para
 msgid "If set to <_:replaceable-1/>, the shadow utilities will create <_:filename-2/> and/or <_:filename-3/> if they are missing, and use them. The default value is <_:replaceable-4/>."
-msgstr ""
+msgstr "Якщо встановлено значення <_:replaceable-1/>, допоміжні програми shadow створять <_:filename-2/> та/або <_:filename-3/>, якщо їх немає, і використовуватимуть їх. Типовим значенням є <_:replaceable-4/>."
 
 #. (itstool) path: term/option
 msgid "HMAC_CRYPTO_ALGO"
@@ -3659,7 +3609,7 @@ msgstr "PASS_MIN_LEN"
 
 #. (itstool) path: listitem/para
 msgid "Minimum allowed length of a password."
-msgstr ""
+msgstr "Мінімальна дозволена довжина пароля."
 
 #. (itstool) path: term/option
 msgid "SULOG_FILE"
@@ -3721,15 +3671,15 @@ msgstr "SUB_GID_DETERMINISTIC"
 
 #. (itstool) path: listitem/para
 msgid "If set to <_:replaceable-1/>, the commands <_:command-2/>, <_:command-3/>, and <_:command-4/> will calculate subordinate GID ranges deterministically based on the user's UID instead of searching for the next free range. The formula used is:"
-msgstr ""
+msgstr "Якщо встановлено значення <_:replaceable-1/>, команди <_:command-2/>, <_:command-3/> та <_:command-4/> обчислюватимуть діапазони підлеглих GID детермінованим способом — на основі UID користувача, замість того щоб шукати наступний вільний діапазон. Використовується така формула:"
 
 #. (itstool) path: listitem/literallayout
 msgid "start = SUB_GID_MIN + ((UID - UID_MIN) * SUB_GID_COUNT) end = start + SUB_GID_COUNT - 1"
-msgstr ""
+msgstr "початок = SUB_GID_MIN + ((UID - UID_MIN) * SUB_GID_COUNT) кінець = початок + SUB_GID_COUNT - 1"
 
 #. (itstool) path: listitem/para
 msgid "This ensures the same UID always receives the same subordinate GID range on every system, making it suitable for environments with centralized user management (LDAP, NIS, etc.) or synchronized UIDs across systems."
-msgstr ""
+msgstr "Це гарантує, що один і той самий UID завжди отримує один і той самий діапазон підлеглих GID у будь-якій системі, що робить це рішення придатним для середовищ із централізованим керуванням користувачами (LDAP, NIS тощо) або синхронізованими UID у різних системах."
 
 #. (itstool) path: para/command
 msgid "usermod --add-subgids -S"
@@ -3737,11 +3687,11 @@ msgstr "usermod --add-subgids -S"
 
 #. (itstool) path: listitem/para
 msgid "If <_:option-1/> is enabled, you can use <_:command-2/> to produce deterministic subgids."
-msgstr ""
+msgstr "Якщо увімкнено <_:option-1/>, ви можете використовувати <_:command-2/> для створення детермінованих підлеглих GID."
 
 #. (itstool) path: para/emphasis
 msgid "WARNING"
-msgstr ""
+msgstr "ПОПЕРЕДЖЕННЯ"
 
 #. (itstool) path: para/option
 #. (itstool) path: term/option
@@ -3751,7 +3701,7 @@ msgstr "UID_MIN"
 
 #. (itstool) path: listitem/para
 msgid "<_:emphasis-1/>: Because <_:option-2/> is used to calculate the ranges, any change of <_:option-3/> will change the ranges calculated. <_:option-4/> is used to calculate the ranges, any change of <_:option-5/> will change the ranges calculated. Users with identities less than <_:option-6/> are incompatible with <_:option-7/>, but can still be set manually."
-msgstr ""
+msgstr "<_:emphasis-1/>: оскільки <_:option-2/> використовується для розрахунку діапазонів, будь-яка зміна <_:option-3/> призведе до зміни розрахованих діапазонів. <_:option-4/> використовується для розрахунку діапазонів, тому будь-яка зміна <_:option-5/> змінить розраховані діапазони. Об'єкти з ідентифікаторами, меншими за <_:option-6/>, несумісні з <_:option-7/>, проте їх все одно можна налаштувати вручну."
 
 #. (itstool) path: para/filename
 #. (itstool) path: term/filename
@@ -3760,27 +3710,23 @@ msgstr "/etc/subgid"
 
 #. (itstool) path: para/emphasis
 msgid "will cause subordinate ID range conflicts and overlaps"
-msgstr ""
+msgstr "призведе до конфліктів і перекриттів у діапазонах підлеглих ідентифікаторів"
 
 #. (itstool) path: listitem/para
 msgid "<_:emphasis-1/>: Do not mix deterministic and linear (default) allocation on the same system or across systems sharing <_:filename-2/> via network storage (NFS, etc.). Mixing allocation methods <_:emphasis-3/>."
-msgstr ""
+msgstr "<_:emphasis-1/>: не змішуйте детермінований і лінійний (типовий) типи розподілу у межах однієї системи або між системами, які спільно використовують <_:filename-2/> через мережеве сховище (NFS тощо). Поєднання різних методів розподілу <_:emphasis-3/>."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "The default value for <_:option-1/> (resp. <_:option-2/>) is 1000 (resp. 60000)."
 msgid "The default value for <_:option-1/> is <_:replaceable-2/>."
-msgstr "Типовим значенням для <_:option-1/> (відповідно, <_:option-2/>) є 1000 (відповідно, 60000)."
+msgstr "Типовим значенням для <_:option-1/> є <_:replaceable-2/>."
 
 #. (itstool) path: refsect2/title
 msgid "Range Calculation Examples"
-msgstr ""
+msgstr "Приклади обчислення діапазонів"
 
 #. (itstool) path: refsect2/para
-#, fuzzy
-#| msgid "<_:option-1/>, <_:option-2/>, <_:option-3/>"
 msgid "With default configuration (<_:option-1/>=1000, <_:option-2/>=100000, <_:option-3/>=65536):"
-msgstr "<_:option-1/>, <_:option-2/>, <_:option-3/>"
+msgstr "З типовим налаштуваннями (<_:option-1/>=1000, <_:option-2/>=100000, <_:option-3/>=65536):"
 
 #. (itstool) path: row/entry
 #. (itstool) path: term/replaceable
@@ -3789,122 +3735,120 @@ msgstr "UID"
 
 #. (itstool) path: row/entry
 msgid "Calculation"
-msgstr ""
+msgstr "Обчислення"
 
 #. (itstool) path: row/entry
 msgid "Subordinate GID Range"
-msgstr ""
+msgstr "Діапазон підлеглих GID"
 
 #. (itstool) path: row/entry
 msgid "1000"
-msgstr ""
+msgstr "1000"
 
 #. (itstool) path: row/entry
 msgid "100000 + ((1000-1000) * 65536)"
-msgstr ""
+msgstr "100000 + ((1000-1000) * 65536)"
 
 #. (itstool) path: row/entry
 msgid "100000-165535"
-msgstr ""
+msgstr "100000-165535"
 
 #. (itstool) path: row/entry
 msgid "1001"
-msgstr ""
+msgstr "1001"
 
 #. (itstool) path: row/entry
 msgid "100000 + ((1001-1000) * 65536)"
-msgstr ""
+msgstr "100000 + ((1001-1000) * 65536)"
 
 #. (itstool) path: row/entry
 msgid "165536-231071"
-msgstr ""
+msgstr "165536-231071"
 
 #. (itstool) path: row/entry
 msgid "1002"
-msgstr ""
+msgstr "1002"
 
 #. (itstool) path: row/entry
 msgid "100000 + ((1002-1000) * 65536)"
-msgstr ""
+msgstr "100000 + ((1002-1000) * 65536)"
 
 #. (itstool) path: row/entry
 msgid "231072-296607"
-msgstr ""
+msgstr "231072-296607"
 
 #. (itstool) path: row/entry
 msgid "1100"
-msgstr ""
+msgstr "1100"
 
 #. (itstool) path: row/entry
 msgid "100000 + ((1100-1000) * 65536)"
-msgstr ""
+msgstr "100000 + ((1100-1000) * 65536)"
 
 #. (itstool) path: row/entry
 msgid "6653600-6719135"
-msgstr ""
+msgstr "6653600-6719135"
 
 #. (itstool) path: refsect2/title
 msgid "Subordinate ID Space Planning"
-msgstr ""
+msgstr "Планування місця для підлеглих ідентифікаторів"
 
 #. (itstool) path: refsect2/para
 msgid "When planning subordinate ID allocation, calculate the maximum number of users the space can accommodate:"
-msgstr ""
+msgstr "Плануючи розподіл підлеглих ідентифікаторів, розрахуйте максимальну кількість користувачів, яку може вмістити цей простір:"
 
 #. (itstool) path: refsect2/literallayout
 msgid "capacity = (SUB_GID_MAX - SUB_GID_MIN) / SUB_GID_COUNT"
-msgstr ""
+msgstr "місткість = (SUB_GID_MAX - SUB_GID_MIN) / SUB_GID_COUNT"
 
 #. (itstool) path: refsect2/para
 msgid "With default values: (600100000 - 100000) / 65536 ≈ 9155 users."
-msgstr ""
+msgstr "За типових значень: (600100000 - 100000) / 65536 ≈ 9155 користувачів."
 
 #. (itstool) path: refsect2/para
 msgid "For high-density environments with many users and smaller allocations:"
-msgstr ""
+msgstr "Для середовищ із високою щільністю, великою кількістю користувачів і меншими обсягами розподілених ресурсів:"
 
 #. (itstool) path: refsect2/literallayout
 msgid "SUB_GID_COUNT 4096 SUB_GID_MIN 100000 SUB_GID_MAX 10000000"
-msgstr ""
+msgstr "SUB_GID_COUNT 4096 SUB_GID_MIN 100000 SUB_GID_MAX 10000000"
 
 #. (itstool) path: refsect2/para
 msgid "This gives: (10000000 - 100000) / 4096 ≈ 2417 users."
-msgstr ""
+msgstr "Результат: (10000000 - 100000) / 4096 ≈ 2417 користувачів."
 
 #. (itstool) path: term/option
 #. (itstool) path: para/option
 msgid "UNSAFE_SUB_GID_DETERMINISTIC_WRAP"
-msgstr ""
+msgstr "UNSAFE_SUB_GID_DETERMINISTIC_WRAP"
 
 #. (itstool) path: para/emphasis
 msgid "WARNING: SECURITY RISK - MAY CAUSE RANGE OVERLAPS AND PRIVILEGE ESCALATION!"
-msgstr ""
+msgstr "ПОПЕРЕДЖЕННЯ: РИЗИК ЩОДО БЕЗПЕКИ — МОЖЕ ПРИЗВЕСТИ ДО ПЕРЕТИНАННЯ ДІАПАЗОНІВ ТА ПІДВИЩЕННЯ ПРИВІЛЕЇВ!"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "This option has no effect when <_:option-1/> is enabled."
 msgid "Only effective when <_:option-1/> is set to <_:replaceable-2/>."
-msgstr "Цей параметр не спрацює, якщо увімкнено <_:option-1/>."
+msgstr "Діє, лише якщо для <_:option-1/> встановлено значення <_:replaceable-2/>."
 
 #. (itstool) path: listitem/para
 msgid "When set to <_:replaceable-1/> (WRAP MODE), allows the deterministic range calculation to wrap around using modulo arithmetic when a UID would overflow the configured subordinate ID space. The subordinate ID space is treated as a ring buffer."
-msgstr ""
+msgstr "Якщо встановлено значення <_:replaceable-1/> (ЦИКЛІЧНИЙ РЕЖИМ), це уможливлює виконання детермінованого розрахунку діапазону з використанням арифметики за модулем у випадках, коли UID виходить за межі налаштованого простору підлеглих ідентифікаторів. Простір підлеглих ідентифікаторів розглядається як кільцевий буфер."
 
 #. (itstool) path: listitem/para
 msgid "<_:emphasis-1/>: Range overlaps can lead to container escapes and privilege escalation. For example, with <_:option-2/>=100000, <_:option-3/>=200000, <_:option-4/>=65536, User A (UID 1000) gets range [100000, 165535] and User B (UID 1001) wraps and overlaps with User A. User B's container can now access files from User A's containers."
-msgstr ""
+msgstr "<_:emphasis-1/>: перекриття діапазонів може призвести до виходу за межі контейнера та підвищення привілеїв. Наприклад, якщо <_:option-2/>=100000, <_:option-3/>=200000, <_:option-4/>=65536, то користувач A (UID 1000) отримує діапазон [100000, 165535], а діапазон користувача B (UID 1001) через циклічне зміщення перекривається з діапазоном користувача A. Тепер контейнер користувача B може отримати доступ до файлів із контейнерів користувача A."
 
 #. (itstool) path: para/emphasis
 msgid "only"
-msgstr ""
+msgstr "лише"
 
 #. (itstool) path: listitem/para
 msgid "Use <_:emphasis-1/> in development, testing, or tightly constrained lab environments."
-msgstr ""
+msgstr "Використовуйте <_:emphasis-1/> під час розробки, тестування або в лабораторних середовищах із суворими обмеженнями."
 
 #. (itstool) path: listitem/para
 msgid "When set to <_:replaceable-1/> (default), any arithmetic overflow or range exceeding <_:option-2/> is a hard error. This guarantees non-overlapping, monotonic allocation."
-msgstr ""
+msgstr "Якщо встановлено значення <_:replaceable-1/> (типове значення), будь-яке арифметичне переповнення або вихід за межі діапазону <_:option-2/> вважається критичною помилкою. Це гарантує монотонне виділення ресурсів без їх перекриття."
 
 #. (itstool) path: term/option
 msgid "SUB_GID_STORE_BY_UID"
@@ -3912,7 +3856,7 @@ msgstr "SUB_GID_STORE_BY_UID"
 
 #. (itstool) path: listitem/para
 msgid "If set to <_:replaceable-1/>, subordinate group ID entries in <_:filename-2/> are stored using the numeric user ID rather than the username. The default value is <_:replaceable-3/>."
-msgstr ""
+msgstr "Якщо встановлено значення <_:replaceable-1/>, записи ідентифікаторів підлеглих груп у <_:filename-2/> зберігаються з використанням числового ідентифікатора користувача, а не імені користувача. Типовим значенням є <_:replaceable-3/>."
 
 #. (itstool) path: term/option
 #. (itstool) path: para/option
@@ -3940,15 +3884,15 @@ msgstr "SUB_UID_DETERMINISTIC"
 
 #. (itstool) path: listitem/para
 msgid "If set to <_:replaceable-1/>, the commands <_:command-2/>, <_:command-3/>, and <_:command-4/> will calculate subordinate UID ranges deterministically based on the user's UID instead of searching for the next free range. The formula used is:"
-msgstr ""
+msgstr "Якщо встановлено значення <_:replaceable-1/>, команди <_:command-2/>, <_:command-3/> та <_:command-4/> обчислюватимуть діапазони підлеглих GID детермінованим способом — на основі GID користувача, замість того щоб шукати наступний вільний діапазон. Використовується така формула:"
 
 #. (itstool) path: listitem/literallayout
 msgid "start = SUB_UID_MIN + ((UID - UID_MIN) * SUB_UID_COUNT) end = start + SUB_UID_COUNT - 1"
-msgstr ""
+msgstr "початок = SUB_UID_MIN + ((UID - UID_MIN) * SUB_UID_COUNT) кінець = початок + SUB_UID_COUNT - 1"
 
 #. (itstool) path: listitem/para
 msgid "This ensures the same UID always receives the same subordinate UID range on every system, making it suitable for environments with centralized user management (LDAP, NIS, etc.) or synchronized UIDs across systems."
-msgstr ""
+msgstr "Це гарантує, що один і той самий UID завжди отримує один і той самий діапазон підлеглих UID у будь-якій системі, що робить це рішення придатним для середовищ із централізованим керуванням користувачами (LDAP, NIS тощо) або синхронізованими UID у різних системах."
 
 #. (itstool) path: para/command
 msgid "usermod --add-subuids -S"
@@ -3956,24 +3900,24 @@ msgstr "usermod --add-subuids -S"
 
 #. (itstool) path: listitem/para
 msgid "If <_:option-1/> is enabled, you can use <_:command-2/> to produce deterministic subuids."
-msgstr ""
+msgstr "Якщо увімкнено <_:option-1/>, ви можете використовувати <_:command-2/> для створення детермінованих підлеглих UID."
 
 #. (itstool) path: row/entry
 msgid "Subordinate UID Range"
-msgstr ""
+msgstr "Діапазон підлеглих UID"
 
 #. (itstool) path: refsect2/literallayout
 msgid "capacity = (SUB_UID_MAX - SUB_UID_MIN) / SUB_UID_COUNT"
-msgstr ""
+msgstr "місткість = (SUB_UID_MAX - SUB_UID_MIN) / SUB_UID_COUNT"
 
 #. (itstool) path: refsect2/literallayout
 msgid "SUB_UID_COUNT 4096 SUB_UID_MIN 100000 SUB_UID_MAX 10000000"
-msgstr ""
+msgstr "SUB_UID_COUNT 4096 SUB_UID_MIN 100000 SUB_UID_MAX 10000000"
 
 #. (itstool) path: term/option
 #. (itstool) path: para/option
 msgid "UNSAFE_SUB_UID_DETERMINISTIC_WRAP"
-msgstr ""
+msgstr "UNSAFE_SUB_UID_DETERMINISTIC_WRAP"
 
 #. (itstool) path: term/option
 msgid "SUB_UID_STORE_BY_UID"
@@ -3981,7 +3925,7 @@ msgstr "SUB_UID_STORE_BY_UID"
 
 #. (itstool) path: listitem/para
 msgid "If set to <_:replaceable-1/>, subordinate user ID entries in <_:filename-2/> are stored using the numeric user ID rather than the username. The default value is <_:replaceable-3/>."
-msgstr ""
+msgstr "Якщо встановлено значення <_:replaceable-1/>, записи ідентифікаторів підлеглих користувачів у <_:filename-2/> зберігаються з використанням числового ідентифікатора користувача, а не імені користувача. Типовим значенням є <_:replaceable-3/>."
 
 #. (itstool) path: term/option
 #. (itstool) path: para/option
@@ -4436,20 +4380,16 @@ msgid "System users will be created with no aging information in <_:filename-1/>
 msgstr "Записи загальносистемних користувачів буде створено без даних щодо застарівання у <_:filename-1/>, а їхні числові ідентифікатори буде вибрано у діапазоні <_:option-2/>-<_:option-3/>, який визначено у <_:filename-4/>, а не у <_:option-5/>-<_:option-6/> (та їхніх відповідників <_:option-7/> для створення груп)."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "A minimal value of 1000 and a maximal value of 999,999,999 will be enforced."
 msgid "A minimal value of 4 and a maximal value of 31 will be enforced for BCRYPT. The default is 13."
-msgstr "Буде примусово встановлено мінімальне значення 1000 і максимальне значення 999999999."
+msgstr "Буде примусово встановлено мінімальне значення 4 і максимальне значення для BCRYPT – 31. Типовим значенням є 13."
 
 #. (itstool) path: listitem/para
 msgid "A minimal value of 1000 and a maximal value of 999,999,999 will be enforced for SHA256 and SHA512. The default is 5000."
 msgstr "Буде примусово встановлено мінімальне значення 1000 і максимальне значення 999999999 для SHA256 і SHA512. Типовим значенням є 5000."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "A minimal value of 1000 and a maximal value of 999,999,999 will be enforced."
 msgid "A minimal value of 1 and a maximal value of 11 will be enforced for YESCRYPT. The default is 5."
-msgstr "Буде примусово встановлено мінімальне значення 1000 і максимальне значення 999999999."
+msgstr "Буде примусово встановлено мінімальне значення 1 і максимальне значення 11 для YESCRYPT. Типовим значенням є 5."
 
 #. (itstool) path: refsect1/para
 msgid "The input file must be protected since it contains unencrypted passwords."
@@ -4512,8 +4452,6 @@ msgid "change user password"
 msgstr "зміна пароля користувача"
 
 #. (itstool) path: refsect1/para
-#, fuzzy
-#| msgid "The <_:command-1/> command changes passwords for user accounts. A normal user may only change the password for their own account, while the superuser may change the password for any account. <_:command-2/> also changes the account or associated password validity period."
 msgid "The <_:command-1/> command changes passwords for user accounts. A regular user can only change the password for their own account, while the superuser can change the password for any account. The <_:command-2/> also changes the account or associated password validity period."
 msgstr "Команда <_:command-1/> змінює паролі до облікових записів користувачів. Звичайний користувач може змінювати пароль лише для власного облікового запису, а надкористувач може змінювати пароль для будь-якого облікового запису. <_:command-2/> також змінює період чинності облікового запису або пов'язаного з ним пароля."
 
@@ -4522,10 +4460,8 @@ msgid "Password Changes"
 msgstr "Зміни паролів"
 
 #. (itstool) path: refsect2/para
-#, fuzzy
-#| msgid "The user is first prompted for their old password, if one is present. This password is then encrypted and compared against the stored password. The user has only one chance to enter the correct password. The superuser is permitted to bypass this step so that forgotten passwords may be changed."
 msgid "If the account has a non-empty password, the user is first prompted to enter their current password. The entered password is encrypted and compared to the stored value. The user has only one attempt to enter the correct password. The superuser can bypass this step to allow changing forgotten passwords."
-msgstr "Спочатку програма попросить користувача ввести старий пароль, якщо такий існує. Потім цей пароль буде зашифровано і порівняно із збереженим паролем. Користувачу буде надано лише одну спробу ввести правильний пароль. Надкористувач може обійти цей крок, тому може змінювати забуті паролі."
+msgstr "Якщо для облікового запису встановлено непорожній пароль, користувачеві спочатку буде запропоновано ввести поточний пароль. Введений пароль шифрується та порівнюється зі збереженим значенням. У користувача є лише одна спроба ввести правильний пароль. Суперкористувач може пропустити цей крок, щоб уможливити зміну забутих паролів."
 
 #. (itstool) path: refsect2/para
 msgid "After the password has been entered, password aging information is checked to determine if the user is permitted to change the password at this time. If not, <_:command-1/> refuses to change the password and exits."
@@ -4537,17 +4473,15 @@ msgstr "Потім програма попросить користувача в
 
 #. (itstool) path: refsect2/para
 msgid "Then, the password is tested for complexity. <_:command-1/> rejects passwords that do not meet the complexity requirements. Do not include the system default erase or kill characters."
-msgstr ""
+msgstr "Потім пароль перевіряється на складність. <_:command-1/> відхиляє паролі, які не відповідають вимогам щодо складності. Не використовуйте символи, які в системі типово призначено для вилучення символів або скасування введення."
 
 #. (itstool) path: refsect2/title
 msgid "Hints for user passwords"
 msgstr "Підказки для паролів користувача"
 
 #. (itstool) path: refsect2/para
-#, fuzzy
-#| msgid "The security of a password depends upon the strength of the encryption algorithm and the size of the key space. The legacy <_:emphasis-1/> System encryption method is based on the NBS DES algorithm. More recent methods are now recommended (see <_:option-2/>). The size of the key space depends upon the randomness of the password which is selected."
 msgid "The security of a password depends on the strength of the hashing method and the size of the key space. The hashing method can be selected with <_:option-1/>. The size of the key space depends on the randomness of the selected password."
-msgstr "Захист пароля залежить від складності алгоритму шифрування та розміру простору ключів. Застарілий спосіб шифрування системи <_:emphasis-1/> засновано на алгоритмі DES NBS. На сьогодні, рекомендують сучасніші методи (див. <_:option-2/>). Розмір простору ключів залежить від випадковості пароля, яку було вибрано."
+msgstr "Безпека пароля залежить від надійності методу хешування та розміру простору ключів. Метод хешування можна вибрати за допомогою <_:option-1/>. Розмір простору ключів залежить від випадковості обраного пароля."
 
 #. (itstool) path: refsect2/para
 msgid "Compromises in password security normally result from careless password selection or handling. For this reason, you should not select a password which appears in a dictionary or one that must be written down. The password should also not be a proper name, your license number, birth date, or street address. Any of these may be used as guesses to violate system security."
@@ -4555,7 +4489,7 @@ msgstr "Послаблення захисту паролями, зазвичай
 
 #. (itstool) path: refsect2/para
 msgid "As a general guideline, passwords should be long and random. It's fine to use simple character sets, such as passwords consisting only of lowercase letters, if that helps memorizing longer passwords. For a password consisting only of lowercase English letters randomly chosen, and a length of 32, there are 26^32 (approximately 2^150) different possible combinations. Being an exponential equation, it's apparent that the exponent (the length) is more important than the base (the size of the character set)."
-msgstr ""
+msgstr "Загалом, паролі мають бути довгими та випадковими. Цілком припустимо використовувати прості набори символів — наприклад, паролі, що складаються лише з малих літер, — якщо це допомагає запам’ятати довші паролі. Для пароля довжиною 32 символи, що складається виключно з випадково обраних малих літер англійського алфавіту, існує 26^32 (приблизно 2^150) можливих комбінацій. Оскільки йдеться про експоненціальну залежність, очевидно, що показник степеня (довжина) має більше значення, ніж основа (розмір набору символів)."
 
 #. (itstool) path: refsect2/para
 msgid "You can find advice on how to choose a strong password on https://en.wikipedia.org/wiki/Password_strength"
@@ -4566,10 +4500,8 @@ msgid "This option can be used only with <_:option-1/> and causes show status fo
 msgstr "Цим параметром можна скористатися лише у поєднанні із <_:option-1/>. Його використання призведе до показу стану для усіх користувачів."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "Delete a user's password (make it empty). This is a quick way to disable a password for an account. It will set the named account passwordless."
 msgid "Deletes a user's password, making it empty. This command sets the account to be passwordless."
-msgstr "Вилучити пароль користувача (зробити його порожнім). Це швидкий спосіб вимкнути пароль для облікового запису. Команда зробити іменований обліковий запис безпарольним."
+msgstr "Вилучає пароль користувача, роблячи його порожнім. Ця команда переводить обліковий запис у стан без пароля."
 
 #. (itstool) path: term/option
 msgid "--expire"
@@ -4609,8 +4541,6 @@ msgid "usermod --expiredate 1"
 msgstr "usermod --expiredate 1"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "Note that this does not disable the account. The user may still be able to login using another authentication token (e.g. an SSH key). To disable the account, administrators should use <_:command-1/> (this set the account's expire date to Jan 2, 1970)."
 msgid "Note that this does not disable the account. The user may still be able to login using another authentication token (e.g. an SSH key). To disable the account, administrators should use <_:command-1/> (this sets the account's expire date to 1970-01-02)."
 msgstr "Зауважте, що це не призведе до вимикання облікового запису. Користувач зможе входити до системи за допомогою іншого жетона розпізнавання (наприклад ключа SSH). Щоб вимкнути обліковий запис, адміністраторам слід користуватися <_:command-1/> (ця команда встановить для дати завершення строку дії облікового запису значення 2 січня 1970 року)."
 
@@ -4644,10 +4574,8 @@ msgid "change password in <_:replaceable-1/> repository"
 msgstr "змінити пароль у сховищі <_:replaceable-1/>"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "Apply changes to configuration files under the root filesystem found under the directory <_:replaceable-1/>. This option does not chroot and is intended for preparing a cross-compilation target. Some limitations: NIS and LDAP users/groups are not verified. PAM authentication is using the host files. No SELINUX support."
 msgid "Apply changes to configuration files under the root filesystem found under the directory <_:replaceable-1/>. This option does not chroot and is intended for preparing a cross-compilation target. Some limitations: NIS and LDAP users/groups are not verified. No PAM support. No SELINUX support."
-msgstr "Застосувати зміни до файлів налаштувань у кореневій файловій системі з каталогу <_:replaceable-1/>. Використання цього параметра не змінює кореневої теки. Параметр призначено лише для приготування цілі для компіляції коду для іншої операційної системи. Обмеження: не буде виконано перевірку користувачів/груп NIS і LDAP. При розпізнаванні у PAM буде використано файли основної системи. Підтримки SELINUX не передбачено."
+msgstr "Застосувати зміни до файлів налаштувань у кореневій файловій системі з каталогу <_:replaceable-1/>. Використання цього параметра не змінює кореневої теки. Параметр призначено лише для приготування цілі для компіляції коду для іншої операційної системи. Обмеження: не буде виконано перевірку користувачів/груп NIS і LDAP. Підтримки PAM не передбачено. Підтримки SELINUX не передбачено."
 
 #. (itstool) path: term/option
 msgid "--status"
@@ -4666,8 +4594,6 @@ msgid "Unlock the password of the named account. This option re-enables a passwo
 msgstr "Розблокувати пароль для іменованого облікового запису. Цей параметр повторно вмикає пароль, замінюючи пароль на попереднє його значення (на значення до використання параметра <_:option-1/>)."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "Set the number of days of warning before a password change is required. The <_:replaceable-1/> option is the number of days prior to the password expiring that a user will be warned that their password is about to expire."
 msgid "Set the number of days of warning before a password change is required. The <_:replaceable-1/> option is the number of days prior to password expiration during which the user is warned that their password is about to expire."
 msgstr "Встановити кількість днів між попередженням про потребу у зміні пароля і завершенням строку дії пароля. Параметром <_:replaceable-1/> є кількість днів до завершення строку дії пароля, коли система попереджуватиме користувача про те, що пароль невдовзі доведеться змінити."
 
@@ -4681,11 +4607,11 @@ msgstr "Встановити максимальну кількість днів,
 
 #. (itstool) path: term/option
 msgid "--stdin"
-msgstr ""
+msgstr "--stdin"
 
 #. (itstool) path: listitem/para
 msgid "This option is used to indicate that passwd should read the new password from standard input, which can be a pipe."
-msgstr ""
+msgstr "Цей параметр використовують для того, щоб вказати, що passwd має зчитувати новий пароль зі стандартного джерела вхідних даних, яким може бути канал даних."
 
 #. (itstool) path: refsect1/para
 msgid "Password complexity checking may vary from site to site. The user is urged to select a password as complex as he or she feels comfortable with."
@@ -4733,7 +4659,7 @@ msgstr "<_:citerefentry-1/>, <_:citerefentry-2/>, <_:citerefentry-3/>, <_:citere
 
 #. (itstool) path: refsect1/para
 msgid "The following web page comically (yet correctly) compares the strength of two different methods for choosing a password: \"https://xkcd.com/936/\""
-msgstr ""
+msgstr "На цій вебсторінці в жартівливій (але правильній) формі порівнюється надійність двох різних методів вибору пароля: «https://xkcd.com/936/»"
 
 #. (itstool) path: refnamediv/refpurpose
 msgid "the password file"
@@ -4838,7 +4764,7 @@ msgstr "Зауважте, що цей файл буде використано �
 
 #. (itstool) path: refsect1/para
 msgid "Unprivileged users may write arbitrary non-ASCII characters in the GECOS field, notably including C1 control characters. When reading this file, use the C locale. Otherwise, the contents may look different than they are."
-msgstr ""
+msgstr "Користувачі без привілеїв можуть записувати довільні символи, що не належать до набору ASCII, у поле GECOS — зокрема, керівні символи діапазону C1. Під час зчитування цього файла використовуйте локаль C; якщо цього не зробити, його вміст може буде показано інакше, ніж є насправді."
 
 #. (itstool) path: citerefentry/refentrytitle
 msgid "getent"
@@ -5089,7 +5015,7 @@ msgstr "не вдалося упорядкувати файли паролів"
 
 #. (itstool) path: refnamediv/refpurpose
 msgid "convert between the system's shadowed and plain account files"
-msgstr ""
+msgstr "виконувати перетворення між тіньовими та звичайними файлами облікових записів у системі"
 
 #. (itstool) path: refsect1/para
 msgid "The <_:command-1/> command creates <_:filename-2/> from <_:filename-3/> and an optionally existing <_:filename-4/>."
@@ -5105,10 +5031,8 @@ msgid "<_:command-1/> does not work with <_:option-2/> enabled. To convert to tc
 msgstr "<_:command-1/> не працюватиме, якщо увімкнено <_:option-2/>. Щоб перетворити дані до паролів tcb, вам слід спочатку скористатися <_:command-3/> для перетворення даних до прихованих паролів вимиканням <_:option-4/> у <_:filename-5/>, а потім перетворити дані до паролів tcb за допомогою <_:command-6/> (і повторно увімкнути <_:option-7/> у <_:filename-8/>.)"
 
 #. (itstool) path: refsect1/para
-#, fuzzy
-#| msgid "The <_:command-1/> command creates <_:emphasis-2/> from <_:emphasis-3/> and <_:emphasis-4/> and then removes <_:emphasis-5/>."
 msgid "The <_:command-1/> command creates a plain <_:filename-2/> from shadowed <_:filename-3/> and <_:filename-4/> and then removes <_:filename-5/>."
-msgstr "Команда <_:command-1/> створює <_:emphasis-2/> на основі <_:emphasis-3/> і <_:emphasis-4/>, а потім вилучає <_:emphasis-5/>."
+msgstr "Команда <_:command-1/> створює простий текстовий <_:filename-2/> на основі обробленого shadow <_:filename-3/> і <_:filename-4/>, а потім вилучає <_:filename-5/>."
 
 #. (itstool) path: para/command
 #. (itstool) path: citerefentry/refentrytitle
@@ -5120,26 +5044,20 @@ msgid "<_:command-1/> does not work with <_:option-2/> enabled. You should first
 msgstr "<_:command-1/> не працюватиме, якщо увімкнено <_:option-2/>. Вам слід спочатку перемкнутися назад з паролів tcb на паролі shadow за допомогою <_:command-3/>, а потім вимкнути <_:option-4/> у <_:filename-5/>, перш ніж скористатися <_:command-6/>."
 
 #. (itstool) path: refsect1/para
-#, fuzzy
-#| msgid "The <_:command-1/> command creates <_:emphasis-2/> from <_:emphasis-3/> and <_:emphasis-4/> and then removes <_:emphasis-5/>."
 msgid "The <_:command-1/> command creates plain <_:filename-2/> from shadowed <_:filename-3/> and <_:filename-4/> and then removes <_:filename-5/>."
-msgstr "Команда <_:command-1/> створює <_:emphasis-2/> на основі <_:emphasis-3/> і <_:emphasis-4/>, а потім вилучає <_:emphasis-5/>."
+msgstr "Команда <_:command-1/> створює простий текстовий <_:filename-2/> на основі обробленого shadow <_:filename-3/>  і <_:filename-4/>, а потім вилучає <_:filename-5/>."
 
 #. (itstool) path: refsect1/para
 msgid "These four programs all operate on the normal and shadow password and group files: <_:filename-1/>, <_:filename-2/>, <_:filename-3/>, and <_:filename-4/>."
 msgstr "Ці чотири програми працюють зі звичайними паролями та паролями shadow та файлами груп: <_:filename-1/>, <_:filename-2/>, <_:filename-3/> і <_:filename-4/>."
 
 #. (itstool) path: refsect1/para
-#, fuzzy
-#| msgid "Each program acquires the necessary locks before conversion. <_:command-1/> and <_:command-2/> are similar. First, entries in the shadowed file which don't exist in the main file are removed. Then, shadowed entries which don't have `x' as the password in the main file are updated. Any missing shadowed entries are added. Finally, passwords in the main file are replaced with `x'. These programs can be used for initial conversion as well to update the shadowed file if the main file is edited by hand."
 msgid "Each program acquires the necessary locks before conversion. <_:command-1/> and <_:command-2/> are similar. First, entries in the shadowed file which don't exist in the plain file are removed. Then, entries in the shadowed file which don't have `x' as the password in plain file are updated. Any missing shadowed entries are added. Finally, passwords in the plain file are replaced with `x'. These programs can be used for initial conversion as well to update the shadowed file if the plain file has been edited by hand."
-msgstr "Кожна програма виконує належні блокування перед перетворенням. Команди <_:command-1/> і <_:command-2/> є еквівалентними. Спочатку, буде вилучено записи у файлі shadow, яких немає в основному файлі. Потім буде оновлено записи shadow, у яких не вказано «x», як пароль, в основному файлі. Буде додано усі пропущені записи shadow. Нарешті, паролі в основному файлі буде замінено на «x». Цими програмами можна скористатися для початкового перетворення, а також для оновлення файла shadow, якщо до основного файла було внесено зміни вручну."
+msgstr "Кожна програма виконує належні блокування перед перетворенням. Команди <_:command-1/> і <_:command-2/> є еквівалентними. Спочатку, буде вилучено записи у файлі shadow, яких немає в простому текстовому файлі. Потім буде оновлено записи в обробленому shadow файлі, у яких не вказано «x», як пароль, у простому текстовому файлі. Буде додано усі пропущені записи shadow. Нарешті, паролі у простому текстовому файлі буде замінено на «x». Цими програмами можна скористатися для початкового перетворення, а також для оновлення файла shadow, якщо до простого текстового файла було внесено зміни вручну."
 
 #. (itstool) path: refsect1/para
-#, fuzzy
-#| msgid "<_:command-1/> will use the values of <_:emphasis-2/>, <_:emphasis-3/>, and <_:emphasis-4/> from <_:filename-5/> when adding new entries to <_:filename-6/>."
 msgid "<_:command-1/> will use the values of <_:emphasis-2/>, and <_:emphasis-3/> from <_:filename-4/> when adding new entries to <_:filename-5/>."
-msgstr "<_:command-1/> використає значення <_:emphasis-2/>, <_:emphasis-3/> і <_:emphasis-4/> з <_:filename-5/> при додаванні нових записів до <_:filename-6/>."
+msgstr "<_:command-1/> використає значення <_:emphasis-2/> і <_:emphasis-3/> з <_:filename-4/> при додаванні нових записів до <_:filename-5/>."
 
 #. (itstool) path: refsect1/para
 msgid "Likewise <_:command-1/> and <_:command-2/> are similar. Passwords in the plain file are updated from the shadowed file. Entries which exist in the plain file but not in the shadowed file are left alone. Finally, the shadowed file is removed. Some password aging information is lost by <_:command-3/>. It will convert what it can."
@@ -5150,10 +5068,8 @@ msgid "The options which apply to the <_:command-1/>, <_:command-2/>, <_:command
 msgstr "Параметри, які застосовують до команди <_:command-1/>, <_:command-2/>, <_:command-3/> та <_:command-4/>, є такими:"
 
 #. (itstool) path: refsect1/para
-#, fuzzy
-#| msgid "Errors in the password or group files (such as invalid or duplicate entries) may cause these programs to loop forever or fail in other strange ways. Please run <_:command-1/> and <_:command-2/> to correct any such errors before converting to or from shadow passwords or groups."
 msgid "Errors in the password or group files (such as invalid or duplicate entries) may cause these programs to loop forever or fail in other strange ways. Please run <_:command-1/> and <_:command-2/> to correct any such errors before converting to or from shadowed files."
-msgstr "Помилки у файлах паролів або груп (зокрема некоректні або дубльовані записи) можуть спричинити зависання або помилки у роботі цих програм. Будь ласка, запустіть <_:command-1/> і <_:command-2/> для виправлення таких помилок до перетворення паролів або груп shadow."
+msgstr "Помилки у файлах паролів або груп (зокрема некоректні або дубльовані записи) можуть спричинити зависання або помилки у роботі цих програм. Будь ласка, запустіть <_:command-1/> і <_:command-2/> для виправлення таких помилок до перетворення паролів або з оброблених shadow файлів."
 
 #. (itstool) path: refsect1/para
 msgid "The following configuration variable in <_:filename-1/> changes the behavior of <_:command-2/> and <_:command-3/>:"
@@ -5401,46 +5317,36 @@ msgid "It must be a valid account name, which exists on the system."
 msgstr "Це має бути коректна назва облікового запису, яка існує у системі."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "This field may be empty, in which case no passwords are required to authenticate as the specified login name. However, some applications which read the <_:filename-1/> file may decide not to permit any access at all if the password field is empty."
 msgid "If the password field is empty, the user can log in without a password. However, some applications that read the <_:filename-1/> file might block access if the password field is empty."
-msgstr "Це поле може бути порожнім. Якщо поле порожнє, для розпізнавання за вказаним іменем користувача не потрібен буде пароль. Втім, деякі програми, які читають дані з файла <_:filename-1/>, можуть взагалі вирішити не дозволити будь-який доступ, якщо поле пароля є порожнім."
+msgstr "Якщо поле пароля порожнє, користувач може увійти в систему без пароля. Однак деякі програми, що зчитують файл <_:filename-1/>, можуть заблокувати доступ, якщо поле пароля порожнє."
 
 #. (itstool) path: para/emphasis
 msgid "!"
-msgstr ""
+msgstr "!"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "A password field which starts with an exclamation mark means that the password is locked. The remaining characters on the line represent the password field before the password was locked."
 msgid "If the password field begins with an exclamation mark <_:emphasis-1/>, the password is locked. The remaining characters on the line represent the password hash."
-msgstr "Поле пароля, яке починається зі знаку оклику, означає, що пароль заблоковано. Решта символів у рядку є вмістом поля пароля до того, як пароль було заблоковано."
+msgstr "Якщо поле пароля починається зі знаку оклику <_:emphasis-1/>, пароль буде заблоковано. Решта символів у рядку являють собою хеш пароля."
 
 #. (itstool) path: listitem/para
 msgid "If the password hash consists of a star <_:emphasis-1/>, password access is effectively disallowed; this is because no password can produce a hash like this."
-msgstr ""
+msgstr "Якщо хеш пароля складається із зірочки <_:emphasis-1/>, доступ за паролем фактично заборонено; це пояснюється тим, що жоден пароль не може утворити такий хеш."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "If the password field contains some string that is not a valid result of <_:citerefentry-1/>, for instance ! or *, the user will not be able to use a unix password to log in (but the user may log in the system by other means)."
 msgid "If the password field contains a string that is not a valid result of <_:citerefentry-1/>, for instance ! or *, the user cannot use a UNIX password to log in. However, the user may log in the system by other means."
-msgstr "Якщо у полі пароля міститься якийсь рядок, який не є коректним результатом виконання <_:citerefentry-1/>, наприклад, ! або *, користувач не зможе скористатися паролем unix для входу до облікового запису (але користувач зможе увійти до системи в інший спосіб)."
+msgstr "Якщо у полі пароля міститься якийсь рядок, який не є коректним результатом виконання <_:citerefentry-1/>, наприклад, ! або *, користувач не зможе скористатися паролем UNIX для входу до облікового запису. Втім, користувач зможе увійти до системи в інший спосіб."
 
 #. (itstool) path: term/emphasis
 msgid "date of last password change"
 msgstr "дата останньої зміни пароля"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "The date of the last password change, expressed as the number of days since Jan 1, 1970 00:00 UTC."
 msgid "The date of the last password change, expressed as the number of days since 1970-01-01 00:00:00 UTC."
-msgstr "Дата останньої зміни пароля, яку вказано у кількості днів з моменту 1 січня 1970 року 00:00 UTC."
+msgstr "Дата останньої зміни пароля, яку вказано у кількості днів з моменту 1 січня 1970 року 00:00:00 UTC."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "The value 0 has a special meaning, which is that the user should change her password the next time she will log in the system."
 msgid "The value 0 indicates that the user must change their password the next time they log in to the system."
-msgstr "Значення 0 має особливе призначення — користувач має змінити пароль під час наступної спроби увійти до системи."
+msgstr "Значення 0 вказує на те, що користувач повинен змінити свій пароль під час наступного входу в систему."
 
 #. (itstool) path: listitem/para
 msgid "An empty field means that password aging features are disabled."
@@ -5452,21 +5358,17 @@ msgstr "мінімальний вік пароля"
 
 #. (itstool) path: listitem/para
 msgid "This deprecated field should be empty, and is ignored."
-msgstr ""
+msgstr "Це застаріле поле має бути порожнім; його вміст буде проігноровано."
 
 #. (itstool) path: term/emphasis
 msgid "maximum password age"
 msgstr "максимальний вік пароля"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "The maximum password age is the number of days after which the user will have to change her password."
 msgid "The maximum password age is the number of days after which the user must change their password."
 msgstr "Максимальний вік пароля є кількістю днів з моменту останньої зміни пароля, по завершенню яких користувачеві доведеться змінити пароль."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "After this number of days is elapsed, the password may still be valid. The user should be asked to change her password the next time she will log in."
 msgid "After this number of days has elapsed, the password may still be valid. The user is prompted to change their password at the next login."
 msgstr "Після завершення строку дії пароль може лишатися чинним. Система попросить користувача змінити пароль під час наступного після завершення строку дії входу до системи."
 
@@ -5483,14 +5385,10 @@ msgid "password warning period"
 msgstr "період попередження щодо пароля"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "The number of days before a password is going to expire (see the maximum password age above) during which the user should be warned."
 msgid "The number of days before a password expires (see the maximum password age above) during which the user is warned."
 msgstr "Кількість днів до моменту завершення строку дії пароля (див. максимальний вік пароля вище), коли користувача має бути попереджено про завершення строку дії пароля."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "An empty field and value 0 mean that there are no password warning period."
 msgid "An empty field and value 0 mean that there is no password warning period."
 msgstr "Порожнє значення або значення 0 означають, що не буде періоду попередження щодо завершення строку дії пароля."
 
@@ -5499,48 +5397,34 @@ msgid "password inactivity period"
 msgstr "період неактивності пароля"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "The number of days after a password has expired (see the maximum password age above) during which the password should still be accepted (and the user should update her password during the next login)."
 msgid "The number of days after a password expires (see the maximum password age above) during which the password is still accepted, and the user must update their password at the next login."
 msgstr "Кількість днів з моменту завершення строку дії пароля (див. максимальний вік пароля вище), протягом яких пароль лишатиметься прийнятним (і користувач зможе оновити пароль під час наступного входу до системи)."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "After expiration of the password and this expiration period is elapsed, no login is possible for the user. The user should contact her administrator."
 msgid "After the password expires and the password inactivity period elapses, the user cannot log in and must contact their administrator."
-msgstr "Після завершення строку дії пароля і цього періоду лояльності користувач не зможе увійти до системи. Для входу до системи користувачеві доведеться звернутися до адміністратора."
+msgstr "Після завершення терміну дії пароля та спливання періоду неактивності пароля користувач не зможе увійти до системи — йому доведеться звернутися до свого адміністратора."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "An empty field means that there are no enforcement of an inactivity period."
 msgid "An empty string means that no inactivity period is enforced."
-msgstr "Порожнє значення поля означає, що не буде примусового періоду неактивності."
+msgstr "Порожній рядок означає, що період неактивності не встановлено."
 
 #. (itstool) path: term/emphasis
 msgid "account expiration date"
 msgstr "дата прострочення облікового запису"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "The date of expiration of the account, expressed as the number of days since Jan 1, 1970 00:00 UTC."
 msgid "The date when the account expires, expressed as the number of days since 1970-01-01."
-msgstr "Дата завершення строку дії облікового запису, яку вказано у кількості днів з моменту 1 січня 1970 року 00:00 UTC."
+msgstr "Дата завершення строку дії облікового запису, яку вказано у кількості днів з моменту 1 січня 1970 року."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "Note that an account expiration differs from a password expiration. In case of an account expiration, the user shall not be allowed to login. In case of a password expiration, the user is not allowed to login using her password."
 msgid "Note that account expiration differs from password expiration. Account expiration prevents the user from logging in, whereas password expiration only prevents users from logging in with their password."
-msgstr "Зауважте, що строк дії облікового запису не обов'язково збігається із строком дії пароля. Якщо завершиться строк дії облікового запису, користувач не зможе увійти до системи. Якщо ж завершиться строк дії пароля, користувач не зможе увійти до системи, використовуючи цей пароль."
+msgstr "Зверніть увагу, що строк дії облікового запису відрізняється від строку дії пароля. Завершення строку дії облікового запису призведе до заборони користувачеві входити в систему, тоді як завершення строку дії пароля призведе до заборони користувачу входити лише за допомогою пароля."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "An empty field means that the account will never expire."
 msgid "An empty field means that the account never expires."
 msgstr "Порожнє значення означатиме, що строк дії облікового запису ніколи не завершиться."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "The value 0 should not be used as it is interpreted as either an account with no expiration, or as an expiration on Jan 1, 1970."
 msgid "The value 0 should not be used, as it is interpreted either as an account with no expiration or as an expiration date of 1970-01-01."
 msgstr "Не слід використовувати значення 0, оскільки його можна вважати вказівкою на те, що або у облікового запису немає завершення строку дії, або як те, що строк дії облікового запису завершився 1 січня 1970 року."
 
@@ -5569,14 +5453,12 @@ msgid "command"
 msgstr "command"
 
 #. (itstool) path: refsect1/para
-#, fuzzy
-#| msgid "The <_:command-1/> command works similar to <_:command-2/> but accepts a command. The command will be executed with the <_:filename-3/> shell. With most shells you may run <_:command-4/> from, you need to enclose multi-word commands in quotes. Another difference between <_:command-5/> and <_:command-6/> is that some shells treat <_:command-7/> specially, replacing themselves with a new instance of a shell that <_:command-8/> creates. This doesn't happen with <_:command-9/>, so upon exit from a <_:command-10/> command you are returned to your previous group ID."
 msgid "The <_:command-1/> command works similar to <_:command-2/> but accepts a command. The command will be executed with the <_:filename-3/> shell. With most shells you may run <_:command-4/> from, you need to enclose multi-word commands in quotes. Another difference between <_:command-5/> and <_:command-6/> is that some shells treat <_:command-7/> specially, replacing themselves with a new instance of a shell that <_:command-8/> creates. This doesn't happen with <_:command-9/>, so upon exit from an <_:command-10/> command you are returned to your previous group ID."
 msgstr "Команда <_:command-1/> працює подібно до команди <_:command-2/>, але приймає команду. Цю команду буде виконано за допомогою оболонки <_:filename-3/>. У більшості оболонок, з яких ви можете запустити <_:command-4/>, вам доведеться брати багатослівні команди у лапки. Іншою відмінністю між <_:command-5/> і <_:command-6/> є те, що деякі оболонки обробляють <_:command-7/> по-особливому, замінюючи себе новим екземпляром оболонки, який створює <_:command-8/>. Такого не трапляється з <_:command-9/>. Отже, після виходу з команди <_:command-10/> ви повернетеся до вашого попереднього ідентифікатора групи."
 
 #. (itstool) path: listitem/para
 msgid "Start the shell as a login shell."
-msgstr ""
+msgstr "Запустити оболонку як оболонку для входу до системи."
 
 #. (itstool) path: listitem/para
 msgid "Specify a command that will be invoked by the shell using its <_:option-1/>."
@@ -5584,7 +5466,7 @@ msgstr "Вказати команду, яку буде викликано ком
 
 #. (itstool) path: listitem/para
 msgid "This is the default; for backward compatibility."
-msgstr ""
+msgstr "Типове значення; для зворотної сумісності."
 
 #. (itstool) path: refnamediv/refpurpose
 msgid "change user ID or become superuser"
@@ -5970,33 +5852,31 @@ msgstr "Якщо цей параметр не вказано, <_:command-1/> в�
 #. (itstool) path: term/option
 #. (itstool) path: para/option
 msgid "--btrfs-subvolume-home"
-msgstr ""
+msgstr "--btrfs-subvolume-home"
 
 #. (itstool) path: listitem/para
 msgid "Create the user's home directory as a Btrfs subvolume."
-msgstr ""
+msgstr "Створити домашній каталог користувача як підтом Btrfs."
 
 #. (itstool) path: para/option
 msgid "BTRFS_SUBVOLUME_HOME"
-msgstr ""
+msgstr "BTRFS_SUBVOLUME_HOME"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "If this option is not specified, <_:command-1/> will use the base directory specified by the <_:option-2/> variable in <_:filename-3/>, or <_:filename-4/> by default."
 msgid "If this option is not specified, <_:command-1/> will follow the default behavior defined by the <_:option-2/> variable in <_:filename-3/>. If this variable is not set, the default value is no."
-msgstr "Якщо цей параметр не вказано, <_:command-1/> використає базовий каталог, який вказано змінною <_:option-2/> у <_:filename-3/>, або типовий каталог <_:filename-4/>."
+msgstr "Якщо цей параметр не вказано, <_:command-1/> діятиме відповідно до типової поведінки, визначеної змінною <_:option-2/> у файлі <_:filename-3/>. Якщо значення цієї змінної не встановлено, типовим значенням є «ні» (no)."
 
 #. (itstool) path: listitem/para
 msgid "When the <_:option-1/> command-line option is specified, a Btrfs subvolume is created regardless of any configuration file settings."
-msgstr ""
+msgstr "Якщо вказано параметр командного рядка <_:option-1/>, підтом Btrfs буде створено незалежно від будь-яких налаштувань у файлі налаштувань."
 
 #. (itstool) path: para/option
 msgid "BTRFS_SUBVOLUME_SYSTEM"
-msgstr ""
+msgstr "BTRFS_SUBVOLUME_SYSTEM"
 
 #. (itstool) path: listitem/para
 msgid "Subvolumes are only created for regular users, whose UID is within the <_:option-1/>-<_:option-2/> range defined in <_:filename-3/>. System users get a regular home directory instead. Set the <_:option-4/> variable in <_:filename-5/> to <_:replaceable-6/> to create subvolumes for system users as well. If this variable is not set, the default value is no."
-msgstr ""
+msgstr "Підтоми створюються лише для звичайних користувачів, чий UID перебуває у діапазоні <_:option-1/>–<_:option-2/>, визначеному у файлі <_:filename-3/>. Для загальносистемних користувачів натомість буде створено звичайний домашній каталог. Щоб створювати підтоми також і для загальносистемних користувачів, встановіть для змінної <_:option-4/> у файлі <_:filename-5/> значення <_:replaceable-6/>. Якщо цю змінну не задано, типово буде використано значення «ні» (no)."
 
 #. (itstool) path: para/emphasis
 msgid "not"
@@ -6008,7 +5888,7 @@ msgstr "LOG_WARN"
 
 #. (itstool) path: listitem/para
 msgid "If the parent directory of the user's home directory is <_:emphasis-1/> on a Btrfs filesystem, <_:command-2/> will <_:emphasis-3/> create a subvolume. Instead, it creates a regular directory, prints a warning to standard error, and logs the event via syslog at level <_:constant-4/>. The user account is still created successfully."
-msgstr ""
+msgstr "Якщо батьківський каталог для домашнього каталогу користувача зберігається у файловій системі Btrfs, <_:command-2/> <_:emphasis-3/> не створюватиме підтом. Натомість програма створює звичайний каталог, виводить попередження у стандартний потік помилок і реєструє цю подію через syslog із рівнем <_:constant-4/>. Обліковий запис користувача при цьому буде успішно створено попри це."
 
 #. (itstool) path: citerefentry/refentrytitle
 msgid "statfs"
@@ -6020,7 +5900,7 @@ msgstr "E_HOMEDIR"
 
 #. (itstool) path: listitem/para
 msgid "If the filesystem type cannot be determined (e.g., because of insufficient permissions, an I/O error, or a <_:citerefentry-1/> failure), <_:command-2/> treats this as a fatal error: the home directory is not created, the command exits with a non‑zero status (<_:literal-3/>, 12), and an error message is printed."
-msgstr ""
+msgstr "Якщо тип файлової системи визначити не вдається (наприклад, через недостатні права доступу, помилку введення-виведення або аварійне завершення роботи <_:citerefentry-1/>), <_:command-2/> розцінює це як критичну помилку: домашній каталог не буде створено, команда завершить роботу з ненульовим кодом стану (<_:literal-3/>, 12), а також виведе повідомлення про помилку."
 
 #. (itstool) path: term/option
 msgid "--comment"
@@ -6039,10 +5919,8 @@ msgid "--home-dir"
 msgstr "--home-dir"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "The new user will be created using <_:replaceable-1/> as the value for the user's login directory. The default is to append the <_:replaceable-2/> name to <_:replaceable-3/> and use that as the login directory name. If the directory <_:replaceable-4/> does not exist, then it will be created unless the <_:option-5/> option is specified."
 msgid "The new user will be created using <_:replaceable-1/> as the value for the user's login directory. The default is to append the <_:replaceable-2/> name to <_:replaceable-3/> and use that as the login directory name. The directory <_:replaceable-4/> is not created by default. However it will be created for non-system users if either the <_:option-5/> flag is specified or <_:replaceable-6/> in <_:filename-7/> is set to true. However, it will never be created if the <_:option-8/> flag is specified."
-msgstr "Новий запис користувача буде створено з використанням <_:replaceable-1/>, як значення для каталогу входу до системи користувача. Типовим значенням є дописування імені <_:replaceable-2/> до <_:replaceable-3/> і використання результату як назви каталогу облікового запису. Якщо каталогу <_:replaceable-4/> не існує, його буде створено, якщо не вказано параметр <_:option-5/>."
+msgstr "Новий запис користувача буде створено з використанням <_:replaceable-1/>, як значення для каталогу входу до системи користувача. Типовим значенням є дописування імені <_:replaceable-2/> до <_:replaceable-3/> і використання результату як назви каталогу облікового запису. Каталогу <_:replaceable-4/> типово не буде створено. Однак його буде створено несистемних користувачів, якщо вказано прапорець <_:option-5/> або для <_:replaceablele-6/> у <_:filename-7/> встановлено значення true. Однак його ніколи не буде створено, якщо вказано прапорець <_:option-8/>."
 
 #. (itstool) path: term/option
 msgid "--defaults"
@@ -6053,40 +5931,32 @@ msgid "See below, the subsection \"Changing the default values\"."
 msgstr "Див. нижче, підрозділ «Зміна типових значень»."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "The date on which the user account will be disabled. The date is specified in the format <_:emphasis-1/>. Integers as input are interpreted as days after 1970-01-01."
 msgid "Sets the date on which the user account will be disabled. The value can be specified as a date in the YYYY-MM-DD format or as a number of days since 1970-01-01. The date is interpreted using the UTC timezone."
-msgstr "Дата, у яку буде вимкнено обліковий запис користувача. Дату вказують у форматі <_:emphasis-1/>. Цілі вхідні числа буде оброблено як дні після 1 січня 1970 року."
+msgstr "Встановлює дату, у яку буде вимкнено обліковий запис користувача. Значення можна вказати як дату у форматі РРРР-ММ-ДД або як кількість днів, які минули з 1 січня 1970 року. Дату буде оброблено з використанням часового поясу UTC."
 
 #. (itstool) path: para/option
 msgid "EXPIRE"
 msgstr "EXPIRE"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "If not specified, <_:command-1/> will use the default expiry date specified by the <_:option-2/> variable in <_:filename-3/>, or an empty string (no expiry) by default."
 msgid "If not specified, <_:command-1/> uses the default expiry date specified by the <_:option-2/> variable in <_:filename-3/>, or an empty string (no expiry) by default."
 msgstr "Якщо не вказано, <_:command-1/> використає типову дату строку дії, який вказано змінною <_:option-2/> у <_:filename-3/>, або типовий порожній рядок (необмежений строк дії)."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "defines the number of days after the password exceeded its maximum age during which the user may still login by immediately replacing the password. This grace period before the account becomes inactive is stored in the shadow password file. An input of 0 will disable an expired password with no delay. An input of -1 will blank the respective field in the shadow password file. See <_:citerefentry-1/> for more information."
 msgid "Defines the number of days after a password exceeds its maximum age before the user account gets locked. If the user does not change their password within this period of time, their account becomes inactive. This value is stored in the shadow password file. For more information, see <_:citerefentry-1/>."
-msgstr "Визначає період у кількості днів після перевищення максимального віку, протягом якого користувач усе ще матиме змогу увійти до системи з негайною зміною пароля. Цей період лояльності до того, як обліковий запис стане неактивним, зберігається у файлі прихованих паролів (shadow). Вхідне значення 0 означає негайне вимикання пароля, строк дії якого вичерпано. Вхідне значення -1 призведе до вилучення вмісту відповідного поля у файлі прихованих паролів (shadow). Див. <_:citerefentry-1/>, щоб дізнатися більше."
+msgstr "Визначає кількість днів, які мають минути після того, як строк дії пароля перевищує максимально допустимий, перш ніж обліковий запис користувача буде заблоковано. Якщо користувач не змінить пароль протягом цього часу, його обліковий запис стане неактивним. Це значення зберігається у файлі паролів shadow. Докладніші відомості наведено у <_:citerefentry-1/>."
 
 #. (itstool) path: listitem/para
 msgid "A value of 0 disables the account when the password expires, with no delay."
-msgstr ""
+msgstr "Значення 0 деактивує обліковий запис у момент завершення строку дії пароля — без жодної затримки."
 
 #. (itstool) path: listitem/para
 msgid "A value of -1 empties the respective field in the shadow password file, which means that the inactivity period is not enforced."
-msgstr ""
+msgstr "Значення -1 очищує відповідне поле у ​​файлі паролів shadow, що означає, що обмеження щодо періоду неактивності не застосовується."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "If not specified, <_:command-1/> will use the default inactivity period specified by the <_:option-2/> variable in <_:filename-3/>, or -1 by default."
 msgid "If not specified, <_:command-1/> uses the default inactivity period specified by the <_:option-2/> variable in <_:filename-3/>, or -1 by default if no value is specified."
-msgstr "Якщо не вказано, <_:command-1/> використає типовий період неактивності, який вказано змінною <_:option-2/> у <_:filename-3/>, або типове значення -1."
+msgstr "Якщо не вказано, <_:command-1/> використає типовий період неактивності, який вказано змінною <_:option-2/> у <_:filename-3/>, або типове значення -1, якщо значення не вказано."
 
 #. (itstool) path: term/option
 #. (itstool) path: para/option
@@ -6099,7 +5969,7 @@ msgstr "--add-subids-for-system"
 
 #. (itstool) path: listitem/para
 msgid "Update <_:filename-1/> and <_:filename-2/> even when creating a system account with <_:option-3/> option."
-msgstr ""
+msgstr "Оновити <_:filename-1/> та <_:filename-2/>, навіть якщо ви створюєте загальносистемний обліковий запис за допомогою параметра <_:option-3/>."
 
 #. (itstool) path: listitem/para
 msgid "The name or the number of the user's primary group. The group name must exist. A group number must refer to an already existing group."
@@ -6147,10 +6017,8 @@ msgid "GROUPS"
 msgstr "GROUPS"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "A list of supplementary groups which the user is also a member of. Each group is separated from the next by a comma, with no intervening whitespace. The groups are subject to the same restrictions as the group given with the <_:option-1/> option. The default is for the user to belong only to the initial group."
 msgid "A list of supplementary groups which the user is also a member of. Each group is separated from the next by a comma, with no intervening whitespace. The groups are subject to the same restrictions as the group given with the <_:option-1/> option. The default is for the user to belong only to the initial group. In addition to passing in the -G flag, you can add the option <_:option-2/> to the file <_:filename-3/> which in turn will add all users to those supplementary groups."
-msgstr "Список додаткових груп, учасником яких також буде користувач. Групи у списку слід відокремлювати комою, без проміжного пробілу. Групи підлягатимуть тим самим обмеженням, що і група, яку задано параметром <_:option-1/>. Типовою поведінкою є належність користувача лише до початкової групи."
+msgstr "Список додаткових груп, учасником яких також буде користувач. Групи у списку слід відокремлювати комою, без проміжного пробілу. Групи підлягатимуть тим самим обмеженням, що і група, яку задано параметром <_:option-1/>. Типовою поведінкою є належність користувача лише до початкової групи. Окрім передавання прапорця -G, ви можете додати параметр <_:option-2/> до файла <_:filename-3/>, що, своєю чергою, додасть усіх користувачів до відповідних додаткових груп."
 
 #. (itstool) path: term/option
 msgid "--skel"
@@ -6187,7 +6055,7 @@ msgstr "Якщо не вказано цей параметр, каталог к�
 
 #. (itstool) path: listitem/para
 msgid "Absolute symlinks that link back to the skel directory will have the <_:filename-1/> prefix replaced with the user's home directory."
-msgstr ""
+msgstr "В абсолютних символічних посиланнях, що вказують назад на каталог skel, префікс <_:filename-1/> буде замінено на домашній каталог користувача."
 
 #. (itstool) path: listitem/para
 msgid "If possible, the ACLs and extended attributes are copied."
@@ -6274,10 +6142,8 @@ msgid "Note that <_:command-1/> will not create a home directory for such a user
 msgstr "Зауважте, що <_:command-1/> не створюватиме домашнього каталогу для такого користувача, незалежно від того, яким є типове значення параметра у <_:filename-2/> (<_:option-3/>). вам слід вказати параметри <_:option-4/>, якщо ви хочете, щоб для загальносистемного облікового запису було створено домашній каталог."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "Note that <_:command-1/> will not create a home directory for such a user, regardless of the default setting in <_:filename-2/> (<_:option-3/>). You have to specify the <_:option-4/> options if you want a home directory for a system account to be created."
 msgid "Note that this option will not update <_:filename-1/> and <_:filename-2/>. You have to specify the <_:option-3/> options if you want to update the files for a system account to be created."
-msgstr "Зауважте, що <_:command-1/> не створюватиме домашнього каталогу для такого користувача, незалежно від того, яким є типове значення параметра у <_:filename-2/> (<_:option-3/>). вам слід вказати параметри <_:option-4/>, якщо ви хочете, щоб для загальносистемного облікового запису було створено домашній каталог."
+msgstr "Зауважте, що цей параметр не оновлює <_:filename-1/> та <_:filename-2/>. Якщо ви хочете оновити файли для загальносистемного облікового запису, який має бути створено, вам слід вказати параметри <_:option-3/>."
 
 #. (itstool) path: listitem/para
 msgid "sets the path to the user's login shell. Without this option, the system will use the <_:option-1/> variable specified in <_:filename-2/>, or, if that is as well not set, the field for the login shell in <_:filename-3/> remains empty."
@@ -6330,10 +6196,8 @@ msgid "SERANGE"
 msgstr "SERANGE"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "defines the SELinux user for the new account. Without this option, a SELinux uses the default user. Note that the shadow system doesn't store the selinux-user, it uses <_:citerefentry-1/> for that."
 msgid "defines the SELinux MLS range for the new account. Without this option, SELinux uses the default range. Note that the shadow system doesn't store the selinux-range, it uses <_:citerefentry-1/> for that."
-msgstr "Визначає користувача SELinux для нового облікового запису. Без цього параметра, SELinux використає типового користувача. Зауважте, що система shadow не зберігає користувача selinux — для цього вона використовує <_:citerefentry-1/>."
+msgstr "визначає діапазон MLS SELinux для нового облікового запису. Без цього параметра, SELinux використає типовий діапазон. Зауважте, що система shadow не зберігає діапазону selinux — для цього вона використовує <_:citerefentry-1/>."
 
 #. (itstool) path: refsect2/title
 msgid "Changing the default values"
@@ -6357,7 +6221,7 @@ msgstr "Встановлює дату вимикання новостворен�
 
 #. (itstool) path: listitem/para
 msgid "specifies the number of days after a password expires during which the user can still log in. After this period, the account is locked."
-msgstr ""
+msgstr "визначає кількість днів після завершення строку дії пароля, протягом яких користувач усе ще може увійти в систему. Після завершення цього періоду обліковий запис буде заблоковано."
 
 #. (itstool) path: listitem/para
 msgid "sets the default primary group for newly created users, accepting group names or a numerical group ID. The named group must exist, and the GID must have an existing entry."
@@ -6390,11 +6254,11 @@ msgstr "Так само, якщо ім'я користувача вже існу
 
 #. (itstool) path: para/command
 msgid "ls"
-msgstr ""
+msgstr "ls"
 
 #. (itstool) path: refsect1/para
 msgid "Usernames may contain only lower and upper case letters, digits, underscores, dashes, or dots. They can end with a dollar sign. Dashes are not allowed at the beginning of the username. Fully numeric usernames and usernames . or .. are also disallowed. It is not recommended to use usernames beginning with . character as their home directories will be hidden in the <_:command-1/> output."
-msgstr ""
+msgstr "Імена користувачів можуть містити лише літери (верхнього та нижнього регістрів), цифри, символи підкреслення, дефіси або крапки. Вони можуть закінчуватися знаком долара. Використання дефіса на початку імені користувача заборонено. Також не можна використовувати імена, що складаються лише з цифр, або імена, що мають вигляд «.» чи «..». Не рекомендуємося використовувати імена користувачів, які починаються із символу «.», оскільки їхні домашні каталоги будуть приховані у виведенні команди <_:command-1/>."
 
 #. (itstool) path: refsect1/para
 msgid "Usernames may only be up to 256 characters long."
@@ -6449,10 +6313,8 @@ msgid "UID already in use (and no <_:option-1/>)"
 msgstr "UID вже використано (і не вказано <_:option-1/>)"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "username already in use"
 msgid "username or group name already in use"
-msgstr "запис користувача вже використано"
+msgstr "ім'я користувача або назву групи вже використано"
 
 #. (itstool) path: listitem/para
 msgid "can't create home directory"
@@ -6471,10 +6333,8 @@ msgid "19"
 msgstr "19"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "a valid user and group identifier"
 msgid "invalid user or group name"
-msgstr "чинний ідентифікатор користувача і групи"
+msgstr "некоректна назва облікового запису користувача або групи"
 
 #. (itstool) path: refsect1/para
 msgid "<_:citerefentry-1/>, <_:citerefentry-2/>, <_:citerefentry-3/>, <_:citerefentry-4/>, <_:citerefentry-5/>, <_:citerefentry-6/>, <_:citerefentry-7/>, <_:citerefentry-8/>, <_:citerefentry-9/>, <_:phrase-10/> <_:citerefentry-11/>, <_:citerefentry-12/>."
@@ -6489,10 +6349,8 @@ msgid "The <_:command-1/> command modifies the system account files, deleting al
 msgstr "Команда <_:command-1/> вносить зміни до файлів загальносистемних облікових записів, вилучаючи усі записи, які стосуються імені користувача <_:emphasis-2/>. Іменований запис користувача має існувати."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "This option forces the removal of the group, even if there's some user having the group as the primary one."
 msgid "This option forces the removal of the user account and any other requested actions, skipping any safety checks."
-msgstr "Використання цього параметра призведе до вилучення групи, навіть якщо лишається якийсь користувач, для якого ця група є основною."
+msgstr "Цей параметр примушує до вилучення облікового запису користувача та будь-яких інших дій, без будь-яких перевірок безпеки."
 
 #. (itstool) path: listitem/para
 msgid "<_:emphasis-1/> This option is dangerous and may leave your system in an inconsistent state."
@@ -6596,34 +6454,24 @@ msgid "If the <_:option-1/> option is given, the contents of the current home di
 msgstr "Якщо вказано параметр <_:option-1/>, вміст поточного домашнього каталогу буде пересунуто до нового домашнього каталогу, який буде створено, якщо його ще не існує. Якщо поточного домашнього каталогу не існує, новий домашній каталог створено не буде."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "The date on which the user account will be disabled. The date is specified in the format <_:emphasis-1/>. Integers as input are interpreted as days after 1970-01-01."
 msgid "Specifies the date on which the user account will be disabled. The value can be specified as a date in the YYYY-MM-DD format or as a number of days since 1970-01-01. The date is interpreted using the UTC timezone."
-msgstr "Дата, у яку буде вимкнено обліковий запис користувача. Дату вказують у форматі <_:emphasis-1/>. Цілі вхідні числа буде оброблено як дні після 1 січня 1970 року."
+msgstr "Вказує дату, у яку буде вимкнено обліковий запис користувача. Значення можна вказати як дату у форматі РРРР-ММ-ДД або як кількість днів, які минули з 1 січня 1970 року. Дату буде оброблено з використанням часового поясу UTC."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "An input of -1 or an empty string will blank the account expiration field in the shadow password file. The account will remain available with no date limit."
 msgid "An input of -1 or an empty string blanks the account expiration field in the shadow password file. The account will remain available with no expiration date."
-msgstr "Вхідне значення -1 або порожній рядок призведуть до вилучення вмісту поля строку дії облікового запису у файлі паролів shadow. Обліковий запис лишиться доступним, але без обмеження за датами."
+msgstr "Вхідне значення -1 або порожній рядок призведуть до вилучення вмісту поля строку дії облікового запису у файлі паролів shadow. Обліковий запис лишиться доступним, але без обмеження за строком дії."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "This option requires a <_:filename-1/> file. A <_:filename-2/> entry will be created if there were none."
 msgid "This option requires the <_:filename-1/> file. If no entry exists in the <_:filename-2/> file, the system will automatically create one."
-msgstr "Цей параметр потребує файла <_:filename-1/>. Запис <_:filename-2/> буде створено, якщо такого ще немає."
+msgstr "Цей параметр потребує файла <_:filename-1/>. Якщо у файлі <_:filename-2/> немає відповідного запису, система створить його автоматично."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "defines the number of days after the password exceeded its maximum age during which the user may still login by immediately replacing the password. This grace period before the account becomes inactive is stored in the shadow password file. An input of 0 will disable an expired password with no delay. An input of -1 will blank the respective field in the shadow password file. See <_:citerefentry-1/> for more information."
 msgid "Defines the number of days after a password exceeds its maximum age during which the user can still log in by immediately changing their password. If the user does not change their password within this period of time, their account becomes inactive. This value is stored in the shadow password file."
-msgstr "Визначає період у кількості днів після перевищення максимального віку, протягом якого користувач усе ще матиме змогу увійти до системи з негайною зміною пароля. Цей період лояльності до того, як обліковий запис стане неактивним, зберігається у файлі прихованих паролів (shadow). Вхідне значення 0 означає негайне вимикання пароля, строк дії якого вичерпано. Вхідне значення -1 призведе до вилучення вмісту відповідного поля у файлі прихованих паролів (shadow). Див. <_:citerefentry-1/>, щоб дізнатися більше."
+msgstr "Визначає кількість днів після того, як строк дії пароля перевищив максимально допустимий, протягом яких користувач усе ще може увійти в систему, негайно змінивши свій пароль. Якщо користувач не змінить пароль протягом цього часу, його обліковий запис стане неактивним. Це значення зберігається у файлі паролів shadow."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "This option requires a <_:filename-1/> file. A <_:filename-2/> entry will be created if there were none."
 msgid "This option requires the <_:filename-1/> file. If no entry exist in the <_:filename-2/> file, the system will automatically create one."
-msgstr "Цей параметр потребує файла <_:filename-1/>. Запис <_:filename-2/> буде створено, якщо такого ще немає."
+msgstr "Цей параметр потребує файла <_:filename-1/>. Якщо у файлі <_:filename-2/> запису немає, система автоматично його створить."
 
 #. (itstool) path: listitem/para
 msgid "The name or numerical ID of the user's new primary group. The group must exist."
@@ -6712,10 +6560,8 @@ msgid "Apply changes within the directory tree starting with <_:replaceable-1/> 
 msgstr "Застосувати зміни в ієрархії каталогів, що починається з <_:replaceable-1/> і використати також файли налаштувань, які там зберігаються. Використання цього параметра не змінює кореневої теки. Параметр призначено лише для приготування цілі для компіляції коду для іншої операційної системи. Обмеження: не буде виконано перевірку користувачів/груп NIS і LDAP. При розпізнаванні у PAM буде використано файли основної системи. Підтримки SELINUX не передбачено."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "changes the user's login shell. An empty string for SHELL blanks the field in <_:filename-1/> and logs the user into the system's default shell."
 msgid "changes the user's login shell. An empty string for SHELL empties the field in <_:filename-1/> and logs the user into the system's default shell."
-msgstr "Змінює оболонку для входу до системи користувача. Визначення порожнього рядка для ОБОЛОНКИ вилучає вміст поля у <_:filename-1/> і виконає вхід користувача до типової оболонки системи."
+msgstr "змінює оболонку для входу до системи користувача. Визначення порожнього рядка для ОБОЛОНКИ вилучає вміст поля у <_:filename-1/> і виконає вхід користувача до типової оболонки системи."
 
 #. (itstool) path: listitem/para
 msgid "The new value of the user's ID."
@@ -6826,24 +6672,20 @@ msgid "--add-subids"
 msgstr "--add-subids"
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "Add a range of subordinate uids to the user's account."
 msgid "Add subordinate uids and gids to the user's account."
-msgstr "Додати діапазон підлеглих UID до облікового запису користувача."
+msgstr "Додати діапазон підлеглих UID та GID до облікового запису користувача."
 
 #. (itstool) path: listitem/para
 msgid "An appropriate uid and gid range is automatically selected from /etc/login.defs defaults."
-msgstr ""
+msgstr "Відповідний діапазон UID та GID буде вибрано автоматично на основі типових значень з файла /etc/login.defs."
 
 #. (itstool) path: listitem/para
 msgid "defines the SELinux user to be mapped with <_:replaceable-1/>. An empty string (\"\") will remove the respective entry (if any). Note that the shadow system doesn't store the selinux-user, it uses semanage(8) for that."
 msgstr "Визначає пов'язаного користувача SELinux за допомогою <_:replaceable-1/>. Якщо вказати порожній рядок (\"\"), відповідний запис (якщо такий був) буде вилучено. Зауважте, що система shadow не зберігає користувача selinux, а використовує для цього semanage(8)."
 
 #. (itstool) path: listitem/para
-#, fuzzy
-#| msgid "defines the SELinux user for the new account. Without this option, a SELinux uses the default user. Note that the shadow system doesn't store the selinux-user, it uses <_:citerefentry-1/> for that."
 msgid "defines the SELinux MLS range for the new account. Note that the shadow system doesn't store the selinux-range, it uses <_:citerefentry-1/> for that."
-msgstr "Визначає користувача SELinux для нового облікового запису. Без цього параметра, SELinux використає типового користувача. Зауважте, що система shadow не зберігає користувача selinux — для цього вона використовує <_:citerefentry-1/>."
+msgstr "визначає діапазон MLS SELinux для нового облікового запису. Зауважте, що система shadow не зберігає діапазон SELinux; для цього вона використовує <_:citerefentry-1/>."
 
 #. (itstool) path: refsect1/para
 msgid "You must make certain that the named user is not executing any processes when this command is being executed if the user's numerical user ID, the user's name, or the user's home directory is being changed. <_:command-1/> checks this on Linux. On other operating systems it only uses utmp to check if the user is logged in."
