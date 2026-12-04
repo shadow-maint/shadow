@@ -296,10 +296,7 @@ static void free_linked_list (struct commonio_db *db)
 		db->head = p->next;
 
 		free (p->line);
-
-		if (NULL != p->eptr)
-			db->ops->cio_free(p->eptr);
-
+		db->ops->cio_free(p->eptr);
 		free (p);
 	}
 	db->tail = NULL;
@@ -651,8 +648,7 @@ commonio_open(struct commonio_db *db, int mode)
 	return 1;
 
       cleanup_entry:
-	if (NULL != eptr)
-		db->ops->cio_free(eptr);
+	db->ops->cio_free(eptr);
       cleanup_line:
 	free (line);
       cleanup_buf:
@@ -1121,10 +1117,7 @@ int commonio_remove (struct commonio_db *db, const char *name)
 	commonio_del_entry (db, p);
 
 	free (p->line);
-
-	if (NULL != p->eptr)
-		db->ops->cio_free(p->eptr);
-
+	db->ops->cio_free(p->eptr);
 	free(p);
 
 	return 1;
