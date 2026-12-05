@@ -50,7 +50,7 @@
 {
 #if HAVE_FUNCTION_R
 	LOOKUP_TYPE *result=NULL;
-	char *buffer=NULL;
+	char *buffer;
 	/* we have to start with something */
 	size_t length = 0x100;
 
@@ -58,6 +58,8 @@
 	if (NULL == result) {
 		goto oom;
 	}
+
+	buffer = malloc_T(0, char);
 
 	while (true) {
 		int status;

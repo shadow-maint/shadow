@@ -32,6 +32,7 @@
 #include <stdint.h>
 #include <string.h>
 
+#include "alloc/malloc.h"
 #include "alloc/reallocf.h"
 #include "atoi/a2i.h"
 #include "atoi/getnum.h"
@@ -930,11 +931,11 @@ int main (int argc, char **argv)
 	uid_t uid;
 	gid_t gid;
 #ifdef USE_PAM
-	intmax_t *lines = NULL;
-	char **usernames = NULL;
-	char **passwords = NULL;
-	size_t nusers = 0;
-#endif				/* USE_PAM */
+	intmax_t *lines;
+	char **usernames;
+	char **passwords;
+	size_t nusers;
+#endif
 	struct option_flags  flags = {.chroot = false};
 	bool process_selinux;
 
@@ -964,6 +965,13 @@ int main (int argc, char **argv)
 #endif				/* ENABLE_SUBIDS */
 
 	open_files (process_selinux);
+
+#ifdef USE_PAM
+	lines     = malloc_T(0, intmax_t);
+	usernames = malloc_T(0, char *);
+	passwords = malloc_T(0, char *);
+	nusers = 0;
+#endif
 
 	/*
 	 * Read each line. The line has the same format as a password file
@@ -1061,7 +1069,7 @@ int main (int argc, char **argv)
 		lines[nusers-1]     = line;
 		usernames[nusers-1] = xstrdup(fields[0]);
 		passwords[nusers-1] = xstrdup(fields[1]);
-#endif				/* USE_PAM */
+#endif
 		if (!streq(fields[1], "") && add_passwd(&newpw, fields[1]) != 0) {
 			eprintf(_("%s: line %jd: can't update password\n"),
 			         Prog, line);
