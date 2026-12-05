@@ -986,7 +986,7 @@ update_gshadow(const struct sgrp *sgrp, bool process_selinux)
 	}
 
 free_nsgrp:
-	free (nsgrp);
+	sgr_free(nsgrp);
 }
 #endif				/* SHADOWGRP */
 
