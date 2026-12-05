@@ -33,7 +33,6 @@ int
 putsgent(const struct sgrp *sgrp, FILE *fp)
 {
 	char *buf, *cp;
-	int i;
 	size_t size;
 
 	if ((NULL == fp) || (NULL == sgrp)) {
@@ -42,10 +41,10 @@ putsgent(const struct sgrp *sgrp, FILE *fp)
 
 	/* calculate the required buffer size */
 	size = strlen (sgrp->sg_namp) + strlen (sgrp->sg_passwd) + 10;
-	for (i = 0; (NULL != sgrp->sg_adm) && (NULL != sgrp->sg_adm[i]); i++) {
+	for (int i = 0; (NULL != sgrp->sg_adm) && (NULL != sgrp->sg_adm[i]); i++) {
 		size += strlen (sgrp->sg_adm[i]) + 1;
 	}
-	for (i = 0; (NULL != sgrp->sg_mem) && (NULL != sgrp->sg_mem[i]); i++) {
+	for (int i = 0; (NULL != sgrp->sg_mem) && (NULL != sgrp->sg_mem[i]); i++) {
 		size += strlen (sgrp->sg_mem[i]) + 1;
 	}
 
@@ -65,7 +64,7 @@ putsgent(const struct sgrp *sgrp, FILE *fp)
 	 * Copy the administrators, separating each from the other
 	 * with a ",".
 	 */
-	for (i = 0; NULL != sgrp->sg_adm[i]; i++) {
+	for (int i = 0; NULL != sgrp->sg_adm[i]; i++) {
 		if (i > 0)
 			cp = stpcpy(cp, ",");
 
@@ -76,7 +75,7 @@ putsgent(const struct sgrp *sgrp, FILE *fp)
 	/*
 	 * Now do likewise with the group members.
 	 */
-	for (i = 0; NULL != sgrp->sg_mem[i]; i++) {
+	for (int i = 0; NULL != sgrp->sg_mem[i]; i++) {
 		if (i > 0)
 			cp = stpcpy(cp, ",");
 

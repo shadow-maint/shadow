@@ -42,7 +42,6 @@ static int ni_conv (int num_msg,
                     MAYBE_UNUSED void *_1)
 {
 	struct pam_response *responses;
-	int count;
 
 	assert (NULL != non_interactive_password);
 
@@ -55,39 +54,39 @@ static int ni_conv (int num_msg,
 		return PAM_CONV_ERR;
 	}
 
-	for (count=0; count < num_msg; count++) {
-		responses[count].resp_retcode = 0;
+	for (int i = 0; i < num_msg; i++) {
+		responses[i].resp_retcode = 0;
 
-		switch (msg[count]->msg_style) {
+		switch (msg[i]->msg_style) {
 		case PAM_PROMPT_ECHO_ON:
 			fprintf (log_get_logfd(),
 			         _("%s: PAM modules requesting echoing are not supported.\n"),
 			         log_get_progname());
 			goto failed_conversation;
 		case PAM_PROMPT_ECHO_OFF:
-			responses[count].resp = strdup (non_interactive_password);
-			if (NULL == responses[count].resp) {
+			responses[i].resp = strdup (non_interactive_password);
+			if (NULL == responses[i].resp) {
 				goto failed_conversation;
 			}
 			break;
 		case PAM_ERROR_MSG:
-			if (   (NULL == msg[count]->msg)
-			    || (fprintf (log_get_logfd(), "%s\n", msg[count]->msg) <0)) {
+			if (   (NULL == msg[i]->msg)
+			    || (fprintf (log_get_logfd(), "%s\n", msg[i]->msg) <0)) {
 				goto failed_conversation;
 			}
-			responses[count].resp = NULL;
+			responses[i].resp = NULL;
 			break;
 		case PAM_TEXT_INFO:
-			if (   (NULL == msg[count]->msg)
-			    || (printf("%s\n", msg[count]->msg) <0)) {
+			if (   (NULL == msg[i]->msg)
+			    || (printf("%s\n", msg[i]->msg) <0)) {
 				goto failed_conversation;
 			}
-			responses[count].resp = NULL;
+			responses[i].resp = NULL;
 			break;
 		default:
 			(void) fprintf (log_get_logfd(),
 			                _("%s: conversation type %d not supported.\n"),
-			                log_get_progname(), msg[count]->msg_style);
+			                log_get_progname(), msg[i]->msg_style);
 			goto failed_conversation;
 		}
 	}
@@ -97,10 +96,10 @@ static int ni_conv (int num_msg,
 	return PAM_SUCCESS;
 
 failed_conversation:
-	for (count=0; count < num_msg; count++) {
-		if (NULL != responses[count].resp) {
-			free(strzero(responses[count].resp));
-			responses[count].resp = NULL;
+	for (int i = 0; i < num_msg; i++) {
+		if (NULL != responses[i].resp) {
+			free(strzero(responses[i].resp));
+			responses[i].resp = NULL;
 		}
 	}
 

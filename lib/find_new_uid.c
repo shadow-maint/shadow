@@ -163,7 +163,6 @@ int find_new_uid(bool sys_user,
 	bool *used_uids;
 	const struct passwd *pwd;
 	uid_t uid_min, uid_max, preferred_min;
-	uid_t id;
 	uid_t lowest_found, highest_found;
 	int result;
 	int nospam = 0;
@@ -299,7 +298,7 @@ int find_new_uid(bool sys_user,
 		}
 
 		/* Search through all of the IDs in the range */
-		for (id = lowest_found; id >= uid_min; id--) {
+		for (uid_t id = lowest_found; id >= uid_min; id--) {
 			result = check_uid (id, uid_min, uid_max, used_uids);
 			if (result == 0) {
 				/* This UID is available. Return it. */
@@ -345,7 +344,7 @@ int find_new_uid(bool sys_user,
 		 * network services such as LDAP.)
 		 */
 		if (lowest_found != uid_max) {
-			for (id = uid_max; id >= uid_min; id--) {
+			for (uid_t id = uid_max; id >= uid_min; id--) {
 				result = check_uid (id, uid_min, uid_max, used_uids);
 				if (result == 0) {
 					/* This UID is available. Return it. */
@@ -408,7 +407,7 @@ int find_new_uid(bool sys_user,
 		}
 
 		/* Search through all of the IDs in the range */
-		for (id = highest_found; id <= uid_max; id++) {
+		for (uid_t id = highest_found; id <= uid_max; id++) {
 			result = check_uid (id, uid_min, uid_max, used_uids);
 			if (result == 0) {
 				/* This UID is available. Return it. */
@@ -454,7 +453,7 @@ int find_new_uid(bool sys_user,
 		 * network services such as LDAP.)
 		 */
 		if (highest_found != uid_min) {
-			for (id = uid_min; id <= uid_max; id++) {
+			for (uid_t id = uid_min; id <= uid_max; id++) {
 				result = check_uid (id, uid_min, uid_max, used_uids);
 				if (result == 0) {
 					/* This UID is available. Return it. */

@@ -86,12 +86,10 @@ gr_free(/*@only@*/struct group *grent)
 static void
 gr_free_members(struct group *grent)
 {
-	size_t i;
-
 	if (NULL == grent->gr_mem)
 		return;
 
-	for (i = 0; NULL != grent->gr_mem[i]; i++)
+	for (size_t i = 0; NULL != grent->gr_mem[i]; i++)
 		free(grent->gr_mem[i]);
 	free(grent->gr_mem);
 	grent->gr_mem = NULL;

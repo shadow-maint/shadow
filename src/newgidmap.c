@@ -56,10 +56,9 @@ static void verify_ranges(struct passwd *pw, int ranges,
 	struct map_range *mappings, bool *allow_setgroups)
 {
 	struct map_range *mapping;
-	int idx;
 
 	mapping = mappings;
-	for (idx = 0; idx < ranges; idx++, mapping++) {
+	for (int i = 0; i < ranges; i++, mapping++) {
 		if (!verify_range(pw, mapping, allow_setgroups)) {
 			eprintf(_( "%s: gid range [%lu-%lu) -> [%lu-%lu) not allowed\n"),
 				Prog,
