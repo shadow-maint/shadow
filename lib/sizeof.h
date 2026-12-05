@@ -15,10 +15,12 @@
 #include <stddef.h>
 #include <sys/types.h>
 
+#include "cast.h"
+
 
 #define typeas(T)  typeof(*(typeof(T) *){_Generic(0, T: NULL, default: NULL)})
 
-#define ssizeof(x)           ({(ssize_t){sizeof(x)};})
+#define ssizeof(x)           rvalue((ssize_t){sizeof(x)})
 #define memberof(T, member)  ((T){}.member)
 #define WIDTHOF(x)           (sizeof(x) * CHAR_BIT)
 
