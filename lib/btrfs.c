@@ -2,12 +2,19 @@
 
 #include "btrfs.h"
 
+#include <errno.h>
+#include <fcntl.h>
+
 #include <linux/btrfs_tree.h>
 #include <linux/magic.h>
 #include <sys/statfs.h>
 #include <stdbool.h>
 
 #include "prototypes.h"
+
+#ifdef WITH_SELINUX
+#  include <selinux/selinux.h>
+#endif
 
 
 #define PATH_ENV  "/usr/bin/env"
@@ -39,6 +46,47 @@ static int run_btrfs_subvolume_cmd(const char *subcmd, const char *arg1, const c
 
 int btrfs_create_subvolume(const char *path)
 {
+#ifdef WITH_SELINUX
+	if (is_selinux_enabled()) {
+		int saved_errno = 0;
+		int path_descriptor = -1;
+		char *fscreatecon = NULL;
+
+		int command_status = getfscreatecon_raw(&fscreatecon);
+		if (command_status != 0)
+			return command_status;
+
+		command_status = run_btrfs_subvolume_cmd("create", path, NULL);
+		/*
+		 * If the context is NULL, no explicit creation context
+		 * is selected, so we don't need to relabel.
+		 */
+		if (command_status != 0 || fscreatecon == NULL) {
+			saved_errno = errno;
+			freecon(fscreatecon);
+			errno = saved_errno;
+			return command_status;
+		}
+
+		command_status = open(path,
+			O_RDONLY | O_DIRECTORY | O_NOFOLLOW | O_CLOEXEC);
+		if (command_status == -1) {
+			saved_errno = errno;
+			freecon(fscreatecon);
+			errno = saved_errno;
+			return command_status;
+		}
+		path_descriptor = command_status;
+
+		command_status = fsetfilecon_raw(path_descriptor, fscreatecon);
+
+		saved_errno = errno;
+		freecon(fscreatecon);
+		close(path_descriptor);
+		errno = saved_errno;
+		return command_status;
+	}
+#endif
 	return run_btrfs_subvolume_cmd("create", path, NULL);
 }
 
