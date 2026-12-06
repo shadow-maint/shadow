@@ -9,8 +9,6 @@
 
 #include "config.h"
 
-#ident "$Id$"
-
 #include <ctype.h>
 #include <errno.h>
 #include <stdio.h>
@@ -18,6 +16,7 @@
 
 #include "defines.h"
 #include "io/fgets/fgets.h"
+#include "macro/defer.h"
 #include "port.h"
 #include "prototypes.h"
 #include "string/ctype/isascii.h"
@@ -311,6 +310,7 @@ getttyuser(const char *tty, const char *user)
 	struct port  *port;
 
 	setportent();
+	defer {endportent();}
 
 	while (NULL != (port = getportent())) {
 		char  **ptn;
@@ -325,13 +325,11 @@ getttyuser(const char *tty, const char *user)
 
 		for (ptu = port->pt_users; *ptu != NULL; ptu++) {
 			if (streq(*ptu, user))
-				goto end;
+				return port;
 			if (streq(*ptu, "*"))
-				goto end;
+				return port;
 		}
 	}
-end:
-	endportent();
 	return port;
 }
 

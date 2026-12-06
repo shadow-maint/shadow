@@ -17,6 +17,7 @@
 #include "alloc/malloc.h"
 #include "alloc/realloc.h"
 #include "defines.h"
+#include "macro/defer.h"
 #include "prototypes.h"
 #include "shadow/gshadow/sgetsgent.h"
 #include "shadow/gshadow/sgrp.h"
@@ -34,27 +35,21 @@
 struct sgrp *
 fgetsgent(FILE *fp)
 {
-	char         *buf;
-	size_t       buflen;
-	struct sgrp  *sg;
+	char    *buf;
+	size_t  buflen;
 
 	if (NULL == fp) {
 		return NULL;
 	}
 
 	buf = malloc_T(0, char);
+	defer {free(buf);}
 	buflen = 0;
 	if (getline(&buf, &buflen, fp) == -1)
-		goto fail;
+		return NULL;
 	if (stpsep(buf, "\n") == NULL)
-		goto fail;
+		return NULL;
 
-	sg = sgetsgent(buf);
-
-	free(buf);
-	return sg;
-fail:
-	free(buf);
-	return NULL;
+	return sgetsgent(buf);
 }
 #endif

@@ -9,13 +9,14 @@
 #ifdef WITH_SELINUX
 
 #include <stdio.h>
-#include "defines.h"
 
 #include <selinux/selinux.h>
 #include <selinux/label.h>
 
+#include "defines.h"
 #include "io/fprintf.h"
 #include "io/syslog.h"
+#include "macro/defer.h"
 #include "prototypes.h"
 #include "shadowlog.h"
 #include "string/sprintf/aprintf.h"
@@ -124,6 +125,7 @@ static int selinux_log_cb (int type, const char *fmt, ...) {
 	va_start (ap, fmt);
 	buf = vaprintf(fmt, ap);
 	va_end (ap);
+	defer {free(buf);}
 	if (buf == NULL)
 		return 0;
 
@@ -149,24 +151,22 @@ static int selinux_log_cb (int type, const char *fmt, ...) {
 		if (SELINUX_AVC == type) {
 			if (audit_log_user_avc_message (selinux_audit_fd,
 			    AUDIT_USER_AVC, buf, NULL, NULL,
-			    NULL, 0) > 0) {
-				goto skip_syslog;
+			    NULL, 0) > 0)
+			{
+				return 0;
 			}
 		} else if (SELINUX_ERROR == type) {
 			if (audit_log_user_avc_message (selinux_audit_fd,
 			    AUDIT_USER_SELINUX_ERR, buf, NULL, NULL,
-			    NULL, 0) > 0) {
-				goto skip_syslog;
+			    NULL, 0) > 0)
+			{
+				return 0;
 			}
 		}
 	}
 #endif
 
 	SYSLOG(LOG_WARN, "libselinux: %s", buf);
-
-skip_syslog:
-	free (buf);
-
 	return 0;
 }
 

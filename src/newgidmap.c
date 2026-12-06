@@ -19,6 +19,7 @@
 #include "fs/open/open.h"
 #include "idmapping.h"
 #include "io/fprintf.h"
+#include "macro/defer.h"
 #include "prototypes.h"
 #include "shadowlog.h"
 #include "string/strcmp/strprefix.h"
@@ -80,9 +81,9 @@ static void usage(void)
 
 static void write_setgroups(int proc_dir_fd, bool allow_setgroups)
 {
-	int setgroups_fd;
-	const char *policy;
-	char policy_buffer[4096];
+	int         setgroups_fd;
+	const char  *policy;
+	char        policy_buffer[4096];
 
 	/*
 	 * Default is "deny", and any "allow" will out-rank a "deny". We don't
@@ -102,11 +103,12 @@ static void write_setgroups(int proc_dir_fd, bool allow_setgroups)
 		 */
 		if (ENOENT == errno) {
 			eprintf(_("%s: kernel doesn't support setgroups restrictions\n"), Prog);
-			goto out;
+			return;
 		}
 		eprinte(_("%s: couldn't open process setgroups"), Prog);
 		exit(EXIT_FAILURE);
 	}
+	defer {close(setgroups_fd);}
 
 	/*
 	 * Check whether the policy is already what we want. /proc/self/setgroups
@@ -118,7 +120,7 @@ static void write_setgroups(int proc_dir_fd, bool allow_setgroups)
 		exit(EXIT_FAILURE);
 	}
 	if (strprefix(policy_buffer, policy))
-		goto out;
+		return;
 
 	/* Write the policy. */
 	if (lseek(setgroups_fd, 0, SEEK_SET) < 0) {
@@ -129,9 +131,6 @@ static void write_setgroups(int proc_dir_fd, bool allow_setgroups)
 		eprinte(_("%s: failed to setgroups %s policy"), Prog, policy);
 		exit(EXIT_FAILURE);
 	}
-
-out:
-	close(setgroups_fd);
 }
 
 /*

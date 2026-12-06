@@ -21,6 +21,7 @@
 #include "fs/readlink/readlinknul.h"
 #include "getdef.h"
 #include "io/fprintf.h"
+#include "macro/defer.h"
 #include "prototypes.h"
 #include "tcbfuncs.h"
 #include "shadowio.h"
@@ -175,9 +176,11 @@ static /*@null@*/ char *shadowtcb_path_existing (const char *name)
 
 static shadowtcb_status mkdir_leading (const char *name, uid_t uid)
 {
-	char *ind, *dir, *ptr, *path = shadowtcb_path_rel (name, uid);
-	struct stat st;
+	char         *ind, *dir, *ptr, *path;
+	struct stat  st;
 
+	path = shadowtcb_path_rel(name, uid);
+	defer {free(path);}
 	if (NULL == path) {
 		return SHADOWTCB_FAILURE;
 	}
@@ -185,11 +188,12 @@ static shadowtcb_status mkdir_leading (const char *name, uid_t uid)
 	if (stat (TCB_DIR, &st) != 0) {
 		fprinte(log_get_logfd(), _("%s: Cannot stat %s"),
 		        log_get_progname(), TCB_DIR);
-		goto out_free_path;
+		return SHADOWTCB_FAILURE;
 	}
 	while (NULL != (ind = strchr(ptr, '/'))) {
 		stpcpy(ind, "");
 		dir = aprintf(TCB_DIR "/%s", path);
+		defer {free(dir);}
 		if (dir == NULL) {
 			OUT_OF_MEMORY;
 			return SHADOWTCB_FAILURE;
@@ -197,29 +201,22 @@ static shadowtcb_status mkdir_leading (const char *name, uid_t uid)
 		if ((mkdir (dir, 0700) != 0) && (errno != EEXIST)) {
 			fprinte(log_get_logfd(), _("%s: Cannot create directory %s"),
 			        log_get_progname(), dir);
-			goto out_free_dir;
+			return SHADOWTCB_FAILURE;
 		}
 		if (chown (dir, 0, st.st_gid) != 0) {
 			fprinte(log_get_logfd(), _("%s: Cannot change owner of %s"),
 			        log_get_progname(), dir);
-			goto out_free_dir;
+			return SHADOWTCB_FAILURE;
 		}
 		if (chmod (dir, 0711) != 0) {
 			fprinte(log_get_logfd(), _("%s: Cannot change mode of %s"),
 			        log_get_progname(), dir);
-			goto out_free_dir;
+			return SHADOWTCB_FAILURE;
 		}
-		free (dir);
 		*ind = '/';
 		ptr = ind + 1;
 	}
-	free (path);
 	return SHADOWTCB_SUCCESS;
-out_free_dir:
-	free (dir);
-out_free_path:
-	free (path);
-	return SHADOWTCB_FAILURE;
 }
 
 static shadowtcb_status unlink_suffs (const char *user)
@@ -250,11 +247,13 @@ static shadowtcb_status
 rmdir_leading(const char *relpath)
 {
 	char  *ind, *path, *p;
-	shadowtcb_status ret = SHADOWTCB_SUCCESS;
 
 	path = aprintf(TCB_DIR "/%s", relpath);
-	if (path == NULL)
-		goto oom;
+	defer {free(path);}
+	if (path == NULL) {
+		OUT_OF_MEMORY;
+		return SHADOWTCB_FAILURE;
+	}
 
 	p = strprefix(path, TCB_DIR "/");
 
@@ -266,101 +265,91 @@ rmdir_leading(const char *relpath)
 				fprinte(log_get_logfd(),
 				        _("%s: Cannot remove directory %s"),
 				        log_get_progname(), path);
-				ret = SHADOWTCB_FAILURE;
+				return SHADOWTCB_FAILURE;
 			}
 			break;
 		}
 	}
-
-	free(path);
-	return ret;
-
-oom:
-	OUT_OF_MEMORY;
-	return SHADOWTCB_FAILURE;
+	return SHADOWTCB_SUCCESS;
 }
 
 static shadowtcb_status move_dir (const char *user_newname, uid_t user_newid)
 {
-	char *olddir = NULL, *newdir = NULL;
-	char *real_old_dir = NULL, *real_new_dir = NULL;
-	char *real_old_dir_rel = NULL, *real_new_dir_rel = NULL;
-	uid_t old_uid, the_newid;
-	struct stat oldmode;
-	shadowtcb_status ret = SHADOWTCB_FAILURE;
+	char         *olddir, *newdir;
+	char         *real_old_dir, *real_new_dir;
+	char         *real_old_dir_rel, *real_new_dir_rel;
+	uid_t        old_uid, the_newid;
+	struct stat  oldmode;
 
-	if (NULL == stored_tcb_user) {
+	if (NULL == stored_tcb_user)
 		return SHADOWTCB_FAILURE;
-	}
+
 	olddir = aprintf(TCB_DIR "/%s", stored_tcb_user);
+	defer {free(olddir);}
 	if (olddir == NULL) {
-		goto out_free_nomem;
+		OUT_OF_MEMORY;
+		return SHADOWTCB_FAILURE;
 	}
 	if (stat (olddir, &oldmode) != 0) {
 		fprinte(log_get_logfd(), _("%s: Cannot stat %s"),
 		        log_get_progname(), olddir);
-		goto out_free;
+		return SHADOWTCB_FAILURE;
 	}
 	old_uid = oldmode.st_uid;
 	the_newid = (user_newid == -1) ? old_uid : user_newid;
-	real_old_dir = shadowtcb_path_existing (stored_tcb_user);
-	if (NULL == real_old_dir) {
-		goto out_free;
-	}
+
+	real_old_dir = shadowtcb_path_existing(stored_tcb_user);
+	defer {free(real_old_dir);}
+	if (NULL == real_old_dir)
+		return SHADOWTCB_FAILURE;
+
 	real_new_dir = shadowtcb_path (user_newname, the_newid);
-	if (NULL == real_new_dir) {
-		goto out_free;
-	}
-	if (streq(real_old_dir, real_new_dir)) {
-		ret = SHADOWTCB_SUCCESS;
-		goto out_free;
-	}
+	defer {free(real_new_dir);}
+	if (NULL == real_new_dir)
+		return SHADOWTCB_FAILURE;
+
+	if (streq(real_old_dir, real_new_dir))
+		return SHADOWTCB_SUCCESS;
+
 	real_old_dir_rel = shadowtcb_path_rel_existing (stored_tcb_user);
-	if (NULL == real_old_dir_rel) {
-		goto out_free;
-	}
-	if (mkdir_leading (user_newname, the_newid) == SHADOWTCB_FAILURE) {
-		goto out_free;
-	}
+	defer {free(real_old_dir_rel);}
+	if (NULL == real_old_dir_rel)
+		return SHADOWTCB_FAILURE;
+
+	if (mkdir_leading(user_newname, the_newid) == SHADOWTCB_FAILURE)
+		return SHADOWTCB_FAILURE;
+
 	if (rename (real_old_dir, real_new_dir) != 0) {
 		fprinte(log_get_logfd(), _("%s: Cannot rename %s to %s"),
 		        log_get_progname(), real_old_dir, real_new_dir);
-		goto out_free;
+		return SHADOWTCB_FAILURE;
 	}
-	if (rmdir_leading (real_old_dir_rel) == SHADOWTCB_FAILURE) {
-		goto out_free;
-	}
+	if (rmdir_leading(real_old_dir_rel) == SHADOWTCB_FAILURE)
+		return SHADOWTCB_FAILURE;
+
 	if ((unlink (olddir) != 0) && (errno != ENOENT)) {
 		fprinte(log_get_logfd(), _("%s: Cannot remove %s"),
 		        log_get_progname(), olddir);
-		goto out_free;
+		return SHADOWTCB_FAILURE;
 	}
 	newdir = aprintf(TCB_DIR "/%s", user_newname);
+	defer {free(newdir);}
 	if (newdir == NULL) {
-		goto out_free_nomem;
+		OUT_OF_MEMORY;
+		return SHADOWTCB_FAILURE;
 	}
 	real_new_dir_rel = shadowtcb_path_rel (user_newname, the_newid);
-	if (NULL == real_new_dir_rel) {
-		goto out_free;
-	}
+	defer {free(real_new_dir_rel);}
+	if (NULL == real_new_dir_rel)
+		return SHADOWTCB_FAILURE;
+
 	if (   !streq(real_new_dir, newdir)
 	    && (symlink (real_new_dir_rel, newdir) != 0)) {
 		fprinte(log_get_logfd(), _("%s: Cannot create symbolic link %s"),
 		        log_get_progname(), real_new_dir_rel);
-		goto out_free;
+		return SHADOWTCB_FAILURE;
 	}
-	ret = SHADOWTCB_SUCCESS;
-	goto out_free;
-out_free_nomem:
-	OUT_OF_MEMORY;
-out_free:
-	free (olddir);
-	free (newdir);
-	free (real_old_dir);
-	free (real_new_dir);
-	free (real_old_dir_rel);
-	free (real_new_dir_rel);
-	return ret;
+	return SHADOWTCB_SUCCESS;
 }
 
 shadowtcb_status shadowtcb_set_user (const char* name)
@@ -429,9 +418,8 @@ shadowtcb_status shadowtcb_remove (const char *name)
 
 shadowtcb_status shadowtcb_move (/*@NULL@*/const char *user_newname, uid_t user_newid)
 {
-	struct stat dirmode, filemode;
-	char *tcbdir, *shadow;
-	shadowtcb_status ret = SHADOWTCB_FAILURE;
+	char         *tcbdir, *shadow;
+	struct stat  dirmode, filemode;
 
 	if (!getdef_bool ("USE_TCB")) {
 		return SHADOWTCB_SUCCESS;
@@ -449,11 +437,13 @@ shadowtcb_status shadowtcb_move (/*@NULL@*/const char *user_newname, uid_t user_
 		return SHADOWTCB_SUCCESS;
 	}
 	tcbdir = aprintf(TCB_DIR "/%s", user_newname);
+	defer {free(tcbdir);}
 	if (tcbdir == NULL) {
 		OUT_OF_MEMORY;
 		return SHADOWTCB_FAILURE;
 	}
 	shadow = aprintf(TCB_FMT, user_newname);
+	defer {free(shadow);}
 	if (shadow == NULL) {
 		OUT_OF_MEMORY;
 		return SHADOWTCB_FAILURE;
@@ -461,23 +451,23 @@ shadowtcb_status shadowtcb_move (/*@NULL@*/const char *user_newname, uid_t user_
 	if (stat (tcbdir, &dirmode) != 0) {
 		fprinte(log_get_logfd(), _("%s: Cannot stat %s"),
 		        log_get_progname(), tcbdir);
-		goto out_free;
+		return SHADOWTCB_FAILURE;
 	}
 	if (chown (tcbdir, 0, 0) != 0) {
 		fprinte(log_get_logfd(), _("%s: Cannot change owners of %s"),
 		        log_get_progname(), tcbdir);
-		goto out_free;
+		return SHADOWTCB_FAILURE;
 	}
 	if (chmod (tcbdir, 0700) != 0) {
 		fprinte(log_get_logfd(), _("%s: Cannot change mode of %s"),
 		        log_get_progname(), tcbdir);
-		goto out_free;
+		return SHADOWTCB_FAILURE;
 	}
 	if (lstat (shadow, &filemode) != 0) {
 		if (errno != ENOENT) {
 			fprinte(log_get_logfd(), _("%s: Cannot lstat %s"),
 			        log_get_progname(), shadow);
-			goto out_free;
+			return SHADOWTCB_FAILURE;
 		}
 		fprintf (log_get_logfd(),
 		         _("%s: Warning, user %s has no tcb shadow file.\n"),
@@ -490,47 +480,42 @@ shadowtcb_status shadowtcb_move (/*@NULL@*/const char *user_newname, uid_t user_
 			           "regular file with st_nlink=1.\n"
 			           "The account is left locked.\n"),
 			         log_get_progname(), user_newname);
-			goto out_free;
+			return SHADOWTCB_FAILURE;
 		}
 		if (chown (shadow, user_newid, filemode.st_gid) != 0) {
 			fprinte(log_get_logfd(), _("%s: Cannot change owner of %s"),
 			        log_get_progname(), shadow);
-			goto out_free;
+			return SHADOWTCB_FAILURE;
 		}
 		if (chmod (shadow, filemode.st_mode & 07777) != 0) {
 			fprinte(log_get_logfd(), _("%s: Cannot change mode of %s"),
 			        log_get_progname(), shadow);
-			goto out_free;
+			return SHADOWTCB_FAILURE;
 		}
 	}
-	if (unlink_suffs (user_newname) == SHADOWTCB_FAILURE) {
-		goto out_free;
-	}
+	if (unlink_suffs(user_newname) == SHADOWTCB_FAILURE)
+		return SHADOWTCB_FAILURE;
+
 	if (chown (tcbdir, user_newid, dirmode.st_gid) != 0) {
 		fprinte(log_get_logfd(), _("%s: Cannot change owner of %s"),
 		        log_get_progname(), tcbdir);
-		goto out_free;
+		return SHADOWTCB_FAILURE;
 	}
 	if (chmod (tcbdir, dirmode.st_mode & 07777) != 0) {
 		fprinte(log_get_logfd(), _("%s: Cannot change mode of %s"),
 		        log_get_progname(), tcbdir);
-		goto out_free;
+		return SHADOWTCB_FAILURE;
 	}
-	ret = SHADOWTCB_SUCCESS;
-out_free:
-	free (tcbdir);
-	free (shadow);
-	return ret;
+	return SHADOWTCB_SUCCESS;
 }
 
 shadowtcb_status shadowtcb_create (const char *name, uid_t uid)
 {
-	char *dir, *shadow;
-	struct stat tcbdir_stat;
-	gid_t shadowgid, authgid;
-	struct group *gr;
-	int fd = -1;
-	shadowtcb_status ret = SHADOWTCB_FAILURE;
+	int           fd;
+	char          *dir, *shadow;
+	gid_t         shadowgid, authgid;
+	struct stat   tcbdir_stat;
+	struct group  *gr;
 
 	if (!getdef_bool ("USE_TCB")) {
 		return SHADOWTCB_SUCCESS;
@@ -550,55 +535,53 @@ shadowtcb_status shadowtcb_create (const char *name, uid_t uid)
 	}
 
 	dir = aprintf(TCB_DIR "/%s", name);
+	defer {free(dir);}
 	if (dir == NULL) {
 		OUT_OF_MEMORY;
 		return SHADOWTCB_FAILURE;
 	}
 	shadow = aprintf(TCB_FMT, name);
+	defer {free(shadow);}
 	if (shadow == NULL) {
 		OUT_OF_MEMORY;
 		return SHADOWTCB_FAILURE;
 	}
 	if (mkdir (dir, 0700) != 0) {
 		fprinte(log_get_logfd(), "%s: mkdir: %s", log_get_progname(), dir);
-		goto out_free;
+		return SHADOWTCB_FAILURE;
 	}
 	fd = open (shadow, O_RDWR | O_CREAT | O_TRUNC, 0600);
 	if (fd < 0) {
 		fprinte(log_get_logfd(), _("%s: Cannot open %s"),
 		        log_get_progname(), shadow);
-		goto out_free;
+		return SHADOWTCB_FAILURE;
 	}
+	defer {close(fd);}
 	if (fchown (fd, 0, authgid) != 0) {
 		fprinte(log_get_logfd(), _("%s: Cannot change owner of %s"),
 		        log_get_progname(), shadow);
-		goto out_free;
+		return SHADOWTCB_FAILURE;
 	}
 	if (fchmod (fd, (mode_t) ((authgid == shadowgid) ? 0600 : 0640)) != 0) {
 		fprinte(log_get_logfd(), _("%s: Cannot change mode of %s"),
 		        log_get_progname(), shadow);
-		goto out_free;
+		return SHADOWTCB_FAILURE;
 	}
 	if (chown (dir, 0, authgid) != 0) {
 		fprinte(log_get_logfd(), _("%s: Cannot change owner of %s"),
 		        log_get_progname(), dir);
-		goto out_free;
+		return SHADOWTCB_FAILURE;
 	}
 	if (chmod (dir, (mode_t) ((authgid == shadowgid) ? 02700 : 02710)) != 0) {
 		fprinte(log_get_logfd(), _("%s: Cannot change mode of %s"),
 		        log_get_progname(), dir);
-		goto out_free;
+		return SHADOWTCB_FAILURE;
 	}
 	if (   (shadowtcb_set_user (name) == SHADOWTCB_FAILURE)
-	    || (shadowtcb_move (NULL, uid) == SHADOWTCB_FAILURE)) {
-		goto out_free;
+	    || (shadowtcb_move (NULL, uid) == SHADOWTCB_FAILURE))
+	{
+		return SHADOWTCB_FAILURE;
 	}
-	ret = SHADOWTCB_SUCCESS;
-out_free:
-	if (fd != -1)
-		close(fd);
-	free (dir);
-	free (shadow);
-	return ret;
+	return SHADOWTCB_SUCCESS;
 }
 

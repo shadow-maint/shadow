@@ -20,6 +20,7 @@
 #include "attr.h"
 #include "fs/readlink/areadlink.h"
 #include "io/fprintf.h"
+#include "macro/defer.h"
 #include "prototypes.h"
 #include "defines.h"
 #ifdef WITH_SELINUX
@@ -288,14 +289,16 @@ static int copy_tree_impl (const struct path_info *src, const struct path_info *
 		}
 
 		src_name = aprintf("%s/%s", src->full_path, ent->d_name);
+		defer {free(src_name);}
 		if (src_name == NULL) {
 			err = -1;
 			continue;
 		}
 		dst_name = aprintf("%s/%s", dst->full_path, ent->d_name);
+		defer {free(dst_name);}
 		if (dst_name == NULL) {
 			err = -1;
-			goto skip;
+			continue;
 		}
 
 		src_entry.full_path = src_name;
@@ -308,10 +311,6 @@ static int copy_tree_impl (const struct path_info *src, const struct path_info *
 
 		err = copy_entry(&src_entry, &dst_entry,
 				 old_uid, new_uid, old_gid, new_gid);
-
-		free(dst_name);
-skip:
-		free(src_name);
 	}
 	(void) closedir (dir);
 	(void) close (dst_fd);
