@@ -6,19 +6,19 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: shadow 4.20.0-rc2\n"
+"Project-Id-Version: shadow 4.21.0-rc1\n"
 "Report-Msgid-Bugs-To: pkg-shadow-devel@lists.alioth.debian.org\n"
-"POT-Creation-Date: 2026-11-28 15:16+0100\n"
-"PO-Revision-Date: 2026-06-24 23:16+0200\n"
+"POT-Creation-Date: 2026-11-30 21:49+0100\n"
+"PO-Revision-Date: 2026-12-04 23:35+0100\n"
 "Last-Translator: Frans Spiesschaert <Frans.Spiesschaert@yucom.be>\n"
 "Language-Team: Dutch <vertaling@vrijschrift.org>\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 25.04.0\n"
+"X-Bugs: Report translation errors to the Language-Team address.\n"
+"X-Generator: Poedit 3.6\n"
 
 #: lib/addgrps.c:64
 #, c-format
@@ -67,10 +67,8 @@ msgid "Cannot open audit interface - aborting.\n"
 msgstr "Kan auditinterface niet openen - er wordt gestopt.\n"
 
 #: lib/chowntty.c:60
-#, fuzzy
-#| msgid "Unable to change owner or mode of tty stdin: %s"
 msgid "Unable to change owner or mode of tty stdin"
-msgstr "Kan eigenaar of modus van tty stdin niet veranderen: %s"
+msgstr "Kan eigenaar of modus van tty stdin niet veranderen"
 
 #: lib/cleanup_group.c:178 lib/cleanup_group.c:200 lib/cleanup_user.c:101
 #: lib/cleanup_user.c:122 src/chage.c:98 src/chage.c:105 src/chage.c:541
@@ -108,11 +106,8 @@ msgstr "%s: Geen tekstbestand.\n"
 
 #: lib/commonio.c:1012 lib/commonio.c:1117
 #, c-format
-msgid ""
-"Multiple entries named '%s' in %s. Please fix this with pwck or grpck.\n"
-msgstr ""
-"In %s staan meerdere regels met als naam '%s'. Gelieve dit met pwck of grpck "
-"te repareren.\n"
+msgid "Multiple entries named '%s' in %s. Please fix this with pwck or grpck.\n"
+msgstr "In %s staan meerdere regels met als naam '%s'. Gelieve dit met pwck of grpck te repareren.\n"
 
 #: lib/copydir.c:109
 #, c-format
@@ -146,12 +141,8 @@ msgstr[1] ""
 
 #: lib/find_new_gid.c:62
 #, c-format
-msgid ""
-"%s: Invalid configuration: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX "
-"(%lu)\n"
-msgstr ""
-"%s: ongeldige configuratie: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX "
-"(%lu)\n"
+msgid "%s: Invalid configuration: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX (%lu)\n"
+msgstr "%s: ongeldige configuratie: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX (%lu)\n"
 
 #: lib/find_new_gid.c:92
 #, c-format
@@ -161,53 +152,37 @@ msgstr "%s: ongeldige configuratie: GID_MIN (%lu), GID_MAX (%lu)\n"
 #: lib/find_new_gid.c:214
 #, c-format
 msgid "%s: Encountered error attempting to use preferred GID: %s\n"
-msgstr ""
-"%s: er is een fout opgetreden bij de poging de voorkeurs-GID te gebruiken: "
-"%s\n"
+msgstr "%s: er is een fout opgetreden bij de poging de voorkeurs-GID te gebruiken: %s\n"
 
 #: lib/find_new_gid.c:243 lib/find_new_uid.c:242 src/usermod.c:375
-#, fuzzy, c-format
-#| msgid "%s: failed to allocate memory: %s\n"
+#, c-format
 msgid "%s: failed to allocate memory"
-msgstr "%s: toewijzen van geheugen is mislukt: %s\n"
+msgstr "%s: toewijzen van geheugen is mislukt"
 
 #: lib/find_new_gid.c:325 lib/find_new_gid.c:371
 #, c-format
-msgid ""
-"%s: Can't get unique system GID (%s). Suppressing additional messages.\n"
-msgstr ""
-"%s: kan geen uniek systeem-GID verkrijgen (%s). Extra berichten worden "
-"onderdrukt.\n"
+msgid "%s: Can't get unique system GID (%s). Suppressing additional messages.\n"
+msgstr "%s: Kan geen uniek systeem-GID verkrijgen (%s). Extra berichten worden onderdrukt.\n"
 
 #: lib/find_new_gid.c:434 lib/find_new_gid.c:480
 #, c-format
 msgid "%s: Can't get unique GID (%s). Suppressing additional messages.\n"
-msgstr ""
-"%s: kan geen uniek GID verkrijgen (%s). Extra berichten worden onderdrukt.\n"
+msgstr "%s: Kan geen uniek GID verkrijgen (%s). Extra berichten worden onderdrukt.\n"
 
 #: lib/find_new_gid.c:499
 #, c-format
 msgid "%s: Can't get unique GID (no more available GIDs)\n"
-msgstr ""
-"%s: kan geen uniek GID verkrijgen (er zijn geen GID's meer beschikbaar)\n"
+msgstr "%s: Kan geen uniek GID verkrijgen (er zijn geen GID's meer beschikbaar)\n"
 
 #: lib/find_new_sub_gids.c:78
 #, c-format
-msgid ""
-"%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic "
-"subordinate GIDs\n"
-msgstr ""
-"%s: UID %ju is kleiner dan UID_MIN %lu, deterministische ondergeschikte "
-"GID's kunnen niet worden berekend\n"
+msgid "%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic subordinate GIDs\n"
+msgstr "%s: UID %ju is kleiner dan UID_MIN %lu, deterministische ondergeschikte GID's kunnen niet worden berekend\n"
 
 #: lib/find_new_sub_gids.c:87
 #, c-format
-msgid ""
-"%s: Invalid configuration: SUB_GID_MIN (%lu), SUB_GID_MAX (%lu), "
-"SUB_GID_COUNT (%lu)\n"
-msgstr ""
-"%s: Ongeldige configuratie: SUB_GID_MIN (%lu), SUB_GID_MAX (%lu), "
-"SUB_GID_COUNT (%lu)\n"
+msgid "%s: Invalid configuration: SUB_GID_MIN (%lu), SUB_GID_MAX (%lu), SUB_GID_COUNT (%lu)\n"
+msgstr "%s: Ongeldige configuratie: SUB_GID_MIN (%lu), SUB_GID_MAX (%lu), SUB_GID_COUNT (%lu)\n"
 
 #: lib/find_new_sub_gids.c:96
 #, c-format
@@ -216,39 +191,23 @@ msgstr "%s: Het SUB_GID-bereik [%lu, %lu] is te groot om weer te geven\n"
 
 #: lib/find_new_sub_gids.c:105
 #, c-format
-msgid ""
-"%s: Not enough space for any subordinate GIDs (SUB_GID_MIN=%lu, "
-"SUB_GID_MAX=%lu, SUB_GID_COUNT=%lu)\n"
-msgstr ""
-"%s: Er is onvoldoende ruimte voor ondergeschikte GID's (SUB_GID_MIN=%lu, "
-"SUB_GID_MAX=%lu, SUB_GID_COUNT=%lu)\n"
+msgid "%s: Not enough space for any subordinate GIDs (SUB_GID_MIN=%lu, SUB_GID_MAX=%lu, SUB_GID_COUNT=%lu)\n"
+msgstr "%s: Er is onvoldoende ruimte voor ondergeschikte GID's (SUB_GID_MIN=%lu, SUB_GID_MAX=%lu, SUB_GID_COUNT=%lu)\n"
 
 #: lib/find_new_sub_gids.c:122
 #, c-format
-msgid ""
-"%s: Deterministic subordinate GID range for UID %ju exceeds SUB_GID_MAX "
-"(%lu)\n"
-msgstr ""
-"%s: Deterministisch ondergeschikt GID-bereik voor UID %ju overschrijdt "
-"SUB_GID_MAX (%lu)\n"
+msgid "%s: Deterministic subordinate GID range for UID %ju exceeds SUB_GID_MAX (%lu)\n"
+msgstr "%s: Deterministisch ondergeschikt GID-bereik voor UID %ju overschrijdt SUB_GID_MAX (%lu)\n"
 
 #: lib/find_new_sub_uids.c:78
 #, c-format
-msgid ""
-"%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic "
-"subordinate UIDs\n"
-msgstr ""
-"%s: UID %ju is kleiner dan UID_MIN %lu, deterministische ondergeschikte "
-"UID's kunnen niet worden berekend\n"
+msgid "%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic subordinate UIDs\n"
+msgstr "%s: UID %ju is kleiner dan UID_MIN %lu, deterministische ondergeschikte UID's kunnen niet worden berekend\n"
 
 #: lib/find_new_sub_uids.c:87
 #, c-format
-msgid ""
-"%s: Invalid configuration: SUB_UID_MIN (%lu), SUB_UID_MAX (%lu), "
-"SUB_UID_COUNT (%lu)\n"
-msgstr ""
-"%s: Ongeldige configuratie: SUB_UID_MIN (%lu), SUB_UID_MAX (%lu), "
-"SUB_UID_COUNT (%lu)\n"
+msgid "%s: Invalid configuration: SUB_UID_MIN (%lu), SUB_UID_MAX (%lu), SUB_UID_COUNT (%lu)\n"
+msgstr "%s: Ongeldige configuratie: SUB_UID_MIN (%lu), SUB_UID_MAX (%lu), SUB_UID_COUNT (%lu)\n"
 
 #: lib/find_new_sub_uids.c:96
 #, c-format
@@ -257,62 +216,43 @@ msgstr "%s: Het SUB_UID-bereik [%lu, %lu] is te groot om weer te geven\n"
 
 #: lib/find_new_sub_uids.c:105
 #, c-format
-msgid ""
-"%s: Not enough space for any subordinate UIDs (SUB_UID_MIN=%lu, "
-"SUB_UID_MAX=%lu, SUB_UID_COUNT=%lu)\n"
-msgstr ""
-"%s: Er is onvoldoende ruimte voor ondergeschikte UID's (SUB_UID_MIN=%lu, "
-"SUB_UID_MAX=%lu, SUB_UID_COUNT=%lu)\n"
+msgid "%s: Not enough space for any subordinate UIDs (SUB_UID_MIN=%lu, SUB_UID_MAX=%lu, SUB_UID_COUNT=%lu)\n"
+msgstr "%s: Er is onvoldoende ruimte voor ondergeschikte UID's (SUB_UID_MIN=%lu, SUB_UID_MAX=%lu, SUB_UID_COUNT=%lu)\n"
 
 #: lib/find_new_sub_uids.c:122
 #, c-format
-msgid ""
-"%s: Deterministic subordinate UID range for UID %ju exceeds SUB_UID_MAX "
-"(%lu)\n"
-msgstr ""
-"%s: Deterministisch ondergeschikt UID-bereik voor UID %ju overschrijdt "
-"SUB_UID_MAX (%lu)\n"
+msgid "%s: Deterministic subordinate UID range for UID %ju exceeds SUB_UID_MAX (%lu)\n"
+msgstr "%s: Deterministisch ondergeschikt UID-bereik voor UID %ju overschrijdt SUB_UID_MAX (%lu)\n"
 
 #: lib/find_new_uid.c:61
 #, c-format
-msgid ""
-"%s: Invalid configuration: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX "
-"(%lu)\n"
-msgstr ""
-"%s: ongeldige configuratie: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX "
-"(%lu)\n"
+msgid "%s: Invalid configuration: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX (%lu)\n"
+msgstr "%s: Ongeldige configuratie: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX (%lu)\n"
 
 #: lib/find_new_uid.c:91
 #, c-format
 msgid "%s: Invalid configuration: UID_MIN (%lu), UID_MAX (%lu)\n"
-msgstr "%s: ongeldige configuratie: UID_MIN (%lu), UID_MAX (%lu)\n"
+msgstr "%s: Ongeldige configuratie: UID_MIN (%lu), UID_MAX (%lu)\n"
 
 #: lib/find_new_uid.c:213
 #, c-format
 msgid "%s: Encountered error attempting to use preferred UID: %s\n"
-msgstr ""
-"%s: er is een fout opgetreden bij het proberen de voorkeurs-UID te "
-"gebruiken: %s\n"
+msgstr "%s: Er is een fout opgetreden bij het proberen de voorkeurs-UID te gebruiken: %s\n"
 
 #: lib/find_new_uid.c:324 lib/find_new_uid.c:370
 #, c-format
-msgid ""
-"%s: Can't get unique system UID (%s). Suppressing additional messages.\n"
-msgstr ""
-"%s: kan geen uniek systeem-UID verkrijgen (%s). Extra berichten worden "
-"onderdrukt.\n"
+msgid "%s: Can't get unique system UID (%s). Suppressing additional messages.\n"
+msgstr "%s: Kan geen uniek systeem-UID verkrijgen (%s). Extra berichten worden onderdrukt.\n"
 
 #: lib/find_new_uid.c:433 lib/find_new_uid.c:479
 #, c-format
 msgid "%s: Can't get unique UID (%s). Suppressing additional messages.\n"
-msgstr ""
-"%s: kan geen uniek UID verkrijgen (%s). Extra berichten worden onderdrukt.\n"
+msgstr "%s: Kan geen uniek UID verkrijgen (%s). Extra berichten worden onderdrukt.\n"
 
 #: lib/find_new_uid.c:498
 #, c-format
 msgid "%s: Can't get unique UID (no more available UIDs)\n"
-msgstr ""
-"%s: kan geen uniek UID verkrijgen (er zijn geen UID's meer beschikbaar)\n"
+msgstr "%s: Kan geen uniek UID verkrijgen (er zijn geen UID's meer beschikbaar)\n"
 
 #: lib/getdef.c:264 lib/getdef.c:298 lib/getdef.c:331 lib/getdef.c:363
 #, c-format
@@ -326,8 +266,7 @@ msgstr "Kon geen ruimte toewijzen voor de configuratie-info.\n"
 #: lib/getdef.c:444
 #, c-format
 msgid "configuration error - unknown item '%s' (notify administrator)\n"
-msgstr ""
-"configuratiefout - onbekend item '%s' (waarschuw een systeembeheerder)\n"
+msgstr "configuratiefout - onbekend item '%s' (waarschuw een systeembeheerder)\n"
 
 #: lib/idmapping.c:51
 #, c-format
@@ -365,22 +304,19 @@ msgid "%s: seprintf failed!\n"
 msgstr "%s: seprintf is mislukt!\n"
 
 #: lib/idmapping.c:213
-#, fuzzy, c-format
-#| msgid "%s: open of %s failed: %s\n"
+#, c-format
 msgid "%s: open of %s failed"
-msgstr "%s: openen van %s mislukte: %s\n"
+msgstr "%s: openen van %s mislukte"
 
 #: lib/idmapping.c:218
-#, fuzzy, c-format
-#| msgid "%s: write to %s failed: %s\n"
+#, c-format
 msgid "%s: write to %s failed"
-msgstr "%s: schrijven naar %s mislukte: %s\n"
+msgstr "%s: schrijven naar %s mislukte"
 
 #: lib/idmapping.c:223
-#, fuzzy, c-format
-#| msgid "%s: closing %s failed: %s\n"
+#, c-format
 msgid "%s: closing %s failed"
-msgstr "%s: sluiten van %s mislukte: %s\n"
+msgstr "%s: sluiten van %s mislukte"
 
 #: lib/limits.c:463
 msgid "Too many logins.\n"
@@ -514,69 +450,52 @@ msgid "%s: option '%s' requires an argument\n"
 msgstr "%s: optie '%s' vereist een argument\n"
 
 #: lib/root_flag.c:78 src/chage.c:728
-#, fuzzy, c-format
-#| msgid "failed to drop privileges"
+#, c-format
 msgid "%s: failed to drop privileges"
-msgstr "afgeven van rechten is mislukt"
+msgstr "%s: afgeven van rechten is mislukt"
 
 #: lib/root_flag.c:85
 #, c-format
 msgid "%s: invalid chroot path '%s', only absolute paths are supported.\n"
-msgstr ""
-"%s: ongeldig chroot-pad '%s', enkel absolute paden worden ondersteund.\n"
+msgstr "%s: ongeldig chroot-pad '%s', enkel absolute paden worden ondersteund.\n"
 
 #: lib/root_flag.c:91
-#, fuzzy, c-format
-#| msgid "%s: cannot access chroot directory %s: %s\n"
+#, c-format
 msgid "%s: cannot access chroot directory %s"
-msgstr "%s: krijg geen toegang tot chroot-map %s: %s\n"
+msgstr "%s: krijg geen toegang tot chroot-map %s"
 
 #: lib/root_flag.c:97
-#, fuzzy, c-format
-#| msgid "%s: unable to chroot to directory %s: %s\n"
+#, c-format
 msgid "%s: unable to chroot to directory %s"
-msgstr "%s: chroot naar map %s lukt niet: %s\n"
+msgstr "%s: chroot naar map %s lukt niet"
 
 #: lib/root_flag.c:103
-#, fuzzy, c-format
-#| msgid "%s: cannot chdir in chroot directory %s: %s\n"
+#, c-format
 msgid "%s: cannot chdir in chroot directory %s"
-msgstr "%s: kan chdir in chroot-map %s niet uitvoeren: %s\n"
+msgstr "%s: kan chdir in chroot-map %s niet uitvoeren"
 
 #: lib/salt.c:400
-#, fuzzy, c-format
-#| msgid ""
-#| "Invalid ENCRYPT_METHOD value: '%s'.\n"
-#| "Defaulting to DES.\n"
+#, c-format
 msgid ""
 "Invalid ENCRYPT_METHOD value: '%s'.\n"
 "Defaulting to SHA512.\n"
 msgstr ""
 "Ongeldige ENCRYPT_METHOD-waarde: '%s'.\n"
-"Terugvallen op standaard DES.\n"
+"Terugvallen op standaard SHA512.\n"
 
 #: lib/salt.c:415
 #, c-format
-msgid ""
-"Unable to generate a salt from setting \"%s\", check your settings in "
-"ENCRYPT_METHOD and the corresponding configuration for your selected hash "
-"method.\n"
-msgstr ""
-"Kan geen salt genereren met instelling \"%s\", controleer uw instellingen in "
-"ENCRYPT_METHOD en de bijbehorende configuratie voor uw geselecteerde hash-"
-"methode.\n"
+msgid "Unable to generate a salt from setting \"%s\", check your settings in ENCRYPT_METHOD and the corresponding configuration for your selected hash method.\n"
+msgstr "Kan geen salt genereren met instelling \"%s\", controleer uw instellingen in ENCRYPT_METHOD en de bijbehorende configuratie voor uw geselecteerde hash-methode.\n"
 
 #: lib/selinux.c:141
 msgid "Cannot open audit interface.\n"
 msgstr "Kan auditinterface niet openen.\n"
 
 #: lib/selinux.c:195
-#, fuzzy, c-format
-#| msgid "%s: can not get previous SELinux process context: %s\n"
+#, c-format
 msgid "%s: can not get previous SELinux process context"
-msgstr ""
-"%s: kan context van vorige SELinux-proces niet verkrijgen: %s\n"
-"\n"
+msgstr "%s: kan context van vorige SELinux-proces niet verkrijgen"
 
 #: lib/semanage.c:47
 #, c-format
@@ -681,16 +600,12 @@ msgstr "Kan de SELinux-transactie niet vastleggen\n"
 #: lib/semanage.c:321
 #, c-format
 msgid "Login mapping for %s is not defined, OK if default mapping was used\n"
-msgstr ""
-"Geen aanmeldkoppeling gedefinieerd voor %s. OK als de standaardkoppeling "
-"gebruikt werd\n"
+msgstr "Geen aanmeldkoppeling gedefinieerd voor %s. OK als de standaardkoppeling gebruikt werd\n"
 
 #: lib/semanage.c:336
 #, c-format
 msgid "Login mapping for %s is defined in policy, cannot be deleted\n"
-msgstr ""
-"Aanmeldkoppeling van %s werd in het beleid gedefinieerd en kan niet gewist "
-"worden\n"
+msgstr "Aanmeldkoppeling van %s werd in het beleid gedefinieerd en kan niet gewist worden\n"
 
 #: lib/semanage.c:345
 #, c-format
@@ -733,10 +648,9 @@ msgstr "%s: onvoldoende geheugen\n"
 
 #: lib/tcbfuncs.c:105 lib/tcbfuncs.c:186 lib/tcbfuncs.c:300 lib/tcbfuncs.c:462
 #: lib/tcbfuncs.c:539
-#, fuzzy, c-format
-#| msgid "%s: Cannot stat %s: %s\n"
+#, c-format
 msgid "%s: Cannot stat %s"
-msgstr "%s: kan de status niet opvragen van %s: %s\n"
+msgstr "%s: Kan de status niet opvragen van %s"
 
 #: lib/tcbfuncs.c:120
 #, c-format
@@ -744,71 +658,61 @@ msgid "%s: %s is neither a directory, nor a symlink.\n"
 msgstr "%s: %s is geen map en ook geen symbolische koppeling.\n"
 
 #: lib/tcbfuncs.c:126
-#, fuzzy, c-format
-#| msgid "%s: Cannot read symbolic link %s: %s\n"
+#, c-format
 msgid "%s: Cannot read symbolic link %s"
-msgstr "%s: kan symbolische koppeling %s niet lezen: %s\n"
+msgstr "%s: Kan symbolische koppeling %s niet lezen"
 
 #: lib/tcbfuncs.c:198
-#, fuzzy, c-format
-#| msgid "%s: cannot create directory %s\n"
+#, c-format
 msgid "%s: Cannot create directory %s"
-msgstr "%s: kan map %s niet aanmaken\n"
+msgstr "%s: Kan map %s niet aanmaken"
 
 #: lib/tcbfuncs.c:203 lib/tcbfuncs.c:496 lib/tcbfuncs.c:510 lib/tcbfuncs.c:573
 #: lib/tcbfuncs.c:583
-#, fuzzy, c-format
-#| msgid "%s: Cannot change owner of %s: %s\n"
+#, c-format
 msgid "%s: Cannot change owner of %s"
-msgstr "%s: kan eigenaar van %s niet wijzigen: %s\n"
+msgstr "%s: Kan eigenaar van %s niet wijzigen"
 
 #: lib/tcbfuncs.c:208 lib/tcbfuncs.c:472 lib/tcbfuncs.c:501 lib/tcbfuncs.c:515
 #: lib/tcbfuncs.c:578 lib/tcbfuncs.c:588
-#, fuzzy, c-format
-#| msgid "%s: Cannot change mode of %s: %s\n"
+#, c-format
 msgid "%s: Cannot change mode of %s"
-msgstr "%s: kan modus van %s niet wijzigen: %s\n"
+msgstr "%s: Kan modus van %s niet wijzigen"
 
 #: lib/tcbfuncs.c:267
-#, fuzzy, c-format
-#| msgid "%s: Cannot remove directory %s: %s\n"
+#, c-format
 msgid "%s: Cannot remove directory %s"
-msgstr "%s: kan map %s niet verwijderen: %s\n"
+msgstr "%s: Kan map %s niet verwijderen"
 
 #: lib/tcbfuncs.c:326
-#, fuzzy, c-format
-#| msgid "%s: Cannot rename %s to %s: %s\n"
+#, c-format
 msgid "%s: Cannot rename %s to %s"
-msgstr "%s: kan %s niet hernoemen naar %s: %s\n"
+msgstr "%s: Kan %s niet hernoemen naar %s"
 
 #: lib/tcbfuncs.c:334
-#, fuzzy, c-format
-#| msgid "%s: Cannot remove %s: %s\n"
+#, c-format
 msgid "%s: Cannot remove %s"
-msgstr "%s: kan %s niet verwijderen: %s\n"
+msgstr "%s: Kan %s niet verwijderen"
 
 #: lib/tcbfuncs.c:348
-#, fuzzy, c-format
-#| msgid "%s: Cannot create symbolic link %s: %s\n"
+#, c-format
 msgid "%s: Cannot create symbolic link %s"
-msgstr "%s: kan symbolische koppeling %s niet aanmaken: %s\n"
+msgstr "%s: Kan symbolische koppeling %s niet aanmaken"
 
 #: lib/tcbfuncs.c:467
-#, fuzzy, c-format
-#| msgid "%s: Cannot change owners of %s: %s\n"
+#, c-format
 msgid "%s: Cannot change owners of %s"
-msgstr "%s: kan eigenaars van %s niet wijzigen: %s\n"
+msgstr "%s: Kan eigenaars van %s niet wijzigen"
 
 #: lib/tcbfuncs.c:478
-#, fuzzy, c-format
-#| msgid "%s: Cannot lstat %s: %s\n"
+#, c-format
 msgid "%s: Cannot lstat %s"
-msgstr "%s: kan status van symbolische koppeling %s niet opvragen: %s\n"
+msgstr "%s: Kan status van symbolische koppeling %s niet opvragen"
 
 #: lib/tcbfuncs.c:483
 #, c-format
 msgid "%s: Warning, user %s has no tcb shadow file.\n"
-msgstr "%s: waarschuwing: gebruiker %s heeft geen tcb-schaduwbestand.\n"
+msgstr "%s: Waarschuwing: gebruiker %s heeft geen tcb-schaduwbestand.\n"
 
 #: lib/tcbfuncs.c:489
 #, c-format
@@ -816,15 +720,13 @@ msgid ""
 "%s: Emergency: %s's tcb shadow is not a regular file with st_nlink=1.\n"
 "The account is left locked.\n"
 msgstr ""
-"%s: noodsituatie: het tcb-schaduwbestand van %s is geen gewoon bestand met "
-"st_nlink=1.\n"
+"%s: Noodsituatie: het tcb-schaduwbestand van %s is geen gewoon bestand met st_nlink=1.\n"
 "Het account is vergrendeld gebleven.\n"
 
 #: lib/tcbfuncs.c:568 src/faillog.c:631
-#, fuzzy, c-format
-#| msgid "%s: cannot open %s\n"
+#, c-format
 msgid "%s: Cannot open %s"
-msgstr "%s: kan %s niet openen\n"
+msgstr "%s: Kan %s niet openen"
 
 #: lib/user_busy.c:84
 #, c-format
@@ -856,18 +758,14 @@ msgstr ""
 "Opties:\n"
 
 #: src/chage.c:135
-msgid ""
-"  -d, --lastday LAST_DAY        set date of last password change to "
-"LAST_DAY\n"
+msgid "  -d, --lastday LAST_DAY        set date of last password change to LAST_DAY\n"
 msgstr ""
 "  -d, --lastday LAATSTE_DAG     datum van laatste wachtwoordwijziging\n"
 "                                instellen op LAATSTE_DAG\n"
 
 #: src/chage.c:136
-msgid ""
-"  -E, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
-msgstr ""
-"  -E, --expiredate VERVAL_DAG   account-vervaldag instellen op VERVAL_DAG\n"
+msgid "  -E, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
+msgstr "  -E, --expiredate VERVAL_DAG   account-vervaldag instellen op VERVAL_DAG\n"
 
 #: src/chage.c:137 src/chgpasswd.c:127 src/chpasswd.c:129 src/chsh.c:111
 #: src/faillog.c:81 src/gpasswd.c:134 src/groupadd.c:113 src/groupdel.c:85
@@ -880,9 +778,7 @@ msgstr "  -h, --help                    deze hulptekst tonen en afsluiten\n"
 
 #: src/chage.c:138
 msgid "  -i, --iso8601                 use YYYY-MM-DD when printing dates\n"
-msgstr ""
-"  -i, --iso8601                 JJJJ-MM-DD gebruiken bij het afdrukken van "
-"datums\n"
+msgstr "  -i, --iso8601                 JJJJ-MM-DD gebruiken bij het afdrukken van datums\n"
 
 #: src/chage.c:139
 msgid ""
@@ -894,8 +790,7 @@ msgstr ""
 
 #: src/chage.c:141
 msgid "  -l, --list                    show account aging information\n"
-msgstr ""
-"  -l, --list                    verouderingsinformatie over accounts tonen\n"
+msgstr "  -l, --list                    verouderingsinformatie over accounts tonen\n"
 
 #: src/chage.c:142
 msgid ""
@@ -919,8 +814,7 @@ msgid "  -P, --prefix PREFIX_DIR       directory prefix\n"
 msgstr "  -P, --prefix PREFIX_MAP       map-prefix\n"
 
 #: src/chage.c:146
-msgid ""
-"  -W, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
+msgid "  -W, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
 msgstr ""
 "  -W, --warndays MELD_DAGN      aantal dagen dat voor wachtwoordverloop\n"
 "                                gewaarschuwd wordt, instellen op MELD_DAGN\n"
@@ -1012,7 +906,7 @@ msgstr "%s: gebruik \"-l\" niet samen met andere opties\n"
 #: src/passwd.c:1034
 #, c-format
 msgid "%s: Permission denied.\n"
-msgstr "%s: toegang geweigerd.\n"
+msgstr "%s: Toegang geweigerd.\n"
 
 #: src/chage.c:479 src/chage.c:499 src/chfn.c:408 src/chgpasswd.c:259
 #: src/chgpasswd.c:273 src/chpasswd.c:262 src/chpasswd.c:275 src/chsh.c:386
@@ -1066,8 +960,7 @@ msgstr "%s: kan %s niet openen\n"
 #: src/usermod.c:1535 src/usermod.c:1548
 #, c-format
 msgid "%s: failure while writing changes to %s\n"
-msgstr ""
-"%s: er trad een fout op tijdens het wegschrijven van veranderingen naar %s\n"
+msgstr "%s: er trad een fout op tijdens het wegschrijven van veranderingen naar %s\n"
 
 #: src/chage.c:580 src/chage.c:602 src/chfn.c:443 src/chsh.c:422
 #: src/gpasswd.c:671 src/gpasswd.c:677 src/groupadd.c:235 src/groupadd.c:244
@@ -1116,24 +1009,19 @@ msgstr ""
 
 #: src/chfn.c:112
 msgid "  -f, --full-name FULL_NAME     change user's full name\n"
-msgstr ""
-"  -f, --full-name VOLLEDG_NAAM  de volledige naam van de gebruiker wijzigen\n"
+msgstr "  -f, --full-name VOLLEDG_NAAM  de volledige naam van de gebruiker wijzigen\n"
 
 #: src/chfn.c:113
 msgid "  -h, --home-phone HOME_PHONE   change user's home phone number\n"
-msgstr ""
-"  -h, --home-phone TEL_THUIS    thuistelefoonnummer van de gebruiker "
-"wijzigen\n"
+msgstr "  -h, --home-phone TEL_THUIS    thuistelefoonnummer van de gebruiker wijzigen\n"
 
 #: src/chfn.c:114
 msgid "  -o, --other OTHER_INFO        change user's other GECOS information\n"
-msgstr ""
-"  -o, --other OVERIGE_INFO      overige GECOS-info van gebruiker wijzigen\n"
+msgstr "  -o, --other OVERIGE_INFO      overige GECOS-info van gebruiker wijzigen\n"
 
 #: src/chfn.c:115
 msgid "  -r, --room ROOM_NUMBER        change user's room number\n"
-msgstr ""
-"  -r, --room KAMER_NUMMER       het kamernummer van de gebruiker wijzigen\n"
+msgstr "  -r, --room KAMER_NUMMER       het kamernummer van de gebruiker wijzigen\n"
 
 #: src/chfn.c:117
 msgid "  -u, --help                    display this help message and exit\n"
@@ -1141,9 +1029,7 @@ msgstr "  -u, --help                    deze hulptekst tonen en afsluiten\n"
 
 #: src/chfn.c:118
 msgid "  -w, --work-phone WORK_PHONE   change user's office phone number\n"
-msgstr ""
-"  -w, --work-phone TEL_WERK     kantoortelefoonnummer van gebruiker "
-"wijzigen\n"
+msgstr "  -w, --work-phone TEL_WERK     kantoortelefoonnummer van gebruiker wijzigen\n"
 
 #: src/chfn.c:184 src/chfn.c:186
 msgid "Full Name"
@@ -1180,7 +1066,7 @@ msgstr "%s: velden zijn te lang\n"
 #: src/passwd.c:896 src/su.c:761
 #, c-format
 msgid "%s: Cannot determine your user name.\n"
-msgstr "%s: kan uw gebruikersnaam niet bepalen.\n"
+msgstr "%s: Kan uw gebruikersnaam niet bepalen.\n"
 
 #: src/chfn.c:366 src/chsh.c:342
 #, c-format
@@ -1267,8 +1153,7 @@ msgstr "  -c, --crypt-method METHODE    de encryptiemethode (een van %s)\n"
 
 #: src/chgpasswd.c:126 src/chpasswd.c:128
 msgid "  -e, --encrypted               supplied passwords are encrypted\n"
-msgstr ""
-"  -e, --encrypted               ingevoerde wachtwoorden worden versleuteld\n"
+msgstr "  -e, --encrypted               ingevoerde wachtwoorden worden versleuteld\n"
 
 #: src/chgpasswd.c:129 src/chpasswd.c:132 src/newusers.c:148
 msgid ""
@@ -1312,12 +1197,9 @@ msgstr "%s: regel %jd: nieuw wachtwoord ontbreekt\n"
 
 #: src/chgpasswd.c:423 src/chpasswd.c:480 src/gpasswd.c:831 src/newusers.c:441
 #: src/newusers.c:512 src/newusers.c:562 src/passwd.c:331
-#, fuzzy, c-format
-#| msgid "%s: failed to crypt password with salt '%s': %s\n"
+#, c-format
 msgid "%s: failed to crypt password with salt '%s'"
-msgstr ""
-"%s: mislukte versleuteling van het wachtwoord met toegevoegde willekeurige "
-"bits (salt) '%s': %s\n"
+msgstr "%s: mislukte versleuteling van het wachtwoord met toegevoegde willekeurige bits (salt) '%s'"
 
 #: src/chgpasswd.c:435
 #, c-format
@@ -1352,8 +1234,7 @@ msgstr "%s: regel %jd: gebruiker '%s' bestaat niet\n"
 
 #: src/chsh.c:113 src/usermod.c:447
 msgid "  -s, --shell SHELL             new login shell for the user account\n"
-msgstr ""
-"  -s, --shell SHELL             nieuwe login-shell voor gebruikersaccount\n"
+msgstr "  -s, --shell SHELL             nieuwe login-shell voor gebruikersaccount\n"
 
 #: src/chsh.c:127
 msgid "Login Shell"
@@ -1382,7 +1263,7 @@ msgstr "De login-shell voor %s wordt aangepast\n"
 #: src/chsh.c:532
 #, c-format
 msgid "%s: Invalid entry: %s\n"
-msgstr "%s: ongeldig element: %s\n"
+msgstr "%s: Ongeldig element: %s\n"
 
 #: src/chsh.c:541
 #, c-format
@@ -1397,29 +1278,25 @@ msgstr "%s: %s is geen geldige shell\n"
 #: src/chsh.c:552
 #, c-format
 msgid "%s: Warning: %s does not exist\n"
-msgstr "%s: waarschuwing: %s bestaat niet\n"
+msgstr "%s: Waarschuwing: %s bestaat niet\n"
 
 #: src/chsh.c:554
 #, c-format
 msgid "%s: Warning: %s is not executable\n"
-msgstr "%s: waarschuwing: %s is niet uitvoerbaar\n"
+msgstr "%s: Waarschuwing: %s is niet uitvoerbaar\n"
 
 #: src/faillog.c:80
 msgid "  -a, --all                     display faillog records for all users\n"
-msgstr ""
-"  -a, --all                     aanmeldingsfouten van alle gebruikers tonen\n"
+msgstr "  -a, --all                     aanmeldingsfouten van alle gebruikers tonen\n"
 
 #: src/faillog.c:82
-msgid ""
-"  -l, --lock-secs SEC           after failed login lock account for SEC "
-"seconds\n"
+msgid "  -l, --lock-secs SEC           after failed login lock account for SEC seconds\n"
 msgstr ""
 "  -l, --lock-secs SEC           het account gedurende SEC seconden\n"
 "                                vergrendelen na een aanmeldingsfout\n"
 
 #: src/faillog.c:83
-msgid ""
-"  -m, --maximum MAX             set maximum failed login counters to MAX\n"
+msgid "  -m, --maximum MAX             set maximum failed login counters to MAX\n"
 msgstr ""
 "  -m, --maximum MAX             het maximum aantal toegelaten\n"
 "                                aanmeldingsfouten instellen op MAX\n"
@@ -1431,11 +1308,8 @@ msgstr ""
 "                                terug op nul instellen\n"
 
 #: src/faillog.c:86
-msgid ""
-"  -t, --time DAYS               display faillog records more recent than "
-"DAYS\n"
-msgstr ""
-"  -t, --time DAGEN              aanmeldingsfouten recenter dan DAGEN tonen\n"
+msgid "  -t, --time DAYS               display faillog records more recent than DAYS\n"
+msgstr "  -t, --time DAGEN              aanmeldingsfouten recenter dan DAGEN tonen\n"
 
 #: src/faillog.c:87
 msgid ""
@@ -1443,8 +1317,7 @@ msgid ""
 "                                counters and limits (if used with -r, -m,\n"
 "                                or -l) only for the specified LOGIN(s)\n"
 msgstr ""
-"  -u, --user GEBRUIKER/BEREIK   aanmeldingsfouten tonen of tellers en "
-"limieten\n"
+"  -u, --user GEBRUIKER/BEREIK   aanmeldingsfouten tonen of tellers en limieten\n"
 "                                van aanmeldingsfouten beheren (indien\n"
 "                                gecombineerd met -r, -m of -l)\n"
 "                                voor de vermelde GEBRUIKERS(s)\n"
@@ -1452,7 +1325,7 @@ msgstr ""
 #: src/faillog.c:104 src/faillog.c:119 src/lastlog.c:125
 #, c-format
 msgid "%s: Failed to get the entry for UID %lu\n"
-msgstr "%s: kon regel betreffende UID %lu niet opvragen\n"
+msgstr "%s: Kon regel betreffende UID %lu niet opvragen\n"
 
 #: src/faillog.c:166
 msgid "Login       Failures Maximum Latest                   On\n"
@@ -1471,23 +1344,22 @@ msgstr " [%lds grendel]"
 #: src/faillog.c:252
 #, c-format
 msgid "%s: Failed to reset fail count for UID %lu\n"
-msgstr ""
-"%s: terugzetten van teller van aanmeldingsfouten mislukte voor UID %lu\n"
+msgstr "%s: Terugzetten van teller van aanmeldingsfouten mislukte voor UID %lu\n"
 
 #: src/faillog.c:347
 #, c-format
 msgid "%s: Failed to set max for UID %lu\n"
-msgstr "%s: instellen van een maximum voor UID %lu is mislukt\n"
+msgstr "%s: Instellen van een maximum voor UID %lu is mislukt\n"
 
 #: src/faillog.c:444
 #, c-format
 msgid "%s: Failed to set locktime for UID %lu\n"
-msgstr "%s: kan vergrendelingstijd voor UID %lu niet instellen\n"
+msgstr "%s: Kan vergrendelingstijd voor UID %lu niet instellen\n"
 
 #: src/faillog.c:601 src/lastlog.c:391
 #, c-format
 msgid "%s: Unknown user or range: %s\n"
-msgstr "%s: onbekende gebruiker of bereik: %s\n"
+msgstr "%s: Onbekende gebruiker of bereik: %s\n"
 
 #: src/faillog.c:614 src/lastlog.c:409
 #, c-format
@@ -1495,16 +1367,14 @@ msgid "%s: unexpected argument: %s\n"
 msgstr "%s: onverwacht argument: %s\n"
 
 #: src/faillog.c:637 src/lastlog.c:433
-#, fuzzy, c-format
-#| msgid "%s: Cannot get the size of %s: %s\n"
+#, c-format
 msgid "%s: Cannot get the size of %s"
-msgstr "%s: kan grootte van %s niet opvragen: %s\n"
+msgstr "%s: Kan grootte van %s niet opvragen"
 
 #: src/faillog.c:662
-#, fuzzy, c-format
-#| msgid "%s: Failed to write %s: %s\n"
+#, c-format
 msgid "%s: Failed to write %s"
-msgstr "%s: wegschrijven van %s is mislukt: %s\n"
+msgstr "%s: Wegschrijven van %s is misluk"
 
 #: src/gpasswd.c:128
 #, c-format
@@ -1534,10 +1404,8 @@ msgid "  -r, --remove-password         remove the GROUP's password\n"
 msgstr "  -r, --remove-password         het wachtwoord van GROEP verwijderen\n"
 
 #: src/gpasswd.c:137
-msgid ""
-"  -R, --restrict                restrict access to GROUP to its members\n"
-msgstr ""
-"  -R, --restrict                toegang tot GROEP tot zijn leden beperken\n"
+msgid "  -R, --restrict                restrict access to GROUP to its members\n"
+msgstr "  -R, --restrict                toegang tot GROEP tot zijn leden beperken\n"
 
 #: src/gpasswd.c:138
 msgid "  -M, --members USER,...        set the list of members of GROUP\n"
@@ -1553,9 +1421,7 @@ msgstr ""
 
 #: src/gpasswd.c:142
 msgid "Except for the -A and -M options, the options cannot be combined.\n"
-msgstr ""
-"Opties kunnen niet gecombineerd worden, met uitzondering van de opties -A en "
-"-M.\n"
+msgstr "Opties kunnen niet gecombineerd worden, met uitzondering van de opties -A en -M.\n"
 
 #: src/gpasswd.c:144
 msgid "The options cannot be combined.\n"
@@ -1631,12 +1497,10 @@ msgstr ""
 
 #: src/groupadd.c:110
 msgid ""
-"  -f, --force                   exit successfully if the group already "
-"exists,\n"
+"  -f, --force                   exit successfully if the group already exists,\n"
 "                                and cancel -g if the GID is already used\n"
 msgstr ""
-"  -f, --force                   met succes afsluiten als de groep al "
-"bestaat,\n"
+"  -f, --force                   met succes afsluiten als de groep al bestaat,\n"
 "                                en -g annuleren als de GID al in gebruik is\n"
 
 #: src/groupadd.c:112
@@ -1645,9 +1509,7 @@ msgstr "  -g, --gid GID                 GID gebruiken voor de nieuwe groep\n"
 
 #: src/groupadd.c:114 src/useradd.c:919
 msgid "  -K, --key KEY=VALUE           override /etc/login.defs defaults\n"
-msgstr ""
-"  -K, --key SLEUTEL=WAARDE      standaarden uit /etc/login.defs "
-"overschrijven\n"
+msgstr "  -K, --key SLEUTEL=WAARDE      standaarden uit /etc/login.defs overschrijven\n"
 
 #: src/groupadd.c:115
 msgid ""
@@ -1658,9 +1520,7 @@ msgstr ""
 "                                (niet-uniek) GID toestaan\n"
 
 #: src/groupadd.c:117
-msgid ""
-"  -p, --password PASSWORD       use this encrypted password for the new "
-"group\n"
+msgid "  -p, --password PASSWORD       use this encrypted password for the new group\n"
 msgstr ""
 "  -p, --password WACHTWOORD     dit versleuteld wachtwoord gebruiken\n"
 "                                voor de nieuwe groep\n"
@@ -1690,10 +1550,9 @@ msgstr "%s: '%s' is geen geldige groepsnaam\n"
 
 #: src/groupadd.c:374 src/groupadd.c:382 src/newgidmap.c:200
 #: src/newuidmap.c:135
-#, fuzzy, c-format
-#| msgid "%s: cannot open %s\n"
+#, c-format
 msgid "%s: cannot open %s"
-msgstr "%s: kan %s niet openen\n"
+msgstr "%s: kan %s niet openen"
 
 #: src/groupadd.c:433 src/groupmod.c:440 src/newusers.c:246 src/newusers.c:263
 #, c-format
@@ -1718,20 +1577,15 @@ msgstr "%s: GID '%lu' bestaat reeds\n"
 #: src/groupadd.c:564 src/groupdel.c:365 src/groupmod.c:783
 #, c-format
 msgid "%s: Cannot setup cleanup service.\n"
-msgstr "%s: kan opschoningsdienst niet instellen.\n"
+msgstr "%s: Kan opschoningsdienst niet instellen.\n"
 
 #: src/groupdel.c:87 src/groupmod.c:134 src/useradd.c:933 src/userdel.c:152
 #: src/usermod.c:442
-msgid ""
-"  -P, --prefix PREFIX_DIR       prefix directory where are located the /etc/"
-"* files\n"
-msgstr ""
-"  -P, --prefix PREFIX_MAP       prefix-map waarin de /etc/*-bestanden staan\n"
+msgid "  -P, --prefix PREFIX_DIR       prefix directory where are located the /etc/* files\n"
+msgstr "  -P, --prefix PREFIX_MAP       prefix-map waarin de /etc/*-bestanden staan\n"
 
 #: src/groupdel.c:88
-msgid ""
-"  -f, --force                   delete group even if it is the primary group "
-"of a user\n"
+msgid "  -f, --force                   delete group even if it is the primary group of a user\n"
 msgstr ""
 "  -f, --force                   groep verwijderen, ook al is het\n"
 "                                de primaire groep van een gebruiker\n"
@@ -1756,8 +1610,7 @@ msgstr "%s: groep '%s' bestaat niet\n"
 
 #: src/groupmod.c:125
 msgid ""
-"  -a, --append                  append the users mentioned by -U option to "
-"the group \n"
+"  -a, --append                  append the users mentioned by -U option to the group \n"
 "                                without removing existing user members\n"
 msgstr ""
 "  -a, --append                  de gebruikers, vermeld met de optie -U, \n"
@@ -1773,22 +1626,17 @@ msgid "  -n, --new-name NEW_GROUP      change the name to NEW_GROUP\n"
 msgstr "  -n, --new-name NIEUWE_GROEP   de naam veranderen naar NIEUWE_GROEP\n"
 
 #: src/groupmod.c:130
-#, fuzzy
-#| msgid ""
-#| "  -o, --non-unique              allow using duplicate (non-unique) UID\n"
-msgid ""
-"  -o, --non-unique              allow using a duplicate (non-unique) GID\n"
+msgid "  -o, --non-unique              allow using a duplicate (non-unique) GID\n"
 msgstr ""
 "  -o, --non-unique              gebruik van een identiek (niet-uniek)\n"
-"                                UID toestaan\n"
+"                                GID toestaan\n"
 
 #: src/groupmod.c:131
 msgid ""
 "  -p, --password PASSWORD       change the password to this (encrypted)\n"
 "                                PASSWORD\n"
 msgstr ""
-"  -p, --password WACHTWOORD     het wachtwoord veranderen naar dit "
-"(versleuteld)\n"
+"  -p, --password WACHTWOORD     het wachtwoord veranderen naar dit (versleuteld)\n"
 "                                WACHTWOORD\n"
 
 #: src/groupmod.c:135
@@ -1840,8 +1688,7 @@ msgid "  -s, --sort                    sort entries by UID\n"
 msgstr "  -s, --sort                    elementen volgens UID sorteren\n"
 
 #: src/grpck.c:156
-msgid ""
-"  -S, --silence-warnings        silence controversial/paranoid warnings\n"
+msgid "  -S, --silence-warnings        silence controversial/paranoid warnings\n"
 msgstr ""
 "  -S, --silence-warnings        geen controversiële/paranoïde\n"
 "                                waarschuwingen weergeven\n"
@@ -1899,10 +1746,8 @@ msgstr "groep '%s' toevoegen aan %s? "
 
 #: src/grpck.c:668
 #, c-format
-msgid ""
-"group %s has an entry in %s, but its password field in %s is not set to 'x'\n"
-msgstr ""
-"groep %s heeft een regel in %s, maar het wachtwoordveld in %s is niet 'x'\n"
+msgid "group %s has an entry in %s, but its password field in %s is not set to 'x'\n"
+msgstr "groep %s heeft een regel in %s, maar het wachtwoordveld in %s is niet 'x'\n"
 
 #: src/grpck.c:705
 msgid "invalid shadow group file entry"
@@ -1920,8 +1765,7 @@ msgstr "shadow-groep %s: geen gebruiker %s met systeembeheerdersrechten \n"
 #: src/grpck.c:803
 #, c-format
 msgid "delete administrative member '%s'? "
-msgstr ""
-"over systeembeheerdersrechten beschikkende gebruiker '%s' verwijderen? "
+msgstr "over systeembeheerdersrechten beschikkende gebruiker '%s' verwijderen? "
 
 #: src/grpck.c:815
 #, c-format
@@ -1944,48 +1788,32 @@ msgid "%s: cannot delete %s\n"
 msgstr "%s: kan %s niet verwijderen\n"
 
 #: src/lastlog.c:75
-msgid ""
-"  -b, --before DAYS             print only lastlog records older than DAYS\n"
-msgstr ""
-"  -b, --before DAGEN            enkel lastlog-items ouder dan DAGEN tonen\n"
+msgid "  -b, --before DAYS             print only lastlog records older than DAYS\n"
+msgstr "  -b, --before DAGEN            enkel lastlog-items ouder dan DAGEN tonen\n"
 
 #: src/lastlog.c:76
-msgid ""
-"  -C, --clear                   clear lastlog record of a user (usable only "
-"with -u)\n"
+msgid "  -C, --clear                   clear lastlog record of a user (usable only with -u)\n"
 msgstr ""
 "  -C, --clear                   lastlog-informatie over een gebruiker\n"
 "                                leegmaken (enkel met -u te gebruiken)\n"
 
 #: src/lastlog.c:79
-msgid ""
-"  -S, --set                     set lastlog record to current time (usable "
-"only with -u)\n"
+msgid "  -S, --set                     set lastlog record to current time (usable only with -u)\n"
 msgstr ""
 "  -S, --set                     lastlog-informatie instellen op de\n"
 "                                huidige tijd (enkel met -u te gebruiken)\n"
 
 #: src/lastlog.c:80
-msgid ""
-"  -t, --time DAYS               print only lastlog records more recent than "
-"DAYS\n"
-msgstr ""
-"  -t, --time DAGEN              enkel lastlog-items recenter dan DAGEN "
-"tonen\n"
+msgid "  -t, --time DAYS               print only lastlog records more recent than DAYS\n"
+msgstr "  -t, --time DAGEN              enkel lastlog-items recenter dan DAGEN tonen\n"
 
 #: src/lastlog.c:81
-msgid ""
-"  -u, --user LOGIN              print lastlog record of the specified LOGIN\n"
-msgstr ""
-"  -u, --user GEBRUIKER          lastlog-informatie over GEBRUIKER tonen\n"
+msgid "  -u, --user LOGIN              print lastlog record of the specified LOGIN\n"
+msgstr "  -u, --user GEBRUIKER          lastlog-informatie over GEBRUIKER tonen\n"
 
 #: src/lastlog.c:82
-msgid ""
-"  -a, --active                  print lastlog excluding '**Never logged "
-"in**' users"
-msgstr ""
-"  -a, --active                  lastlog tonen zonder '**Nooit ingelogde**' "
-"gebruikers"
+msgid "  -a, --active                  print lastlog excluding '**Never logged in**' users"
+msgstr "  -a, --active                  lastlog tonen zonder '**Nooit ingelogde**' gebruikers"
 
 #: src/lastlog.c:150
 #, c-format
@@ -2073,12 +1901,12 @@ msgstr ""
 "\n"
 "[Verbinding verbreken omzeild -- aanmelden is toegelaten voor root.]"
 
-#: src/login.c:497
+#: src/login.c:499
 #, c-format
 msgid "%s: Cannot possibly work without effective root\n"
 msgstr "%s: Kan mogelijk niet functioneren zonder effectieve root\n"
 
-#: src/login.c:606
+#: src/login.c:608
 #, c-format
 msgid ""
 "\n"
@@ -2087,60 +1915,58 @@ msgstr ""
 "\n"
 "Aanmelden verliep na %u seconden.\n"
 
-#: src/login.c:619
+#: src/login.c:621
 #, c-format
 msgid "login: PAM Failure, aborting: %s\n"
 msgstr "aanmelden: PAM-fout, er wordt afgebroken: %s\n"
 
-#: src/login.c:649
+#: src/login.c:651
 #, c-format
 msgid "%s login: "
 msgstr "%s gebruikersnaam: "
 
-#: src/login.c:651
+#: src/login.c:653
 msgid "login: "
 msgstr "gebruikersnaam: "
 
-#: src/login.c:694 src/login.c:737
+#: src/login.c:696 src/login.c:739
 #, c-format
 msgid "Maximum number of tries exceeded (%u)\n"
 msgstr "Maximaal aantal pogingen overschreden (%u)\n"
 
-#: src/login.c:700
+#: src/login.c:702
 msgid "login: abort requested by PAM\n"
 msgstr "aanmelden: afgebroken op verzoek van PAM\n"
 
-#: src/login.c:731 src/login.c:978 src/sulogin.c:174
+#: src/login.c:733 src/login.c:980 src/sulogin.c:174
 msgid "Login incorrect"
 msgstr "Gebruikersnaam is onjuist"
 
-#: src/login.c:777
+#: src/login.c:779
 #, c-format
 msgid "Cannot find user (%s)\n"
 msgstr "Kan gebruiker (%s) niet vinden\n"
 
-#: src/login.c:1090 src/newgrp.c:297
-#, fuzzy, c-format
-#| msgid "%s: failure forking: %s"
+#: src/login.c:1094 src/newgrp.c:297
+#, c-format
 msgid "%s: failure forking"
-msgstr "%s: nieuw proces beginnen is mislukt: %s"
+msgstr "%s: nieuw proces beginnen is mislukt"
 
-#: src/login.c:1111
+#: src/login.c:1115
 #, c-format
 msgid "TIOCSCTTY failed on %s"
 msgstr "TIOCSCTTY is mislukt op %s"
 
-#: src/login.c:1185
+#: src/login.c:1189
 msgid "Warning: login re-enabled after temporary lockout."
-msgstr ""
-"Waarschuwing: aanmelden is opnieuw geactiveerd na tijdelijke uitsluiting."
+msgstr "Waarschuwing: aanmelden is opnieuw geactiveerd na tijdelijke uitsluiting."
 
-#: src/login.c:1201
+#: src/login.c:1205
 #, c-format
 msgid "Last login: %s on %s"
 msgstr "Laatst aangemeld: %s om %s"
 
-#: src/login.c:1205
+#: src/login.c:1209
 #, c-format
 msgid " from %.*s"
 msgstr " vanaf %.*s"
@@ -2151,15 +1977,9 @@ msgid "%s: gid range [%lu-%lu) -> [%lu-%lu) not allowed\n"
 msgstr "%s: gid-bereik [%lu-%lu) -> [%lu-%lu) niet toegestaan\n"
 
 #: src/newgidmap.c:77
-#, fuzzy, c-format
-#| msgid ""
-#| "usage: %s [<pid|fd:<pidfd>] <gid> <lowergid> <count> [ <gid> <lowergid> "
-#| "<count> ] ... \n"
-msgid ""
-"usage: %s <pid> <gid> <lowergid> <count> [ <gid> <lowergid> <count> ] ... \n"
-msgstr ""
-"gebruik: %s [<pid|fd:<pidfd>] <gid> <lowergid> <count> [ <gid> <lowergid> "
-"<count> ] ... \n"
+#, c-format
+msgid "usage: %s <pid> <gid> <lowergid> <count> [ <gid> <lowergid> <count> ] ... \n"
+msgstr "gebruik: %s <pid> <gid> <lowergid> <count> [ <gid> <lowergid> <count> ] ... \n"
 
 #: src/newgidmap.c:104
 #, c-format
@@ -2167,43 +1987,34 @@ msgid "%s: kernel doesn't support setgroups restrictions\n"
 msgstr "%s: kernel ondersteunt setgroups-restricties niet\n"
 
 #: src/newgidmap.c:107
-#, fuzzy, c-format
-#| msgid "%s: couldn't open process setgroups: %s\n"
+#, c-format
 msgid "%s: couldn't open process setgroups"
-msgstr "%s: kon proces-setgroups niet openen: %s\n"
+msgstr "%s: kon proces-setgroups niet openen"
 
 #: src/newgidmap.c:117
-#, fuzzy, c-format
-#| msgid "%s: failed to read setgroups: %s\n"
+#, c-format
 msgid "%s: failed to read setgroups"
-msgstr "%s: setgroups lezen mislukte: %s\n"
+msgstr "%s: setgroups lezen mislukte"
 
 #: src/newgidmap.c:125
-#, fuzzy, c-format
-#| msgid "%s: failed to seek setgroups: %s\n"
+#, c-format
 msgid "%s: failed to seek setgroups"
-msgstr "%s: setgroups opzoeken mislukte: %s\n"
+msgstr "%s: setgroups opzoeken mislukte"
 
 #: src/newgidmap.c:129
-#, fuzzy, c-format
-#| msgid "%s: failed to setgroups %s policy: %s\n"
+#, c-format
 msgid "%s: failed to setgroups %s policy"
-msgstr "%s: setgroups-beleid %s mislukte: %s\n"
+msgstr "%s: setgroups-beleid %s mislukte"
 
 #: src/newgidmap.c:180 src/newuidmap.c:115
-#, fuzzy, c-format
-#| msgid "%s: Could not stat directory for target process: %s\n"
+#, c-format
 msgid "%s: Could not stat directory for target process"
-msgstr "%s: Kon status van map voor doelproces niet opvragen: %s\n"
+msgstr "%s: Kon status van map voor doelproces niet opvragen"
 
 #: src/newgidmap.c:192 src/newuidmap.c:127
 #, c-format
-msgid ""
-"%s: Target process is owned by a different user: uid:%lu pw_uid:%lu st_uid:"
-"%lu, gid:%lu pw_gid:%lu st_gid:%lu\n"
-msgstr ""
-"%s: Doelproces is van een andere gebruiker: uid:%lu pw_uid:%lu st_uid:%lu, "
-"gid:%lu pw_gid:%lu st_gid:%lu\n"
+msgid "%s: Target process is owned by a different user: uid:%lu pw_uid:%lu st_uid:%lu, gid:%lu pw_gid:%lu st_gid:%lu\n"
+msgstr "%s: Doelproces is van een andere gebruiker: uid:%lu pw_uid:%lu st_uid:%lu, gid:%lu pw_gid:%lu st_gid:%lu\n"
 
 #: src/newgrp.c:74
 msgid "Usage: newgrp [-] [group]\n"
@@ -2214,12 +2025,9 @@ msgid "Usage: sg [-] group [[-c] command]\n"
 msgstr "Gebruik: sg [-] groep [[-c] commando]\n"
 
 #: src/newgrp.c:191 src/passwd.c:211
-#, fuzzy, c-format
-#| msgid "%s: failed to crypt password with previous salt: %s\n"
+#, c-format
 msgid "%s: failed to crypt password with previous salt"
-msgstr ""
-"%s: versleuteling van het wachtwoord met eerder toegevoegde willekeurige "
-"bits (salt) mislukte: %s\n"
+msgstr "%s: versleuteling van het wachtwoord met eerder toegevoegde willekeurige bits (salt) mislukte"
 
 #: src/newgrp.c:211
 msgid "Invalid password.\n"
@@ -2241,15 +2049,9 @@ msgid "%s: uid range [%lu-%lu) -> [%lu-%lu) not allowed\n"
 msgstr "%s: uid-bereik [%lu-%lu) -> [%lu-%lu) niet toegestaan\n"
 
 #: src/newuidmap.c:70
-#, fuzzy, c-format
-#| msgid ""
-#| "usage: %s [<pid>|fd:<pidfd>] <uid> <loweruid> <count> [ <uid> <loweruid> "
-#| "<count> ] ... \n"
-msgid ""
-"usage: %s <pid> <uid> <loweruid> <count> [ <uid> <loweruid> <count> ] ... \n"
-msgstr ""
-"gebruik: %s [<pid>|fd:<pidfd>] <uid> <loweruid> <count> [ <uid> <loweruid> "
-"<count> ] ... \n"
+#, c-format
+msgid "usage: %s <pid> <uid> <loweruid> <count> [ <uid> <loweruid> <count> ] ... \n"
+msgstr "gebruik: %s <pid> <uid> <loweruid> <count> [ <uid> <loweruid> <count> ] ... \n"
 
 #: src/newusers.c:131 src/pwck.c:141 src/usermod.c:427
 msgid "  -b, --badname                 allow bad names\n"
@@ -2292,9 +2094,7 @@ msgstr "%s: regel %jd: ongeldige regel\n"
 #: src/newusers.c:995
 #, c-format
 msgid "%s: cannot update the entry of user %s (not in the passwd database)\n"
-msgstr ""
-"%s: kan gegevens over gebruiker %s niet bijwerken (niet in de passwd-"
-"database)\n"
+msgstr "%s: kan gegevens over gebruiker %s niet bijwerken (niet in de passwd-database)\n"
 
 #: src/newusers.c:1001 src/newusers.c:1034
 #, c-format
@@ -2312,10 +2112,9 @@ msgid "%s: line %jd: user '%s' does not exist in %s\n"
 msgstr "%s: regel %jd: gebruiker '%s' bestaat niet in %s\n"
 
 #: src/newusers.c:1058
-#, fuzzy, c-format
-#| msgid "%s: line %jd: %s\n"
+#, c-format
 msgid "%s: line %jd"
-msgstr "%s: regel: %jd: %s\n"
+msgstr "%s: regel %jd"
 
 #: src/newusers.c:1066
 #, c-format
@@ -2328,16 +2127,14 @@ msgid "%s: line %jd: homedir must be an absolute path\n"
 msgstr "%s: regel %jd: thuismap moet een absoluut pad zijn\n"
 
 #: src/newusers.c:1093
-#, fuzzy, c-format
-#| msgid "%s: line %jd: mkdir %s failed: %s\n"
+#, c-format
 msgid "%s: line %jd: mkdir %s failed"
-msgstr "%s: regel %jd: mkdir %s is mislukt: %s\n"
+msgstr "%s: regel %jd: mkdir %s is mislukt"
 
 #: src/newusers.c:1101
-#, fuzzy, c-format
-#| msgid "%s: line %jd: chown %s failed: %s\n"
+#, c-format
 msgid "%s: line %jd: chown %s failed"
-msgstr "%s: regel %jd: chown %s is mislukt: %s\n"
+msgstr "%s: regel %jd: chown %s is mislukt"
 
 #: src/newusers.c:1111
 #, c-format
@@ -2345,10 +2142,9 @@ msgid "%s: line %jd: can't update entry\n"
 msgstr "%s: regel %jd: kan element niet bijwerken\n"
 
 #: src/newusers.c:1125
-#, fuzzy, c-format
-#| msgid "%s: can't find subordinate user range: %s\n"
+#, c-format
 msgid "%s: can't find subordinate user range"
-msgstr "%s: kan ondergeschikt gebruikersbereik niet vinden: %s\n"
+msgstr "%s: kan ondergeschikt gebruikersbereik niet vinden"
 
 #: src/newusers.c:1131 src/newusers.c:1149
 #, c-format
@@ -2356,36 +2152,25 @@ msgid "%s: failed to prepare new %s entry\n"
 msgstr "%s: voorbereiden van het nieuwe %s-element is mislukt\n"
 
 #: src/newusers.c:1144
-#, fuzzy, c-format
-#| msgid "%s: can't find subordinate group range: %s\n"
+#, c-format
 msgid "%s: can't find subordinate group range"
-msgstr "%s: kan ondergeschikt groepsbereik niet vinden: %s\n"
+msgstr "%s: kan ondergeschikt groepsbereik niet vinden"
 
 #: src/passwd.c:157
-msgid ""
-"  -a, --all                     report password status on all accounts\n"
-msgstr ""
-"  -a, --all                     wachtwoordstatus van alle accounts "
-"mededelen\n"
+msgid "  -a, --all                     report password status on all accounts\n"
+msgstr "  -a, --all                     wachtwoordstatus van alle accounts mededelen\n"
 
 #: src/passwd.c:158
-msgid ""
-"  -d, --delete                  delete the password for the named account\n"
-msgstr ""
-"  -d, --delete                  wachtwoord van vermeld account verwijderen\n"
+msgid "  -d, --delete                  delete the password for the named account\n"
+msgstr "  -d, --delete                  wachtwoord van vermeld account verwijderen\n"
 
 #: src/passwd.c:159
-msgid ""
-"  -e, --expire                  force expire the password for the named "
-"account\n"
-msgstr ""
-"  -e, --expire                  wachtwoord van vermeld account doen "
-"verlopen\n"
+msgid "  -e, --expire                  force expire the password for the named account\n"
+msgstr "  -e, --expire                  wachtwoord van vermeld account doen verlopen\n"
 
 #: src/passwd.c:161
 msgid "  -k, --keep-tokens             change password only if expired\n"
-msgstr ""
-"  -k, --keep-tokens             wachtwoord enkel wijzigen indien vervallen\n"
+msgstr "  -k, --keep-tokens             wachtwoord enkel wijzigen indien vervallen\n"
 
 #: src/passwd.c:162
 msgid ""
@@ -2396,49 +2181,37 @@ msgstr ""
 "                                niet-actieve periode instellen op INACTIEF\n"
 
 #: src/passwd.c:164
-msgid ""
-"  -l, --lock                    lock the password of the named account\n"
-msgstr ""
-"  -l, --lock                    wachtwoord van vermeld account vergrendelen\n"
+msgid "  -l, --lock                    lock the password of the named account\n"
+msgstr "  -l, --lock                    wachtwoord van vermeld account vergrendelen\n"
 
 #: src/passwd.c:165 src/vipw.c:94
 msgid "  -q, --quiet                   quiet mode\n"
 msgstr "  -q, --quiet                   stille modus\n"
 
 #: src/passwd.c:166
-msgid ""
-"  -r, --repository REPOSITORY   change password in REPOSITORY repository\n"
-msgstr ""
-"  -r, --repository DEPOT        wachtwoord in opslagplaats DEPOT wijzigen\n"
+msgid "  -r, --repository REPOSITORY   change password in REPOSITORY repository\n"
+msgstr "  -r, --repository DEPOT        wachtwoord in opslagplaats DEPOT wijzigen\n"
 
 #: src/passwd.c:169
-msgid ""
-"  -S, --status                  report password status on the named account\n"
-msgstr ""
-"  -S, --status                  wachtwoordstatus voor vermeld account "
-"meedelen\n"
+msgid "  -S, --status                  report password status on the named account\n"
+msgstr "  -S, --status                  wachtwoordstatus voor vermeld account meedelen\n"
 
 #: src/passwd.c:170
-msgid ""
-"  -u, --unlock                  unlock the password of the named account\n"
-msgstr ""
-"  -u, --unlock                  wachtwoord van vermeld account ontgrendelen\n"
+msgid "  -u, --unlock                  unlock the password of the named account\n"
+msgstr "  -u, --unlock                  wachtwoord van vermeld account ontgrendelen\n"
 
 #: src/passwd.c:171
-msgid ""
-"  -w, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
+msgid "  -w, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
 msgstr ""
 "  -w, --warndays WAARSCH_DAGEN  aantal waarschuwingsdagen voor het verlopen\n"
-"                                van het wachtwoord instellen op "
-"WAARSCH_DAGEN\n"
+"                                van het wachtwoord instellen op WAARSCH_DAGEN\n"
 
 #: src/passwd.c:172
 msgid ""
 "  -x, --maxdays MAX_DAYS        set maximum number of days before password\n"
 "                                change to MAX_DAYS\n"
 msgstr ""
-"  -x, --maxdays MAX_DAGEN       maximum aantal dagen voor "
-"wachtwoordwijziging\n"
+"  -x, --maxdays MAX_DAGEN       maximum aantal dagen voor wachtwoordwijziging\n"
 "                                instellen op MAX_DAGEN\n"
 
 #: src/passwd.c:174
@@ -2450,15 +2223,12 @@ msgid "Old password: "
 msgstr "Oud wachtwoord: "
 
 #: src/passwd.c:243
-#, fuzzy, c-format
-#| msgid ""
-#| "Enter the new password (minimum of %d characters)\n"
-#| "Please use a combination of upper and lower case letters and numbers.\n"
+#, c-format
 msgid ""
 "Enter the new password (minimum of %zu characters)\n"
 "Please use a combination of upper and lower case letters and numbers.\n"
 msgstr ""
-"Voer het nieuwe wachtwoord in (minimaal %d tekens)\n"
+"Voer het nieuwe wachtwoord in (minimaal %zu tekens)\n"
 "Gebruik een combinatie van grote en kleine letters en cijfers.\n"
 
 #: src/passwd.c:259 src/passwd.c:278
@@ -2479,8 +2249,7 @@ msgid ""
 "Warning: weak password (enter it again to use it anyway)."
 msgstr ""
 "\n"
-"Waarschuwing: zwak wachtwoord (voer het nogmaals in om het toch te "
-"gebruiken)."
+"Waarschuwing: zwak wachtwoord (voer het nogmaals in om het toch te gebruiken)."
 
 #: src/passwd.c:308
 msgid "They don't match; try again.\n"
@@ -2500,13 +2269,10 @@ msgstr "%s: misvormde wachtwoordgegevens verkregen voor gebruiker %s\n"
 #, c-format
 msgid ""
 "%s: unlocking the password would result in a passwordless account.\n"
-"You should set a password with usermod -p to unlock the password of this "
-"account.\n"
+"You should set a password with usermod -p to unlock the password of this account.\n"
 msgstr ""
-"%s: het wachtwoord ontgrendelen zou leiden tot een account zonder "
-"wachtwoord.\n"
-"U zou een wachtwoord moeten instellen met 'usermod -p' om het wachtwoord "
-"van\n"
+"%s: het wachtwoord ontgrendelen zou leiden tot een account zonder wachtwoord.\n"
+"U zou een wachtwoord moeten instellen met 'usermod -p' om het wachtwoord van\n"
 "dit account te ontgrendelen.\n"
 
 #: src/passwd.c:838
@@ -2522,9 +2288,7 @@ msgstr "%s: enkel de systeembeheerder kan de optie --stdin/-s gebruiken\n"
 #: src/passwd.c:996
 #, c-format
 msgid "%s: root is not authorized by SELinux to change the password of %s\n"
-msgstr ""
-"%s: root heeft volgens SELinux niet het recht om het wachtwoord van %s te "
-"wijzigen\n"
+msgstr "%s: root heeft volgens SELinux niet het recht om het wachtwoord van %s te wijzigen\n"
 
 #: src/passwd.c:1013
 #, c-format
@@ -2575,8 +2339,7 @@ msgstr "  -q, --quiet                   enkel fouten rapporteren\n"
 #: src/pwck.c:228
 #, c-format
 msgid "%s: no alternative shadow file allowed when USE_TCB is enabled.\n"
-msgstr ""
-"%s: alternatief shadow-bestand niet toegestaan als USE_TCB actief is.\n"
+msgstr "%s: alternatief shadow-bestand niet toegestaan als USE_TCB actief is.\n"
 
 #: src/pwck.c:404
 msgid "invalid password file entry"
@@ -2648,11 +2411,8 @@ msgstr "gebruiker '%s' toevoegen in %s? "
 
 #: src/pwck.c:649
 #, c-format
-msgid ""
-"user %s has an entry in %s, but its password field in %s is not set to 'x'\n"
-msgstr ""
-"gebruiker %s heeft een regel in %s, maar zijn wachtwoordveld in %s is niet "
-"'x'\n"
+msgid "user %s has an entry in %s, but its password field in %s is not set to 'x'\n"
+msgstr "gebruiker %s heeft een regel in %s, maar zijn wachtwoordveld in %s is niet 'x'\n"
 
 #: src/pwck.c:721
 msgid "invalid shadow password file entry"
@@ -2706,7 +2466,7 @@ msgstr "%s: signaalmaskering werkt slecht\n"
 #: src/su.c:309
 #, c-format
 msgid "%s: Cannot fork user shell\n"
-msgstr "%s: kan geen nieuwe gebruikersshell starten\n"
+msgstr "%s: Kan geen nieuwe gebruikersshell starten\n"
 
 #: src/su.c:319
 #, c-format
@@ -2739,8 +2499,7 @@ msgstr ""
 
 #: src/su.c:451
 msgid "  -c, --command COMMAND         pass COMMAND to the invoked shell\n"
-msgstr ""
-"  -c, --commando COMMANDO      COMMANDO doorgeven aan de aangeroepen shell\n"
+msgstr "  -c, --commando COMMANDO      COMMANDO doorgeven aan de aangeroepen shell\n"
 
 #: src/su.c:453
 msgid "  -, -l, --login                make the shell a login shell\n"
@@ -2757,16 +2516,12 @@ msgstr ""
 "                                en dezelfde shell behouden\n"
 
 #: src/su.c:457
-msgid ""
-"  -s, --shell SHELL             use SHELL instead of the default in passwd\n"
-msgstr ""
-"  -s, --shell SHELL             SHELL gebruiken i.p.v. de standaard in "
-"passwd\n"
+msgid "  -s, --shell SHELL             use SHELL instead of the default in passwd\n"
+msgstr "  -s, --shell SHELL             SHELL gebruiken i.p.v. de standaard in passwd\n"
 
 #: src/su.c:459
 msgid "If no username is given, assume root.\n"
-msgstr ""
-"Als geen gebruikersnaam wordt opgegeven, ervan uitgaan dat het root is.\n"
+msgstr "Als geen gebruikersnaam wordt opgegeven, ervan uitgaan dat het root is.\n"
 
 #: src/su.c:479
 #, c-format
@@ -2797,7 +2552,7 @@ msgstr "(U dient uw eigen wachtwoord in te voeren)"
 #: src/su.c:587
 #, c-format
 msgid "%s: Authentication failure\n"
-msgstr "%s: authenticatie is mislukt\n"
+msgstr "%s: Authenticatie is mislukt\n"
 
 #: src/su.c:610
 #, c-format
@@ -2827,7 +2582,7 @@ msgstr "%s: pam_start: fout %d\n"
 #: src/su.c:1176
 #, c-format
 msgid "%s: Cannot drop the controlling terminal\n"
-msgstr "%s: kan de sturende terminal niet sluiten\n"
+msgstr "%s: Kan de sturende terminal niet sluiten\n"
 
 #: src/su.c:1228
 #, c-format
@@ -2872,18 +2627,13 @@ msgstr "%s: de configuratie %s= in %s zullen genegeerd worden\n"
 
 #: src/useradd.c:388
 #, c-format
-msgid ""
-"%s: the '%s=' configuration in %s has an invalid group, ignoring the bad "
-"group\n"
-msgstr ""
-"%s: de configuratie '%s=' in %s heeft een ongeldige groep, deze groep wordt "
-"genegeerd\n"
+msgid "%s: the '%s=' configuration in %s has an invalid group, ignoring the bad group\n"
+msgstr "%s: de configuratie '%s=' in %s heeft een ongeldige groep, deze groep wordt genegeerd\n"
 
 #: src/useradd.c:557 src/useradd.c:564
-#, fuzzy, c-format
-#| msgid "%s: cannot create new defaults file: %s\n"
+#, c-format
 msgid "%s: cannot create new defaults file"
-msgstr "%s: kan geen nieuw bestand met standaardwaarden aanmaken: %s\n"
+msgstr "%s: kan geen nieuw bestand met standaardwaarden aanmaken"
 
 #: src/useradd.c:571 src/useradd.c:579
 #, c-format
@@ -2901,10 +2651,9 @@ msgid "%s: line too long in %s: %s..."
 msgstr "%s: de regel in %s is te lang: %s..."
 
 #: src/useradd.c:724
-#, fuzzy, c-format
-#| msgid "%s: Cannot create backup file (%s): %s\n"
+#, c-format
 msgid "%s: Cannot create backup file (%s)"
-msgstr "%s: kan back-upbestand (%s) niet aanmaken: %s\n"
+msgstr "%s: Kan back-upbestand (%s) niet aanmaken"
 
 #: src/useradd.c:828 src/usermod.c:290
 #, c-format
@@ -2914,7 +2663,7 @@ msgstr "%s: te veel groepen gespecificeerd (max %zu).\n"
 #: src/useradd.c:877
 #, c-format
 msgid "%s: Out of memory. Cannot find group '%s'.\n"
-msgstr "%s: onvoldoende geheugen. Kan groep '%s' niet vinden.\n"
+msgstr "%s: Onvoldoende geheugen. Kan groep '%s' niet vinden.\n"
 
 #: src/useradd.c:893
 #, c-format
@@ -2937,19 +2686,15 @@ msgstr "      --badname                 niet op slechte namen controleren\n"
 
 #: src/useradd.c:900
 msgid ""
-"  -b, --base-dir BASE_DIR       base directory for the home directory of "
-"the\n"
+"  -b, --base-dir BASE_DIR       base directory for the home directory of the\n"
 "                                new account\n"
 msgstr ""
 "  -b, --base-dir BASIS_MAP      basismap voor de persoonlijke map van het\n"
 "                                nieuwe account\n"
 
 #: src/useradd.c:903
-msgid ""
-"      --btrfs-subvolume-home    use BTRFS subvolume for home directory\n"
-msgstr ""
-"      --btrfs-subvolume-home    BTRFS-onderdeel als persoonlijke map "
-"gebruiken\n"
+msgid "      --btrfs-subvolume-home    use BTRFS subvolume for home directory\n"
+msgstr "      --btrfs-subvolume-home    BTRFS-onderdeel als persoonlijke map gebruiken\n"
 
 #: src/useradd.c:905
 msgid "  -c, --comment COMMENT         GECOS field of the new account\n"
@@ -2957,41 +2702,27 @@ msgstr "  -c, --comment COMMENTAAR      GECOS-veld van het nieuwe account\n"
 
 #: src/useradd.c:906
 msgid "  -d, --home-dir HOME_DIR       home directory of the new account\n"
-msgstr ""
-"  -d, --home-dir THUIS_MAP      persoonlijke map van het nieuwe account\n"
+msgstr "  -d, --home-dir THUIS_MAP      persoonlijke map van het nieuwe account\n"
 
 #: src/useradd.c:907
-msgid ""
-"  -D, --defaults                print or change default useradd "
-"configuration\n"
+msgid "  -D, --defaults                print or change default useradd configuration\n"
 msgstr ""
 "  -D, --defaults                standaardconfiguratie van useradd\n"
 "                                tonen of wijzigen\n"
 
 #: src/useradd.c:908
 msgid "  -e, --expiredate EXPIRE_DATE  expiration date of the new account\n"
-msgstr ""
-"  -e, --expiredate VERVAL_DATUM  datum waarop het nieuwe account verloopt\n"
+msgstr "  -e, --expiredate VERVAL_DATUM  datum waarop het nieuwe account verloopt\n"
 
 #: src/useradd.c:909
-msgid ""
-"  -f, --inactive INACTIVE       password inactivity period of the new "
-"account\n"
+msgid "  -f, --inactive INACTIVE       password inactivity period of the new account\n"
 msgstr ""
 "  -f, --inactive INACTIEF       periode waarin het wachtwoord van het\n"
 "                                nieuwe account niet-actief kan zijn\n"
 
 #: src/useradd.c:911
-#, fuzzy
-#| msgid ""
-#| "  -F, --add-subids-for-system   add entries to sub[ud]id even when adding "
-#| "a system user\n"
-msgid ""
-"  -F, --add-subids-for-system   add entries to sub[ug]id even when adding a "
-"system user\n"
-msgstr ""
-"  -F, --add-subids-for-system   items toevoegen aan sub[ud]id, zelfs bij het "
-"toevoegen van een systeemgebruiker\n"
+msgid "  -F, --add-subids-for-system   add entries to sub[ug]id even when adding a system user\n"
+msgstr "  -F, --add-subids-for-system   items toevoegen aan sub[ug]id, zelfs bij het toevoegen van een systeemgebruiker\n"
 
 #: src/useradd.c:913
 msgid ""
@@ -3006,15 +2737,12 @@ msgid ""
 "  -G, --groups GROUPS           list of supplementary groups of the new\n"
 "                                account\n"
 msgstr ""
-"  -G, --groups GROEPEN          lijst van bijkomende groepen voor het "
-"nieuwe\n"
+"  -G, --groups GROEPEN          lijst van bijkomende groepen voor het nieuwe\n"
 "                                account\n"
 
 #: src/useradd.c:918
-msgid ""
-"  -k, --skel SKEL_DIR           use this alternative skeleton directory\n"
-msgstr ""
-"  -k, --skel SKELET_MAP         deze alternatieve skelet-map gebruiken\n"
+msgid "  -k, --skel SKEL_DIR           use this alternative skeleton directory\n"
+msgstr "  -k, --skel SKELET_MAP         deze alternatieve skelet-map gebruiken\n"
 
 #: src/useradd.c:921
 msgid ""
@@ -3026,16 +2754,11 @@ msgstr ""
 
 #: src/useradd.c:924
 msgid "  -m, --create-home             create the user's home directory\n"
-msgstr ""
-"  -m, --create-home             de persoonlijke map voor de gebruiker "
-"aanmaken\n"
+msgstr "  -m, --create-home             de persoonlijke map voor de gebruiker aanmaken\n"
 
 #: src/useradd.c:925
-msgid ""
-"  -M, --no-create-home          do not create the user's home directory\n"
-msgstr ""
-"  -M, --no-create-home          persoonlijke map voor gebruiker niet "
-"aanmaken\n"
+msgid "  -M, --no-create-home          do not create the user's home directory\n"
+msgstr "  -M, --no-create-home          persoonlijke map voor gebruiker niet aanmaken\n"
 
 #: src/useradd.c:926
 msgid ""
@@ -3055,9 +2778,7 @@ msgstr ""
 
 #: src/useradd.c:930
 msgid "  -p, --password PASSWORD       encrypted password of the new account\n"
-msgstr ""
-"  -p, --password WACHTWOORD     versleuteld wachtwoord voor het nieuwe "
-"account\n"
+msgstr "  -p, --password WACHTWOORD     versleuteld wachtwoord voor het nieuwe account\n"
 
 #: src/useradd.c:931
 msgid "  -r, --system                  create a system account\n"
@@ -3065,33 +2786,24 @@ msgstr "  -r, --system                  een systeem-account aanmaken\n"
 
 #: src/useradd.c:934
 msgid "  -s, --shell SHELL             login shell of the new account\n"
-msgstr ""
-"  -s, --shell SHELL             aanmeld-shell voor het nieuwe account\n"
+msgstr "  -s, --shell SHELL             aanmeld-shell voor het nieuwe account\n"
 
 #: src/useradd.c:935
 msgid "  -u, --uid UID                 user ID of the new account\n"
 msgstr "  -u, --uid UID                 gebruikers-ID van het nieuwe account\n"
 
 #: src/useradd.c:936
-msgid ""
-"  -U, --user-group              create a group with the same name as the "
-"user\n"
-msgstr ""
-"  -U, --user-group              een groep maken met de naam van de "
-"gebruiker\n"
+msgid "  -U, --user-group              create a group with the same name as the user\n"
+msgstr "  -U, --user-group              een groep maken met de naam van de gebruiker\n"
 
 #: src/useradd.c:938
-msgid ""
-"  -Z, --selinux-user SEUSER     use a specific SEUSER for the SELinux user "
-"mapping\n"
+msgid "  -Z, --selinux-user SEUSER     use a specific SEUSER for the SELinux user mapping\n"
 msgstr ""
 "  -Z, --selinux-user SEUSER     een specifieke SEUSER gebruiken om de\n"
 "                                gebruikerskoppeling voor SELinux te maken\n"
 
 #: src/useradd.c:939
-msgid ""
-"      --selinux-range SERANGE   use a specific MLS range for the SELinux "
-"user mapping\n"
+msgid "      --selinux-range SERANGE   use a specific MLS range for the SELinux user mapping\n"
 msgstr ""
 "      --selinux-range SERANGE   een specifiek MLS-bereik gebruiken om de\n"
 "                                gebruikerskoppeling voor SELinux te maken\n"
@@ -3100,7 +2812,7 @@ msgstr ""
 #: src/usermod.c:765 src/usermod.c:900
 #, c-format
 msgid "%s: Out of memory. Cannot update %s.\n"
-msgstr "%s: onvoldoende geheugen. Kan %s niet bijwerken.\n"
+msgstr "%s: Onvoldoende geheugen. Kan %s niet bijwerken.\n"
 
 #: src/useradd.c:1203
 #, c-format
@@ -3140,7 +2852,7 @@ msgstr "%s: ongeldige shell '%s'\n"
 #: src/useradd.c:1385 src/usermod.c:1195
 #, c-format
 msgid "%s: Warning: missing or non-executable shell '%s'\n"
-msgstr "%s: waarschuwing: ontbrekende of niet-uitvoerbare shell '%s'\n"
+msgstr "%s: Waarschuwing: ontbrekende of niet-uitvoerbare shell '%s'\n"
 
 #: src/useradd.c:1407 src/userdel.c:929 src/usermod.c:1256
 #, c-format
@@ -3158,49 +2870,39 @@ msgid "%s: options %s and %s conflict\n"
 msgstr "%s: opties %s en %s zijn strijdig\n"
 
 #: src/useradd.c:1947
-#, fuzzy, c-format
-#| msgid "%s: failed to open the faillog file for UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to open the faillog file for UID %lu"
-msgstr "%s: openen van het faillog-bestand voor UID %lu is mislukt: %s\n"
+msgstr "%s: openen van het faillog-bestand voor UID %lu is mislukt"
 
 #: src/useradd.c:1955
-#, fuzzy, c-format
-#| msgid "%s: failed to reset the faillog entry of UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to reset the faillog entry of UID %lu"
-msgstr ""
-"%s: opnieuw instellen van het faillog-item voor UID %lu is mislukt: %s\n"
+msgstr "%s: opnieuw instellen van het faillog-item voor UID %lu is mislukt"
 
 #: src/useradd.c:1960
-#, fuzzy, c-format
-#| msgid "%s: failed to close the faillog file for UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to close the faillog file for UID %lu"
-msgstr "%s: sluiten van het faillog-bestand voor UID %lu is mislukt: %s\n"
+msgstr "%s: sluiten van het faillog-bestand voor UID %lu is mislukt"
 
 #: src/useradd.c:1989
-#, fuzzy, c-format
-#| msgid "%s: failed to open the lastlog file for UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to open the lastlog file for UID %lu"
-msgstr "%s: openen van het lastlog-bestand voor UID %lu is mislukt: %s\n"
+msgstr "%s: openen van het lastlog-bestand voor UID %lu is mislukt"
 
 #: src/useradd.c:1997
-#, fuzzy, c-format
-#| msgid "%s: failed to reset the lastlog entry of UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to reset the lastlog entry of UID %lu"
-msgstr ""
-"%s: opnieuw instellen van de lastlog-item voor UID %lu is mislukt: %s\n"
+msgstr "%s: opnieuw instellen van de lastlog-item voor UID %lu is mislukt"
 
 #: src/useradd.c:2003
-#, fuzzy, c-format
-#| msgid "%s: failed to close the lastlog file for UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to close the lastlog file for UID %lu"
-msgstr "%s: sluiten van het lastlog-bestand voor UID %lu is mislukt: %s\n"
+msgstr "%s: sluiten van het lastlog-bestand voor UID %lu is mislukt"
 
 #: src/useradd.c:2047
 #, c-format
 msgid "%s: failed to reset the tallylog entry of user \"%s\"\n"
-msgstr ""
-"%s: opnieuw instellen van het tallylog-item voor gebruiker \"%s\" is "
-"mislukt\n"
+msgstr "%s: opnieuw instellen van het tallylog-item voor gebruiker \"%s\" is mislukt\n"
 
 #: src/useradd.c:2124 src/useradd.c:2130
 #, c-format
@@ -3224,12 +2926,8 @@ msgstr "%s: fout tijdens dupliceren van tekenreeks in BTRFS-controle %s\n"
 
 #: src/useradd.c:2246
 #, c-format
-msgid ""
-"%s: warning: \"%s\" is not on BTRFS; creating regular directory instead of "
-"subvolume\n"
-msgstr ""
-"%s: waarschuwing: \"%s\" bevindt zich niet op BTRFS; er wordt een reguliere "
-"map aangemaakt in plaats van een subvolume.\n"
+msgid "%s: warning: \"%s\" is not on BTRFS; creating regular directory instead of subvolume\n"
+msgstr "%s: waarschuwing: \"%s\" bevindt zich niet op BTRFS; er wordt een reguliere map aangemaakt in plaats van een subvolume.\n"
 
 #: src/useradd.c:2250
 #, c-format
@@ -3243,7 +2941,7 @@ msgstr "%s: kan map %s niet aanmaken\n"
 
 #: src/useradd.c:2266 src/useradd.c:2268 src/useradd.c:2276
 msgid "warning"
-msgstr ""
+msgstr "waarschuwing"
 
 #: src/useradd.c:2287 src/useradd.c:2376
 #, c-format
@@ -3260,11 +2958,8 @@ msgid "Creating mailbox file"
 msgstr "Postvak-bestand wordt aangemaakt"
 
 #: src/useradd.c:2351
-msgid ""
-"Group 'mail' not found. Creating the user mailbox file with 0600 mode.\n"
-msgstr ""
-"De 'mail'-groep is niet gevonden. Het postvak-bestand van de gebruiker wordt "
-"aangemaakt met rechten-modus 0600.\n"
+msgid "Group 'mail' not found. Creating the user mailbox file with 0600 mode.\n"
+msgstr "De 'mail'-groep is niet gevonden. Het postvak-bestand van de gebruiker wordt aangemaakt met rechten-modus 0600.\n"
 
 #: src/useradd.c:2363
 msgid "Setting mailbox file permissions"
@@ -3285,11 +2980,8 @@ msgstr "%s waarschuwing: %s zijn/haar uid %d is groter dan SYS_UID_MAX %d.\n"
 
 #: src/useradd.c:2398
 #, c-format
-msgid ""
-"%s warning: %s's uid %d outside of the UID_MIN %d and UID_MAX %d range.\n"
-msgstr ""
-"%s waarschuwing: %s zijn/haar uid %d valt buiten het bereik UID_MIN %d en "
-"UID_MAX %d.\n"
+msgid "%s warning: %s's uid %d outside of the UID_MIN %d and UID_MAX %d range.\n"
+msgstr "%s waarschuwing: %s zijn/haar uid %d valt buiten het bereik UID_MIN %d en UID_MAX %d.\n"
 
 #: src/useradd.c:2533 src/usermod.c:1432
 #, c-format
@@ -3298,11 +2990,8 @@ msgstr "%s: gebruiker '%s' bestaat al\n"
 
 #: src/useradd.c:2546
 #, c-format
-msgid ""
-"%s: group %s exists - if you want to add this user to that group, use -g.\n"
-msgstr ""
-"%s: groep %s bestaat - om deze gebruiker aan die groep toe te voegen dient u "
-"-g te gebruiken.\n"
+msgid "%s: group %s exists - if you want to add this user to that group, use -g.\n"
+msgstr "%s: groep %s bestaat - om deze gebruiker aan die groep toe te voegen dient u -g te gebruiken.\n"
 
 #: src/useradd.c:2569
 #, c-format
@@ -3325,23 +3014,19 @@ msgid "%s: can't create group\n"
 msgstr "%s: kan groep niet aanmaken\n"
 
 #: src/useradd.c:2616
-#, fuzzy, c-format
-#| msgid "%s: can't create subordinate user IDs: %s\n"
+#, c-format
 msgid "%s: can't create subordinate user IDs"
-msgstr "%s: kan ondergeschikte gebruiker-ID's niet aanmaken: %s\n"
+msgstr "%s: kan ondergeschikte gebruiker-ID's niet aanmaken"
 
 #: src/useradd.c:2623
-#, fuzzy, c-format
-#| msgid "%s: can't create subordinate group IDs: %s\n"
+#, c-format
 msgid "%s: can't create subordinate group IDs"
-msgstr "%s: kan ondergeschikte groep-ID's niet aanmaken: %s\n"
+msgstr "%s: kan ondergeschikte groep-ID's niet aanmaken"
 
 #: src/useradd.c:2650 src/usermod.c:2250
 #, c-format
 msgid "%s: warning: the user name %s to %s SELinux user mapping failed.\n"
-msgstr ""
-"%s: waarschuwing: de koppeling van gebruikersnaam %s aan SELinux-gebruiker "
-"%s is mislukt.\n"
+msgstr "%s: waarschuwing: de koppeling van gebruikersnaam %s aan SELinux-gebruiker %s is mislukt.\n"
 
 #: src/useradd.c:2672
 #, c-format
@@ -3354,8 +3039,7 @@ msgstr ""
 
 #: src/userdel.c:145
 msgid ""
-"  -f, --force                   force some actions that would fail "
-"otherwise\n"
+"  -f, --force                   force some actions that would fail otherwise\n"
 "                                e.g. removal of user still logged in\n"
 "                                or files, even if not owned by the user\n"
 msgstr ""
@@ -3369,20 +3053,15 @@ msgid "  -r, --remove                  remove home directory and mail spool\n"
 msgstr "  -r, --remove                  thuismap en postvak verwijderen\n"
 
 #: src/userdel.c:154
-msgid ""
-"  -Z, --selinux-user            remove any SELinux user mapping for the "
-"user\n"
+msgid "  -Z, --selinux-user            remove any SELinux user mapping for the user\n"
 msgstr ""
 "  -Z, --selinux-user            elke koppeling met een SELinux-gebruiker\n"
 "                                verwijderen voor de gebruiker\n"
 
 #: src/userdel.c:309
 #, c-format
-msgid ""
-"%s: group %s not removed because it is not the primary group of user %s.\n"
-msgstr ""
-"%s: groep %s wordt niet verwijderd omdat het niet de primaire groep is van "
-"gebruiker %s.\n"
+msgid "%s: group %s not removed because it is not the primary group of user %s.\n"
+msgstr "%s: groep %s wordt niet verwijderd omdat het niet de primaire groep is van gebruiker %s.\n"
 
 #: src/userdel.c:316
 #, c-format
@@ -3392,9 +3071,7 @@ msgstr "%s: groep %s wordt niet verwijderd omdat hij nog andere leden telt.\n"
 #: src/userdel.c:332
 #, c-format
 msgid "%s: group %s is the primary group of another user and is not removed.\n"
-msgstr ""
-"%s: groep %s is de primaire groep van een andere gebruiker en wordt niet "
-"verwijderd.\n"
+msgstr "%s: groep %s is de primaire groep van een andere gebruiker en wordt niet verwijderd.\n"
 
 #: src/userdel.c:644 src/userdel.c:649
 #, c-format
@@ -3407,10 +3084,9 @@ msgid "%s: %s mail spool (%s) not found\n"
 msgstr "%s: %s postvak (%s) niet gevonden\n"
 
 #: src/userdel.c:748 src/userdel.c:762 src/userdel.c:800
-#, fuzzy, c-format
-#| msgid "%s: warning: can't remove %s: %s\n"
+#, c-format
 msgid "%s: warning: can't remove %s"
-msgstr "%s: waarschuwing: kan %s niet verwijderen: %s\n"
+msgstr "%s: waarschuwing: kan %s niet verwijderen"
 
 #: src/userdel.c:785 src/userdel.c:1040
 #, c-format
@@ -3420,25 +3096,22 @@ msgstr "%s: %s is niet van %s, wordt niet verwijderd\n"
 #: src/userdel.c:834
 #, c-format
 msgid "%s: Can't allocate memory, tcb entry for %s not removed.\n"
-msgstr "%s: kan geen geheugen toekennen, tcb-item van %s niet verwijderd.\n"
+msgstr "%s: Kan geen geheugen toekennen, tcb-item van %s niet verwijderd.\n"
 
 #: src/userdel.c:839
-#, fuzzy, c-format
-#| msgid "%s: Cannot drop privileges: %s\n"
+#, c-format
 msgid "%s: Cannot drop privileges"
-msgstr "%s: afgeven van rechten is mislukt: %s\n"
+msgstr "%s: Afgeven van rechten is mislukt"
 
 #: src/userdel.c:848
-#, fuzzy, c-format
-#| msgid "%s: Cannot remove the content of %s: %s\n"
+#, c-format
 msgid "%s: Cannot remove the content of %s"
-msgstr "%s: kan de inhoud van %s niet verwijderen: %s\n"
+msgstr "%s: Kan de inhoud van %s niet verwijderen"
 
 #: src/userdel.c:856
-#, fuzzy, c-format
-#| msgid "%s: Cannot remove tcb files for %s: %s\n"
+#, c-format
 msgid "%s: Cannot remove tcb files for %s"
-msgstr "%s: kan de tcb-bestanden voor %s niet verwijderen: %s\n"
+msgstr "%s: Kan de tcb-bestanden voor %s niet verwijderen"
 
 #: src/userdel.c:1036
 #, c-format
@@ -3448,9 +3121,7 @@ msgstr "%s: %s persoonlijke map (%s) niet gevonden\n"
 #: src/userdel.c:1065
 #, c-format
 msgid "%s: not removing directory %s (would remove home of user %s)\n"
-msgstr ""
-"%s: map %s wordt niet verwijderd (het zou de persoonlijke map van gebruiker "
-"%s verwijderen)\n"
+msgstr "%s: map %s wordt niet verwijderd (het zou de persoonlijke map van gebruiker %s verwijderen)\n"
 
 #: src/userdel.c:1086
 #, c-format
@@ -3465,9 +3136,7 @@ msgstr "%s: fout tijdens verwijderen van map %s\n"
 #: src/userdel.c:1121 src/usermod.c:2262
 #, c-format
 msgid "%s: warning: the user name %s to SELinux user mapping removal failed.\n"
-msgstr ""
-"%s: waarschuwing: verwijderen van de koppeling van gebruikersnaam %s aan een "
-"SELinux-gebruiker is mislukt.\n"
+msgstr "%s: waarschuwing: verwijderen van de koppeling van gebruikersnaam %s aan een SELinux-gebruiker is mislukt.\n"
 
 #: src/usermod.c:424
 msgid ""
@@ -3475,8 +3144,7 @@ msgid ""
 "                                mentioned by the -G option without removing\n"
 "                                the user from other groups\n"
 msgstr ""
-"  -a, --append                  gebruiker toevoegen aan de bijkomende "
-"GROEPEN,\n"
+"  -a, --append                  gebruiker toevoegen aan de bijkomende GROEPEN,\n"
 "                                vermeld bij de optie -G, zonder hem/haar\n"
 "                                te verwijderen uit andere groepen\n"
 
@@ -3485,18 +3153,12 @@ msgid "  -c, --comment COMMENT         new value of the GECOS field\n"
 msgstr "  -c, --comment COMMENTAAR      nieuwe inhoud van het GECOS-veld\n"
 
 #: src/usermod.c:429
-msgid ""
-"  -d, --home HOME_DIR           new home directory for the user account\n"
-msgstr ""
-"  -d, --home THUIS_MAP          nieuwe persoonlijke map voor "
-"gebruikersaccount\n"
+msgid "  -d, --home HOME_DIR           new home directory for the user account\n"
+msgstr "  -d, --home THUIS_MAP          nieuwe persoonlijke map voor gebruikersaccount\n"
 
 #: src/usermod.c:430
-msgid ""
-"  -e, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
-msgstr ""
-"  -e, --expiredate VERVAL_DATUM  account-vervaldag instellen op "
-"VERVAL_DATUM\n"
+msgid "  -e, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
+msgstr "  -e, --expiredate VERVAL_DATUM  account-vervaldag instellen op VERVAL_DATUM\n"
 
 #: src/usermod.c:431
 msgid ""
@@ -3529,33 +3191,28 @@ msgid ""
 "  -m, --move-home               move contents of the home directory to the\n"
 "                                new location (use only with -d)\n"
 msgstr ""
-"  -m, --move-home               inhoud van persoonlijke map verplaatsen "
-"naar\n"
+"  -m, --move-home               inhoud van persoonlijke map verplaatsen naar\n"
 "                                de nieuwe locatie (enkel gebruiken met -d)\n"
 
 #: src/usermod.c:440
-msgid ""
-"  -o, --non-unique              allow using duplicate (non-unique) UID\n"
+msgid "  -o, --non-unique              allow using duplicate (non-unique) UID\n"
 msgstr ""
 "  -o, --non-unique              gebruik van een identiek (niet-uniek)\n"
 "                                UID toestaan\n"
 
 #: src/usermod.c:441
-msgid ""
-"  -p, --password PASSWORD       use encrypted password for the new password\n"
+msgid "  -p, --password PASSWORD       use encrypted password for the new password\n"
 msgstr ""
 "  -p, --password WACHTWOORD     versleuteld wachtwoord als nieuw wachtwoord\n"
 "                                gebruiken\n"
 
 #: src/usermod.c:443
 msgid ""
-"  -r, --remove                  remove the user from only the supplemental "
-"GROUPS\n"
+"  -r, --remove                  remove the user from only the supplemental GROUPS\n"
 "                                mentioned by the -G option without removing\n"
 "                                the user from other groups\n"
 msgstr ""
-"  -r, --remove                  gebruiker verwijderen uit de bijkomende "
-"GROEPEN,\n"
+"  -r, --remove                  gebruiker verwijderen uit de bijkomende GROEPEN,\n"
 "                                vermeld bij de optie -G, zonder hem/haar\n"
 "                                te verwijderen uit andere groepen\n"
 
@@ -3569,47 +3226,32 @@ msgstr "  -U, --unlock                  het gebruikersaccount ontgrendelen\n"
 
 #: src/usermod.c:451
 msgid "  -v, --add-subuids FIRST-LAST  add range of subordinate uids\n"
-msgstr ""
-"  -v, --add-subuids VAN-TOT     bereik van ondergeschikte UID's toevoegen\n"
+msgstr "  -v, --add-subuids VAN-TOT     bereik van ondergeschikte UID's toevoegen\n"
 
 #: src/usermod.c:452
 msgid "  -V, --del-subuids FIRST-LAST  remove range of subordinate uids\n"
-msgstr ""
-"  -V, --del-subuids VAN-TOT     bereik van ondergeschikte UID's verwijderen\n"
+msgstr "  -V, --del-subuids VAN-TOT     bereik van ondergeschikte UID's verwijderen\n"
 
 #: src/usermod.c:453
 msgid "  -w, --add-subgids FIRST-LAST  add range of subordinate gids\n"
-msgstr ""
-"  -w, --add-subgids VAN-TOT     bereik van ondergeschikte GID's toevoegen\n"
+msgstr "  -w, --add-subgids VAN-TOT     bereik van ondergeschikte GID's toevoegen\n"
 
 #: src/usermod.c:454
 msgid "  -W, --del-subgids FIRST-LAST  remove range of subordinate gids\n"
-msgstr ""
-"  -W, --del-subgids VAN-TOT     bereik van ondergeschikte GID's verwijderen\n"
+msgstr "  -W, --del-subgids VAN-TOT     bereik van ondergeschikte GID's verwijderen\n"
 
 #: src/usermod.c:455
-#, fuzzy
-#| msgid ""
-#| "  -S, --add-subids              add entries to sub[ud]id based on system "
-#| "defaults\n"
-msgid ""
-"  -S, --add-subids              add entries to sub[ug]id based on system "
-"defaults\n"
-msgstr ""
-"  -S, --add-subids              items toevoegen aan sub[ud]id o.b.v. "
-"systeemstandaarden\n"
+msgid "  -S, --add-subids              add entries to sub[ug]id based on system defaults\n"
+msgstr "  -S, --add-subids              items toevoegen aan sub[ug]id o.b.v. systeemstandaarden\n"
 
 #: src/usermod.c:458
-msgid ""
-"  -Z, --selinux-user SEUSER     new SELinux user mapping for the user "
-"account\n"
+msgid "  -Z, --selinux-user SEUSER     new SELinux user mapping for the user account\n"
 msgstr ""
 "  -Z, --selinux-user SEUSER     nieuwe koppeling met SELinux-gebruiker voor\n"
 "                                het gebruikersaccount\n"
 
 #: src/usermod.c:459
-msgid ""
-"      --selinux-range SERANGE   new SELinux MLS range for the user account\n"
+msgid "      --selinux-range SERANGE   new SELinux MLS range for the user account\n"
 msgstr ""
 "      --selinux-range SERANGE   nieuw SELinux MLS-bereik voor\n"
 "                                het gebruikersaccount\n"
@@ -3620,10 +3262,8 @@ msgid ""
 "%s: unlocking the user's password would result in a passwordless account.\n"
 "You should set a password with usermod -p to unlock this user's password.\n"
 msgstr ""
-"%s: het wachtwoord van de gebruiker ontgrendelen zou resulteren in een "
-"account zonder wachtwoord.\n"
-"U zou een wachtwoord moeten instellen met 'usermod -p' om het wachtwoord van "
-"deze gebruiker te ontgrendelen.\n"
+"%s: het wachtwoord van de gebruiker ontgrendelen zou resulteren in een account zonder wachtwoord.\n"
+"U zou een wachtwoord moeten instellen met 'usermod -p' om het wachtwoord van deze gebruiker te ontgrendelen.\n"
 
 #: src/usermod.c:518 src/usermod.c:603
 #, c-format
@@ -3682,30 +3322,23 @@ msgstr "%s: map %s bestaat al\n"
 
 #: src/usermod.c:1779
 #, c-format
-msgid ""
-"%s: The previous home directory (%s) was not a directory. It is not removed "
-"and no home directories are created.\n"
-msgstr ""
-"%s: De vroegere persoonlijke map (%s) was geen map. Ze werd niet verwijderd "
-"en er werden geen persoonlijke mappen aangemaakt.\n"
+msgid "%s: The previous home directory (%s) was not a directory. It is not removed and no home directories are created.\n"
+msgstr "%s: De vroegere persoonlijke map (%s) was geen map. Ze werd niet verwijderd en er werden geen persoonlijke mappen aangemaakt.\n"
 
 #: src/usermod.c:1801 src/usermod.c:2319
 #, c-format
 msgid "%s: Failed to change ownership of the home directory"
-msgstr "%s: de eigenaar van de persoonlijke map wijzigen is mislukt"
+msgstr "%s: De eigenaar van de persoonlijke map wijzigen is mislukt"
 
 #: src/usermod.c:1815
 #, c-format
 msgid "%s: error: cannot move subvolume from %s to %s - different device\n"
-msgstr ""
-"%s: fout: kan onderdeel niet verplaatsen van %s naar %s - ander apparaat\n"
+msgstr "%s: fout: kan onderdeel niet verplaatsen van %s naar %s - ander apparaat\n"
 
 #: src/usermod.c:1827
 #, c-format
 msgid "%s: warning: failed to completely remove old home directory %s"
-msgstr ""
-"%s: waarschuwing: volledig verwijderen van de oude persoonlijke map %s is "
-"mislukt"
+msgstr "%s: waarschuwing: volledig verwijderen van de oude persoonlijke map %s is mislukt"
 
 #: src/usermod.c:1842
 #, c-format
@@ -3714,44 +3347,28 @@ msgstr "%s: kan map %s niet hernoemen naar %s\n"
 
 #: src/usermod.c:1847
 #, c-format
-msgid ""
-"%s: The previous home directory (%s) does not exist or is inaccessible. Move "
-"cannot be completed.\n"
-msgstr ""
-"%s: De vroegere persoonlijke map (%s) bestaat niet of is ontoegankelijk. Het "
-"verplaatsen kan niet worden voltooid.\n"
+msgid "%s: The previous home directory (%s) does not exist or is inaccessible. Move cannot be completed.\n"
+msgstr "%s: De vroegere persoonlijke map (%s) bestaat niet of is ontoegankelijk. Het verplaatsen kan niet worden voltooid.\n"
 
 #: src/usermod.c:1882 src/usermod.c:1893 src/usermod.c:1908
-#, fuzzy, c-format
-#| msgid "%s: failed to copy the lastlog entry of user %lu to user %lu: %s\n"
+#, c-format
 msgid "%s: failed to copy the lastlog entry of user %lu to user %lu"
-msgstr ""
-"%s: kopiëren van het lastlog-item van gebruiker %lu naar gebruiker %lu is "
-"mislukt: %s\n"
+msgstr "%s: kopiëren van het lastlog-item van gebruiker %lu naar gebruiker %lu is mislukt"
 
 #: src/usermod.c:1915
-#, fuzzy, c-format
-#| msgid "%s: failed to copy the lastlog entry of user %ju to user %ju: %s\n"
+#, c-format
 msgid "%s: failed to copy the lastlog entry of user %ju to user %ju"
-msgstr ""
-"%s: kopiëren van het lastlog-item van gebruiker %ju naar gebruiker %ju is "
-"mislukt: %s\n"
+msgstr "%s: kopiëren van het lastlog-item van gebruiker %ju naar gebruiker %ju is mislukt"
 
 #: src/usermod.c:1942 src/usermod.c:1953 src/usermod.c:1968
-#, fuzzy, c-format
-#| msgid "%s: failed to copy the faillog entry of user %lu to user %lu: %s\n"
+#, c-format
 msgid "%s: failed to copy the faillog entry of user %lu to user %lu"
-msgstr ""
-"%s: kopiëren van het faillog-item van gebruiker %lu naar gebruiker %lu is "
-"mislukt: %s\n"
+msgstr "%s: kopiëren van het faillog-item van gebruiker %lu naar gebruiker %lu is mislukt"
 
 #: src/usermod.c:1975
-#, fuzzy, c-format
-#| msgid "%s: failed to copy the faillog entry of user %ju to user %ju: %s\n"
+#, c-format
 msgid "%s: failed to copy the faillog entry of user %ju to user %ju"
-msgstr ""
-"%s: kopiëren van het faillog-item van gebruiker %ju naar gebruiker %ju is "
-"mislukt: %s\n"
+msgstr "%s: kopiëren van het faillog-item van gebruiker %ju naar gebruiker %ju is mislukt"
 
 #: src/usermod.c:2034
 #, c-format
@@ -3767,16 +3384,14 @@ msgid "failed to rename mailbox"
 msgstr "hernoemen van het postvak is mislukt"
 
 #: src/usermod.c:2157
-#, fuzzy, c-format
-#| msgid "%s: unable to find new subordinate uid range: %s\n"
+#, c-format
 msgid "%s: unable to find new subordinate uid range"
-msgstr "%s: kan geen nieuw ondergeschikt UID-bereik vinden: %s\n"
+msgstr "%s: kan geen nieuw ondergeschikt UID-bereik vinden"
 
 #: src/usermod.c:2162
-#, fuzzy, c-format
-#| msgid "%s: unable to find new subordinate gid range: %s\n"
+#, c-format
 msgid "%s: unable to find new subordinate gid range"
-msgstr "%s: kan geen nieuw ondergeschikt GID-bereik vinden: %s\n"
+msgstr "%s: kan geen nieuw ondergeschikt GID-bereik vinden"
 
 #: src/usermod.c:2175
 #, c-format
@@ -3819,14 +3434,11 @@ msgstr "  -p, --passwd                  de wachtwoorddatabase bewerken\n"
 
 #: src/vipw.c:96
 msgid "  -s, --shadow                  edit shadow or gshadow database\n"
-msgstr ""
-"  -s, --shadow                  de shadow- of de gshadow-database bewerken\n"
+msgstr "  -s, --shadow                  de shadow- of de gshadow-database bewerken\n"
 
 #: src/vipw.c:98
 msgid "  -u, --user                    which user's tcb shadow file to edit\n"
-msgstr ""
-"  -u, --user                    tcb-shadow-bestand van de gebruiker "
-"bewerken\n"
+msgstr "  -u, --user                    tcb-shadow-bestand van de gebruiker bewerken\n"
 
 #: src/vipw.c:100
 msgid "\n"
@@ -3896,112 +3508,11 @@ msgid "failed to create backup file"
 msgstr "maken van reservekopie is mislukt"
 
 #: src/vipw.c:444
-#, fuzzy, c-format
-#| msgid "%s: can't restore %s: %s (your changes are in %s)\n"
+#, c-format
 msgid "%s: can't restore %s (your changes are in %s)"
-msgstr "%s: kan %s niet herstellen: %s (uw aanpassingen staan in %s)\n"
+msgstr "%s: kan %s niet herstellen (uw aanpassingen staan in %s)"
 
 #: src/vipw.c:572
 #, c-format
 msgid "%s: failed to find tcb directory for %s\n"
 msgstr "%s: tcb-map van %s vinden is mislukt\n"
-
-#~ msgid ": "
-#~ msgstr ": "
-
-#, c-format
-#~ msgid "%s: failed to drop privileges (%s)\n"
-#~ msgstr "%s: afgeven van rechten is mislukt (%s)\n"
-
-#, c-format
-#~ msgid "%s: Cannot create directory %s: %s\n"
-#~ msgstr "%s: kan map %s niet aanmaken: %s\n"
-
-#, c-format
-#~ msgid "%s: unlink: %s: %s\n"
-#~ msgstr "%s: ontkoppelen: %s: %s\n"
-
-#, c-format
-#~ msgid "%s: mkdir: %s: %s\n"
-#~ msgstr "%s: mkdir: %s: %s\n"
-
-#, c-format
-#~ msgid "%s: Cannot open %s: %s\n"
-#~ msgstr "%s: kan bestand %s niet openen: %s\n"
-
-#~ msgid ""
-#~ "  -m, --mindays MIN_DAYS        set minimum number of days before "
-#~ "password\n"
-#~ "                                change to MIN_DAYS\n"
-#~ msgstr ""
-#~ "  -m, --mindays MIN_DAGN        het minimum aantal dagen voor een\n"
-#~ "                                wachtwoordwijziging instellen op "
-#~ "MIN_DAGN\n"
-
-#~ msgid "Minimum Password Age"
-#~ msgstr "Minimumleeftijd voor wachtwoord"
-
-#, c-format
-#~ msgid "Minimum number of days between password change\t\t: %ld\n"
-#~ msgstr "Minimum aantal dagen tussen wachtwoordwijzigingen\t: %ld\n"
-
-#, c-format
-#~ msgid "%s: cannot open %s: %s\n"
-#~ msgstr "%s: kan %s niet openen: %s\n"
-
-#~ msgid ""
-#~ "  -o, --non-unique              allow to use a duplicate (non-unique) "
-#~ "GID\n"
-#~ msgstr ""
-#~ "  -o, --non-unique              gebruik van een identiek (niet-uniek) GID "
-#~ "toestaan\n"
-
-#, c-format
-#~ msgid "%s: failure forking: %s\n"
-#~ msgstr "%s: nieuw proces beginnen is mislukt: %s\n"
-
-#~ msgid ""
-#~ "  -n, --mindays MIN_DAYS        set minimum number of days before "
-#~ "password\n"
-#~ "                                change to MIN_DAYS\n"
-#~ msgstr ""
-#~ "  -n, --mindays MIN_DAGEN       minimum aantal dagen vooraleer het "
-#~ "wachtwoord\n"
-#~ "                                gewijzigd mag worden instellen op "
-#~ "MIN_DAGEN\n"
-
-#, c-format
-#~ msgid ""
-#~ "Enter the new password (minimum of %d, maximum of %d characters)\n"
-#~ "Please use a combination of upper and lower case letters and numbers.\n"
-#~ msgstr ""
-#~ "Voer het nieuwe wachtwoord in (minimaal %d en maximaal %d tekens)\n"
-#~ "Gebruik een combinatie van grote en kleine letters en cijfers.\n"
-
-#, c-format
-#~ msgid "The password for %s cannot be changed yet.\n"
-#~ msgstr "Het wachtwoord van %s kan nog niet veranderd worden.\n"
-
-#, c-format
-#~ msgid "%s: rename: %s: %s\n"
-#~ msgstr "%s: hernoemen: %s: %s\n"
-
-#, c-format
-#~ msgid "%s: warning: chown on `%s' failed: %m\n"
-#~ msgstr "%s: waarschuwing: chown uitvoeren op `%s' is mislukt: %m\n"
-
-#, c-format
-#~ msgid "%s: warning: chmod on `%s' failed: %m\n"
-#~ msgstr "%s: waarschuwing: chmod uitvoeren op `%s' is mislukt: %m\n"
-
-#, c-format
-#~ msgid "%s: warning: chown on '%s' failed: %m\n"
-#~ msgstr "%s: waarschuwing: chown uitvoeren op `%s' is mislukt: %m\n"
-
-#, c-format
-#~ msgid "%s: %s: %s\n"
-#~ msgstr "%s: %s: %s\n"
-
-#, c-format
-#~ msgid "%s: %s returned with status %d\n"
-#~ msgstr "%s: %s sloot af met status %d\n"
