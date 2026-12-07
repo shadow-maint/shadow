@@ -18,6 +18,7 @@
 #include "prototypes.h"
 #include "defines.h"
 #include "shadowlog.h"
+#include "sizeof.h"
 #include "string/sprintf/aprintf.h"
 #include "string/sprintf/stprintf.h"
 #include "string/strcmp/strprefix.h"
@@ -50,7 +51,6 @@ static const char *const forbid[] = {
 	"PATH=",
 	"SHELL=",
 	"SHLIB_PATH=",
-	NULL
 };
 
 /* these are allowed, but with no slashes inside
@@ -59,7 +59,6 @@ static const char *const noslash[] = {
 	"LANG=",
 	"LANGUAGE=",
 	"LC_",			/* anything with the LC_ prefix */
-	NULL
 };
 
 /*
@@ -173,23 +172,19 @@ void set_env (int argc, char *const *argv)
 			noname++;
 			addenv (variable, *argv);
 		} else {
-			const char *const *p;
-
-			for (p = forbid; NULL != *p; p++) {
-				if (strprefix(*argv, *p)) {
-					break;
+			for (size_t i = 0; i < countof(forbid); i++) {
+				if (strprefix(*argv, forbid[i])) {
+					stpcpy(mempcpy(variable, *argv, (size_t)(cp - *argv)), "");
+					printf (_("You may not change $%s\n"),
+						variable);
+					goto next;
 				}
-			}
-
-			if (NULL != *p) {
-				stpcpy(mempcpy(variable, *argv, (size_t)(cp - *argv)), "");
-				printf (_("You may not change $%s\n"),
-					variable);
-				continue;
 			}
 
 			addenv (*argv, NULL);
 		}
+next:
+		continue;
 	}
 }
 
@@ -205,13 +200,11 @@ void set_env (int argc, char *const *argv)
 void sanitize_env (void)
 {
 	char **envp = environ;
-	const char *const *bad;
-	char **cur;
 	char **move;
 
-	for (cur = envp; NULL != *cur; cur++) {
-		for (bad = forbid; NULL != *bad; bad++) {
-			if (strprefix(*cur, *bad)) {
+	for (char **cur = envp; NULL != *cur; cur++) {
+		for (size_t i = 0; i < countof(forbid); i++) {
+			if (strprefix(*cur, forbid[i])) {
 				for (move = cur; NULL != *move; move++) {
 					*move = *(move + 1);
 				}
@@ -221,11 +214,11 @@ void sanitize_env (void)
 		}
 	}
 
-	for (cur = envp; NULL != *cur; cur++) {
-		for (bad = noslash; NULL != *bad; bad++) {
-			if (!strprefix(*cur, *bad)) {
+	for (char **cur = envp; NULL != *cur; cur++) {
+		for (size_t i = 0; i < countof(noslash); i++) {
+			if (!strprefix(*cur, noslash[i]))
 				continue;
-			}
+
 			if (!strchr(*cur, '/'))
 				continue;	/* OK */
 

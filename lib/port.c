@@ -314,7 +314,6 @@ getttyuser(const char *tty, const char *user)
 
 	while (NULL != (port = getportent())) {
 		char  **ptn;
-		char  **ptu;
 
 		for (ptn = port->pt_names; *ptn != NULL; ptn++) {
 			if (portcmp(*ptn, tty) == 0)
@@ -323,7 +322,7 @@ getttyuser(const char *tty, const char *user)
 		if (*ptn == NULL)
 			continue;
 
-		for (ptu = port->pt_users; *ptu != NULL; ptu++) {
+		for (char **ptu = port->pt_users; *ptu != NULL; ptu++) {
 			if (streq(*ptu, user))
 				goto end;
 			if (streq(*ptu, "*"))

@@ -370,7 +370,7 @@ static void close_files(bool changed, const struct option_flags *flags)
  */
 static void check_pw_file(bool *errors, bool *changed, const struct option_flags *flags)
 {
-	struct commonio_entry *pfe, *tpfe;
+	struct commonio_entry  *pfe;
 	struct passwd *pwd;
 	const struct spwd *spw;
 	uid_t min_sys_id = getdef_ulong ("SYS_UID_MIN", 101UL);
@@ -382,7 +382,9 @@ static void check_pw_file(bool *errors, bool *changed, const struct option_flags
 	/*
 	 * Loop through the entire password file.
 	 */
-	for (pfe = __pw_get_head (); NULL != pfe; pfe = pfe->next) {
+	for (pfe = __pw_get_head(); NULL != pfe; pfe = pfe->next) {
+		struct commonio_entry  *tpfe;
+
 		/*
 		 * If this is a NIS line, skip it. You can't "know" what NIS
 		 * is going to do without directly asking NIS ...
@@ -437,7 +439,7 @@ static void check_pw_file(bool *errors, bool *changed, const struct option_flags
 		/*
 		 * Make sure this entry has a unique name.
 		 */
-		for (tpfe = __pw_get_head (); NULL != tpfe; tpfe = tpfe->next) {
+		for (tpfe = __pw_get_head(); NULL != tpfe; tpfe = tpfe->next) {
 			const struct passwd *ent = tpfe->eptr;
 
 			/*
@@ -685,13 +687,15 @@ static void check_pw_file(bool *errors, bool *changed, const struct option_flags
  */
 static void check_spw_file (bool *errors, bool *changed)
 {
-	struct commonio_entry *spe, *tspe;
+	struct commonio_entry  *spe;
 	struct spwd *spw;
 
 	/*
 	 * Loop through the entire shadow password file.
 	 */
-	for (spe = __spw_get_head (); NULL != spe; spe = spe->next) {
+	for (spe = __spw_get_head(); NULL != spe; spe = spe->next) {
+		struct commonio_entry  *tspe;
+
 		/*
 		 * Do not treat lines which were missing in shadow
 		 * and were added earlier.
@@ -754,7 +758,7 @@ static void check_spw_file (bool *errors, bool *changed)
 		/*
 		 * Make sure this entry has a unique name.
 		 */
-		for (tspe = __spw_get_head (); NULL != tspe; tspe = tspe->next) {
+		for (tspe = __spw_get_head(); NULL != tspe; tspe = tspe->next) {
 			const struct spwd *ent = tspe->eptr;
 
 			/*

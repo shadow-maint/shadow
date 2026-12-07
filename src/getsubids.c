@@ -18,7 +18,7 @@ NORETURN static void usage(void);
 
 int main(int argc, char *argv[])
 {
-	int i, count=0;
+	int                count=0;
 	struct subid_range *ranges;
 	const char *owner;
 
@@ -39,7 +39,7 @@ int main(int argc, char *argv[])
 		eprintf("Error fetching ranges\n");
 		exit(1);
 	}
-	for (i = 0; i < count; i++) {
+	for (int i = 0; i < count; i++) {
 		printf("%d: %s %lu %lu\n", i, owner,
 			ranges[i].start, ranges[i].count);
 	}

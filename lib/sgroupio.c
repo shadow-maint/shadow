@@ -68,9 +68,8 @@
 	for (i = 0; NULL != sgent->sg_adm[i]; i++) {
 		sg->sg_adm[i] = strdup (sgent->sg_adm[i]);
 		if (NULL == sg->sg_adm[i]) {
-			for (i = 0; NULL != sg->sg_adm[i]; i++) {
-				free (sg->sg_adm[i]);
-			}
+			for (int j = 0; NULL != sg->sg_adm[j]; j++)
+				free(sg->sg_adm[j]);
 			free (sg->sg_adm);
 			free (sg->sg_passwd);
 			free (sg->sg_namp);
@@ -84,9 +83,8 @@
 	sg->sg_mem = malloc_T(lslen(sgent->sg_mem) + 1, char *);
 	/*@=mustfreeonly@*/
 	if (NULL == sg->sg_mem) {
-		for (i = 0; NULL != sg->sg_adm[i]; i++) {
-			free (sg->sg_adm[i]);
-		}
+		for (int j = 0; NULL != sg->sg_adm[j]; j++) {
+			free(sg->sg_adm[j]);
 		free (sg->sg_adm);
 		free (sg->sg_passwd);
 		free (sg->sg_namp);
@@ -96,13 +94,11 @@
 	for (i = 0; NULL != sgent->sg_mem[i]; i++) {
 		sg->sg_mem[i] = strdup (sgent->sg_mem[i]);
 		if (NULL == sg->sg_mem[i]) {
-			for (i = 0; NULL != sg->sg_mem[i]; i++) {
-				free (sg->sg_mem[i]);
-			}
+			for (int j = 0; NULL != sg->sg_mem[j]; j++) {
+				free(sg->sg_mem[j]);
 			free (sg->sg_mem);
-			for (i = 0; NULL != sg->sg_adm[i]; i++) {
-				free (sg->sg_adm[i]);
-			}
+			for (int j = 0; NULL != sg->sg_adm[j]; j++)
+				free(sg->sg_adm[j]);
 			free (sg->sg_adm);
 			free (sg->sg_passwd);
 			free (sg->sg_namp);
@@ -129,8 +125,6 @@ gshadow_free(/*@only@*/void *ent)
 void
 sgr_free(/*@only@*/struct sgrp *sgent)
 {
-	size_t i;
-
 	if (NULL == sgent)
 		return;
 
@@ -138,11 +132,11 @@ sgr_free(/*@only@*/struct sgrp *sgent)
 	if (NULL != sgent->sg_passwd)
 		free(strzero(sgent->sg_passwd));
 
-	for (i = 0; NULL != sgent->sg_adm[i]; i++) {
+	for (size_t i = 0; NULL != sgent->sg_adm[i]; i++) {
 		free (sgent->sg_adm[i]);
 	}
 	free (sgent->sg_adm);
-	for (i = 0; NULL != sgent->sg_mem[i]; i++) {
+	for (size_t i = 0; NULL != sgent->sg_mem[i]; i++) {
 		free (sgent->sg_mem[i]);
 	}
 	free (sgent->sg_mem);
@@ -173,8 +167,7 @@ static int gshadow_put (const void *ent, FILE * file)
 
 	/* FIXME: fail also if sg->sg_adm == NULL ?*/
 	if (NULL != sg->sg_adm) {
-		size_t i;
-		for (i = 0; NULL != sg->sg_adm[i]; i++) {
+		for (size_t i = 0; NULL != sg->sg_adm[i]; i++) {
 			if (valid_field (sg->sg_adm[i], ",:\n") == -1) {
 				return -1;
 			}
@@ -183,8 +176,7 @@ static int gshadow_put (const void *ent, FILE * file)
 
 	/* FIXME: fail also if sg->sg_mem == NULL ?*/
 	if (NULL != sg->sg_mem) {
-		size_t i;
-		for (i = 0; NULL != sg->sg_mem[i]; i++) {
+		for (size_t i = 0; NULL != sg->sg_mem[i]; i++) {
 			if (valid_field (sg->sg_mem[i], ",:\n") == -1) {
 				return -1;
 			}
