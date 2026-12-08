@@ -2191,12 +2191,11 @@ static void create_home(const struct option_flags *flags)
 	if (access (prefix_user_home, F_OK) == 0)
 		return;
 
-	path = strdup(prefix_user_home);
+	path = strdup_and_clear(prefix_user_home);
 	if (path == NULL) {
-		eprinte("%s: strdup", Prog);
+		eprinte("%s: strdup_and_clear", Prog);
 		fail_exit(E_HOMEDIR, process_selinux);
 	}
-	strcpy(path, "");
 
 	bhome = strdup(prefix_user_home);
 	if (bhome == NULL) {
