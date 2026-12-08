@@ -225,6 +225,10 @@ string/ - string operations
 	Similar to strtcpy(), but takes a pointer to the end instead of
 	a size.  This makes it safer for chaining several calls.
 
+  strdup/ - String duplication
+    strdup_and_clear()
+	Allocate space for a string, but write an empty string.
+
   sprintf/ - Formatted string creation
 
     aprintf(3)
