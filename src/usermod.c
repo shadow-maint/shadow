@@ -1021,10 +1021,16 @@ process_flags(int argc, char **argv, struct option_flags *flags)
 	bool anyflag = false;
 
 	{
-		/*
-		 * Parse the command line options.
-		 */
 		int c;
+		static const char    short_opts[] =
+		    "abc:d:e:f:g:G:hl:Lmop:rR:P:s:u:U"
+#ifdef ENABLE_SUBIDS
+		                                      "v:V:w:W:S"
+#endif
+#ifdef WITH_SELINUX
+			                                         "Z:"
+#endif
+		                                                     "";
 		static struct option long_options[] = {
 			{"append",       no_argument,       NULL, 'a'},
 			{"badname",      no_argument,       NULL, 'b'},
@@ -1060,15 +1066,8 @@ process_flags(int argc, char **argv, struct option_flags *flags)
 #endif
 			{NULL, 0, NULL, '\0'}
 		};
-		while ((c = getopt_long (argc, argv,
-		                         "abc:d:e:f:g:G:hl:Lmop:rR:P:s:u:U"
-#ifdef ENABLE_SUBIDS
-		                         "v:V:w:W:S"
-#endif
-#ifdef WITH_SELINUX
-			                 "Z:"
-#endif
-			                 , long_options, NULL)) != -1) {
+		while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+		{
 			switch (c) {
 			case 'a':
 				aflg = true;

@@ -488,10 +488,12 @@ int main (int argc, char **argv)
 	OPENLOG(Prog);
 
 	{
-		/*
-		 * Parse the command line options.
-		 */
 		int c;
+		static const char    short_opts[] = "ghpqR:s"
+#ifdef WITH_TCB
+		                                             "u:"
+#endif
+		                                                 "";
 		static struct option long_options[] = {
 			{"group",  no_argument,       NULL, 'g'},
 			{"help",   no_argument,       NULL, 'h'},
@@ -501,16 +503,12 @@ int main (int argc, char **argv)
 			{"shadow", no_argument,       NULL, 's'},
 #ifdef WITH_TCB
 			{"user",   required_argument, NULL, 'u'},
-#endif				/* WITH_TCB */
+#endif
 			{NULL, 0, NULL, '\0'}
 		};
-		while ((c = getopt_long (argc, argv,
-#ifdef WITH_TCB
-		                         "ghpqR:su:",
-#else				/* !WITH_TCB */
-		                         "ghpqR:s",
-#endif				/* !WITH_TCB */
-		                         long_options, NULL)) != -1) {
+
+		while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+		{
 			switch (c) {
 			case 'g':
 				do_vigr = true;

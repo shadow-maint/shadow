@@ -146,6 +146,7 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
 	int c;
 	int bad_s;
+	static const char    short_opts[] = "c:ehR:P:s:";
 	static struct option long_options[] = {
 		{"crypt-method", required_argument, NULL, 'c'},
 		{"encrypted",    no_argument,       NULL, 'e'},
@@ -156,7 +157,7 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 		{NULL, 0, NULL, '\0'}
 	};
 
-	while (-1 != (c = getopt_long(argc, argv, "c:ehR:P:s:", long_options, NULL)))
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
 	{
 		switch (c) {
 		case 'c':

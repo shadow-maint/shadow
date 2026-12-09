@@ -523,6 +523,7 @@ int main (int argc, char **argv)
 
 	{
 		int c;
+		static const char    short_opts[] = "ahl:m:rR:t:u:";
 		static struct option long_options[] = {
 			{"all",       no_argument,       NULL, 'a'},
 			{"help",      no_argument,       NULL, 'h'},
@@ -534,8 +535,8 @@ int main (int argc, char **argv)
 			{"user",      required_argument, NULL, 'u'},
 			{NULL, 0, NULL, '\0'}
 		};
-		while ((c = getopt_long (argc, argv, "ahl:m:rR:t:u:",
-		                         long_options, NULL)) != -1) {
+		while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+		{
 			switch (c) {
 			case 'a':
 				aflg = true;

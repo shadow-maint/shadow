@@ -88,18 +88,16 @@ static void usage (int status)
  */
 static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
-	/*
-	 * Parse the command line options.
-	 */
 	int c;
+	static const char    short_opts[] = "hR:";
 	static struct option long_options[] = {
 		{"help", no_argument,       NULL, 'h'},
 		{"root", required_argument, NULL, 'R'},
 		{NULL, 0, NULL, '\0'}
 	};
 
-	while ((c = getopt_long (argc, argv, "hR:",
-	                         long_options, NULL)) != -1) {
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+	{
 		switch (c) {
 		case 'h':
 			usage (E_SUCCESS);

@@ -219,6 +219,7 @@ static void failure(void)
 static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
 	int c;
+	static const char    short_opts[] = "a:A:d:hM:Q:rR";
 	static struct option long_options[] = {
 		{"add",             required_argument, NULL, 'a'},
 		{"administrators",  required_argument, NULL, 'A'},
@@ -229,10 +230,10 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 		{"remove-password", no_argument,       NULL, 'r'},
 		{"restrict",        no_argument,       NULL, 'R'},
 		{NULL, 0, NULL, '\0'}
-		};
+	};
 
-	while ((c = getopt_long (argc, argv, "a:A:d:hM:Q:rR",
-	                         long_options, NULL)) != -1) {
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+	{
 		switch (c) {
 		case 'a':	/* add a user */
 			aflg = true;
