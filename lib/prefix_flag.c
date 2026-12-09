@@ -62,6 +62,7 @@ process_prefix_flag(int argc, char *argv[], const char sopts[], const struct opt
 	}
 
 	prefix = NULL;
+	optind = 1;
 	while (-1 != (c = getopt_long(argc, argv, sopts, lopts, NULL))) {
 		if (c == sopt) {
 			if (NULL != prefix) {
