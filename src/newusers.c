@@ -51,10 +51,29 @@
 #include "chkname.h"
 #include "shadowlog.h"
 
-/*
- * Global variables
- */
 static const char Prog[] = "newusers";
+
+	static const char           short_opts[] = "bhrR:"
+#ifndef USE_PAM
+	                                                  "c:"
+# if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
+	                                                      "s:"
+# endif
+#endif
+	                                                        "";
+	static const struct option  long_options[] = {
+		{"badname",      no_argument,       NULL, 'b'},
+		{"help",         no_argument,       NULL, 'h'},
+		{"system",       no_argument,       NULL, 'r'},
+		{"root",         required_argument, NULL, 'R'},
+#ifndef USE_PAM
+		{"crypt-method", required_argument, NULL, 'c'},
+# if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
+		{"sha-rounds",   required_argument, NULL, 's'},
+# endif
+#endif
+		{NULL, 0, NULL, '\0'}
+	};
 
 static bool rflg = false;	/* create a system account */
 #ifndef USE_PAM
@@ -89,7 +108,7 @@ static bool sub_uid_locked = false;
 static bool sub_gid_locked = false;
 #endif				/* ENABLE_SUBIDS */
 
-/* local function prototypes */
+
 static void usage (int status);
 static void fail_exit (int);
 static int add_group (const char *, const char *, gid_t *, gid_t);
@@ -613,27 +632,6 @@ static void process_flags (int argc, char **argv)
 	int bad_s;
 #endif
 #endif
-	static const char           short_opts[] = "bhrR:"
-#ifndef USE_PAM
-	                                                  "c:"
-# if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
-	                                                      "s:"
-# endif
-#endif
-	                                                        "";
-	static const struct option  long_options[] = {
-		{"badname",      no_argument,       NULL, 'b'},
-		{"help",         no_argument,       NULL, 'h'},
-		{"system",       no_argument,       NULL, 'r'},
-		{"root",         required_argument, NULL, 'R'},
-#ifndef USE_PAM
-		{"crypt-method", required_argument, NULL, 'c'},
-# if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
-		{"sha-rounds",   required_argument, NULL, 's'},
-# endif
-#endif
-		{NULL, 0, NULL, '\0'}
-	};
 
 	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
 	{

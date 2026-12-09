@@ -27,15 +27,20 @@
 #include "exitcodes.h"
 #include "shadowlog.h"
 
-/*
- * Global variables
- */
+
 static const char Prog[] = "pwunconv";
+
+	static const char           short_opts[] = "hR:";
+	static const struct option  long_options[] = {
+		{"help", no_argument,       NULL, 'h'},
+		{"root", required_argument, NULL, 'R'},
+		{NULL, 0, NULL, '\0'}
+	};
 
 static bool spw_locked = false;
 static bool pw_locked = false;
 
-/* local function prototypes */
+
 static void fail_exit (int status);
 static void usage (int status);
 static void process_flags (int argc, char **argv);
@@ -81,12 +86,6 @@ static void usage (int status)
 static void process_flags (int argc, char **argv)
 {
 	int c;
-	static const char           short_opts[] = "hR:";
-	static const struct option  long_options[] = {
-		{"help", no_argument,       NULL, 'h'},
-		{"root", required_argument, NULL, 'R'},
-		{NULL, 0, NULL, '\0'}
-	};
 
 	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
 	{

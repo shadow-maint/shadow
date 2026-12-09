@@ -33,10 +33,26 @@
 #include "exitcodes.h"
 #include "shadowlog.h"
 
-/*
- * Global variables
- */
+
 static const char Prog[] = "chgpasswd";
+
+	static const char           short_opts[] = "c:ehmR:"
+#if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
+	                                             "s:"
+#endif
+	                                                 "";
+	static const struct option  long_options[] = {
+		{"crypt-method", required_argument, NULL, 'c'},
+		{"encrypted",    no_argument,       NULL, 'e'},
+		{"help",         no_argument,       NULL, 'h'},
+		{"md5",          no_argument,       NULL, 'm'},
+		{"root",         required_argument, NULL, 'R'},
+#if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
+		{"sha-rounds",   required_argument, NULL, 's'},
+#endif				/* USE_SHA_CRYPT || USE_BCRYPT || USE_YESCRYPT */
+		{NULL, 0, NULL, '\0'}
+	};
+
 static bool eflg   = false;
 static bool md5flg = false;
 #if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
@@ -61,7 +77,7 @@ static bool sgr_locked = false;
 #endif
 static bool gr_locked = false;
 
-/* local function prototypes */
+
 static void fail_exit (int code);
 NORETURN static void usage (int status);
 static void process_flags (int argc, char **argv);
@@ -149,22 +165,6 @@ static void process_flags (int argc, char **argv)
 #if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
 	int bad_s;
 #endif
-	static const char           short_opts[] = "c:ehmR:"
-#if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
-	                                             "s:"
-#endif
-	                                                 "";
-	static const struct option  long_options[] = {
-		{"crypt-method", required_argument, NULL, 'c'},
-		{"encrypted",    no_argument,       NULL, 'e'},
-		{"help",         no_argument,       NULL, 'h'},
-		{"md5",          no_argument,       NULL, 'm'},
-		{"root",         required_argument, NULL, 'R'},
-#if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
-		{"sha-rounds",   required_argument, NULL, 's'},
-#endif				/* USE_SHA_CRYPT || USE_BCRYPT || USE_YESCRYPT */
-		{NULL, 0, NULL, '\0'}
-	};
 
 	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
 	{

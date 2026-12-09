@@ -33,10 +33,18 @@
 #endif
 #include "shadowlog.h"
 #include "run_part.h"
-/*
- * Global variables
- */
+
+
 static const char Prog[] = "groupdel";
+
+	static const char           short_opts[] = "hfR:P:";
+	static const struct option  long_options[] = {
+		{"help", no_argument,       NULL, 'h'},
+		{"force", no_argument,      NULL, 'f'},
+		{"root", required_argument, NULL, 'R'},
+		{"prefix", required_argument, NULL, 'P'},
+		{NULL, 0, NULL, '\0'}
+	};
 
 static char *group_name;
 static gid_t group_id = -1;
@@ -47,6 +55,7 @@ static const char* prefix = "";
 #ifdef	SHADOWGRP
 static bool is_shadow_grp;
 #endif
+
 
 /*
  * exit status values
@@ -295,14 +304,6 @@ static void group_busy (gid_t gid)
 static void process_flags (int argc, char **argv)
 {
 	int c;
-	static const char           short_opts[] = "hfR:P:";
-	static const struct option  long_options[] = {
-		{"help", no_argument,       NULL, 'h'},
-		{"force", no_argument,      NULL, 'f'},
-		{"root", required_argument, NULL, 'R'},
-		{"prefix", required_argument, NULL, 'P'},
-		{NULL, 0, NULL, '\0'}
-	};
 
 	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
 	{
