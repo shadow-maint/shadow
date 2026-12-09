@@ -61,6 +61,7 @@
       <arg choice='opt'>
 	<replaceable>option</replaceable>
       </arg>
+      <arg choice='opt'>--</arg>
       <arg choice='plain'>
 	<replaceable>group</replaceable>
       </arg>

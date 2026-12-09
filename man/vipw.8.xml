@@ -52,12 +52,14 @@
       <arg choice='opt'>
 	<replaceable>options</replaceable>                                                                                           
       </arg>
+      <arg choice='opt'>--</arg>
     </cmdsynopsis>
     <cmdsynopsis>
       <command>vigr</command>
       <arg choice='opt'>
 	<replaceable>options</replaceable>                                                                                           
       </arg>
+      <arg choice='opt'>--</arg>
     </cmdsynopsis>
   </refsynopsisdiv>
 

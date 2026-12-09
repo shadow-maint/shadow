@@ -50,6 +50,7 @@
       <arg choice='opt'>
 	<replaceable>options</replaceable>
       </arg>
+      <arg choice='opt'>--</arg>
       <arg choice='opt'>
         <replaceable>LOGIN</replaceable>
       </arg>
