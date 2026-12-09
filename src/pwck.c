@@ -157,6 +157,7 @@ usage (int status)
 static void process_flags (int argc, char **argv)
 {
 	int c;
+	static const char    short_opts[] = "behqrR:s";
 	static struct option long_options[] = {
 		{"badname",   no_argument,       NULL, 'b'},
 		{"help",      no_argument,       NULL, 'h'},
@@ -167,11 +168,8 @@ static void process_flags (int argc, char **argv)
 		{NULL, 0, NULL, '\0'}
 	};
 
-	/*
-	 * Parse the command line arguments
-	 */
-	while ((c = getopt_long (argc, argv, "behqrR:s",
-	                         long_options, NULL)) != -1) {
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+	{
 		switch (c) {
 		case 'b':
 			allow_bad_names = true;
