@@ -39,15 +39,20 @@
 #include "shadowlog.h"
 
 
-/*
- * Global variables
- */
+
 static const char Prog[] = "grpunconv";
+
+	static const char           short_opts[] = "hR:";
+	static const struct option  long_options[] = {
+		{"help", no_argument,       NULL, 'h'},
+		{"root", required_argument, NULL, 'R'},
+		{NULL, 0, NULL, '\0'}
+	};
 
 static bool gr_locked  = false;
 static bool sgr_locked = false;
 
-/* local function prototypes */
+
 static void fail_exit (int status);
 static void usage (int status);
 static void process_flags (int argc, char **argv);
@@ -95,12 +100,6 @@ static void usage (int status)
 static void process_flags (int argc, char **argv)
 {
 	int c;
-	static const char           short_opts[] = "hR:";
-	static const struct option  long_options[] = {
-		{"help", no_argument,       NULL, 'h'},
-		{"root", required_argument, NULL, 'R'},
-		{NULL, 0, NULL, '\0'}
-	};
 
 	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
 	{
