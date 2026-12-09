@@ -794,7 +794,7 @@ main(int argc, char **argv)
 			{NULL, 0, NULL, '\0'}
 		};
 
-		while ((c = getopt_long (argc, argv, "adehi:kln:qr:R:P:Suw:x:s",
+		while ((c = getopt_long (argc, argv, "adehi:klqr:R:P:Suw:x:s",
 		                         long_options, NULL)) != -1) {
 			switch (c) {
 			case 'a':
