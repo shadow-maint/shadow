@@ -606,34 +606,28 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 #endif 				/* !USE_PAM */
 	static struct option long_options[] = {
 		{"badname",      no_argument,       NULL, 'b'},
-#ifndef USE_PAM
-		{"crypt-method", required_argument, NULL, 'c'},
-#endif				/* !USE_PAM */
 		{"help",         no_argument,       NULL, 'h'},
 		{"system",       no_argument,       NULL, 'r'},
 		{"root",         required_argument, NULL, 'R'},
 #ifndef USE_PAM
+		{"crypt-method", required_argument, NULL, 'c'},
 		{"sha-rounds",   required_argument, NULL, 's'},
-#endif				/* !USE_PAM */
+#endif
 		{NULL, 0, NULL, '\0'}
 	};
 
 	while ((c = getopt_long (argc, argv,
+				 "bhrR:"
 #ifndef USE_PAM
-	                         "bc:hrR:s:",
-#else				/* USE_PAM */
-	                         "bhrR:",
+	                                "c:s:"
 #endif
-	                         long_options, NULL)) != -1) {
+	                                      "",
+	                         long_options, NULL)) != -1)
+	{
 		switch (c) {
 		case 'b':
 			bflg = true;
 			break;
-#ifndef USE_PAM
-		case 'c':
-			crypt_method = optarg;
-			break;
-#endif				/* !USE_PAM */
 		case 'h':
 			usage (EXIT_SUCCESS);
 			break;
@@ -643,6 +637,11 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 		case 'R':  // no-op, handled in process_root_flag()
 			flags->chroot = true;
 			break;
+#ifndef USE_PAM
+		case 'c':
+			crypt_method = optarg;
+			break;
+#endif
 #ifndef USE_PAM
 		case 's':
 			sflg = true;
@@ -657,25 +656,25 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 			       && (-1 == str2sl(&sha_rounds, optarg)))) {
 				bad_s = 1;
 			}
-#if defined(USE_BCRYPT)
+# if defined(USE_BCRYPT)
 			if (  (   streq(crypt_method, "BCRYPT")
 			       && (-1 == str2sl(&bcrypt_rounds, optarg)))) {
 				bad_s = 1;
 			}
-#endif				/* USE_BCRYPT */
-#if defined(USE_YESCRYPT)
+# endif
+# if defined(USE_YESCRYPT)
 			if (  (   streq(crypt_method, "YESCRYPT")
 			       && (-1 == str2sl(&yescrypt_cost, optarg)))) {
 				bad_s = 1;
 			}
-#endif				/* USE_YESCRYPT */
+# endif
 			if (bad_s != 0) {
 				eprintf(_("%s: invalid numeric argument '%s'\n"),
 				         Prog, optarg);
 				usage (EXIT_FAILURE);
 			}
 			break;
-#endif				/* !USE_PAM */
+#endif
 		default:
 			usage (EXIT_FAILURE);
 			break;
