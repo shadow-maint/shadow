@@ -51,18 +51,18 @@ struct option_flags {
 /* The name of this command, as it is invoked */
 static const char Prog[] = "gpasswd";
 
-	static const char           short_opts[] = "a:A:d:hM:Q:rR";
-	static const struct option  long_options[] = {
-		{"add",             required_argument, NULL, 'a'},
-		{"administrators",  required_argument, NULL, 'A'},
-		{"delete",          required_argument, NULL, 'd'},
-		{"help",            no_argument,       NULL, 'h'},
-		{"members",         required_argument, NULL, 'M'},
-		{"root",            required_argument, NULL, 'Q'},
-		{"remove-password", no_argument,       NULL, 'r'},
-		{"restrict",        no_argument,       NULL, 'R'},
-		{NULL, 0, NULL, '\0'}
-	};
+static const char           short_opts[] = "a:A:d:hM:Q:rR";
+static const struct option  long_options[] = {
+	{"add",             required_argument, NULL, 'a'},
+	{"administrators",  required_argument, NULL, 'A'},
+	{"delete",          required_argument, NULL, 'd'},
+	{"help",            no_argument,       NULL, 'h'},
+	{"members",         required_argument, NULL, 'M'},
+	{"root",            required_argument, NULL, 'Q'},
+	{"remove-password", no_argument,       NULL, 'r'},
+	{"restrict",        no_argument,       NULL, 'R'},
+	{NULL, 0, NULL, '\0'}
+};
 
 #ifdef SHADOWGRP
 /* Indicate if shadow groups are enabled on the system

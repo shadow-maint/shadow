@@ -81,22 +81,22 @@ struct option_flags {
 
 static const char Prog[] = "userdel";
 
-		static const char           short_opts[] = "fhrR:P:"
+static const char           short_opts[] = "fhrR:P:"
 #ifdef WITH_SELINUX
-		                                                    "Z"
+                                                    "Z"
 #endif
-		                                                       "";
-		static const struct option  long_options[] = {
-			{"force",        no_argument,       NULL, 'f'},
-			{"help",         no_argument,       NULL, 'h'},
-			{"remove",       no_argument,       NULL, 'r'},
-			{"root",         required_argument, NULL, 'R'},
-			{"prefix",       required_argument, NULL, 'P'},
+                                                       "";
+static const struct option  long_options[] = {
+	{"force",        no_argument,       NULL, 'f'},
+	{"help",         no_argument,       NULL, 'h'},
+	{"remove",       no_argument,       NULL, 'r'},
+	{"root",         required_argument, NULL, 'R'},
+	{"prefix",       required_argument, NULL, 'P'},
 #ifdef WITH_SELINUX
-			{"selinux-user", no_argument,       NULL, 'Z'},
+	{"selinux-user", no_argument,       NULL, 'Z'},
 #endif
-			{NULL, 0, NULL, '\0'}
-		};
+	{NULL, 0, NULL, '\0'}
+};
 
 static char *user_name;
 static uid_t user_id;
