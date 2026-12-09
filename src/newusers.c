@@ -943,7 +943,7 @@ int main (int argc, char **argv)
 	(void) textdomain (PACKAGE);
 
 	/* FIXME: will not work with an input file */
-	process_root_flag ("-R", argc, argv);
+	process_root_flag(argc, argv, long_options);
 
 	OPENLOG ("newusers");
 

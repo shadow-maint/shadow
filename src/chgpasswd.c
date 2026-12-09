@@ -356,7 +356,7 @@ int main (int argc, char **argv)
 	}
 #endif				/* WITH_SELINUX */
 
-	process_root_flag ("-R", argc, argv);
+	process_root_flag(argc, argv, long_options);
 
 	process_flags (argc, argv, &flags);
 	process_selinux = !flags.chroot;
