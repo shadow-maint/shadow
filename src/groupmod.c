@@ -50,10 +50,22 @@
 #define E_PAM_ERROR	13	/* pam returned an error, see Syslog facility id groupmod */
 
 
-/*
- * Global variables
- */
+
 static const char Prog[] = "groupmod";
+
+	static const char           short_opts[] = "ag:hn:op:R:P:U:";
+	static const struct option  long_options[] = {
+		{"append",     no_argument,       NULL, 'a'},
+		{"gid",        required_argument, NULL, 'g'},
+		{"help",       no_argument,       NULL, 'h'},
+		{"new-name",   required_argument, NULL, 'n'},
+		{"non-unique", no_argument,       NULL, 'o'},
+		{"password",   required_argument, NULL, 'p'},
+		{"root",       required_argument, NULL, 'R'},
+		{"prefix",     required_argument, NULL, 'P'},
+		{"users",      required_argument, NULL, 'U'},
+		{NULL, 0, NULL, '\0'}
+	};
 
 #ifdef	SHADOWGRP
 static bool is_shadow_grp;
@@ -80,7 +92,7 @@ static bool
     nflg = false,		/* a new name has been specified for the group */
     pflg = false;		/* new encrypted password */
 
-/* local function prototypes */
+
 static void usage (int status);
 static void new_grent (struct group *);
 
@@ -388,19 +400,6 @@ static void check_new_name (void)
 static void process_flags (int argc, char **argv)
 {
 	int c;
-	static const char           short_opts[] = "ag:hn:op:R:P:U:";
-	static const struct option  long_options[] = {
-		{"append",     no_argument,       NULL, 'a'},
-		{"gid",        required_argument, NULL, 'g'},
-		{"help",       no_argument,       NULL, 'h'},
-		{"new-name",   required_argument, NULL, 'n'},
-		{"non-unique", no_argument,       NULL, 'o'},
-		{"password",   required_argument, NULL, 'p'},
-		{"root",       required_argument, NULL, 'R'},
-		{"prefix",     required_argument, NULL, 'P'},
-		{"users",      required_argument, NULL, 'U'},
-		{NULL, 0, NULL, '\0'}
-	};
 
 	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
 	{

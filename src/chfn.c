@@ -31,10 +31,21 @@
 #include "exitcodes.h"
 #include "shadowlog.h"
 
-/*
- * Global variables.
- */
+
 static const char Prog[] = "chfn";
+
+	static const char           short_opts[] = "f:h:o:r:R:uw:";
+	static const struct option  long_options[] = {
+		{"full-name",  required_argument, NULL, 'f'},
+		{"home-phone", required_argument, NULL, 'h'},
+		{"other",      required_argument, NULL, 'o'},
+		{"room",       required_argument, NULL, 'r'},
+		{"root",       required_argument, NULL, 'R'},
+		{"help",       no_argument,       NULL, 'u'},
+		{"work-phone", required_argument, NULL, 'w'},
+		{NULL, 0, NULL, '\0'}
+	};
+
 static char fullnm[BUFSIZ];
 static char roomno[BUFSIZ];
 static char workph[BUFSIZ];
@@ -49,11 +60,7 @@ static bool hflg = false;		/* -h - set home phone number        */
 static bool oflg = false;		/* -o - set other information        */
 static bool pw_locked = false;
 
-/*
- * External identifiers
- */
 
-/* local function prototypes */
 static void fail_exit (int code);
 static /*@noreturn@*/void usage (int status);
 static bool may_change_field (int);
@@ -243,17 +250,6 @@ static char *copy_field (char *in, char *out, char *extra)
 static void process_flags (int argc, char **argv)
 {
 	int c;
-	static const char           short_opts[] = "f:h:o:r:R:uw:";
-	static const struct option  long_options[] = {
-		{"full-name",  required_argument, NULL, 'f'},
-		{"home-phone", required_argument, NULL, 'h'},
-		{"other",      required_argument, NULL, 'o'},
-		{"room",       required_argument, NULL, 'r'},
-		{"root",       required_argument, NULL, 'R'},
-		{"help",       no_argument,       NULL, 'u'},
-		{"work-phone", required_argument, NULL, 'w'},
-		{NULL, 0, NULL, '\0'}
-	};
 
 	/*
 	 * The remaining arguments will be processed one by one and executed
