@@ -657,9 +657,9 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 	while ((c = getopt_long (argc, argv,
 #ifndef USE_PAM
 #if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
-	                         "c:bhrs:",
+	                         "bc:hrs:",
 #else				/* !USE_SHA_CRYPT && !USE_BCRYPT && !USE_YESCRYPT */
-	                         "c:bhr",
+	                         "bc:hr",
 #endif				/* USE_SHA_CRYPT || USE_BCRYPT || USE_YESCRYPT */
 #else				/* USE_PAM */
 	                         "bhr",
