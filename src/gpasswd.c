@@ -209,8 +209,8 @@ static void failure (void)
 static void process_flags (int argc, char **argv)
 {
 	int c;
-	static const char    short_opts[] = "a:A:d:hM:Q:rR";
-	static struct option long_options[] = {
+	static const char           short_opts[] = "a:A:d:hM:Q:rR";
+	static const struct option  long_options[] = {
 		{"add",             required_argument, NULL, 'a'},
 		{"administrators",  required_argument, NULL, 'A'},
 		{"delete",          required_argument, NULL, 'd'},
