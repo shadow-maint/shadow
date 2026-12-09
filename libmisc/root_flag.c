@@ -41,6 +41,7 @@ process_root_flag(int argc, char *argv[], const char sopts[], const struct optio
 	}
 
 	newroot = NULL;
+	optind = 1;
 	while (-1 != (c = getopt_long(argc, argv, sopts, lopts, NULL))) {
 		if (c == sopt) {
 			if (NULL != newroot) {
