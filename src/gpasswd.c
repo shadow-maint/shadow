@@ -880,7 +880,7 @@ int main (int argc, char **argv)
 	setbuf (stdout, NULL);
 	setbuf (stderr, NULL);
 
-	process_root_flag ("-Q", argc, argv);
+	process_root_flag(argc, argv, long_options);
 
 #ifdef SHADOWGRP
 	is_shadowgrp = sgr_file_present ();

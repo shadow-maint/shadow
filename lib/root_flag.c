@@ -1,9 +1,8 @@
-/*
- * SPDX-FileCopyrightText: 2011       , Julian Pidancet
- * SPDX-FileCopyrightText: 2011       , Nicolas François
- *
- * SPDX-License-Identifier: BSD-3-Clause
- */
+// SPDX-FileCopyrightText: 2011, Julian Pidancet
+// SPDX-FileCopyrightText: 2011, Nicolas François
+// SPDX-FileCopyrightText: 2026, Alejandro Colomar <alx@kernel.org>
+// SPDX-License-Identifier: BSD-3-Clause
+
 
 #include "config.h"
 
@@ -33,9 +32,21 @@ static void change_root (const char* newroot);
  * The audit, syslog, or locale files shall be open before
  */
 extern void
-process_root_flag(const char *short_opt, int argc, char *argv[])
+process_root_flag(int argc, char *argv[], const struct option lopts[])
 {
+	int         sopt;
 	const char *newroot = NULL;
+
+	sopt = -1;
+	for (int i = 0; lopts[i].name != NULL; i++) {
+		if (streq(lopts[i].name, "root"))
+			sopt = lopts[i].val;
+	}
+	if (sopt == -1) {
+		fprintf(log_get_logfd(), _("%s: Can't find '--root'"),
+			log_get_progname());
+		exit(EXIT_FAILURE);
+	}
 
 	for (int i = 0; i < argc; i++) {
 		const char  *val;
@@ -47,7 +58,7 @@ process_root_flag(const char *short_opt, int argc, char *argv[])
 
 		if (   streq(argv[i], "--root")
 		    || val != NULL
-		    || streq(argv[i], short_opt))
+		    || streq(argv[i], ((const char []){'-', sopt, '\0'})))
 		{
 			if (NULL != newroot) {
 				fprintf (log_get_logfd(),

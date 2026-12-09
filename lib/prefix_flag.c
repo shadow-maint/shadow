@@ -1,9 +1,8 @@
-/*
- * SPDX-FileCopyrightText: 2011       , Julian Pidancet
- * SPDX-FileCopyrightText: 2011       , Nicolas François
- *
- * SPDX-License-Identifier: BSD-3-Clause
- */
+// SPDX-FileCopyrightText: 2011, Julian Pidancet
+// SPDX-FileCopyrightText: 2011, Nicolas François
+// SPDX-FileCopyrightText: 2026, Alejandro Colomar <alx@kernel.org>
+// SPDX-License-Identifier: BSD-3-Clause
+
 
 #include "config.h"
 
@@ -54,9 +53,21 @@ static FILE* fp_grent = NULL;
  * The audit, syslog, or locale files shall be open before
  */
 extern const char *
-process_prefix_flag(const char *short_opt, int argc, char *argv[])
+process_prefix_flag(int argc, char *argv[], const struct option lopts[])
 {
+	int         sopt;
 	const char *prefix = NULL;
+
+	sopt = -1;
+	for (int i = 0; lopts[i].name != NULL; i++) {
+		if (streq(lopts[i].name, "prefix"))
+			sopt = lopts[i].val;
+	}
+	if (sopt == -1) {
+		fprintf(log_get_logfd(), _("%s: Can't find '--prefix'"),
+			log_get_progname());
+		exit(EXIT_FAILURE);
+	}
 
 	for (int i = 0; i < argc; i++) {
 		const char  *val;
@@ -68,7 +79,7 @@ process_prefix_flag(const char *short_opt, int argc, char *argv[])
 
 		if (   streq(argv[i], "--prefix")
 		    || val != NULL
-		    || streq(argv[i], short_opt))
+		    || streq(argv[i], ((const char []){'-', sopt, '\0'})))
 		{
 			if (NULL != prefix) {
 				fprintf (log_get_logfd(),
