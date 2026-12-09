@@ -43,10 +43,22 @@ static void print (void);
 static bool reset_one (uid_t uid);
 static void reset (void);
 
-/*
- * Global variables
- */
+
 static const char Prog[] = "faillog";	/* Program name */
+
+		static const char           short_opts[] = "ahl:m:rR:t:u:";
+		static const struct option  long_options[] = {
+			{"all",       no_argument,       NULL, 'a'},
+			{"help",      no_argument,       NULL, 'h'},
+			{"lock-secs", required_argument, NULL, 'l'},
+			{"maximum",   required_argument, NULL, 'm'},
+			{"reset",     no_argument,       NULL, 'r'},
+			{"root",      required_argument, NULL, 'R'},
+			{"time",      required_argument, NULL, 't'},
+			{"user",      required_argument, NULL, 'u'},
+			{NULL, 0, NULL, '\0'}
+		};
+
 static FILE *fail;		/* failure file stream */
 static time_t seconds;		/* that number of days in seconds */
 static unsigned long umin;	/* if uflg and has_umin, only display users with uid >= umin */
@@ -63,6 +75,7 @@ static bool mflg = false;	/* set maximum failed login counters */
 static bool rflg = false;	/* reset the counters of login failures */
 
 static struct stat statbuf;	/* fstat buffer for file size */
+
 
 #define	NOW	time(NULL)
 
@@ -527,18 +540,7 @@ int main (int argc, char **argv)
 
 	{
 		int c;
-		static const char           short_opts[] = "ahl:m:rR:t:u:";
-		static const struct option  long_options[] = {
-			{"all",       no_argument,       NULL, 'a'},
-			{"help",      no_argument,       NULL, 'h'},
-			{"lock-secs", required_argument, NULL, 'l'},
-			{"maximum",   required_argument, NULL, 'm'},
-			{"reset",     no_argument,       NULL, 'r'},
-			{"root",      required_argument, NULL, 'R'},
-			{"time",      required_argument, NULL, 't'},
-			{"user",      required_argument, NULL, 'u'},
-			{NULL, 0, NULL, '\0'}
-		};
+
 		while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
 		{
 			switch (c) {
