@@ -193,8 +193,8 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 		{"quiet",            no_argument,       NULL, 'q'},
 		{"read-only",        no_argument,       NULL, 'r'},
 		{"root",             required_argument, NULL, 'R'},
-		{"silence-warnings", no_argument,       NULL, 'S'},
 		{"sort",             no_argument,       NULL, 's'},
+		{"silence-warnings", no_argument,       NULL, 'S'},
 		{NULL, 0, NULL, '\0'}
 	};
 
