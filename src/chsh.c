@@ -223,8 +223,8 @@ static bool shell_is_listed (const char *sh, MAYBE_UNUSED bool _1)
 static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
 	int c;
-	static const char    short_opts[] = "hR:s:";
-	static struct option long_options[] = {
+	static const char           short_opts[] = "hR:s:";
+	static const struct option  long_options[] = {
 		{"help",  no_argument,       NULL, 'h'},
 		{"root",  required_argument, NULL, 'R'},
 		{"shell", required_argument, NULL, 's'},

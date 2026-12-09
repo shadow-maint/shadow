@@ -143,8 +143,8 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
 	int c;
 	int bad_s;
-	static const char    short_opts[] = "c:ehR:s:";
-	static struct option long_options[] = {
+	static const char           short_opts[] = "c:ehR:s:";
+	static const struct option  long_options[] = {
 		{"crypt-method", required_argument, NULL, 'c'},
 		{"encrypted",    no_argument,       NULL, 'e'},
 		{"help",         no_argument,       NULL, 'h'},

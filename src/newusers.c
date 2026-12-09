@@ -599,12 +599,12 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 #ifndef USE_PAM
 	int bad_s;
 #endif
-	static const char    short_opts[] = "bhrR:"
+	static const char           short_opts[] = "bhrR:"
 #ifndef USE_PAM
-	                                           "c:s:"
+	                                                  "c:s:"
 #endif
-	                                                 "";
-	static struct option long_options[] = {
+	                                                        "";
+	static const struct option  long_options[] = {
 		{"badname",      no_argument,       NULL, 'b'},
 		{"help",         no_argument,       NULL, 'h'},
 		{"system",       no_argument,       NULL, 'r'},

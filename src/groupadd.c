@@ -396,8 +396,8 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
 	char *cp;
 	int c;
-	static const char    short_opts[] = "fg:hK:op:rR:P:U:";
-	static struct option long_options[] = {
+	static const char           short_opts[] = "fg:hK:op:rR:P:U:";
+	static const struct option  long_options[] = {
 		{"force",      no_argument,       NULL, 'f'},
 		{"gid",        required_argument, NULL, 'g'},
 		{"help",       no_argument,       NULL, 'h'},

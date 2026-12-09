@@ -217,8 +217,8 @@ static void new_fields (void)
 static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
 	int c;
-	static const char    short_opts[] = "f:h:o:r:R:uw:";
-	static struct option long_options[] = {
+	static const char           short_opts[] = "f:h:o:r:R:uw:";
+	static const struct option  long_options[] = {
 		{"full-name",  required_argument, NULL, 'f'},
 		{"home-phone", required_argument, NULL, 'h'},
 		{"other",      required_argument, NULL, 'o'},

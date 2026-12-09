@@ -1146,7 +1146,7 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 
 	{
 		int c;
-		static const char    short_opts[] =
+		static const char           short_opts[] =
 		       "b:c:d:De:f:g:G:hk:K:lmMNop:rR:P:s:u:U"
 #ifdef ENABLE_SUBIDS
 		                                              "F"
@@ -1155,7 +1155,7 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 		                                                 "Z:"
 #endif
 					                             "";
-		static struct option long_options[] = {
+		static const struct option  long_options[] = {
 			{"base-dir",       required_argument, NULL, 'b'},
 #ifdef WITH_BTRFS
 			{"btrfs-subvolume-home", no_argument, NULL, 200},

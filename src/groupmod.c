@@ -415,8 +415,8 @@ check_new_name(void)
 static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
 	int c;
-	static const char    short_opts[] = "ag:hn:op:R:P:U:";
-	static struct option long_options[] = {
+	static const char           short_opts[] = "ag:hn:op:R:P:U:";
+	static const struct option  long_options[] = {
 		{"append",     no_argument,       NULL, 'a'},
 		{"gid",        required_argument, NULL, 'g'},
 		{"help",       no_argument,       NULL, 'h'},

@@ -103,8 +103,8 @@ static void usage (int status)
 static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
 	int c;
-	static const char    short_opts[] = "hR:";
-	static struct option long_options[] = {
+	static const char           short_opts[] = "hR:";
+	static const struct option  long_options[] = {
 		{"help", no_argument,       NULL, 'h'},
 		{"root", required_argument, NULL, 'R'},
 		{NULL, 0, NULL, '\0'}
