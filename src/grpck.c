@@ -172,6 +172,7 @@ static void delete_member (char **list, const char *member)
 static void process_flags (int argc, char **argv)
 {
 	int c;
+	static const char    short_opts[] = "hqrR:sS";
 	static struct option long_options[] = {
 		{"help",             no_argument,       NULL, 'h'},
 		{"quiet",            no_argument,       NULL, 'q'},
@@ -182,11 +183,8 @@ static void process_flags (int argc, char **argv)
 		{NULL, 0, NULL, '\0'}
 	};
 
-	/*
-	 * Parse the command line arguments
-	 */
-	while ((c = getopt_long (argc, argv, "hqrR:sS",
-	                         long_options, NULL)) != -1) {
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+	{
 		switch (c) {
 		case 'h':
 			usage (E_SUCCESS);

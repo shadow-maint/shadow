@@ -614,8 +614,16 @@ static void process_flags (int argc, char **argv)
 #ifndef USE_PAM
 #if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
 	int bad_s;
-#endif				/* USE_SHA_CRYPT || USE_BCRYPT || USE_YESCRYPT */
-#endif 				/* !USE_PAM */
+#endif
+#endif
+	static const char    short_opts[] = "bhrR:"
+#ifndef USE_PAM
+	                                           "c:"
+# if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
+	                                               "s:"
+# endif
+#endif
+	                                                 "";
 	static struct option long_options[] = {
 		{"badname",      no_argument,       NULL, 'b'},
 		{"help",         no_argument,       NULL, 'h'},
@@ -630,16 +638,7 @@ static void process_flags (int argc, char **argv)
 		{NULL, 0, NULL, '\0'}
 	};
 
-	while ((c = getopt_long (argc, argv,
-				 "bhrR:"
-#ifndef USE_PAM
-	                                "c:"
-# if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
-	                                    "s:"
-# endif
-#endif
-	                                      "",
-	                         long_options, NULL)) != -1)
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
 	{
 		switch (c) {
 		case 'b':
