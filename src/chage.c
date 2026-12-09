@@ -39,20 +39,20 @@
 
 static const char Prog[] = "chage";
 
-	static const char           short_opts[] = "d:E:hiI:lm:M:R:W:";
-	static const struct option  long_options[] = {
-		{"lastday",    required_argument, NULL, 'd'},
-		{"expiredate", required_argument, NULL, 'E'},
-		{"help",       no_argument,       NULL, 'h'},
-		{"iso8601",    no_argument,       NULL, 'i'},
-		{"inactive",   required_argument, NULL, 'I'},
-		{"list",       no_argument,       NULL, 'l'},
-		{"mindays",    required_argument, NULL, 'm'},
-		{"maxdays",    required_argument, NULL, 'M'},
-		{"root",       required_argument, NULL, 'R'},
-		{"warndays",   required_argument, NULL, 'W'},
-		{NULL, 0, NULL, '\0'}
-	};
+static const char           short_opts[] = "d:E:hiI:lm:M:R:W:";
+static const struct option  long_options[] = {
+	{"lastday",    required_argument, NULL, 'd'},
+	{"expiredate", required_argument, NULL, 'E'},
+	{"help",       no_argument,       NULL, 'h'},
+	{"iso8601",    no_argument,       NULL, 'i'},
+	{"inactive",   required_argument, NULL, 'I'},
+	{"list",       no_argument,       NULL, 'l'},
+	{"mindays",    required_argument, NULL, 'm'},
+	{"maxdays",    required_argument, NULL, 'M'},
+	{"root",       required_argument, NULL, 'R'},
+	{"warndays",   required_argument, NULL, 'W'},
+	{NULL, 0, NULL, '\0'}
+};
 
 static bool
     dflg = false,		/* set last password change date */

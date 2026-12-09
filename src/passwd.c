@@ -44,25 +44,25 @@
 
 static const char Prog[] = "passwd";	/* Program name */
 
-		static const char           short_opts[] = "adehi:kln:qr:R:Suw:x:";
-		static const struct option  long_options[] = {
-			{"all",         no_argument,       NULL, 'a'},
-			{"delete",      no_argument,       NULL, 'd'},
-			{"expire",      no_argument,       NULL, 'e'},
-			{"help",        no_argument,       NULL, 'h'},
-			{"inactive",    required_argument, NULL, 'i'},
-			{"keep-tokens", no_argument,       NULL, 'k'},
-			{"lock",        no_argument,       NULL, 'l'},
-			{"mindays",     required_argument, NULL, 'n'},
-			{"quiet",       no_argument,       NULL, 'q'},
-			{"repository",  required_argument, NULL, 'r'},
-			{"root",        required_argument, NULL, 'R'},
-			{"status",      no_argument,       NULL, 'S'},
-			{"unlock",      no_argument,       NULL, 'u'},
-			{"warndays",    required_argument, NULL, 'w'},
-			{"maxdays",     required_argument, NULL, 'x'},
-			{NULL, 0, NULL, '\0'}
-		};
+static const char           short_opts[] = "adehi:kln:qr:R:Suw:x:";
+static const struct option  long_options[] = {
+	{"all",         no_argument,       NULL, 'a'},
+	{"delete",      no_argument,       NULL, 'd'},
+	{"expire",      no_argument,       NULL, 'e'},
+	{"help",        no_argument,       NULL, 'h'},
+	{"inactive",    required_argument, NULL, 'i'},
+	{"keep-tokens", no_argument,       NULL, 'k'},
+	{"lock",        no_argument,       NULL, 'l'},
+	{"mindays",     required_argument, NULL, 'n'},
+	{"quiet",       no_argument,       NULL, 'q'},
+	{"repository",  required_argument, NULL, 'r'},
+	{"root",        required_argument, NULL, 'R'},
+	{"status",      no_argument,       NULL, 'S'},
+	{"unlock",      no_argument,       NULL, 'u'},
+	{"warndays",    required_argument, NULL, 'w'},
+	{"maxdays",     required_argument, NULL, 'x'},
+	{NULL, 0, NULL, '\0'}
+};
 
 static char *name;		/* The name of user whose password is being changed */
 static char *myname;		/* The current user's name */
