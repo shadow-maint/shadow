@@ -69,6 +69,8 @@ libshadow_la_SOURCES = \
 	getdef.h \
 	getlong.c \
 	getgr_nam_gid.c \
+	getopt/getopt.c \
+	getopt/getopt.h \
 	getrange.c \
 	gettime.c \
 	getulong.c \
