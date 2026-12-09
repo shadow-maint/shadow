@@ -33,10 +33,10 @@ static void change_root (const char* newroot);
  * The audit, syslog, or locale files shall be open before
  */
 extern void
-process_root_flag(int argc, char *argv[], const struct option lopts[])
+process_root_flag(int argc, char *argv[], const char sopts[], const struct option lopts[])
 {
-	int         sopt;
-	const char *newroot = NULL;
+	int         sopt, c;
+	const char  *newroot;
 
 	sopt = shortopt(lopts, "root");
 	if (sopt == -1) {
@@ -44,37 +44,19 @@ process_root_flag(int argc, char *argv[], const struct option lopts[])
 		exit(EXIT_FAILURE);
 	}
 
-	for (int i = 0; i < argc; i++) {
-		const char  *val;
-
-		if (streq(argv[i], "--"))
-			break;
-
-		val = NULL;
-		if (   streq(argv[i], "--root")
-		    || ((strncmp (argv[i], "--root=", 7) == 0)
-			&& (val = argv[i] + 7))
-		    || streq(argv[i], ((const char []){'-', sopt, '\0'})))
-		{
+	newroot = NULL;
+	while (-1 != (c = getopt_long(argc, argv, sopts, lopts, NULL))) {
+		if (c == sopt) {
 			if (NULL != newroot) {
 				fprintf (log_get_logfd(),
 				         _("%s: multiple --root options\n"),
 				         log_get_progname());
 				exit (E_BAD_ARG);
 			}
-
-			if (val) {
-				newroot = val;
-			} else if (i + 1 == argc) {
-				fprintf (log_get_logfd(),
-				         _("%s: option '%s' requires an argument\n"),
-				         log_get_progname(), argv[i]);
-				exit (E_BAD_ARG);
-			} else {
-				newroot = argv[++ i];
-			}
+			newroot = optarg;
 		}
 	}
+	optind = 1;
 
 	if (NULL != newroot) {
 		change_root (newroot);
