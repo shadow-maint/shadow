@@ -58,6 +58,9 @@ extern const char* process_prefix_flag (const char* short_opt, int argc, char **
 	for (int i = 0; i < argc; i++) {
 		const char  *val;
 
+		if (streq(argv[i], "--"))
+			break;
+
 		val = NULL;
 		if (   streq(argv[i], "--prefix")
 		    || ((strncmp (argv[i], "--prefix=", 9) == 0)
