@@ -39,6 +39,9 @@ extern void process_root_flag (const char* short_opt, int argc, char **argv)
 	for (int i = 0; i < argc; i++) {
 		const char  *val;
 
+		if (streq(argv[i], "--"))
+			break;
+
 		val = strprefix(argv[i], "--root=");
 
 		if (   streq(argv[i], "--root")
