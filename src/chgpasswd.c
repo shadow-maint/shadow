@@ -38,22 +38,22 @@
 
 static const char Prog[] = "chgpasswd";
 
-	static const char           short_opts[] = "c:ehmR:"
+static const char           short_opts[] = "c:ehmR:"
 #if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
-	                                             "s:"
+                                             "s:"
 #endif
-	                                                 "";
-	static const struct option  long_options[] = {
-		{"crypt-method", required_argument, NULL, 'c'},
-		{"encrypted",    no_argument,       NULL, 'e'},
-		{"help",         no_argument,       NULL, 'h'},
-		{"md5",          no_argument,       NULL, 'm'},
-		{"root",         required_argument, NULL, 'R'},
+                                                 "";
+static const struct option  long_options[] = {
+	{"crypt-method", required_argument, NULL, 'c'},
+	{"encrypted",    no_argument,       NULL, 'e'},
+	{"help",         no_argument,       NULL, 'h'},
+	{"md5",          no_argument,       NULL, 'm'},
+	{"root",         required_argument, NULL, 'R'},
 #if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
-		{"sha-rounds",   required_argument, NULL, 's'},
+	{"sha-rounds",   required_argument, NULL, 's'},
 #endif				/* USE_SHA_CRYPT || USE_BCRYPT || USE_YESCRYPT */
-		{NULL, 0, NULL, '\0'}
-	};
+	{NULL, 0, NULL, '\0'}
+};
 
 static bool eflg   = false;
 static bool md5flg = false;
