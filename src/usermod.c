@@ -1032,21 +1032,21 @@ process_flags(int argc, char **argv)
 			{"del-subuids",  required_argument, NULL, 'V'},
 			{"add-subgids",  required_argument, NULL, 'w'},
 			{"del-subgids",  required_argument, NULL, 'W'},
-#endif				/* ENABLE_SUBIDS */
+#endif
 #ifdef WITH_SELINUX
 			{"selinux-user",  required_argument, NULL, 'Z'},
 			{"selinux-range", required_argument, NULL, 202},
-#endif				/* WITH_SELINUX */
+#endif
 			{NULL, 0, NULL, '\0'}
 		};
 		while ((c = getopt_long (argc, argv,
-		                         "abc:d:e:f:g:G:hl:Lmop:rR:s:u:UP:"
+		                         "abc:d:e:f:g:G:hl:Lmop:rR:P:s:u:U"
 #ifdef ENABLE_SUBIDS
 		                         "v:w:V:W:"
-#endif				/* ENABLE_SUBIDS */
+#endif
 #ifdef WITH_SELINUX
 			                 "Z:"
-#endif				/* WITH_SELINUX */
+#endif
 			                 , long_options, NULL)) != -1) {
 			switch (c) {
 			case 'a':
