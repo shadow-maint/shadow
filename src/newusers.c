@@ -620,9 +620,9 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 
 	while ((c = getopt_long (argc, argv,
 #ifndef USE_PAM
-	                         "bc:hrs:",
+	                         "bc:hrR:s:",
 #else				/* USE_PAM */
-	                         "bhr",
+	                         "bhrR:",
 #endif
 	                         long_options, NULL)) != -1) {
 		switch (c) {
@@ -640,7 +640,7 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 		case 'r':
 			rflg = true;
 			break;
-		case 'R': /* no-op, handled in process_root_flag () */
+		case 'R':  // no-op, handled in process_root_flag()
 			flags->chroot = true;
 			break;
 #ifndef USE_PAM
