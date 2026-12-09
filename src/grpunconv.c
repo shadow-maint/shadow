@@ -50,12 +50,12 @@ struct option_flags {
 
 static const char Prog[] = "grpunconv";
 
-	static const char           short_opts[] = "hR:";
-	static const struct option  long_options[] = {
-		{"help", no_argument,       NULL, 'h'},
-		{"root", required_argument, NULL, 'R'},
-		{NULL, 0, NULL, '\0'}
-	};
+static const char           short_opts[] = "hR:";
+static const struct option  long_options[] = {
+	{"help", no_argument,       NULL, 'h'},
+	{"root", required_argument, NULL, 'R'},
+	{NULL, 0, NULL, '\0'}
+};
 
 static bool gr_locked  = false;
 static bool sgr_locked = false;

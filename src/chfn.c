@@ -48,17 +48,17 @@ struct option_flags {
 
 static const char Prog[] = "chfn";
 
-	static const char           short_opts[] = "f:h:o:r:R:uw:";
-	static const struct option  long_options[] = {
-		{"full-name",  required_argument, NULL, 'f'},
-		{"home-phone", required_argument, NULL, 'h'},
-		{"other",      required_argument, NULL, 'o'},
-		{"room",       required_argument, NULL, 'r'},
-		{"root",       required_argument, NULL, 'R'},
-		{"help",       no_argument,       NULL, 'u'},
-		{"work-phone", required_argument, NULL, 'w'},
-		{NULL, 0, NULL, '\0'}
-	};
+static const char           short_opts[] = "f:h:o:r:R:uw:";
+static const struct option  long_options[] = {
+	{"full-name",  required_argument, NULL, 'f'},
+	{"home-phone", required_argument, NULL, 'h'},
+	{"other",      required_argument, NULL, 'o'},
+	{"room",       required_argument, NULL, 'r'},
+	{"root",       required_argument, NULL, 'R'},
+	{"help",       no_argument,       NULL, 'u'},
+	{"work-phone", required_argument, NULL, 'w'},
+	{NULL, 0, NULL, '\0'}
+};
 
 static char fullnm[BUFSIZ];
 static char roomno[BUFSIZ];

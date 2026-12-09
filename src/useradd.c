@@ -101,7 +101,7 @@ struct option_flags {
 
 static const char Prog[] = "useradd";
 
-		static const char           short_opts[] =
+static const char           short_opts[] =
 		       "b:c:d:De:f:g:G:hk:K:lmMNop:rR:P:s:u:U"
 #ifdef ENABLE_SUBIDS
 		                                              "F"
@@ -110,43 +110,43 @@ static const char Prog[] = "useradd";
 		                                                 "Z:"
 #endif
 					                             "";
-		static const struct option  long_options[] = {
-			{"base-dir",       required_argument, NULL, 'b'},
+static const struct option  long_options[] = {
+	{"base-dir",       required_argument, NULL, 'b'},
 #ifdef WITH_BTRFS
-			{"btrfs-subvolume-home", no_argument, NULL, 200},
+	{"btrfs-subvolume-home", no_argument, NULL, 200},
 #endif
-			{"badname",        no_argument,       NULL, 201},
-			{"comment",        required_argument, NULL, 'c'},
-			{"home-dir",       required_argument, NULL, 'd'},
-			{"defaults",       no_argument,       NULL, 'D'},
-			{"expiredate",     required_argument, NULL, 'e'},
-			{"inactive",       required_argument, NULL, 'f'},
+	{"badname",        no_argument,       NULL, 201},
+	{"comment",        required_argument, NULL, 'c'},
+	{"home-dir",       required_argument, NULL, 'd'},
+	{"defaults",       no_argument,       NULL, 'D'},
+	{"expiredate",     required_argument, NULL, 'e'},
+	{"inactive",       required_argument, NULL, 'f'},
 #ifdef ENABLE_SUBIDS
-			{"add-subids-for-system", no_argument,NULL, 'F'},
+	{"add-subids-for-system", no_argument,NULL, 'F'},
 #endif
-			{"gid",            required_argument, NULL, 'g'},
-			{"groups",         required_argument, NULL, 'G'},
-			{"help",           no_argument,       NULL, 'h'},
-			{"skel",           required_argument, NULL, 'k'},
-			{"key",            required_argument, NULL, 'K'},
-			{"no-log-init",    no_argument,       NULL, 'l'},
-			{"create-home",    no_argument,       NULL, 'm'},
-			{"no-create-home", no_argument,       NULL, 'M'},
-			{"no-user-group",  no_argument,       NULL, 'N'},
-			{"non-unique",     no_argument,       NULL, 'o'},
-			{"password",       required_argument, NULL, 'p'},
-			{"system",         no_argument,       NULL, 'r'},
-			{"root",           required_argument, NULL, 'R'},
-			{"prefix",         required_argument, NULL, 'P'},
-			{"shell",          required_argument, NULL, 's'},
-			{"uid",            required_argument, NULL, 'u'},
-			{"user-group",     no_argument,       NULL, 'U'},
+	{"gid",            required_argument, NULL, 'g'},
+	{"groups",         required_argument, NULL, 'G'},
+	{"help",           no_argument,       NULL, 'h'},
+	{"skel",           required_argument, NULL, 'k'},
+	{"key",            required_argument, NULL, 'K'},
+	{"no-log-init",    no_argument,       NULL, 'l'},
+	{"create-home",    no_argument,       NULL, 'm'},
+	{"no-create-home", no_argument,       NULL, 'M'},
+	{"no-user-group",  no_argument,       NULL, 'N'},
+	{"non-unique",     no_argument,       NULL, 'o'},
+	{"password",       required_argument, NULL, 'p'},
+	{"system",         no_argument,       NULL, 'r'},
+	{"root",           required_argument, NULL, 'R'},
+	{"prefix",         required_argument, NULL, 'P'},
+	{"shell",          required_argument, NULL, 's'},
+	{"uid",            required_argument, NULL, 'u'},
+	{"user-group",     no_argument,       NULL, 'U'},
 #ifdef WITH_SELINUX
-			{"selinux-user",   required_argument, NULL, 'Z'},
-			{"selinux-range",  required_argument, NULL, 202},
+	{"selinux-user",   required_argument, NULL, 'Z'},
+	{"selinux-range",  required_argument, NULL, 202},
 #endif
-			{NULL, 0, NULL, '\0'}
-		};
+	{NULL, 0, NULL, '\0'}
+};
 
 /*
  * These defaults are used if there is no defaults file.

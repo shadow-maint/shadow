@@ -39,14 +39,14 @@ struct option_flags {
 
 static const char Prog[] = "groupdel";
 
-	static const char           short_opts[] = "hfR:P:";
-	static const struct option  long_options[] = {
-		{"help", no_argument,       NULL, 'h'},
-		{"force", no_argument,      NULL, 'f'},
-		{"root", required_argument, NULL, 'R'},
-		{"prefix", required_argument, NULL, 'P'},
-		{NULL, 0, NULL, '\0'}
-	};
+static const char           short_opts[] = "hfR:P:";
+static const struct option  long_options[] = {
+	{"help", no_argument,       NULL, 'h'},
+	{"force", no_argument,      NULL, 'f'},
+	{"root", required_argument, NULL, 'R'},
+	{"prefix", required_argument, NULL, 'P'},
+	{NULL, 0, NULL, '\0'}
+};
 
 static char *group_name;
 static gid_t group_id = -1;

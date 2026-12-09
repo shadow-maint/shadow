@@ -69,22 +69,22 @@ struct option_flags {
 
 static const char Prog[] = "newusers";
 
-	static const char           short_opts[] = "bhrR:"
+static const char           short_opts[] = "bhrR:"
 #ifndef USE_PAM
-	                                                  "c:s:"
+                                                  "c:s:"
 #endif
-	                                                        "";
-	static const struct option  long_options[] = {
-		{"badname",      no_argument,       NULL, 'b'},
-		{"help",         no_argument,       NULL, 'h'},
-		{"system",       no_argument,       NULL, 'r'},
-		{"root",         required_argument, NULL, 'R'},
+                                                        "";
+static const struct option  long_options[] = {
+	{"badname",      no_argument,       NULL, 'b'},
+	{"help",         no_argument,       NULL, 'h'},
+	{"system",       no_argument,       NULL, 'r'},
+	{"root",         required_argument, NULL, 'R'},
 #ifndef USE_PAM
-		{"crypt-method", required_argument, NULL, 'c'},
-		{"sha-rounds",   required_argument, NULL, 's'},
+	{"crypt-method", required_argument, NULL, 'c'},
+	{"sha-rounds",   required_argument, NULL, 's'},
 #endif
-		{NULL, 0, NULL, '\0'}
-	};
+	{NULL, 0, NULL, '\0'}
+};
 
 static bool bflg = false;
 static bool rflg = false;	/* create a system account */
