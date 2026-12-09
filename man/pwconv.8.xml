@@ -55,24 +55,28 @@
       <arg choice='opt'>
         <replaceable>options</replaceable>
       </arg>
+      <arg choice='opt'>--</arg>
     </cmdsynopsis>
     <cmdsynopsis>
       <command>pwunconv</command>
       <arg choice='opt'>
         <replaceable>options</replaceable>
       </arg>
+      <arg choice='opt'>--</arg>
     </cmdsynopsis>
     <cmdsynopsis>
       <command>grpconv</command>
       <arg choice='opt'>
         <replaceable>options</replaceable>
       </arg>
+      <arg choice='opt'>--</arg>
     </cmdsynopsis>
     <cmdsynopsis>
       <command>grpunconv</command>
       <arg choice='opt'>
         <replaceable>options</replaceable>
       </arg>
+      <arg choice='opt'>--</arg>
     </cmdsynopsis>
   </refsynopsisdiv>
 

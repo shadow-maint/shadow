@@ -51,6 +51,7 @@
     <cmdsynopsis>
       <command>pwck</command>
       <arg choice='opt'>options</arg>
+      <arg choice='opt'>--</arg>
       <arg choice='opt'>
 	<arg choice='plain'>
 	  <replaceable>PASSWORDFILE</replaceable>

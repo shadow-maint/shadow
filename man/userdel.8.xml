@@ -50,6 +50,7 @@
     <cmdsynopsis>
       <command>userdel</command>
       <arg choice='opt'>options</arg>
+      <arg choice='opt'>--</arg>
       <arg choice='plain'>
 	<replaceable>LOGIN</replaceable>
       </arg>
