@@ -70,10 +70,25 @@
 #define E_SUB_GID_UPDATE 18	/* can't update the subordinate gid file */
 #endif				/* ENABLE_SUBIDS */
 
-/*
- * Global variables
- */
+
 static const char Prog[] = "userdel";
+
+		static const char           short_opts[] = "fhrR:P:"
+#ifdef WITH_SELINUX
+		                                                    "Z"
+#endif
+		                                                       "";
+		static const struct option  long_options[] = {
+			{"force",        no_argument,       NULL, 'f'},
+			{"help",         no_argument,       NULL, 'h'},
+			{"remove",       no_argument,       NULL, 'r'},
+			{"root",         required_argument, NULL, 'R'},
+			{"prefix",       required_argument, NULL, 'P'},
+#ifdef WITH_SELINUX
+			{"selinux-user", no_argument,       NULL, 'Z'},
+#endif
+			{NULL, 0, NULL, '\0'}
+		};
 
 static char *user_name;
 static uid_t user_id;
@@ -105,7 +120,7 @@ static bool sub_gid_locked = false;
 
 static const char* prefix = "";
 
-/* local function prototypes */
+
 static void usage (int status);
 static void update_groups (void);
 static void remove_usergroup (void);
@@ -919,22 +934,6 @@ int main (int argc, char **argv)
 
 	{
 		int c;
-		static const char           short_opts[] = "fhrR:P:"
-#ifdef WITH_SELINUX
-		                                                    "Z"
-#endif
-		                                                       "";
-		static const struct option  long_options[] = {
-			{"force",        no_argument,       NULL, 'f'},
-			{"help",         no_argument,       NULL, 'h'},
-			{"remove",       no_argument,       NULL, 'r'},
-			{"root",         required_argument, NULL, 'R'},
-			{"prefix",       required_argument, NULL, 'P'},
-#ifdef WITH_SELINUX
-			{"selinux-user", no_argument,       NULL, 'Z'},
-#endif
-			{NULL, 0, NULL, '\0'}
-		};
 
 		while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
 		{
