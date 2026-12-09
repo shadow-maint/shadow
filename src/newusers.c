@@ -615,7 +615,7 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 
 	while ((c = getopt_long (argc, argv,
 #ifndef USE_PAM
-	                         "c:bhrs:",
+	                         "bc:hrs:",
 #else				/* USE_PAM */
 	                         "bhr",
 #endif
