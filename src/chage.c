@@ -332,8 +332,8 @@ static void list_fields (void)
 static void process_flags (int argc, char **argv)
 {
 	int c;
-	static const char    short_opts[] = "d:E:hiI:lm:M:R:W:";
-	static struct option long_options[] = {
+	static const char           short_opts[] = "d:E:hiI:lm:M:R:W:";
+	static const struct option  long_options[] = {
 		{"lastday",    required_argument, NULL, 'd'},
 		{"expiredate", required_argument, NULL, 'E'},
 		{"help",       no_argument,       NULL, 'h'},
