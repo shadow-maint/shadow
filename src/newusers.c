@@ -638,15 +638,15 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 	int bad_s;
 #endif
 #endif
-	static const char    short_opts[] = "bhrR:"
+	static const char           short_opts[] = "bhrR:"
 #ifndef USE_PAM
-	                                           "c:"
+	                                                  "c:"
 # if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
-	                                               "s:"
+	                                                      "s:"
 # endif
 #endif
-	                                                 "";
-	static struct option long_options[] = {
+	                                                        "";
+	static const struct option  long_options[] = {
 		{"badname",      no_argument,       NULL, 'b'},
 		{"help",         no_argument,       NULL, 'h'},
 		{"system",       no_argument,       NULL, 'r'},

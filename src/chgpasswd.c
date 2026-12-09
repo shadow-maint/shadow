@@ -163,12 +163,12 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 #if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
 	int bad_s;
 #endif
-	static const char    short_opts[] = "c:ehmR:"
+	static const char           short_opts[] = "c:ehmR:"
 #if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
 	                                             "s:"
 #endif
 	                                                 "";
-	static struct option long_options[] = {
+	static const struct option  long_options[] = {
 		{"crypt-method", required_argument, NULL, 'c'},
 		{"encrypted",    no_argument,       NULL, 'e'},
 		{"help",         no_argument,       NULL, 'h'},
