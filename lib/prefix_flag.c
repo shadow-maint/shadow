@@ -28,6 +28,7 @@
 #include "subordinateio.h"
 #endif				/* ENABLE_SUBIDS */
 #include "getdef.h"
+#include "getopt/getopt.h"
 #include "shadow/gshadow/gshadow.h"
 #include "shadowlog.h"
 #include "string/sprintf/aprintf.h"
@@ -62,14 +63,9 @@ process_prefix_flag(int argc, char *argv[], const struct option lopts[])
 	int         sopt;
 	const char *prefix = NULL;
 
-	sopt = -1;
-	for (int i = 0; lopts[i].name != NULL; i++) {
-		if (streq(lopts[i].name, "prefix"))
-			sopt = lopts[i].val;
-	}
+	sopt = shortopt(lopts, "prefix");
 	if (sopt == -1) {
-		fprintf(log_get_logfd(), _("%s: Can't find '--prefix'"),
-			log_get_progname());
+		fprintf(log_get_logfd(), "%s: shortopt: ENOENT\n", log_get_progname());
 		exit(EXIT_FAILURE);
 	}
 
