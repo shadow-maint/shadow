@@ -188,8 +188,8 @@ static void delete_member (char **list, const char *member)
 static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
 	int c;
-	static const char    short_opts[] = "hqrR:sS";
-	static struct option long_options[] = {
+	static const char           short_opts[] = "hqrR:sS";
+	static const struct option  long_options[] = {
 		{"help",             no_argument,       NULL, 'h'},
 		{"quiet",            no_argument,       NULL, 'q'},
 		{"read-only",        no_argument,       NULL, 'r'},

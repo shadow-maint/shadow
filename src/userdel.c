@@ -886,12 +886,12 @@ int main (int argc, char **argv)
 
 	{
 		int c;
-		static const char    short_opts[] = "fhrR:P:"
+		static const char           short_opts[] = "fhrR:P:"
 #ifdef WITH_SELINUX
-		                                             "Z"
+		                                                    "Z"
 #endif
-		                                                "";
-		static struct option long_options[] = {
+		                                                       "";
+		static const struct option  long_options[] = {
 			{"force",        no_argument,       NULL, 'f'},
 			{"help",         no_argument,       NULL, 'h'},
 			{"remove",       no_argument,       NULL, 'r'},
