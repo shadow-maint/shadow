@@ -326,7 +326,7 @@ extern void do_pam_passwd (const char *user, bool silent, bool change_expired);
 extern bool isttytime (const char *, const char *, time_t);
 
 /* prefix_flag.c */
-extern const char *process_prefix_flag(int argc, char *argv[], const struct option lopts[]);
+extern const char *process_prefix_flag(int argc, char *argv[], const char sopts[], const struct option lopts[]);
 extern struct group *prefix_getgrnam(const char *name);
 extern struct group *prefix_getgrgid(gid_t gid);
 extern struct passwd *prefix_getpwuid(uid_t uid);
@@ -377,7 +377,7 @@ extern int do_rlogin (const char *remote_host, char *name, size_t namelen,
                       char *term, size_t termlen);
 
 /* root_flag.c */
-extern void process_root_flag(int argc, char *argv[], const struct option lopts[]);
+extern void process_root_flag(int argc, char *argv[], const char sopts[], const struct option lopts[]);
 
 /* salt.c */
 extern /*@observer@*/const char *crypt_make_salt (/*@null@*//*@observer@*/const char *meth, /*@null@*/void *arg);
