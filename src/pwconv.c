@@ -69,12 +69,12 @@
 
 static const char Prog[] = "pwconv";
 
-	static const char           short_opts[] = "hR:";
-	static const struct option  long_options[] = {
-		{"help", no_argument,       NULL, 'h'},
-		{"root", required_argument, NULL, 'R'},
-		{NULL, 0, NULL, '\0'}
-	};
+static const char           short_opts[] = "hR:";
+static const struct option  long_options[] = {
+	{"help", no_argument,       NULL, 'h'},
+	{"root", required_argument, NULL, 'R'},
+	{NULL, 0, NULL, '\0'}
+};
 
 static bool spw_locked = false;
 static bool pw_locked = false;
