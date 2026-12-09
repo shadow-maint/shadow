@@ -348,6 +348,7 @@ static void process_flags (int argc, char **argv)
 		{"lastday",    required_argument, NULL, 'd'},
 		{"expiredate", required_argument, NULL, 'E'},
 		{"help",       no_argument,       NULL, 'h'},
+		{"iso8601",    no_argument,       NULL, 'i'},
 		{"inactive",   required_argument, NULL, 'I'},
 		{"list",       no_argument,       NULL, 'l'},
 		{"mindays",    required_argument, NULL, 'm'},
@@ -355,7 +356,6 @@ static void process_flags (int argc, char **argv)
 		{"root",       required_argument, NULL, 'R'},
 		{"prefix",     required_argument, NULL, 'P'},
 		{"warndays",   required_argument, NULL, 'W'},
-		{"iso8601",    no_argument,       NULL, 'i'},
 		{NULL, 0, NULL, '\0'}
 	};
 
