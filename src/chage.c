@@ -45,10 +45,23 @@ struct option_flags {
 	bool prefix;
 };
 
-/*
- * Global variables
- */
+
 static const char Prog[] = "chage";
+
+	static const char           short_opts[] = "d:E:hiI:lM:R:P:W:";
+	static const struct option  long_options[] = {
+		{"lastday",    required_argument, NULL, 'd'},
+		{"expiredate", required_argument, NULL, 'E'},
+		{"help",       no_argument,       NULL, 'h'},
+		{"iso8601",    no_argument,       NULL, 'i'},
+		{"inactive",   required_argument, NULL, 'I'},
+		{"list",       no_argument,       NULL, 'l'},
+		{"maxdays",    required_argument, NULL, 'M'},
+		{"root",       required_argument, NULL, 'R'},
+		{"prefix",     required_argument, NULL, 'P'},
+		{"warndays",   required_argument, NULL, 'W'},
+		{NULL, 0, NULL, '\0'}
+	};
 
 static bool
     dflg = false,		/* set last password change date */
@@ -74,7 +87,7 @@ static long warndays;
 static long inactdays;
 static long expdate;
 
-/* local function prototypes */
+
 NORETURN static void usage (int status);
 static int new_fields (void);
 static void print_day_as_date (long day);
@@ -323,20 +336,6 @@ static void list_fields (void)
 static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
 	int c;
-	static const char           short_opts[] = "d:E:hiI:lM:R:P:W:";
-	static const struct option  long_options[] = {
-		{"lastday",    required_argument, NULL, 'd'},
-		{"expiredate", required_argument, NULL, 'E'},
-		{"help",       no_argument,       NULL, 'h'},
-		{"iso8601",    no_argument,       NULL, 'i'},
-		{"inactive",   required_argument, NULL, 'I'},
-		{"list",       no_argument,       NULL, 'l'},
-		{"maxdays",    required_argument, NULL, 'M'},
-		{"root",       required_argument, NULL, 'R'},
-		{"prefix",     required_argument, NULL, 'P'},
-		{"warndays",   required_argument, NULL, 'W'},
-		{NULL, 0, NULL, '\0'}
-	};
 
 	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
 	{
