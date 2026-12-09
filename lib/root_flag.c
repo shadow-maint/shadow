@@ -32,7 +32,8 @@ static void change_root (const char* newroot);
  *
  * The audit, syslog, or locale files shall be open before
  */
-extern void process_root_flag (const char* short_opt, int argc, char **argv)
+extern void
+process_root_flag(const char *short_opt, int argc, char *argv[])
 {
 	const char *newroot = NULL;
 

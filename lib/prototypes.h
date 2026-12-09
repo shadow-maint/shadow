@@ -303,7 +303,7 @@ extern void do_pam_passwd (const char *user, bool silent, bool change_expired);
 extern bool isttytime (const char *, const char *, time_t);
 
 /* prefix_flag.c */
-extern const char* process_prefix_flag (const char* short_opt, int argc, char **argv);
+extern const char *process_prefix_flag(const char *short_opt, int argc, char *argv[]);
 extern struct group *prefix_getgrnam(const char *name);
 extern struct group *prefix_getgrgid(gid_t gid);
 extern struct passwd *prefix_getpwuid(uid_t uid);
@@ -350,7 +350,7 @@ unsigned long csrand_interval (unsigned long min, unsigned long max);
 extern int remove_tree (const char *root, bool remove_root);
 
 /* root_flag.c */
-extern void process_root_flag (const char* short_opt, int argc, char **argv);
+extern void process_root_flag(const char *short_opt, int argc, char *argv[]);
 
 /* salt.c */
 extern /*@observer@*/const char *crypt_make_salt(/*@null@*//*@observer@*/const char *method, /*@null@*/const long *arg);
