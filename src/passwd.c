@@ -759,8 +759,8 @@ int main (int argc, char **argv)
 
 	{
 		int c;
-		static const char    short_opts[] = "adehi:kln:qr:R:P:Suw:x:s";
-		static struct option long_options[] = {
+		static const char           short_opts[] = "adehi:kln:qr:R:P:Suw:x:s";
+		static const struct option  long_options[] = {
 			{"all",         no_argument,       NULL, 'a'},
 			{"delete",      no_argument,       NULL, 'd'},
 			{"expire",      no_argument,       NULL, 'e'},

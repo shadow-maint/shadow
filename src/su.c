@@ -811,8 +811,8 @@ static void save_caller_context (char **argv)
 static void process_flags (int argc, char **argv)
 {
 	int c;
-	static const char    short_opts[] = "c:hlmps:";
-	static struct option long_options[] = {
+	static const char           short_opts[] = "c:hlmps:";
+	static const struct option  long_options[] = {
 		{"command",              required_argument, NULL, 'c'},
 		{"help",                 no_argument,       NULL, 'h'},
 		{"login",                no_argument,       NULL, 'l'},
