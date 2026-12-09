@@ -820,7 +820,7 @@ int main (int argc, char **argv)
 	(void) bindtextdomain (PACKAGE, LOCALEDIR);
 	(void) textdomain (PACKAGE);
 
-	process_root_flag(argc, argv, long_options);
+	process_root_flag(argc, argv, short_opts, long_options);
 
 	OPENLOG (Prog);
 
