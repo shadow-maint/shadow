@@ -53,10 +53,19 @@ struct option_flags {
 	bool chroot;
 };
 
-/*
- * Global variables
- */
+
 static const char Prog[] = "pwck";
+
+	static const char           short_opts[] = "behqrR:s";
+	static const struct option  long_options[] = {
+		{"badname",   no_argument,       NULL, 'b'},
+		{"help",      no_argument,       NULL, 'h'},
+		{"quiet",     no_argument,       NULL, 'q'},
+		{"read-only", no_argument,       NULL, 'r'},
+		{"root",      required_argument, NULL, 'R'},
+		{"sort",      no_argument,       NULL, 's'},
+		{NULL, 0, NULL, '\0'}
+	};
 
 static bool use_system_pw_file = true;
 static bool use_system_spw_file = true;
@@ -74,7 +83,7 @@ static bool read_only = false;
 static bool sort_mode = false;
 static bool quiet = false;		/* don't report warnings, only errors */
 
-/* local function prototypes */
+
 static void fail_exit (int code, bool process_selinux);
 NORETURN static void usage (int status);
 static void process_flags (int argc, char **argv, struct option_flags *flags);
@@ -162,16 +171,6 @@ usage (int status)
 static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
 	int c;
-	static const char           short_opts[] = "behqrR:s";
-	static const struct option  long_options[] = {
-		{"badname",   no_argument,       NULL, 'b'},
-		{"help",      no_argument,       NULL, 'h'},
-		{"quiet",     no_argument,       NULL, 'q'},
-		{"read-only", no_argument,       NULL, 'r'},
-		{"root",      required_argument, NULL, 'R'},
-		{"sort",      no_argument,       NULL, 's'},
-		{NULL, 0, NULL, '\0'}
-	};
 
 	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
 	{

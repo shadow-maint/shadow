@@ -52,19 +52,24 @@ struct option_flags {
 	bool chroot;
 };
 
-/*
- * Global variables
- */
+
 static const char Prog[] = "chsh";	/* Program name */
+
+	static const char           short_opts[] = "hR:s:";
+	static const struct option  long_options[] = {
+		{"help",  no_argument,       NULL, 'h'},
+		{"root",  required_argument, NULL, 'R'},
+		{"shell", required_argument, NULL, 's'},
+		{NULL, 0, NULL, '\0'}
+	};
+
 static bool amroot;		/* Real UID is root */
 static char loginsh[BUFSIZ];	/* Name of new login shell */
 /* command line options */
 static bool sflg = false;	/* -s - set shell from command line  */
 static bool pw_locked = false;
 
-/* external identifiers */
 
-/* local function prototypes */
 NORETURN static void fail_exit (int code, bool process_selinux);
 NORETURN static void usage (int status);
 static void new_fields (void);
@@ -223,13 +228,6 @@ static bool shell_is_listed (const char *sh, MAYBE_UNUSED bool _1)
 static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
 	int c;
-	static const char           short_opts[] = "hR:s:";
-	static const struct option  long_options[] = {
-		{"help",  no_argument,       NULL, 'h'},
-		{"root",  required_argument, NULL, 'R'},
-		{"shell", required_argument, NULL, 's'},
-		{NULL, 0, NULL, '\0'}
-	};
 
 	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
 	{

@@ -68,10 +68,18 @@
 #include "string/strdup/strdup.h"
 
 
-/*
- * Global variables
- */
 static const char Prog[] = "su";
+
+	static const char           short_opts[] = "c:hlmps:";
+	static const struct option  long_options[] = {
+		{"command",              required_argument, NULL, 'c'},
+		{"help",                 no_argument,       NULL, 'h'},
+		{"login",                no_argument,       NULL, 'l'},
+		{"preserve-environment", no_argument,       NULL, 'p'},
+		{"shell",                required_argument, NULL, 's'},
+		{NULL, 0, NULL, '\0'}
+	};
+
 static /*@observer@*/const char *caller_tty = NULL;	/* Name of tty SU is run from */
 static bool caller_is_root = false;
 static uid_t caller_uid;
@@ -100,9 +108,6 @@ static volatile sig_atomic_t caught = 0;
 static volatile sig_atomic_t timeout = 0;
 #endif
 
-/*
- * External identifiers
- */
 
 extern char **newenvp; /* lib/env.c */
 extern size_t newenvc; /* lib/env.c */
@@ -796,15 +801,6 @@ save_caller_context(void)
 static void process_flags (int argc, char **argv)
 {
 	int c;
-	static const char           short_opts[] = "c:hlmps:";
-	static const struct option  long_options[] = {
-		{"command",              required_argument, NULL, 'c'},
-		{"help",                 no_argument,       NULL, 'h'},
-		{"login",                no_argument,       NULL, 'l'},
-		{"preserve-environment", no_argument,       NULL, 'p'},
-		{"shell",                required_argument, NULL, 's'},
-		{NULL, 0, NULL, '\0'}
-	};
 
 	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
 	{

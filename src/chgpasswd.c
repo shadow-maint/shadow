@@ -43,10 +43,19 @@ struct option_flags {
 	bool chroot;
 };
 
-/*
- * Global variables
- */
+
 static const char Prog[] = "chgpasswd";
+
+	static const char           short_opts[] = "c:ehR:s:";
+	static const struct option  long_options[] = {
+		{"crypt-method", required_argument, NULL, 'c'},
+		{"encrypted",    no_argument,       NULL, 'e'},
+		{"help",         no_argument,       NULL, 'h'},
+		{"root",         required_argument, NULL, 'R'},
+		{"sha-rounds",   required_argument, NULL, 's'},
+		{NULL, 0, NULL, '\0'}
+	};
+
 static bool eflg   = false;
 static bool sflg   = false;
 
@@ -66,7 +75,7 @@ static bool sgr_locked = false;
 #endif
 static bool gr_locked = false;
 
-/* local function prototypes */
+
 NORETURN static void fail_exit (int code, bool process_selinux);
 NORETURN static void usage (int status);
 static void process_flags (int argc, char **argv, struct option_flags *flags);
@@ -143,15 +152,6 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
 	int c;
 	int bad_s;
-	static const char           short_opts[] = "c:ehR:s:";
-	static const struct option  long_options[] = {
-		{"crypt-method", required_argument, NULL, 'c'},
-		{"encrypted",    no_argument,       NULL, 'e'},
-		{"help",         no_argument,       NULL, 'h'},
-		{"root",         required_argument, NULL, 'R'},
-		{"sha-rounds",   required_argument, NULL, 's'},
-		{NULL, 0, NULL, '\0'}
-	};
 
 	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
 	{
