@@ -299,8 +299,8 @@ static void group_busy (gid_t gid)
 static void process_flags (int argc, char **argv)
 {
 	int c;
-	static const char    short_opts[] = "hfR:P:";
-	static struct option long_options[] = {
+	static const char           short_opts[] = "hfR:P:";
+	static const struct option  long_options[] = {
 		{"help", no_argument,       NULL, 'h'},
 		{"force", no_argument,      NULL, 'f'},
 		{"root", required_argument, NULL, 'R'},

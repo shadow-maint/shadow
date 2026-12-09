@@ -1000,7 +1000,7 @@ process_flags(int argc, char **argv)
 
 	{
 		int c;
-		static const char    short_opts[] =
+		static const char           short_opts[] =
 		    "abc:d:e:f:g:G:hl:Lmop:rR:P:s:u:U"
 #ifdef ENABLE_SUBIDS
 		                                      "v:V:w:W:"
@@ -1009,7 +1009,7 @@ process_flags(int argc, char **argv)
 			                                         "Z:"
 #endif
 		                                                     "";
-		static struct option long_options[] = {
+		static const struct option  long_options[] = {
 			{"append",       no_argument,       NULL, 'a'},
 			{"badname",      no_argument,       NULL, 'b'},
 			{"badnames",     no_argument,       NULL, 'b'},
