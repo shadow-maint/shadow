@@ -47,6 +47,7 @@ MAYBE_UNUSED static char *def_conf_file = NULL;
 static FILE* fp_pwent = NULL;
 static FILE* fp_grent = NULL;
 
+
 /*
  * process_prefix_flag - prefix all paths if given the --prefix option
  *
@@ -56,7 +57,8 @@ static FILE* fp_grent = NULL;
  *
  * The audit, syslog, or locale files shall be open before
  */
-extern const char* process_prefix_flag (const char* short_opt, int argc, char **argv)
+extern const char *
+process_prefix_flag(const char *short_opt, int argc, char *argv[])
 {
 	const char *prefix = NULL;
 
@@ -91,8 +93,6 @@ extern const char* process_prefix_flag (const char* short_opt, int argc, char **
 			}
 		}
 	}
-
-
 
 	if (prefix != NULL) {
 		/* Drop privileges */
