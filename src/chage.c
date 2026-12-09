@@ -342,10 +342,8 @@ static void list_fields (void)
  */
 static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
-	/*
-	 * Parse the command line options.
-	 */
 	int c;
+	static const char    short_opts[] = "d:E:hiI:lm:M:R:P:W:";
 	static struct option long_options[] = {
 		{"lastday",    required_argument, NULL, 'd'},
 		{"expiredate", required_argument, NULL, 'E'},
@@ -361,8 +359,8 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 		{NULL, 0, NULL, '\0'}
 	};
 
-	while ((c = getopt_long (argc, argv, "d:E:hiI:lm:M:R:P:W:",
-	                         long_options, NULL)) != -1) {
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+	{
 		switch (c) {
 		case 'd':
 			dflg = true;
