@@ -55,10 +55,19 @@ struct option_flags {
 	bool chroot;
 };
 
-/*
- * Global variables
- */
+
 static const char Prog[] = "grpck";
+
+	static const char           short_opts[] = "hqrR:sS";
+	static const struct option  long_options[] = {
+		{"help",             no_argument,       NULL, 'h'},
+		{"quiet",            no_argument,       NULL, 'q'},
+		{"read-only",        no_argument,       NULL, 'r'},
+		{"root",             required_argument, NULL, 'R'},
+		{"sort",             no_argument,       NULL, 's'},
+		{"silence-warnings", no_argument,       NULL, 'S'},
+		{NULL, 0, NULL, '\0'}
+	};
 
 static const char *grp_file = GROUP_FILE;
 static bool use_system_grp_file = true;
@@ -75,7 +84,7 @@ static bool read_only = false;
 static bool sort_mode = false;
 static bool silence_warnings = false;
 
-/* local function prototypes */
+
 static void fail_exit (int status, bool process_selinux);
 NORETURN static void usage (int status);
 static void delete_member (char **, const char *);
@@ -188,16 +197,6 @@ static void delete_member (char **list, const char *member)
 static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
 	int c;
-	static const char           short_opts[] = "hqrR:sS";
-	static const struct option  long_options[] = {
-		{"help",             no_argument,       NULL, 'h'},
-		{"quiet",            no_argument,       NULL, 'q'},
-		{"read-only",        no_argument,       NULL, 'r'},
-		{"root",             required_argument, NULL, 'R'},
-		{"sort",             no_argument,       NULL, 's'},
-		{"silence-warnings", no_argument,       NULL, 'S'},
-		{NULL, 0, NULL, '\0'}
-	};
 
 	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
 	{

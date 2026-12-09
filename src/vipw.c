@@ -55,10 +55,26 @@
 	"You may need to modify %s for consistency.\n"\
 	"Please use the command '%s' to do so.\n")
 
-/*
- * Global variables
- */
+
 static const char *Prog;
+
+		static const char           short_opts[] = "ghpqR:s"
+#ifdef WITH_TCB
+		                                                    "u:"
+#endif
+		                                                        "";
+		static const struct option  long_options[] = {
+			{"group",  no_argument,       NULL, 'g'},
+			{"help",   no_argument,       NULL, 'h'},
+			{"passwd", no_argument,       NULL, 'p'},
+			{"quiet",  no_argument,       NULL, 'q'},
+			{"root",   required_argument, NULL, 'R'},
+			{"shadow", no_argument,       NULL, 's'},
+#ifdef WITH_TCB
+			{"user",   required_argument, NULL, 'u'},
+#endif
+			{NULL, 0, NULL, '\0'}
+		};
 
 static const char *filename, *fileeditname;
 static bool filelocked = false;
@@ -71,7 +87,7 @@ static bool tcb_mode = false;
 #define SHADOWTCB_SCRATCHDIR ":tmp"
 #endif				/* WITH_TCB */
 
-/* local function prototypes */
+
 static void usage (int status);
 static int create_backup_file (FILE *, char *, struct stat *);
 static void vipwexit (const char *msg, int syserr, int ret);
@@ -489,23 +505,6 @@ int main (int argc, char **argv)
 
 	{
 		int c;
-		static const char           short_opts[] = "ghpqR:s"
-#ifdef WITH_TCB
-		                                                    "u:"
-#endif
-		                                                        "";
-		static const struct option  long_options[] = {
-			{"group",  no_argument,       NULL, 'g'},
-			{"help",   no_argument,       NULL, 'h'},
-			{"passwd", no_argument,       NULL, 'p'},
-			{"quiet",  no_argument,       NULL, 'q'},
-			{"root",   required_argument, NULL, 'R'},
-			{"shadow", no_argument,       NULL, 's'},
-#ifdef WITH_TCB
-			{"user",   required_argument, NULL, 'u'},
-#endif
-			{NULL, 0, NULL, '\0'}
-		};
 
 		while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
 		{

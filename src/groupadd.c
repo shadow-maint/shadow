@@ -59,10 +59,23 @@ struct option_flags {
 	bool prefix;
 };
 
-/*
- * Global variables
- */
+
 static const char Prog[] = "groupadd";
+
+	static const char           short_opts[] = "fg:hK:op:rR:P:U:";
+	static const struct option  long_options[] = {
+		{"force",      no_argument,       NULL, 'f'},
+		{"gid",        required_argument, NULL, 'g'},
+		{"help",       no_argument,       NULL, 'h'},
+		{"key",        required_argument, NULL, 'K'},
+		{"non-unique", no_argument,       NULL, 'o'},
+		{"password",   required_argument, NULL, 'p'},
+		{"system",     no_argument,       NULL, 'r'},
+		{"root",       required_argument, NULL, 'R'},
+		{"prefix",     required_argument, NULL, 'P'},
+		{"users",      required_argument, NULL, 'U'},
+		{NULL, 0, NULL, '\0'}
+	};
 
 static /*@null@*/char *group_name;
 static gid_t group_id;
@@ -80,7 +93,7 @@ static bool pflg = false;	/* new encrypted password */
 static bool is_shadow_grp;
 #endif
 
-/* local function prototypes */
+
 NORETURN static void usage (int status);
 static void new_grent (struct group *grent);
 
@@ -396,20 +409,6 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
 	char *cp;
 	int c;
-	static const char           short_opts[] = "fg:hK:op:rR:P:U:";
-	static const struct option  long_options[] = {
-		{"force",      no_argument,       NULL, 'f'},
-		{"gid",        required_argument, NULL, 'g'},
-		{"help",       no_argument,       NULL, 'h'},
-		{"key",        required_argument, NULL, 'K'},
-		{"non-unique", no_argument,       NULL, 'o'},
-		{"password",   required_argument, NULL, 'p'},
-		{"system",     no_argument,       NULL, 'r'},
-		{"root",       required_argument, NULL, 'R'},
-		{"prefix",     required_argument, NULL, 'P'},
-		{"users",      required_argument, NULL, 'U'},
-		{NULL, 0, NULL, '\0'}
-	};
 
 	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
 	{
