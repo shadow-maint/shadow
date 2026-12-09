@@ -649,12 +649,12 @@ static void process_flags (int argc, char **argv)
 	while ((c = getopt_long (argc, argv,
 #ifndef USE_PAM
 #if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
-	                         "bc:hrs:",
+	                         "bc:hrR:s:",
 #else				/* !USE_SHA_CRYPT && !USE_BCRYPT && !USE_YESCRYPT */
-	                         "bc:hr",
+	                         "bc:hrR:",
 #endif				/* USE_SHA_CRYPT || USE_BCRYPT || USE_YESCRYPT */
 #else				/* USE_PAM */
-	                         "bhr",
+	                         "bhrR:",
 #endif
 	                         long_options, NULL)) != -1) {
 		switch (c) {
@@ -672,7 +672,7 @@ static void process_flags (int argc, char **argv)
 		case 'r':
 			rflg = true;
 			break;
-		case 'R': /* no-op, handled in process_root_flag () */
+		case 'R':  // no-op, handled in process_root_flag()
 			break;
 #ifndef USE_PAM
 #if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
