@@ -216,7 +216,8 @@ static void new_fields (void)
  */
 static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
-	int c;		/* flag currently being processed    */
+	int c;
+	static const char    short_opts[] = "f:h:o:r:R:uw:";
 	static struct option long_options[] = {
 		{"full-name",  required_argument, NULL, 'f'},
 		{"home-phone", required_argument, NULL, 'h'},
@@ -235,8 +236,8 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 	 * environment and must agree with the real UID. Also, the UID will
 	 * be checked for any commands which are restricted to root only.
 	 */
-	while ((c = getopt_long (argc, argv, "f:h:o:r:R:uw:",
-	                         long_options, NULL)) != -1) {
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+	{
 		switch (c) {
 		case 'f':
 			if (!may_change_field ('f')) {

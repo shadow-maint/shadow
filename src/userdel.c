@@ -885,10 +885,12 @@ int main (int argc, char **argv)
 #endif				/* WITH_AUDIT */
 
 	{
-		/*
-		 * Parse the command line options.
-		 */
 		int c;
+		static const char    short_opts[] = "fhrR:P:"
+#ifdef WITH_SELINUX
+		                                             "Z"
+#endif
+		                                                "";
 		static struct option long_options[] = {
 			{"force",        no_argument,       NULL, 'f'},
 			{"help",         no_argument,       NULL, 'h'},
@@ -897,16 +899,12 @@ int main (int argc, char **argv)
 			{"prefix",       required_argument, NULL, 'P'},
 #ifdef WITH_SELINUX
 			{"selinux-user", no_argument,       NULL, 'Z'},
-#endif				/* WITH_SELINUX */
+#endif
 			{NULL, 0, NULL, '\0'}
 		};
-		while ((c = getopt_long (argc, argv,
-#ifdef WITH_SELINUX
-		                         "fhrR:P:Z",
-#else				/* !WITH_SELINUX */
-		                         "fhrR:P:",
-#endif				/* !WITH_SELINUX */
-		                         long_options, NULL)) != -1) {
+
+		while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+		{
 			switch (c) {
 			case 'f':	/* force remove even if not owned by user */
 				fflg = true;

@@ -415,6 +415,7 @@ check_new_name(void)
 static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
 	int c;
+	static const char    short_opts[] = "ag:hn:op:R:P:U:";
 	static struct option long_options[] = {
 		{"append",     no_argument,       NULL, 'a'},
 		{"gid",        required_argument, NULL, 'g'},
@@ -427,8 +428,9 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 		{"users",      required_argument, NULL, 'U'},
 		{NULL, 0, NULL, '\0'}
 	};
-	while ((c = getopt_long (argc, argv, "ag:hn:op:R:P:U:",
-		                 long_options, NULL)) != -1) {
+
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+	{
 		switch (c) {
 		case 'a':
 			aflg = true;
