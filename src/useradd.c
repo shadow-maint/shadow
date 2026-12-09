@@ -1145,10 +1145,16 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 	struct stat st;
 
 	{
-		/*
-		 * Parse the command line options.
-		 */
 		int c;
+		static const char    short_opts[] =
+		       "b:c:d:De:f:g:G:hk:K:lmMNop:rR:P:s:u:U"
+#ifdef ENABLE_SUBIDS
+		                                              "F"
+#endif
+#ifdef WITH_SELINUX
+		                                                 "Z:"
+#endif
+					                             "";
 		static struct option long_options[] = {
 			{"base-dir",       required_argument, NULL, 'b'},
 #ifdef WITH_BTRFS
@@ -1183,19 +1189,12 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 #ifdef WITH_SELINUX
 			{"selinux-user",   required_argument, NULL, 'Z'},
 			{"selinux-range",  required_argument, NULL, 202},
-#endif				/* WITH_SELINUX */
+#endif
 			{NULL, 0, NULL, '\0'}
 		};
-		while ((c = getopt_long (argc, argv,
-					 "b:c:d:De:f:g:G:hk:K:lmMNop:rR:P:s:u:U"
-#ifdef WITH_SELINUX
-		                         "Z:"
-#endif				/* WITH_SELINUX */
-#ifdef ENABLE_SUBIDS
-		                         "F"
-#endif				/* ENABLE_SUBIDS */
-					 "",
-		                         long_options, NULL)) != -1) {
+
+		while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+		{
 			switch (c) {
 			case 'b':
 				if (   ( !VALID (optarg) )

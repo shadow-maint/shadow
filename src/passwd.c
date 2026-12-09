@@ -770,10 +770,8 @@ main(int argc, char **argv)
 	OPENLOG (Prog);
 
 	{
-		/*
-		 * Parse the command line options.
-		 */
 		int c;
+		static const char    short_opts[] = "adehi:klqr:R:P:Suw:x:s";
 		static struct option long_options[] = {
 			{"all",         no_argument,       NULL, 'a'},
 			{"delete",      no_argument,       NULL, 'd'},
@@ -794,8 +792,8 @@ main(int argc, char **argv)
 			{NULL, 0, NULL, '\0'}
 		};
 
-		while ((c = getopt_long (argc, argv, "adehi:klqr:R:P:Suw:x:s",
-		                         long_options, NULL)) != -1) {
+		while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+		{
 			switch (c) {
 			case 'a':
 				aflg = true;

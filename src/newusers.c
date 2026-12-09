@@ -598,7 +598,12 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 	int c;
 #ifndef USE_PAM
 	int bad_s;
-#endif 				/* !USE_PAM */
+#endif
+	static const char    short_opts[] = "bhrR:"
+#ifndef USE_PAM
+	                                           "c:s:"
+#endif
+	                                                 "";
 	static struct option long_options[] = {
 		{"badname",      no_argument,       NULL, 'b'},
 		{"help",         no_argument,       NULL, 'h'},
@@ -611,13 +616,7 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 		{NULL, 0, NULL, '\0'}
 	};
 
-	while ((c = getopt_long (argc, argv,
-				 "bhrR:"
-#ifndef USE_PAM
-	                                "c:s:"
-#endif
-	                                      "",
-	                         long_options, NULL)) != -1)
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
 	{
 		switch (c) {
 		case 'b':
