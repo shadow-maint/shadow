@@ -56,16 +56,16 @@ struct option_flags {
 
 static const char Prog[] = "pwck";
 
-	static const char           short_opts[] = "behqrR:s";
-	static const struct option  long_options[] = {
-		{"badname",   no_argument,       NULL, 'b'},
-		{"help",      no_argument,       NULL, 'h'},
-		{"quiet",     no_argument,       NULL, 'q'},
-		{"read-only", no_argument,       NULL, 'r'},
-		{"root",      required_argument, NULL, 'R'},
-		{"sort",      no_argument,       NULL, 's'},
-		{NULL, 0, NULL, '\0'}
-	};
+static const char           short_opts[] = "behqrR:s";
+static const struct option  long_options[] = {
+	{"badname",   no_argument,       NULL, 'b'},
+	{"help",      no_argument,       NULL, 'h'},
+	{"quiet",     no_argument,       NULL, 'q'},
+	{"read-only", no_argument,       NULL, 'r'},
+	{"root",      required_argument, NULL, 'R'},
+	{"sort",      no_argument,       NULL, 's'},
+	{NULL, 0, NULL, '\0'}
+};
 
 static bool use_system_pw_file = true;
 static bool use_system_spw_file = true;

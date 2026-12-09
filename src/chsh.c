@@ -55,13 +55,13 @@ struct option_flags {
 
 static const char Prog[] = "chsh";	/* Program name */
 
-	static const char           short_opts[] = "hR:s:";
-	static const struct option  long_options[] = {
-		{"help",  no_argument,       NULL, 'h'},
-		{"root",  required_argument, NULL, 'R'},
-		{"shell", required_argument, NULL, 's'},
-		{NULL, 0, NULL, '\0'}
-	};
+static const char           short_opts[] = "hR:s:";
+static const struct option  long_options[] = {
+	{"help",  no_argument,       NULL, 'h'},
+	{"root",  required_argument, NULL, 'R'},
+	{"shell", required_argument, NULL, 's'},
+	{NULL, 0, NULL, '\0'}
+};
 
 static bool amroot;		/* Real UID is root */
 static char loginsh[BUFSIZ];	/* Name of new login shell */

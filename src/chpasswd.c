@@ -50,16 +50,16 @@ struct option_flags {
 
 static const char Prog[] = "chpasswd";
 
-	static const char           short_opts[] = "c:ehR:P:s:";
-	static const struct option  long_options[] = {
-		{"crypt-method", required_argument, NULL, 'c'},
-		{"encrypted",    no_argument,       NULL, 'e'},
-		{"help",         no_argument,       NULL, 'h'},
-		{"root",         required_argument, NULL, 'R'},
-		{"prefix",       required_argument, NULL, 'P'},
-		{"sha-rounds",   required_argument, NULL, 's'},
-		{NULL, 0, NULL, '\0'}
-	};
+static const char           short_opts[] = "c:ehR:P:s:";
+static const struct option  long_options[] = {
+	{"crypt-method", required_argument, NULL, 'c'},
+	{"encrypted",    no_argument,       NULL, 'e'},
+	{"help",         no_argument,       NULL, 'h'},
+	{"root",         required_argument, NULL, 'R'},
+	{"prefix",       required_argument, NULL, 'P'},
+	{"sha-rounds",   required_argument, NULL, 's'},
+	{NULL, 0, NULL, '\0'}
+};
 
 static bool eflg   = false;
 static bool sflg   = false;

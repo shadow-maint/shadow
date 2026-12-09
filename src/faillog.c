@@ -47,18 +47,18 @@ static void reset (void);
 
 static const char Prog[] = "faillog";	/* Program name */
 
-		static const char           short_opts[] = "ahl:m:rR:t:u:";
-		static const struct option  long_options[] = {
-			{"all",       no_argument,       NULL, 'a'},
-			{"help",      no_argument,       NULL, 'h'},
-			{"lock-secs", required_argument, NULL, 'l'},
-			{"maximum",   required_argument, NULL, 'm'},
-			{"reset",     no_argument,       NULL, 'r'},
-			{"root",      required_argument, NULL, 'R'},
-			{"time",      required_argument, NULL, 't'},
-			{"user",      required_argument, NULL, 'u'},
-			{NULL, 0, NULL, '\0'}
-		};
+static const char           short_opts[] = "ahl:m:rR:t:u:";
+static const struct option  long_options[] = {
+	{"all",       no_argument,       NULL, 'a'},
+	{"help",      no_argument,       NULL, 'h'},
+	{"lock-secs", required_argument, NULL, 'l'},
+	{"maximum",   required_argument, NULL, 'm'},
+	{"reset",     no_argument,       NULL, 'r'},
+	{"root",      required_argument, NULL, 'R'},
+	{"time",      required_argument, NULL, 't'},
+	{"user",      required_argument, NULL, 'u'},
+	{NULL, 0, NULL, '\0'}
+};
 
 static FILE *fail;		/* failure file stream */
 static time_t seconds;		/* that number of days in seconds */

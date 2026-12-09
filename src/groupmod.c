@@ -65,19 +65,19 @@ struct option_flags {
 
 static const char Prog[] = "groupmod";
 
-	static const char           short_opts[] = "ag:hn:op:R:P:U:";
-	static const struct option  long_options[] = {
-		{"append",     no_argument,       NULL, 'a'},
-		{"gid",        required_argument, NULL, 'g'},
-		{"help",       no_argument,       NULL, 'h'},
-		{"new-name",   required_argument, NULL, 'n'},
-		{"non-unique", no_argument,       NULL, 'o'},
-		{"password",   required_argument, NULL, 'p'},
-		{"root",       required_argument, NULL, 'R'},
-		{"prefix",     required_argument, NULL, 'P'},
-		{"users",      required_argument, NULL, 'U'},
-		{NULL, 0, NULL, '\0'}
-	};
+static const char           short_opts[] = "ag:hn:op:R:P:U:";
+static const struct option  long_options[] = {
+	{"append",     no_argument,       NULL, 'a'},
+	{"gid",        required_argument, NULL, 'g'},
+	{"help",       no_argument,       NULL, 'h'},
+	{"new-name",   required_argument, NULL, 'n'},
+	{"non-unique", no_argument,       NULL, 'o'},
+	{"password",   required_argument, NULL, 'p'},
+	{"root",       required_argument, NULL, 'R'},
+	{"prefix",     required_argument, NULL, 'P'},
+	{"users",      required_argument, NULL, 'U'},
+	{NULL, 0, NULL, '\0'}
+};
 
 #ifdef	SHADOWGRP
 static bool is_shadow_grp;

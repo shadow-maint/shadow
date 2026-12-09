@@ -62,20 +62,20 @@ struct option_flags {
 
 static const char Prog[] = "groupadd";
 
-	static const char           short_opts[] = "fg:hK:op:rR:P:U:";
-	static const struct option  long_options[] = {
-		{"force",      no_argument,       NULL, 'f'},
-		{"gid",        required_argument, NULL, 'g'},
-		{"help",       no_argument,       NULL, 'h'},
-		{"key",        required_argument, NULL, 'K'},
-		{"non-unique", no_argument,       NULL, 'o'},
-		{"password",   required_argument, NULL, 'p'},
-		{"system",     no_argument,       NULL, 'r'},
-		{"root",       required_argument, NULL, 'R'},
-		{"prefix",     required_argument, NULL, 'P'},
-		{"users",      required_argument, NULL, 'U'},
-		{NULL, 0, NULL, '\0'}
-	};
+static const char           short_opts[] = "fg:hK:op:rR:P:U:";
+static const struct option  long_options[] = {
+	{"force",      no_argument,       NULL, 'f'},
+	{"gid",        required_argument, NULL, 'g'},
+	{"help",       no_argument,       NULL, 'h'},
+	{"key",        required_argument, NULL, 'K'},
+	{"non-unique", no_argument,       NULL, 'o'},
+	{"password",   required_argument, NULL, 'p'},
+	{"system",     no_argument,       NULL, 'r'},
+	{"root",       required_argument, NULL, 'R'},
+	{"prefix",     required_argument, NULL, 'P'},
+	{"users",      required_argument, NULL, 'U'},
+	{NULL, 0, NULL, '\0'}
+};
 
 static /*@null@*/char *group_name;
 static gid_t group_id;

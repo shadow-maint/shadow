@@ -116,50 +116,50 @@ struct option_flags {
 
 static const char Prog[] = "usermod";
 
-		static const char           short_opts[] =
-		    "abc:d:e:f:g:G:hl:Lmop:rR:P:s:u:U"
+static const char           short_opts[] =
+                    "abc:d:e:f:g:G:hl:Lmop:rR:P:s:u:U"
 #ifdef ENABLE_SUBIDS
-		                                      "v:V:w:W:S"
+                                                      "v:V:w:W:S"
 #endif
 #ifdef WITH_SELINUX
-			                                         "Z:"
+                                                                 "Z:"
 #endif
-		                                                     "";
-		static const struct option  long_options[] = {
-			{"append",       no_argument,       NULL, 'a'},
-			{"badname",      no_argument,       NULL, 'b'},
-			{"badnames",     no_argument,       NULL, 'b'},
-			{"comment",      required_argument, NULL, 'c'},
-			{"home",         required_argument, NULL, 'd'},
-			{"expiredate",   required_argument, NULL, 'e'},
-			{"inactive",     required_argument, NULL, 'f'},
-			{"gid",          required_argument, NULL, 'g'},
-			{"groups",       required_argument, NULL, 'G'},
-			{"help",         no_argument,       NULL, 'h'},
-			{"login",        required_argument, NULL, 'l'},
-			{"lock",         no_argument,       NULL, 'L'},
-			{"move-home",    no_argument,       NULL, 'm'},
-			{"non-unique",   no_argument,       NULL, 'o'},
-			{"password",     required_argument, NULL, 'p'},
-			{"remove",       no_argument,       NULL, 'r'},
-			{"root",         required_argument, NULL, 'R'},
-			{"prefix",       required_argument, NULL, 'P'},
-			{"shell",        required_argument, NULL, 's'},
-			{"uid",          required_argument, NULL, 'u'},
-			{"unlock",       no_argument,       NULL, 'U'},
+                                                                     "";
+static const struct option  long_options[] = {
+	{"append",       no_argument,       NULL, 'a'},
+	{"badname",      no_argument,       NULL, 'b'},
+	{"badnames",     no_argument,       NULL, 'b'},
+	{"comment",      required_argument, NULL, 'c'},
+	{"home",         required_argument, NULL, 'd'},
+	{"expiredate",   required_argument, NULL, 'e'},
+	{"inactive",     required_argument, NULL, 'f'},
+	{"gid",          required_argument, NULL, 'g'},
+	{"groups",       required_argument, NULL, 'G'},
+	{"help",         no_argument,       NULL, 'h'},
+	{"login",        required_argument, NULL, 'l'},
+	{"lock",         no_argument,       NULL, 'L'},
+	{"move-home",    no_argument,       NULL, 'm'},
+	{"non-unique",   no_argument,       NULL, 'o'},
+	{"password",     required_argument, NULL, 'p'},
+	{"remove",       no_argument,       NULL, 'r'},
+	{"root",         required_argument, NULL, 'R'},
+	{"prefix",       required_argument, NULL, 'P'},
+	{"shell",        required_argument, NULL, 's'},
+	{"uid",          required_argument, NULL, 'u'},
+	{"unlock",       no_argument,       NULL, 'U'},
 #ifdef ENABLE_SUBIDS
-			{"add-subuids",  required_argument, NULL, 'v'},
-			{"del-subuids",  required_argument, NULL, 'V'},
-			{"add-subgids",  required_argument, NULL, 'w'},
-			{"del-subgids",  required_argument, NULL, 'W'},
-			{"add-subids",   no_argument,       NULL, 'S'},
+	{"add-subuids",  required_argument, NULL, 'v'},
+	{"del-subuids",  required_argument, NULL, 'V'},
+	{"add-subgids",  required_argument, NULL, 'w'},
+	{"del-subgids",  required_argument, NULL, 'W'},
+	{"add-subids",   no_argument,       NULL, 'S'},
 #endif
 #ifdef WITH_SELINUX
-			{"selinux-user",  required_argument, NULL, 'Z'},
-			{"selinux-range", required_argument, NULL, 202},
+	{"selinux-user",  required_argument, NULL, 'Z'},
+	{"selinux-range", required_argument, NULL, 202},
 #endif
-			{NULL, 0, NULL, '\0'}
-		};
+	{NULL, 0, NULL, '\0'}
+};
 
 static char *user_name;
 static char *user_newname;

@@ -58,23 +58,23 @@
 
 static const char *Prog;
 
-		static const char           short_opts[] = "ghpqR:s"
+static const char           short_opts[] = "ghpqR:s"
 #ifdef WITH_TCB
-		                                                    "u:"
+                                                    "u:"
 #endif
-		                                                        "";
-		static const struct option  long_options[] = {
-			{"group",  no_argument,       NULL, 'g'},
-			{"help",   no_argument,       NULL, 'h'},
-			{"passwd", no_argument,       NULL, 'p'},
-			{"quiet",  no_argument,       NULL, 'q'},
-			{"root",   required_argument, NULL, 'R'},
-			{"shadow", no_argument,       NULL, 's'},
+                                                        "";
+static const struct option  long_options[] = {
+	{"group",  no_argument,       NULL, 'g'},
+	{"help",   no_argument,       NULL, 'h'},
+	{"passwd", no_argument,       NULL, 'p'},
+	{"quiet",  no_argument,       NULL, 'q'},
+	{"root",   required_argument, NULL, 'R'},
+	{"shadow", no_argument,       NULL, 's'},
 #ifdef WITH_TCB
-			{"user",   required_argument, NULL, 'u'},
+	{"user",   required_argument, NULL, 'u'},
 #endif
-			{NULL, 0, NULL, '\0'}
-		};
+	{NULL, 0, NULL, '\0'}
+};
 
 static const char *filename, *fileeditname;
 static bool filelocked = false;
