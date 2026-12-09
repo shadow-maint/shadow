@@ -52,10 +52,10 @@ static FILE* fp_grent = NULL;
  * The audit, syslog, or locale files shall be open before
  */
 extern const char *
-process_prefix_flag(int argc, char *argv[], const struct option lopts[])
+process_prefix_flag(int argc, char *argv[], const char sopts[], const struct option lopts[])
 {
-	int         sopt;
-	const char *prefix = NULL;
+	int         sopt, c;
+	const char  *prefix;
 
 	sopt = shortopt(lopts, "prefix");
 	if (sopt == -1) {
@@ -63,37 +63,19 @@ process_prefix_flag(int argc, char *argv[], const struct option lopts[])
 		exit(EXIT_FAILURE);
 	}
 
-	for (int i = 0; i < argc; i++) {
-		const char  *val;
-
-		if (streq(argv[i], "--"))
-			break;
-
-		val = NULL;
-		if (   (strcmp (argv[i], "--prefix") == 0)
-		    || ((strncmp (argv[i], "--prefix=", 9) == 0)
-			&& (val = argv[i] + 9))
-		    || (strcmp (argv[i], ((const char []){'-', sopt, '\0'})) == 0))
-		{
+	prefix = NULL;
+	while (-1 != (c = getopt_long(argc, argv, sopts, lopts, NULL))) {
+		if (c == sopt) {
 			if (NULL != prefix) {
 				fprintf (log_get_logfd(),
 				         _("%s: multiple --prefix options\n"),
 				         log_get_progname());
 				exit (E_BAD_ARG);
 			}
-
-			if (val) {
-				prefix = val;
-			} else if (i + 1 == argc) {
-				fprintf (log_get_logfd(),
-				         _("%s: option '%s' requires an argument\n"),
-				         log_get_progname(), argv[i]);
-				exit (E_BAD_ARG);
-			} else {
-				prefix = argv[++ i];
-			}
+			prefix = optarg;
 		}
 	}
+	optind = 1;
 
 	if (prefix != NULL) {
 		/* Drop privileges */
