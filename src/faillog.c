@@ -523,8 +523,8 @@ int main (int argc, char **argv)
 
 	{
 		int c;
-		static const char    short_opts[] = "ahl:m:rR:t:u:";
-		static struct option long_options[] = {
+		static const char           short_opts[] = "ahl:m:rR:t:u:";
+		static const struct option  long_options[] = {
 			{"all",       no_argument,       NULL, 'a'},
 			{"help",      no_argument,       NULL, 'h'},
 			{"lock-secs", required_argument, NULL, 'l'},

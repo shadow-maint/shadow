@@ -162,8 +162,8 @@ usage (int status)
 static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
 	int c;
-	static const char    short_opts[] = "behqrR:s";
-	static struct option long_options[] = {
+	static const char           short_opts[] = "behqrR:s";
+	static const struct option  long_options[] = {
 		{"badname",   no_argument,       NULL, 'b'},
 		{"help",      no_argument,       NULL, 'h'},
 		{"quiet",     no_argument,       NULL, 'q'},

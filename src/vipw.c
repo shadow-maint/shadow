@@ -489,12 +489,12 @@ int main (int argc, char **argv)
 
 	{
 		int c;
-		static const char    short_opts[] = "ghpqR:s"
+		static const char           short_opts[] = "ghpqR:s"
 #ifdef WITH_TCB
-		                                             "u:"
+		                                                    "u:"
 #endif
-		                                                 "";
-		static struct option long_options[] = {
+		                                                        "";
+		static const struct option  long_options[] = {
 			{"group",  no_argument,       NULL, 'g'},
 			{"help",   no_argument,       NULL, 'h'},
 			{"passwd", no_argument,       NULL, 'p'},
