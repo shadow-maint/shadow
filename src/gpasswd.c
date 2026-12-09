@@ -973,7 +973,7 @@ int main (int argc, char **argv)
 	setbuf (stdout, NULL);
 	setbuf (stderr, NULL);
 
-	process_root_flag(argc, argv, long_options);
+	process_root_flag(argc, argv, short_opts, long_options);
 
 #ifdef SHADOWGRP
 	is_shadowgrp = sgr_file_present ();
