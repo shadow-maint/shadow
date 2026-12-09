@@ -615,40 +615,33 @@ static void process_flags (int argc, char **argv)
 #endif 				/* !USE_PAM */
 	static struct option long_options[] = {
 		{"badname",      no_argument,       NULL, 'b'},
-#ifndef USE_PAM
-		{"crypt-method", required_argument, NULL, 'c'},
-#endif				/* !USE_PAM */
 		{"help",         no_argument,       NULL, 'h'},
 		{"system",       no_argument,       NULL, 'r'},
 		{"root",         required_argument, NULL, 'R'},
 #ifndef USE_PAM
-#if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
+		{"crypt-method", required_argument, NULL, 'c'},
+# if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
 		{"sha-rounds",   required_argument, NULL, 's'},
-#endif				/* USE_SHA_CRYPT || USE_BCRYPT || USE_YESCRYPT */
-#endif				/* !USE_PAM */
+# endif
+#endif
 		{NULL, 0, NULL, '\0'}
 	};
 
 	while ((c = getopt_long (argc, argv,
+				 "bhrR:"
 #ifndef USE_PAM
-#if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
-	                         "bc:hrR:s:",
-#else				/* !USE_SHA_CRYPT && !USE_BCRYPT && !USE_YESCRYPT */
-	                         "bc:hrR:",
-#endif				/* USE_SHA_CRYPT || USE_BCRYPT || USE_YESCRYPT */
-#else				/* USE_PAM */
-	                         "bhrR:",
+	                                "c:"
+# if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
+	                                    "s:"
+# endif
 #endif
-	                         long_options, NULL)) != -1) {
+	                                      "",
+	                         long_options, NULL)) != -1)
+	{
 		switch (c) {
 		case 'b':
 			allow_bad_names = true;
 			break;
-#ifndef USE_PAM
-		case 'c':
-			crypt_method = optarg;
-			break;
-#endif				/* !USE_PAM */
 		case 'h':
 			usage (EXIT_SUCCESS);
 			break;
@@ -658,7 +651,12 @@ static void process_flags (int argc, char **argv)
 		case 'R':  // no-op, handled in process_root_flag()
 			break;
 #ifndef USE_PAM
-#if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
+		case 'c':
+			crypt_method = optarg;
+			break;
+#endif
+#ifndef USE_PAM
+# if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
 		case 's':
 			sflg = true;
 			bad_s = 0;
@@ -669,24 +667,24 @@ static void process_flags (int argc, char **argv)
 						Prog);
 				usage (EXIT_FAILURE);
 			}
-#if defined(USE_SHA_CRYPT)
+#  if defined(USE_SHA_CRYPT)
 			if (  (   ((0 == strcmp (crypt_method, "SHA256")) || (0 == strcmp (crypt_method, "SHA512")))
 			       && (0 == getlong(optarg, &sha_rounds)))) {
                             bad_s = 1;
                         }
-#endif				/* USE_SHA_CRYPT */
-#if defined(USE_BCRYPT)
+#  endif
+#  if defined(USE_BCRYPT)
                         if ((   (0 == strcmp (crypt_method, "BCRYPT"))
 			       && (0 == getlong(optarg, &bcrypt_rounds)))) {
                             bad_s = 1;
                         }
-#endif				/* USE_BCRYPT */
-#if defined(USE_YESCRYPT)
+#  endif
+#  if defined(USE_YESCRYPT)
                         if ((   (0 == strcmp (crypt_method, "YESCRYPT"))
 			       && (0 == getlong(optarg, &yescrypt_cost)))) {
                             bad_s = 1;
                         }
-#endif				/* USE_YESCRYPT */
+#  endif
 			if (bad_s != 0) {
 				fprintf (stderr,
 				         _("%s: invalid numeric argument '%s'\n"),
@@ -694,8 +692,8 @@ static void process_flags (int argc, char **argv)
 				usage (EXIT_FAILURE);
 			}
 			break;
-#endif				/* USE_SHA_CRYPT || USE_BCRYPT || USE_YESCRYPT */
-#endif				/* !USE_PAM */
+# endif
+#endif
 		default:
 			usage (EXIT_FAILURE);
 			break;
