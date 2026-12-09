@@ -62,27 +62,27 @@
 
 static const char Prog[] = "newusers";
 
-	static const char           short_opts[] = "bhrR:"
+static const char           short_opts[] = "bhrR:"
 #ifndef USE_PAM
-	                                                  "c:"
+                                                  "c:"
 # if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
-	                                                      "s:"
+                                                      "s:"
 # endif
 #endif
-	                                                        "";
-	static const struct option  long_options[] = {
-		{"badname",      no_argument,       NULL, 'b'},
-		{"help",         no_argument,       NULL, 'h'},
-		{"system",       no_argument,       NULL, 'r'},
-		{"root",         required_argument, NULL, 'R'},
+                                                        "";
+static const struct option  long_options[] = {
+	{"badname",      no_argument,       NULL, 'b'},
+	{"help",         no_argument,       NULL, 'h'},
+	{"system",       no_argument,       NULL, 'r'},
+	{"root",         required_argument, NULL, 'R'},
 #ifndef USE_PAM
-		{"crypt-method", required_argument, NULL, 'c'},
+	{"crypt-method", required_argument, NULL, 'c'},
 # if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
-		{"sha-rounds",   required_argument, NULL, 's'},
+	{"sha-rounds",   required_argument, NULL, 's'},
 # endif
 #endif
-		{NULL, 0, NULL, '\0'}
-	};
+	{NULL, 0, NULL, '\0'}
+};
 
 static bool rflg = false;	/* create a system account */
 #ifndef USE_PAM
