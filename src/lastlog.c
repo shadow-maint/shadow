@@ -39,10 +39,21 @@
 #include <assert.h>
 
 
-/*
- * Global variables
- */
 static const char Prog[] = "lastlog";	/* Program name */
+
+static const char           short_opts[] = "b:ChR:St:u:a";
+static const struct option  long_options[] = {
+	{"before", required_argument, NULL, 'b'},
+	{"clear",  no_argument,       NULL, 'C'},
+	{"help",   no_argument,       NULL, 'h'},
+	{"root",   required_argument, NULL, 'R'},
+	{"set",    no_argument,       NULL, 'S'},
+	{"time",   required_argument, NULL, 't'},
+	{"user",   required_argument, NULL, 'u'},
+	{"active", no_argument,       NULL, 'a'},
+	{NULL, 0, NULL, '\0'}
+};
+
 static FILE *lastlogfile;	/* lastlog file stream */
 static unsigned long umin;	/* if uflg and has_umin, only display users with uid >= umin */
 static bool has_umin = false;
@@ -59,6 +70,7 @@ static bool bflg = false;	/* print excludes most recent days */
 static bool Cflg = false;	/* clear record for user */
 static bool Sflg = false;	/* set record for user */
 static bool aflg = false;	/* print only users that have logged in */
+
 
 #define	NOW	time(NULL)
 
@@ -310,20 +322,9 @@ int main (int argc, char **argv)
 
 	{
 		int c;
-		static struct option const longopts[] = {
-			{"before", required_argument, NULL, 'b'},
-			{"clear",  no_argument,       NULL, 'C'},
-			{"help",   no_argument,       NULL, 'h'},
-			{"root",   required_argument, NULL, 'R'},
-			{"set",    no_argument,       NULL, 'S'},
-			{"time",   required_argument, NULL, 't'},
-			{"user",   required_argument, NULL, 'u'},
-			{"active", no_argument,       NULL, 'a'},
-			{NULL, 0, NULL, '\0'}
-		};
 
-		while ((c = getopt_long (argc, argv, "b:ChR:St:u:a", longopts,
-		                         NULL)) != -1) {
+		while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+		{
 			switch (c) {
 			case 'b':
 			{
