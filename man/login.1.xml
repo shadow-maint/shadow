@@ -79,6 +79,7 @@
       <command>login</command>
       <arg choice='opt'>-p</arg>
       <arg choice='opt'>-h <replaceable>host</replaceable></arg>
+      <arg choice='opt'>--</arg>
       <arg choice='opt'>
       <replaceable>username</replaceable></arg>
       <arg choice='opt' rep='repeat'> <replaceable>ENV=VAR</replaceable></arg>
@@ -88,12 +89,14 @@
       <arg choice='opt'>-p</arg>
       <arg choice='opt'>-h <replaceable>host</replaceable></arg>
       <arg choice='plain'>-f</arg>
+      <arg choice='opt'>--</arg>
       <arg choice='plain'><replaceable>username</replaceable></arg>
     </cmdsynopsis>
     <cmdsynopsis>
       <command>login</command>
       <arg choice='opt'>-p</arg>
       <arg choice='plain'>-r <replaceable>host</replaceable></arg>
+      <arg choice='opt'>--</arg>
     </cmdsynopsis>
   </refsynopsisdiv>
 

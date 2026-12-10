@@ -50,6 +50,7 @@
       <arg choice='opt'>
 	<replaceable>OPTIONS</replaceable>
       </arg>
+      <arg choice='opt'>--</arg>
       <arg choice='plain'>
 	<replaceable>NEWGROUP</replaceable>
       </arg>

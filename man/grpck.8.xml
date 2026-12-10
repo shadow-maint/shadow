@@ -45,6 +45,7 @@
     <cmdsynopsis>
       <command>grpck</command>
       <arg choice='opt'>options</arg>
+      <arg choice='opt'>--</arg>
       <arg choice='opt'>
 	<arg choice='plain'><replaceable>group</replaceable></arg>
 	<arg choice='opt' condition="gshadow">
