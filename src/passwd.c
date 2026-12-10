@@ -42,10 +42,30 @@
 #define E_MISSING	4	/* unexpected failure, passwd file missing */
 #define E_PWDBUSY	5	/* passwd file busy, try again later */
 #define E_BAD_ARG	6	/* invalid argument to option */
-/*
- * Global variables
- */
+
+
 static const char Prog[] = "passwd";	/* Program name */
+
+static const char           short_opts[] = "adehi:kln:qr:R:P:Suw:x:";
+static const struct option  long_options[] = {
+	{"all",         no_argument,       NULL, 'a'},
+	{"delete",      no_argument,       NULL, 'd'},
+	{"expire",      no_argument,       NULL, 'e'},
+	{"help",        no_argument,       NULL, 'h'},
+	{"inactive",    required_argument, NULL, 'i'},
+	{"keep-tokens", no_argument,       NULL, 'k'},
+	{"lock",        no_argument,       NULL, 'l'},
+	{"mindays",     required_argument, NULL, 'n'},
+	{"quiet",       no_argument,       NULL, 'q'},
+	{"repository",  required_argument, NULL, 'r'},
+	{"root",        required_argument, NULL, 'R'},
+	{"prefix",      required_argument, NULL, 'P'},
+	{"status",      no_argument,       NULL, 'S'},
+	{"unlock",      no_argument,       NULL, 'u'},
+	{"warndays",    required_argument, NULL, 'w'},
+	{"maxdays",     required_argument, NULL, 'x'},
+	{NULL, 0, NULL, '\0'}
+};
 
 static char *name;		/* The name of user whose password is being changed */
 static char *myname;		/* The current user's name */
@@ -104,11 +124,7 @@ static bool spw_locked = false;
 static char crypt_passwd[256];
 static bool do_update_pwd = false;
 
-/*
- * External identifiers
- */
 
-/* local function prototypes */
 NORETURN static void usage (int);
 
 static bool reuse (const char *, const struct passwd *);
@@ -739,8 +755,8 @@ int main (int argc, char **argv)
 	(void) bindtextdomain (PACKAGE, LOCALEDIR);
 	(void) textdomain (PACKAGE);
 
-	process_root_flag ("-R", argc, argv);
-	prefix = process_prefix_flag ("-P", argc, argv);
+	process_root_flag(argc, argv, long_options);
+	prefix = process_prefix_flag(argc, argv, long_options);
 
 	if (prefix[0]) {
 		use_pam = false;
@@ -756,32 +772,10 @@ int main (int argc, char **argv)
 	OPENLOG (Prog);
 
 	{
-		/*
-		 * Parse the command line options.
-		 */
 		int c;
-		static struct option long_options[] = {
-			{"all",         no_argument,       NULL, 'a'},
-			{"delete",      no_argument,       NULL, 'd'},
-			{"expire",      no_argument,       NULL, 'e'},
-			{"help",        no_argument,       NULL, 'h'},
-			{"inactive",    required_argument, NULL, 'i'},
-			{"keep-tokens", no_argument,       NULL, 'k'},
-			{"lock",        no_argument,       NULL, 'l'},
-			{"mindays",     required_argument, NULL, 'n'},
-			{"quiet",       no_argument,       NULL, 'q'},
-			{"repository",  required_argument, NULL, 'r'},
-			{"root",        required_argument, NULL, 'R'},
-			{"prefix",      required_argument, NULL, 'P'},
-			{"status",      no_argument,       NULL, 'S'},
-			{"unlock",      no_argument,       NULL, 'u'},
-			{"warndays",    required_argument, NULL, 'w'},
-			{"maxdays",     required_argument, NULL, 'x'},
-			{NULL, 0, NULL, '\0'}
-		};
 
-		while ((c = getopt_long (argc, argv, "adehi:kln:qr:R:P:Suw:x:",
-		                         long_options, NULL)) != -1) {
+		while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+		{
 			switch (c) {
 			case 'a':
 				aflg = true;
