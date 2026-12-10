@@ -1,9 +1,8 @@
-/*
- * SPDX-FileCopyrightText: 2011       , Julian Pidancet
- * SPDX-FileCopyrightText: 2011       , Nicolas François
- *
- * SPDX-License-Identifier: BSD-3-Clause
- */
+// SPDX-FileCopyrightText: 2011, Julian Pidancet
+// SPDX-FileCopyrightText: 2011, Nicolas François
+// SPDX-FileCopyrightText: 2026, Alejandro Colomar <alx@kernel.org>
+// SPDX-License-Identifier: BSD-3-Clause
+
 
 #include "config.h"
 
@@ -26,6 +25,7 @@
 #include "subordinateio.h"
 #endif				/* ENABLE_SUBIDS */
 #include "getdef.h"
+#include "getopt/getopt.h"
 #include "shadow/gshadow/gshadow.h"
 #include "shadowlog.h"
 #include "string/sprintf/aprintf.h"
@@ -43,6 +43,7 @@ MAYBE_UNUSED static char *def_conf_file = NULL;
 static FILE* fp_pwent = NULL;
 static FILE* fp_grent = NULL;
 
+
 /*
  * process_prefix_flag - prefix all paths if given the --prefix option
  *
@@ -52,18 +53,29 @@ static FILE* fp_grent = NULL;
  *
  * The audit, syslog, or locale files shall be open before
  */
-extern const char* process_prefix_flag (const char* short_opt, int argc, char **argv)
+extern const char *
+process_prefix_flag(int argc, char *argv[], const struct option lopts[])
 {
+	int         sopt;
 	const char *prefix = NULL;
+
+	sopt = shortopt(lopts, "prefix");
+	if (sopt == -1) {
+		fprinte(log_get_logfd(), "%s: shortopt", log_get_progname());
+		exit(EXIT_FAILURE);
+	}
 
 	for (int i = 0; i < argc; i++) {
 		const char  *val;
+
+		if (streq(argv[i], "--"))
+			break;
 
 		val = strprefix(argv[i], "--prefix=");
 
 		if (   streq(argv[i], "--prefix")
 		    || val != NULL
-		    || streq(argv[i], short_opt))
+		    || streq(argv[i], ((const char []){'-', sopt, '\0'})))
 		{
 			if (NULL != prefix) {
 				fprintf (log_get_logfd(),
@@ -84,8 +96,6 @@ extern const char* process_prefix_flag (const char* short_opt, int argc, char **
 			}
 		}
 	}
-
-
 
 	if (prefix != NULL) {
 		/* Drop privileges */

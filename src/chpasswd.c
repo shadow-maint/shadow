@@ -47,10 +47,20 @@ struct option_flags {
 	bool prefix;
 };
 
-/*
- * Global variables
- */
+
 static const char Prog[] = "chpasswd";
+
+static const char           short_opts[] = "c:ehR:P:s:";
+static const struct option  long_options[] = {
+	{"crypt-method", required_argument, NULL, 'c'},
+	{"encrypted",    no_argument,       NULL, 'e'},
+	{"help",         no_argument,       NULL, 'h'},
+	{"root",         required_argument, NULL, 'R'},
+	{"prefix",       required_argument, NULL, 'P'},
+	{"sha-rounds",   required_argument, NULL, 's'},
+	{NULL, 0, NULL, '\0'}
+};
+
 static bool eflg   = false;
 static bool sflg   = false;
 
@@ -70,7 +80,7 @@ static bool is_shadow_pwd;
 static bool pw_locked = false;
 static bool spw_locked = false;
 
-/* local function prototypes */
+
 NORETURN static void fail_exit (int code, bool process_selinux);
 NORETURN static void usage (int status);
 static void process_flags (int argc, char **argv, struct option_flags *flags);
@@ -146,17 +156,8 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
 	int c;
 	int bad_s;
-	static struct option long_options[] = {
-		{"crypt-method", required_argument, NULL, 'c'},
-		{"encrypted",    no_argument,       NULL, 'e'},
-		{"help",         no_argument,       NULL, 'h'},
-		{"root",         required_argument, NULL, 'R'},
-		{"prefix",       required_argument, NULL, 'P'},
-		{"sha-rounds",   required_argument, NULL, 's'},
-		{NULL, 0, NULL, '\0'}
-	};
 
-	while (-1 != (c = getopt_long(argc, argv, "c:ehR:P:s:", long_options, NULL)))
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
 	{
 		switch (c) {
 		case 'c':
@@ -380,8 +381,8 @@ int main (int argc, char **argv)
 	process_flags (argc, argv, &flags);
 	process_selinux = !flags.chroot && !flags.prefix;
 
-	process_root_flag ("-R", argc, argv);
-	prefix = process_prefix_flag ("-P", argc, argv);
+	process_root_flag(argc, argv, long_options);
+	prefix = process_prefix_flag(argc, argv, long_options);
 	salt = get_salt();
 
 #ifdef USE_PAM
