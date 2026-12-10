@@ -17,6 +17,7 @@
 #include "exitcodes.h"
 #include "groupio.h"
 #include "io/fprintf.h"
+#include "macro/defer.h"
 #include "pwio.h"
 #ifdef	SHADOWGRP
 #include "sgroupio.h"
@@ -88,186 +89,181 @@ extern const char* process_prefix_flag (const char* short_opt, int argc, char **
 		}
 	}
 
+	if (prefix == NULL)
+		return "";
 
+	/* Drop privileges */
+	if (   (setregid(getgid(), getgid()) != 0)
+	    || (setreuid(getuid(), getuid()) != 0)) {
+		fprinte(log_get_logfd(), _("%s: failed to drop privileges"),
+			log_get_progname());
+		exit(EXIT_FAILURE);
+	}
 
-	if (prefix != NULL) {
-		/* Drop privileges */
-		if (   (setregid (getgid (), getgid ()) != 0)
-		    || (setreuid (getuid (), getuid ()) != 0)) {
-			fprinte(log_get_logfd(), _("%s: failed to drop privileges"),
-			        log_get_progname());
-			exit (EXIT_FAILURE);
-		}
+	if (streq(prefix, "") || streq(prefix, "/"))
+		return ""; /* if prefix is "/" then we ignore the flag option */
+	/* should we prevent symbolic link from being used as a prefix? */
 
-		if (streq(prefix, "") || streq(prefix, "/"))
-			return ""; /* if prefix is "/" then we ignore the flag option */
-		/* should we prevent symbolic link from being used as a prefix? */
+	if (prefix[0] != '/') {
+		fprintf(log_get_logfd(),
+			 _("%s: prefix must be an absolute path\n"),
+			 log_get_progname());
+		exit(E_BAD_ARG);
+	}
 
-		if ( prefix[0] != '/') {
-			fprintf (log_get_logfd(),
-				 _("%s: prefix must be an absolute path\n"),
-				 log_get_progname());
-			exit (E_BAD_ARG);
-		}
+	passwd_db_file = xaprintf("%s/%s", prefix, PASSWD_FILE);
+	pw_setdbname(passwd_db_file);
 
-		passwd_db_file = xaprintf("%s/%s", prefix, PASSWD_FILE);
-		pw_setdbname(passwd_db_file);
-
-		group_db_file = xaprintf("%s/%s", prefix, GROUP_FILE);
-		gr_setdbname(group_db_file);
+	group_db_file = xaprintf("%s/%s", prefix, GROUP_FILE);
+	gr_setdbname(group_db_file);
 
 #ifdef  SHADOWGRP
-		sgroup_db_file = xaprintf("%s/%s", prefix, _PATH_GSHADOW);
-		sgr_setdbname(sgroup_db_file);
+	sgroup_db_file = xaprintf("%s/%s", prefix, _PATH_GSHADOW);
+	sgr_setdbname(sgroup_db_file);
 #endif
 
-		spw_db_file = xaprintf("%s/%s", prefix, _PATH_SHADOW);
-		spw_setdbname(spw_db_file);
+	spw_db_file = xaprintf("%s/%s", prefix, _PATH_SHADOW);
+	spw_setdbname(spw_db_file);
 
 #ifdef ENABLE_SUBIDS
-		suid_db_file = xaprintf("%s/%s", prefix, SUBUID_FILE);
-		sub_uid_setdbname(suid_db_file);
+	suid_db_file = xaprintf("%s/%s", prefix, SUBUID_FILE);
+	sub_uid_setdbname(suid_db_file);
 
-		sgid_db_file = xaprintf("%s/%s", prefix, SUBGID_FILE);
-		sub_gid_setdbname(sgid_db_file);
+	sgid_db_file = xaprintf("%s/%s", prefix, SUBGID_FILE);
+	sub_gid_setdbname(sgid_db_file);
 #endif
 
 #ifdef USE_ECONF
-		setdef_config_file(prefix);
+	setdef_config_file(prefix);
 #else
-		def_conf_file = xaprintf("%s/%s", prefix, "/etc/login.defs");
-		setdef_config_file(def_conf_file);
+	def_conf_file = xaprintf("%s/%s", prefix, "/etc/login.defs");
+	setdef_config_file(def_conf_file);
 #endif
-	}
-
-	if (prefix == NULL)
-		return "";
 	return prefix;
 }
 
 
 extern struct group *prefix_getgrnam(const char *name)
 {
-	if (group_db_file) {
-		FILE* fg;
-		struct group * grp = NULL;
+	FILE          *f;
+	struct group  *grp;
 
-		fg = fopen(group_db_file, "r");
-		if (!fg)
-			return NULL;
-		while (NULL != (grp = fgetgrent(fg))) {
-			if (streq(name, grp->gr_name))
-				break;
-		}
-		fclose(fg);
-		return grp;
+	if (group_db_file == NULL)
+		return getgrnam(name);
+
+	f = fopen(group_db_file, "r");
+	if (!f)
+		return NULL;
+	defer {fclose(f);}
+
+	while (NULL != (grp = fgetgrent(f))) {
+		if (streq(name, grp->gr_name))
+			return grp;
 	}
-
-	return getgrnam(name);
+	return NULL;
 }
 
 extern struct group *prefix_getgrgid(gid_t gid)
 {
-	if (group_db_file) {
-		FILE* fg;
-		struct group * grp = NULL;
+	FILE          *f;
+	struct group  *grp;
 
-		fg = fopen(group_db_file, "r");
-		if (!fg)
-			return NULL;
-		while (NULL != (grp = fgetgrent(fg))) {
-			if (gid == grp->gr_gid)
-				break;
-		}
-		fclose(fg);
-		return grp;
+	if (group_db_file == NULL)
+		return getgrgid(gid);
+
+	f = fopen(group_db_file, "r");
+	if (!f)
+		return NULL;
+	defer {fclose(f);}
+
+	while (NULL != (grp = fgetgrent(f))) {
+		if (gid == grp->gr_gid)
+			return grp;
 	}
-
-	return getgrgid(gid);
+	return NULL;
 }
 
 extern struct passwd *prefix_getpwuid(uid_t uid)
 {
-	if (passwd_db_file) {
-		FILE* fg;
-		struct passwd *pwd = NULL;
+	FILE           *f;
+	struct passwd  *pwd;
 
-		fg = fopen(passwd_db_file, "r");
-		if (!fg)
-			return NULL;
-		while (NULL != (pwd = fgetpwent(fg))) {
-			if (uid == pwd->pw_uid)
-				break;
-		}
-		fclose(fg);
-		return pwd;
-	}
-	else {
+	if (passwd_db_file == NULL)
 		return getpwuid(uid);
+
+	f = fopen(passwd_db_file, "r");
+	if (!f)
+		return NULL;
+	defer {fclose(f);}
+
+	while (NULL != (pwd = fgetpwent(f))) {
+		if (uid == pwd->pw_uid)
+			return pwd;
 	}
+	return NULL;
 }
+
 extern struct passwd *prefix_getpwnam(const char* name)
 {
-	if (passwd_db_file) {
-		FILE* fg;
-		struct passwd *pwd = NULL;
+	FILE           *f;
+	struct passwd  *pwd;
 
-		fg = fopen(passwd_db_file, "r");
-		if (!fg)
-			return NULL;
-		while (NULL != (pwd = fgetpwent(fg))) {
-			if (streq(name, pwd->pw_name))
-				break;
-		}
-		fclose(fg);
-		return pwd;
-	}
-	else {
+	if (passwd_db_file == NULL)
 		return getpwnam(name);
+
+	f = fopen(passwd_db_file, "r");
+	if (!f)
+		return NULL;
+	defer {fclose(f);}
+
+	while (NULL != (pwd = fgetpwent(f))) {
+		if (streq(name, pwd->pw_name))
+			return pwd;
 	}
+	return NULL;
 }
+
 #if HAVE_FGETPWENT_R
 extern int prefix_getpwnam_r(const char* name, struct passwd* pwd,
                              char* buf, size_t buflen, struct passwd** result)
 {
-	if (passwd_db_file) {
-		FILE* fg;
-		int ret = 0;
+	int   ret;
+	FILE  *f;
 
-		fg = fopen(passwd_db_file, "r");
-		if (!fg)
-			return errno;
-		while ((ret = fgetpwent_r(fg, pwd, buf, buflen, result)) == 0) {
-			if (streq(name, pwd->pw_name))
-				break;
-		}
-		fclose(fg);
-		return ret;
-	}
-	else {
+	if (passwd_db_file == NULL)
 		return getpwnam_r(name, pwd, buf, buflen, result);
+
+	f = fopen(passwd_db_file, "r");
+	if (!f)
+		return errno;
+	defer {fclose(f);}
+
+	while ((ret = fgetpwent_r(f, pwd, buf, buflen, result)) == 0) {
+		if (streq(name, pwd->pw_name))
+			return 0;
 	}
+	return ret;
 }
 #endif
+
 extern struct spwd *prefix_getspnam(const char* name)
 {
-	if (spw_db_file) {
-		FILE* fg;
-		struct spwd *sp = NULL;
+	FILE         *f;
+	struct spwd  *sp;
 
-		fg = fopen(spw_db_file, "r");
-		if (!fg)
-			return NULL;
-		while (NULL != (sp = fgetspent(fg))) {
-			if (streq(name, sp->sp_namp))
-				break;
-		}
-		fclose(fg);
-		return sp;
-	}
-	else {
+	if (spw_db_file == NULL)
 		return getspnam(name);
+
+	f = fopen(spw_db_file, "r");
+	if (!f)
+		return NULL;
+	defer {fclose(f);}
+
+	while (NULL != (sp = fgetspent(f))) {
+		if (streq(name, sp->sp_namp))
+			return sp;
 	}
+	return NULL;
 }
 
 extern void prefix_setpwent(void)

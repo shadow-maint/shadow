@@ -747,7 +747,7 @@ static bool remove_mailbox (void)
 		return 0;
 	}
 
-	if (prefix[0]) {
+	if (!streq(prefix, "")) {
 		mailfile = xaprintf("%s/%s/%s", prefix, maildir, user_name);
 	} else {
 		mailfile = xaprintf("%s/%s", maildir, user_name);
@@ -922,7 +922,7 @@ int main (int argc, char **argv)
 				break;
 #ifdef WITH_SELINUX
 			case 'Z':
-				if (prefix[0]) {
+				if (!streq(prefix, "")) {
 					eprintf(_("%s: -Z cannot be used with --prefix\n"),
 					         Prog);
 					exit (E_BAD_ARG);
@@ -985,7 +985,7 @@ int main (int argc, char **argv)
 		user_id = pwd->pw_uid;
 		user_gid = pwd->pw_gid;
 
-		if (prefix[0]) {
+		if (!streq(prefix, "")) {
 			user_home = xaprintf("%s/%s", prefix, pwd->pw_dir);
 		} else {
 			user_home = xstrdup(pwd->pw_dir);

@@ -437,7 +437,7 @@ static /*@observer@*/ /*@null@*/struct itemdef *def_find (const char *name, cons
 
 	for (ptr = knowndef_table; NULL != ptr->name; ptr++) {
 		if (streq(ptr->name, name)) {
-			goto out;
+			return NULL;
 		}
 	}
 	fprintf (log_get_logfd(),
@@ -446,7 +446,6 @@ static /*@observer@*/ /*@null@*/struct itemdef *def_find (const char *name, cons
 	if (srcfile != NULL)
 		SYSLOG(LOG_CRIT, "shadow: unknown configuration item '%s' in '%s'", name, srcfile);
 
-out:
 	return NULL;
 }
 

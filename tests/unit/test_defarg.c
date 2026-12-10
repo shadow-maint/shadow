@@ -11,7 +11,7 @@
 #include <cmocka.h>
 
 #include "attr.h"
-#include "macro.h"
+#include "macro/defarg.h"
 
 
 static void test_value(MAYBE_UNUSED void ** _1);
