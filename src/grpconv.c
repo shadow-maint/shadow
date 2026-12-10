@@ -47,15 +47,20 @@ struct option_flags {
 	bool chroot;
 };
 
-/*
- * Global variables
- */
+
 static const char Prog[] = "grpconv";
+
+static const char           short_opts[] = "hR:";
+static const struct option  long_options[] = {
+	{"help", no_argument,       NULL, 'h'},
+	{"root", required_argument, NULL, 'R'},
+	{NULL, 0, NULL, '\0'}
+};
 
 static bool gr_locked  = false;
 static bool sgr_locked = false;
 
-/* local function prototypes */
+
 static void fail_exit (int status, bool process_selinux);
 static void usage (int status);
 static void process_flags (int argc, char **argv, struct option_flags *flags);
@@ -102,18 +107,10 @@ static void usage (int status)
  */
 static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
-	/*
-	 * Parse the command line options.
-	 */
 	int c;
-	static struct option long_options[] = {
-		{"help", no_argument,       NULL, 'h'},
-		{"root", required_argument, NULL, 'R'},
-		{NULL, 0, NULL, '\0'}
-	};
 
-	while ((c = getopt_long (argc, argv, "hR:",
-	                         long_options, NULL)) != -1) {
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+	{
 		switch (c) {
 		case 'h':
 			usage (E_SUCCESS);
@@ -147,7 +144,7 @@ int main (int argc, char **argv)
 	(void) bindtextdomain (PACKAGE, LOCALEDIR);
 	(void) textdomain (PACKAGE);
 
-	process_root_flag ("-R", argc, argv);
+	process_root_flag(argc, argv, long_options);
 
 	OPENLOG (Prog);
 

@@ -46,10 +46,27 @@ struct option_flags {
 	bool prefix;
 };
 
-/*
- * Global variables
- */
+
 static const char Prog[] = "chpasswd";
+
+static const char           short_opts[] = "c:ehmR:P:"
+#if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
+                                               "s:"
+#endif
+                                                   "";
+static const struct option  long_options[] = {
+	{"crypt-method", required_argument, NULL, 'c'},
+	{"encrypted",    no_argument,       NULL, 'e'},
+	{"help",         no_argument,       NULL, 'h'},
+	{"md5",          no_argument,       NULL, 'm'},
+	{"root",         required_argument, NULL, 'R'},
+	{"prefix",       required_argument, NULL, 'P'},
+#if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
+	{"sha-rounds",   required_argument, NULL, 's'},
+#endif				/* USE_SHA_CRYPT || USE_BCRYPT || USE_YESCRYPT */
+	{NULL, 0, NULL, '\0'}
+};
+
 static bool eflg   = false;
 static bool md5flg = false;
 #if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
@@ -74,7 +91,7 @@ static bool is_shadow_pwd;
 static bool pw_locked = false;
 static bool spw_locked = false;
 
-/* local function prototypes */
+
 NORETURN static void fail_exit (int code, bool process_selinux);
 NORETURN static void usage (int status);
 static void process_flags (int argc, char **argv, struct option_flags *flags);
@@ -160,27 +177,10 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 	int c;
 #if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
 	int bad_s;
-#endif				/* USE_SHA_CRYPT || USE_BCRYPT || USE_YESCRYPT */
-	static struct option long_options[] = {
-		{"crypt-method", required_argument, NULL, 'c'},
-		{"encrypted",    no_argument,       NULL, 'e'},
-		{"help",         no_argument,       NULL, 'h'},
-		{"md5",          no_argument,       NULL, 'm'},
-		{"root",         required_argument, NULL, 'R'},
-		{"prefix",       required_argument, NULL, 'P'},
-#if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
-		{"sha-rounds",   required_argument, NULL, 's'},
-#endif				/* USE_SHA_CRYPT || USE_BCRYPT || USE_YESCRYPT */
-		{NULL, 0, NULL, '\0'}
-	};
-
-	while ((c = getopt_long (argc, argv,
-#if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
-	                         "c:ehmR:P:s:",
-#else
-	                         "c:ehmR:P:",
 #endif
-	                         long_options, NULL)) != -1) {
+
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+	{
 		switch (c) {
 		case 'c':
 			crypt_method = optarg;
@@ -491,9 +491,9 @@ int main (int argc, char **argv)
 	process_flags (argc, argv, &flags);
 	process_selinux = !flags.chroot && !flags.prefix;
 
+	process_root_flag(argc, argv, long_options);
+	prefix = process_prefix_flag(argc, argv, long_options);
 	salt = get_salt();
-	process_root_flag ("-R", argc, argv);
-	prefix = process_prefix_flag ("-P", argc, argv);
 
 #ifdef USE_PAM
 	if (md5flg || eflg || cflg || prefix[0]) {

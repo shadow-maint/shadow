@@ -47,10 +47,24 @@ struct option_flags {
 	bool prefix;
 };
 
-/*
- * Global variables
- */
+
 static const char Prog[] = "chage";
+
+static const char           short_opts[] = "d:E:hiI:lm:M:R:P:W:";
+static const struct option  long_options[] = {
+	{"lastday",    required_argument, NULL, 'd'},
+	{"expiredate", required_argument, NULL, 'E'},
+	{"help",       no_argument,       NULL, 'h'},
+	{"iso8601",    no_argument,       NULL, 'i'},
+	{"inactive",   required_argument, NULL, 'I'},
+	{"list",       no_argument,       NULL, 'l'},
+	{"mindays",    required_argument, NULL, 'm'},
+	{"maxdays",    required_argument, NULL, 'M'},
+	{"root",       required_argument, NULL, 'R'},
+	{"prefix",     required_argument, NULL, 'P'},
+	{"warndays",   required_argument, NULL, 'W'},
+	{NULL, 0, NULL, '\0'}
+};
 
 static bool
     dflg = false,		/* set last password change date */
@@ -78,7 +92,7 @@ static long warndays;
 static long inactdays;
 static long expdate;
 
-/* local function prototypes */
+
 NORETURN static void usage (int status);
 static int new_fields (void);
 static void print_day_as_date (long day);
@@ -342,27 +356,10 @@ static void list_fields (void)
  */
 static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
-	/*
-	 * Parse the command line options.
-	 */
 	int c;
-	static struct option long_options[] = {
-		{"lastday",    required_argument, NULL, 'd'},
-		{"expiredate", required_argument, NULL, 'E'},
-		{"help",       no_argument,       NULL, 'h'},
-		{"inactive",   required_argument, NULL, 'I'},
-		{"list",       no_argument,       NULL, 'l'},
-		{"mindays",    required_argument, NULL, 'm'},
-		{"maxdays",    required_argument, NULL, 'M'},
-		{"root",       required_argument, NULL, 'R'},
-		{"prefix",     required_argument, NULL, 'P'},
-		{"warndays",   required_argument, NULL, 'W'},
-		{"iso8601",    no_argument,       NULL, 'i'},
-		{NULL, 0, NULL, '\0'}
-	};
 
-	while ((c = getopt_long (argc, argv, "d:E:hiI:lm:M:R:P:W:",
-	                         long_options, NULL)) != -1) {
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+	{
 		switch (c) {
 		case 'd':
 			dflg = true;
@@ -742,8 +739,8 @@ int main (int argc, char **argv)
 	(void) bindtextdomain (PACKAGE, LOCALEDIR);
 	(void) textdomain (PACKAGE);
 
-	process_root_flag ("-R", argc, argv);
-	prefix = process_prefix_flag ("-P", argc, argv);
+	process_root_flag(argc, argv, long_options);
+	prefix = process_prefix_flag(argc, argv, long_options);
 
 #ifdef WITH_AUDIT
 	audit_help_open ();

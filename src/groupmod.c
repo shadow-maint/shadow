@@ -67,10 +67,22 @@ struct option_flags {
 	bool prefix;
 };
 
-/*
- * Global variables
- */
+
 static const char Prog[] = "groupmod";
+
+static const char           short_opts[] = "ag:hn:op:R:P:U:";
+static const struct option  long_options[] = {
+	{"append",     no_argument,       NULL, 'a'},
+	{"gid",        required_argument, NULL, 'g'},
+	{"help",       no_argument,       NULL, 'h'},
+	{"new-name",   required_argument, NULL, 'n'},
+	{"non-unique", no_argument,       NULL, 'o'},
+	{"password",   required_argument, NULL, 'p'},
+	{"root",       required_argument, NULL, 'R'},
+	{"prefix",     required_argument, NULL, 'P'},
+	{"users",      required_argument, NULL, 'U'},
+	{NULL, 0, NULL, '\0'}
+};
 
 #ifdef	SHADOWGRP
 static bool is_shadow_grp;
@@ -97,7 +109,7 @@ static bool
     nflg = false,		/* a new name has been specified for the group */
     pflg = false;		/* new encrypted password */
 
-/* local function prototypes */
+
 static void usage (int status);
 static void new_grent (struct group *);
 
@@ -416,20 +428,9 @@ check_new_name(void)
 static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
 	int c;
-	static struct option long_options[] = {
-		{"append",     no_argument,       NULL, 'a'},
-		{"gid",        required_argument, NULL, 'g'},
-		{"help",       no_argument,       NULL, 'h'},
-		{"new-name",   required_argument, NULL, 'n'},
-		{"non-unique", no_argument,       NULL, 'o'},
-		{"password",   required_argument, NULL, 'p'},
-		{"root",       required_argument, NULL, 'R'},
-		{"prefix",     required_argument, NULL, 'P'},
-		{"users",      required_argument, NULL, 'U'},
-		{NULL, 0, NULL, '\0'}
-	};
-	while ((c = getopt_long (argc, argv, "ag:hn:op:R:P:U:",
-		                 long_options, NULL)) != -1) {
+
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+	{
 		switch (c) {
 		case 'a':
 			aflg = true;
@@ -798,8 +799,8 @@ int main (int argc, char **argv)
 	(void) bindtextdomain (PACKAGE, LOCALEDIR);
 	(void) textdomain (PACKAGE);
 
-	process_root_flag ("-R", argc, argv);
-	prefix = process_prefix_flag ("-P", argc, argv);
+	process_root_flag(argc, argv, long_options);
+	prefix = process_prefix_flag(argc, argv, long_options);
 
 	OPENLOG (Prog);
 #ifdef WITH_AUDIT

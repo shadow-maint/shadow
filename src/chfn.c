@@ -44,10 +44,21 @@ struct option_flags {
 	bool chroot;
 };
 
-/*
- * Global variables.
- */
+
 static const char Prog[] = "chfn";
+
+static const char           short_opts[] = "f:h:o:r:R:uw:";
+static const struct option  long_options[] = {
+	{"full-name",  required_argument, NULL, 'f'},
+	{"home-phone", required_argument, NULL, 'h'},
+	{"other",      required_argument, NULL, 'o'},
+	{"room",       required_argument, NULL, 'r'},
+	{"root",       required_argument, NULL, 'R'},
+	{"help",       no_argument,       NULL, 'u'},
+	{"work-phone", required_argument, NULL, 'w'},
+	{NULL, 0, NULL, '\0'}
+};
+
 static char fullnm[BUFSIZ];
 static char roomno[BUFSIZ];
 static char workph[BUFSIZ];
@@ -62,11 +73,7 @@ static bool hflg = false;		/* -h - set home phone number        */
 static bool oflg = false;		/* -o - set other information        */
 static bool pw_locked = false;
 
-/*
- * External identifiers
- */
 
-/* local function prototypes */
 NORETURN static void fail_exit (int code, bool process_selinux);
 NORETURN static void usage (int status);
 static bool may_change_field (int);
@@ -215,17 +222,7 @@ static void new_fields (void)
  */
 static void process_flags (int argc, char **argv, struct option_flags *flags)
 {
-	int c;		/* flag currently being processed    */
-	static struct option long_options[] = {
-		{"full-name",  required_argument, NULL, 'f'},
-		{"home-phone", required_argument, NULL, 'h'},
-		{"other",      required_argument, NULL, 'o'},
-		{"room",       required_argument, NULL, 'r'},
-		{"root",       required_argument, NULL, 'R'},
-		{"help",       no_argument,       NULL, 'u'},
-		{"work-phone", required_argument, NULL, 'w'},
-		{NULL, 0, NULL, '\0'}
-	};
+	int c;
 
 	/*
 	 * The remaining arguments will be processed one by one and executed
@@ -234,8 +231,8 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 	 * environment and must agree with the real UID. Also, the UID will
 	 * be checked for any commands which are restricted to root only.
 	 */
-	while ((c = getopt_long (argc, argv, "f:h:o:r:R:uw:",
-	                         long_options, NULL)) != -1) {
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+	{
 		switch (c) {
 		case 'f':
 			if (!may_change_field ('f')) {
@@ -585,7 +582,7 @@ int main (int argc, char **argv)
 	(void) bindtextdomain (PACKAGE, LOCALEDIR);
 	(void) textdomain (PACKAGE);
 
-	process_root_flag ("-R", argc, argv);
+	process_root_flag(argc, argv, long_options);
 
 	/*
 	 * This command behaves different for root and non-root
