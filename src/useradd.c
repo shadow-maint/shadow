@@ -2181,8 +2181,7 @@ want_btrfs_subvolume(const char *path)
  */
 static void create_home(const struct option_flags *flags)
 {
-	char    path[strlen(prefix_user_home) + 2];
-	char    *bhome, *cp;
+	char    *path, *bhome, *cp;
 	mode_t  mode;
 	bool    process_selinux;
 
@@ -2191,11 +2190,15 @@ static void create_home(const struct option_flags *flags)
 	if (access (prefix_user_home, F_OK) == 0)
 		return;
 
-	strcpy(path, "");
+	path = strdup_and_clear(prefix_user_home);
+	if (path == NULL) {
+		eprinte("%s: strdup_and_clear", Prog);
+		fail_exit(E_HOMEDIR, process_selinux);
+	}
+
 	bhome = strdup(prefix_user_home);
-	if (!bhome) {
-		eprintf(_("%s: error while duplicating string %s\n"),
-			Prog, user_home);
+	if (bhome == NULL) {
+		eprinte("%s: strdup", Prog);
 		fail_exit(E_HOMEDIR, process_selinux);
 	}
 
@@ -2273,6 +2276,7 @@ static void create_home(const struct option_flags *flags)
 			  0777 & ~getdef_num("UMASK", GETDEF_DEFAULT_UMASK));
 	if (chmod(prefix_user_home, mode))
 		eprinte("%s: %s: chmod(%s)", Prog, _("warning"), path);
+	free(path);
 
 	home_added = true;
 #ifdef WITH_AUDIT
