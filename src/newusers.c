@@ -54,10 +54,29 @@
 #include "string/sprintf.h"
 
 
-/*
- * Global variables
- */
 static const char Prog[] = "newusers";
+
+static const char           short_opts[] = "bhrR:"
+#ifndef USE_PAM
+                                                  "c:"
+# if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
+                                                      "s:"
+# endif
+#endif
+                                                        "";
+static const struct option  long_options[] = {
+	{"badname",      no_argument,       NULL, 'b'},
+	{"help",         no_argument,       NULL, 'h'},
+	{"system",       no_argument,       NULL, 'r'},
+	{"root",         required_argument, NULL, 'R'},
+#ifndef USE_PAM
+	{"crypt-method", required_argument, NULL, 'c'},
+# if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
+	{"sha-rounds",   required_argument, NULL, 's'},
+# endif
+#endif
+	{NULL, 0, NULL, '\0'}
+};
 
 static bool rflg = false;	/* create a system account */
 #ifndef USE_PAM
@@ -92,7 +111,7 @@ static bool sub_uid_locked = false;
 static bool sub_gid_locked = false;
 #endif				/* ENABLE_SUBIDS */
 
-/* local function prototypes */
+
 NORETURN static void usage (int status);
 NORETURN static void fail_exit (int);
 static int add_group (const char *, const char *, gid_t *, gid_t);
@@ -125,7 +144,7 @@ static void usage (int status)
 #ifndef USE_PAM
 	(void) fprintf (usageout,
 	                _("  -c, --crypt-method METHOD     the crypt method (one of %s)\n"),
-                        "NONE DES MD5"
+	                "NONE DES MD5"
 #if defined(USE_SHA_CRYPT)
 	                " SHA256 SHA512"
 #endif
@@ -613,58 +632,34 @@ static void process_flags (int argc, char **argv)
 	int c;
 #ifndef USE_PAM
 #if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
-        int bad_s;
-#endif				/* USE_SHA_CRYPT || USE_BCRYPT || USE_YESCRYPT */
-#endif 				/* !USE_PAM */
-	static struct option long_options[] = {
-		{"badname",      no_argument,       NULL, 'b'},
-#ifndef USE_PAM
-		{"crypt-method", required_argument, NULL, 'c'},
-#endif				/* !USE_PAM */
-		{"help",         no_argument,       NULL, 'h'},
-		{"system",       no_argument,       NULL, 'r'},
-		{"root",         required_argument, NULL, 'R'},
-#ifndef USE_PAM
-#if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
-		{"sha-rounds",   required_argument, NULL, 's'},
-#endif				/* USE_SHA_CRYPT || USE_BCRYPT || USE_YESCRYPT */
-#endif				/* !USE_PAM */
-		{NULL, 0, NULL, '\0'}
-	};
-
-	while ((c = getopt_long (argc, argv,
-#ifndef USE_PAM
-#if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
-	                         "c:bhrs:",
-#else				/* !USE_SHA_CRYPT && !USE_BCRYPT && !USE_YESCRYPT */
-	                         "c:bhr",
-#endif				/* USE_SHA_CRYPT || USE_BCRYPT || USE_YESCRYPT */
-#else				/* USE_PAM */
-	                         "bhr",
+	int bad_s;
 #endif
-	                         long_options, NULL)) != -1) {
+#endif
+
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+	{
 		switch (c) {
 		case 'b':
 			allow_bad_names = true;
 			break;
-#ifndef USE_PAM
-		case 'c':
-			crypt_method = optarg;
-			break;
-#endif				/* !USE_PAM */
 		case 'h':
 			usage (EXIT_SUCCESS);
 			break;
 		case 'r':
 			rflg = true;
 			break;
-		case 'R': /* no-op, handled in process_root_flag () */
+		case 'R':  // no-op, handled in process_root_flag()
 			break;
 #ifndef USE_PAM
-#if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
+		case 'c':
+			crypt_method = optarg;
+			break;
+#endif
+#ifndef USE_PAM
+# if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
 		case 's':
 			sflg = true;
-                        bad_s = 0;
+			bad_s = 0;
 
 			if (!crypt_method){
 				fprintf(stderr,
@@ -672,33 +667,33 @@ static void process_flags (int argc, char **argv)
 						Prog);
 				usage (EXIT_FAILURE);
 			}
-#if defined(USE_SHA_CRYPT)
+#  if defined(USE_SHA_CRYPT)
 			if (  (   ((0 == strcmp (crypt_method, "SHA256")) || (0 == strcmp (crypt_method, "SHA512")))
 			       && (-1 == str2sl(&sha_rounds, optarg)))) {
-                            bad_s = 1;
-                        }
-#endif				/* USE_SHA_CRYPT */
-#if defined(USE_BCRYPT)
+				bad_s = 1;
+			}
+#  endif
+#  if defined(USE_BCRYPT)
                         if ((   (0 == strcmp (crypt_method, "BCRYPT"))
 			       && (-1 == str2sl(&bcrypt_rounds, optarg)))) {
-                            bad_s = 1;
-                        }
-#endif				/* USE_BCRYPT */
-#if defined(USE_YESCRYPT)
+				bad_s = 1;
+			}
+#  endif
+#  if defined(USE_YESCRYPT)
                         if ((   (0 == strcmp (crypt_method, "YESCRYPT"))
 			       && (-1 == str2sl(&yescrypt_cost, optarg)))) {
-                            bad_s = 1;
-                        }
-#endif				/* USE_YESCRYPT */
-                        if (bad_s != 0) {
+				bad_s = 1;
+			}
+#  endif
+			if (bad_s != 0) {
 				fprintf (stderr,
 				         _("%s: invalid numeric argument '%s'\n"),
 				         Prog, optarg);
 				usage (EXIT_FAILURE);
 			}
 			break;
-#endif				/* USE_SHA_CRYPT || USE_BCRYPT || USE_YESCRYPT */
-#endif				/* !USE_PAM */
+# endif
+#endif
 		default:
 			usage (EXIT_FAILURE);
 			break;
@@ -1068,7 +1063,7 @@ int main (int argc, char **argv)
 	(void) textdomain (PACKAGE);
 
 	/* FIXME: will not work with an input file */
-	process_root_flag ("-R", argc, argv);
+	process_root_flag(argc, argv, long_options);
 
 	OPENLOG ("newusers");
 

@@ -43,19 +43,24 @@
 #define ETCDIR "/etc"
 #endif
 
-/*
- * Global variables
- */
+
 static const char Prog[] = "chsh";	/* Program name */
+
+static const char           short_opts[] = "hR:s:";
+static const struct option  long_options[] = {
+	{"help",  no_argument,       NULL, 'h'},
+	{"root",  required_argument, NULL, 'R'},
+	{"shell", required_argument, NULL, 's'},
+	{NULL, 0, NULL, '\0'}
+};
+
 static bool amroot;		/* Real UID is root */
 static char loginsh[BUFSIZ];	/* Name of new login shell */
 /* command line options */
 static bool sflg = false;	/* -s - set shell from command line  */
 static bool pw_locked = false;
 
-/* external identifiers */
 
-/* local function prototypes */
 NORETURN static void fail_exit (int code);
 NORETURN static void usage (int status);
 static void new_fields (void);
@@ -239,15 +244,9 @@ static bool shell_is_listed (const char *sh)
 static void process_flags (int argc, char **argv)
 {
 	int c;
-	static struct option long_options[] = {
-		{"help",  no_argument,       NULL, 'h'},
-		{"root",  required_argument, NULL, 'R'},
-		{"shell", required_argument, NULL, 's'},
-		{NULL, 0, NULL, '\0'}
-	};
 
-	while ((c = getopt_long (argc, argv, "hR:s:",
-	                         long_options, NULL)) != -1) {
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+	{
 		switch (c) {
 		case 'h':
 			usage (E_SUCCESS);
@@ -481,7 +480,7 @@ int main (int argc, char **argv)
 	(void) bindtextdomain (PACKAGE, LOCALEDIR);
 	(void) textdomain (PACKAGE);
 
-	process_root_flag ("-R", argc, argv);
+	process_root_flag(argc, argv, long_options);
 
 	/*
 	 * This command behaves different for root and non-root users.
