@@ -113,6 +113,8 @@ libshadow_la_SOURCES = \
 	getdef.c \
 	getdef.h \
 	getgr_nam_gid.c \
+	getopt/getopt.c \
+	getopt/getopt.h \
 	getrange.c \
 	gettime.c \
 	groupio.c \
