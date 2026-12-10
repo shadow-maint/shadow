@@ -32,10 +32,18 @@
 #include "sgroupio.h"
 #endif
 #include "shadowlog.h"
-/*
- * Global variables
- */
-const char *Prog;
+
+
+static const char Prog[] = "groupdel";
+
+static const char           short_opts[] = "hfR:P:";
+static const struct option  long_options[] = {
+	{"help", no_argument,       NULL, 'h'},
+	{"force", no_argument,      NULL, 'f'},
+	{"root", required_argument, NULL, 'R'},
+	{"prefix", required_argument, NULL, 'P'},
+	{NULL, 0, NULL, '\0'}
+};
 
 static char *group_name;
 static gid_t group_id = -1;
@@ -46,6 +54,7 @@ static const char* prefix = "";
 #ifdef	SHADOWGRP
 static bool is_shadow_grp;
 #endif
+
 
 /*
  * exit status values
@@ -295,20 +304,10 @@ static void group_busy (gid_t gid)
  */
 static void process_flags (int argc, char **argv)
 {
-	/*
-	 * Parse the command line options.
-	 */
 	int c;
-	static struct option long_options[] = {
-		{"help", no_argument,       NULL, 'h'},
-		{"force", no_argument,      NULL, 'f'},
-		{"root", required_argument, NULL, 'R'},
-		{"prefix", required_argument, NULL, 'P'},
-		{NULL, 0, NULL, '\0'}
-	};
 
-	while ((c = getopt_long (argc, argv, "hfR:P:",
-	                         long_options, NULL)) != -1) {
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+	{
 		switch (c) {
 		case 'h':
 			usage (E_SUCCESS);
@@ -350,10 +349,6 @@ int main (int argc, char **argv)
 #endif				/* USE_PAM */
 #endif				/* ACCT_TOOLS_SETUID */
 
-	/*
-	 * Get my name so that I can use it to report errors.
-	 */
-	Prog = Basename (argv[0]);
 	log_set_progname(Prog);
 	log_set_logfd(stderr);
 
@@ -361,10 +356,10 @@ int main (int argc, char **argv)
 	(void) bindtextdomain (PACKAGE, LOCALEDIR);
 	(void) textdomain (PACKAGE);
 
-	process_root_flag ("-R", argc, argv);
-	prefix = process_prefix_flag ("-P", argc, argv);
+	process_root_flag(argc, argv, long_options);
+	prefix = process_prefix_flag(argc, argv, long_options);
 
-	OPENLOG ("groupdel");
+	OPENLOG (Prog);
 #ifdef WITH_AUDIT
 	audit_help_open ();
 #endif
@@ -390,7 +385,7 @@ int main (int argc, char **argv)
 			exit (1);
 		}
 
-		retval = pam_start ("groupdel", pampw->pw_name, &conv, &pamh);
+		retval = pam_start (Prog, pampw->pw_name, &conv, &pamh);
 	}
 
 	if (PAM_SUCCESS == retval) {

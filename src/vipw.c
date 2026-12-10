@@ -47,10 +47,26 @@
 	"You may need to modify %s for consistency.\n"\
 	"Please use the command '%s' to do so.\n")
 
-/*
- * Global variables
- */
-const char *Prog;
+
+static const char *Prog;
+
+static const char           short_opts[] = "ghpqR:s"
+#ifdef WITH_TCB
+                                                    "u:"
+#endif
+                                                        "";
+static const struct option  long_options[] = {
+	{"group",  no_argument,       NULL, 'g'},
+	{"help",   no_argument,       NULL, 'h'},
+	{"passwd", no_argument,       NULL, 'p'},
+	{"quiet",  no_argument,       NULL, 'q'},
+	{"root",   required_argument, NULL, 'R'},
+	{"shadow", no_argument,       NULL, 's'},
+#ifdef WITH_TCB
+	{"user",   required_argument, NULL, 'u'},
+#endif
+	{NULL, 0, NULL, '\0'}
+};
 
 static const char *filename, *fileeditname;
 static bool filelocked = false;
@@ -63,7 +79,7 @@ static bool tcb_mode = false;
 #define SHADOWTCB_SCRATCHDIR ":tmp"
 #endif				/* WITH_TCB */
 
-/* local function prototypes */
+
 static void usage (int status);
 static int create_backup_file (FILE *, const char *, struct stat *);
 static void vipwexit (const char *msg, int syserr, int ret);
@@ -470,7 +486,9 @@ int main (int argc, char **argv)
 	bool editshadow = false;
 	bool do_vipw;
 
-	Prog = Basename (argv[0]);
+	do_vipw = (strcmp(Basename(argv[0]), "vigr") != 0);
+
+	Prog = do_vipw ? "vipw" : "vigr";
 	log_set_progname(Prog);
 	log_set_logfd(stderr);
 
@@ -478,36 +496,15 @@ int main (int argc, char **argv)
 	(void) bindtextdomain (PACKAGE, LOCALEDIR);
 	(void) textdomain (PACKAGE);
 
-	process_root_flag ("-R", argc, argv);
+	process_root_flag(argc, argv, long_options);
 
-	do_vipw = (strcmp (Prog, "vigr") != 0);
-
-	OPENLOG (do_vipw ? "vipw" : "vigr");
+	OPENLOG(Prog);
 
 	{
-		/*
-		 * Parse the command line options.
-		 */
 		int c;
-		static struct option long_options[] = {
-			{"group",  no_argument,       NULL, 'g'},
-			{"help",   no_argument,       NULL, 'h'},
-			{"passwd", no_argument,       NULL, 'p'},
-			{"quiet",  no_argument,       NULL, 'q'},
-			{"root",   required_argument, NULL, 'R'},
-			{"shadow", no_argument,       NULL, 's'},
-#ifdef WITH_TCB
-			{"user",   required_argument, NULL, 'u'},
-#endif				/* WITH_TCB */
-			{NULL, 0, NULL, '\0'}
-		};
-		while ((c = getopt_long (argc, argv,
-#ifdef WITH_TCB
-		                         "ghpqR:su:",
-#else				/* !WITH_TCB */
-		                         "ghpqR:s",
-#endif				/* !WITH_TCB */
-		                         long_options, NULL)) != -1) {
+
+		while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+		{
 			switch (c) {
 			case 'g':
 				do_vipw = false;

@@ -36,10 +36,23 @@
 /*@-exitarg@*/
 #include "exitcodes.h"
 
-/*
- * Global variables
- */
-const char *Prog;
+
+static const char Prog[] = "chage";
+
+static const char           short_opts[] = "d:E:hiI:lm:M:R:W:";
+static const struct option  long_options[] = {
+	{"lastday",    required_argument, NULL, 'd'},
+	{"expiredate", required_argument, NULL, 'E'},
+	{"help",       no_argument,       NULL, 'h'},
+	{"iso8601",    no_argument,       NULL, 'i'},
+	{"inactive",   required_argument, NULL, 'I'},
+	{"list",       no_argument,       NULL, 'l'},
+	{"mindays",    required_argument, NULL, 'm'},
+	{"maxdays",    required_argument, NULL, 'M'},
+	{"root",       required_argument, NULL, 'R'},
+	{"warndays",   required_argument, NULL, 'W'},
+	{NULL, 0, NULL, '\0'}
+};
 
 static bool
     dflg = false,		/* set last password change date */
@@ -65,7 +78,7 @@ static long warndays;
 static long inactdays;
 static long expdate;
 
-/* local function prototypes */
+
 static /*@noreturn@*/void usage (int status);
 static int new_fields (void);
 static void print_date (time_t date);
@@ -331,26 +344,10 @@ static void list_fields (void)
  */
 static void process_flags (int argc, char **argv)
 {
-	/*
-	 * Parse the command line options.
-	 */
 	int c;
-	static struct option long_options[] = {
-		{"lastday",    required_argument, NULL, 'd'},
-		{"expiredate", required_argument, NULL, 'E'},
-		{"help",       no_argument,       NULL, 'h'},
-		{"inactive",   required_argument, NULL, 'I'},
-		{"list",       no_argument,       NULL, 'l'},
-		{"mindays",    required_argument, NULL, 'm'},
-		{"maxdays",    required_argument, NULL, 'M'},
-		{"root",       required_argument, NULL, 'R'},
-		{"warndays",   required_argument, NULL, 'W'},
-		{"iso8601",    no_argument,       NULL, 'i'},
-		{NULL, 0, NULL, '\0'}
-	};
 
-	while ((c = getopt_long (argc, argv, "d:E:hiI:lm:M:R:W:",
-	                         long_options, NULL)) != -1) {
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+	{
 		switch (c) {
 		case 'd':
 			dflg = true;
@@ -500,7 +497,7 @@ static void check_perms (void)
 		exit (E_NOPERM);
 	}
 
-	retval = pam_start ("chage", pampw->pw_name, &conv, &pamh);
+	retval = pam_start (Prog, pampw->pw_name, &conv, &pamh);
 
 	if (PAM_SUCCESS == retval) {
 		retval = pam_authenticate (pamh, 0);
@@ -754,7 +751,6 @@ int main (int argc, char **argv)
 	/*
 	 * Get the program name so that error messages can use it.
 	 */
-	Prog = Basename (argv[0]);
 	log_set_progname(Prog);
 	log_set_logfd(stderr);
 
@@ -763,12 +759,12 @@ int main (int argc, char **argv)
 	(void) bindtextdomain (PACKAGE, LOCALEDIR);
 	(void) textdomain (PACKAGE);
 
-	process_root_flag ("-R", argc, argv);
+	process_root_flag(argc, argv, long_options);
 
 #ifdef WITH_AUDIT
 	audit_help_open ();
 #endif
-	OPENLOG ("chage");
+	OPENLOG (Prog);
 
 	ruid = getuid ();
 	rgid = getgid ();

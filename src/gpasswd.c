@@ -31,11 +31,23 @@
 #include "exitcodes.h"
 
 #include "shadowlog.h"
-/*
- * Global variables
- */
+
+
 /* The name of this command, as it is invoked */
-const char *Prog;
+static const char Prog[] = "gpasswd";
+
+static const char           short_opts[] = "a:A:d:hM:Q:rR";
+static const struct option  long_options[] = {
+	{"add",             required_argument, NULL, 'a'},
+	{"administrators",  required_argument, NULL, 'A'},
+	{"delete",          required_argument, NULL, 'd'},
+	{"help",            no_argument,       NULL, 'h'},
+	{"members",         required_argument, NULL, 'M'},
+	{"root",            required_argument, NULL, 'Q'},
+	{"remove-password", no_argument,       NULL, 'r'},
+	{"restrict",        no_argument,       NULL, 'R'},
+	{NULL, 0, NULL, '\0'}
+};
 
 #ifdef SHADOWGRP
 /* Indicate if shadow groups are enabled on the system
@@ -64,6 +76,8 @@ static char *admins = NULL;
 static char *myname = NULL;
 /* The UID of the caller */
 static uid_t bywho;
+
+
 /* Indicate if gpasswd was called by root */
 #define amroot	(0 == bywho)
 
@@ -207,20 +221,9 @@ static void failure (void)
 static void process_flags (int argc, char **argv)
 {
 	int c;
-	static struct option long_options[] = {
-		{"add",             required_argument, NULL, 'a'},
-		{"administrators",  required_argument, NULL, 'A'},
-		{"delete",          required_argument, NULL, 'd'},
-		{"help",            no_argument,       NULL, 'h'},
-		{"members",         required_argument, NULL, 'M'},
-		{"root",            required_argument, NULL, 'Q'},
-		{"remove-password", no_argument,       NULL, 'r'},
-		{"restrict",        no_argument,       NULL, 'R'},
-		{NULL, 0, NULL, '\0'}
-		};
 
-	while ((c = getopt_long (argc, argv, "a:A:d:ghM:Q:rR",
-	                         long_options, NULL)) != -1) {
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+	{
 		switch (c) {
 		case 'a':	/* add a user */
 			aflg = true;
@@ -251,8 +254,6 @@ static void process_flags (int argc, char **argv)
 		case 'd':	/* delete a user */
 			dflg = true;
 			user = optarg;
-			break;
-		case 'g':	/* no-op from normal password */
 			break;
 		case 'h':
 			usage (E_SUCCESS);
@@ -965,15 +966,14 @@ int main (int argc, char **argv)
 	 * with this command.
 	 */
 	bywho = getuid ();
-	Prog = Basename (argv[0]);
 	log_set_progname(Prog);
 	log_set_logfd(stderr);
 
-	OPENLOG ("gpasswd");
+	OPENLOG (Prog);
 	setbuf (stdout, NULL);
 	setbuf (stderr, NULL);
 
-	process_root_flag ("-Q", argc, argv);
+	process_root_flag(argc, argv, long_options);
 
 #ifdef SHADOWGRP
 	is_shadowgrp = sgr_file_present ();

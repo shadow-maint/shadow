@@ -27,6 +27,8 @@ libshadow_la_SOURCES = \
 	getlong.c \
 	get_pid.c \
 	get_uid.c \
+	getopt/getopt.c \
+	getopt/getopt.h \
 	getulong.c \
 	groupio.c \
 	groupmem.c \

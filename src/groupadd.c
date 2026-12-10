@@ -46,10 +46,23 @@
 #define E_NAME_IN_USE	9	/* group name not unique */
 #define E_GRP_UPDATE	10	/* can't update group file */
 
-/*
- * Global variables
- */
-const char *Prog;
+
+static const char Prog[] = "groupadd";
+
+static const char           short_opts[] = "fg:hK:op:rR:P:U:";
+static const struct option  long_options[] = {
+	{"force",      no_argument,       NULL, 'f'},
+	{"gid",        required_argument, NULL, 'g'},
+	{"help",       no_argument,       NULL, 'h'},
+	{"key",        required_argument, NULL, 'K'},
+	{"non-unique", no_argument,       NULL, 'o'},
+	{"password",   required_argument, NULL, 'p'},
+	{"system",     no_argument,       NULL, 'r'},
+	{"root",       required_argument, NULL, 'R'},
+	{"prefix",     required_argument, NULL, 'P'},
+	{"users",      required_argument, NULL, 'U'},
+	{NULL, 0, NULL, '\0'}
+};
 
 static /*@null@*/char *group_name;
 static gid_t group_id;
@@ -69,7 +82,7 @@ static bool pflg = false;	/* new encrypted password */
 static bool is_shadow_grp;
 #endif
 
-/* local function prototypes */
+
 static /*@noreturn@*/void usage (int status);
 static void new_grent (struct group *grent);
 
@@ -369,27 +382,11 @@ static void open_files (void)
  */
 static void process_flags (int argc, char **argv)
 {
-	/*
-	 * Parse the command line options.
-	 */
 	char *cp;
 	int c;
-	static struct option long_options[] = {
-		{"force",      no_argument,       NULL, 'f'},
-		{"gid",        required_argument, NULL, 'g'},
-		{"help",       no_argument,       NULL, 'h'},
-		{"key",        required_argument, NULL, 'K'},
-		{"non-unique", no_argument,       NULL, 'o'},
-		{"password",   required_argument, NULL, 'p'},
-		{"system",     no_argument,       NULL, 'r'},
-		{"root",       required_argument, NULL, 'R'},
-		{"prefix",     required_argument, NULL, 'P'},
-		{"users",      required_argument, NULL, 'U'},
-		{NULL, 0, NULL, '\0'}
-	};
 
-	while ((c = getopt_long (argc, argv, "fg:hK:op:rR:P:U:",
-		                 long_options, NULL)) != -1) {
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+	{
 		switch (c) {
 		case 'f':
 			/*
@@ -543,7 +540,7 @@ static void check_perms (void)
 		exit (1);
 	}
 
-	retval = pam_start ("groupadd", pampw->pw_name, &conv, &pamh);
+	retval = pam_start (Prog, pampw->pw_name, &conv, &pamh);
 
 	if (PAM_SUCCESS == retval) {
 		retval = pam_authenticate (pamh, 0);
@@ -572,10 +569,6 @@ static void check_perms (void)
  */
 int main (int argc, char **argv)
 {
-	/*
-	 * Get my name so that I can use it to report errors.
-	 */
-	Prog = Basename (argv[0]);
 	log_set_progname(Prog);
 	log_set_logfd(stderr);
 
@@ -583,10 +576,10 @@ int main (int argc, char **argv)
 	(void) bindtextdomain (PACKAGE, LOCALEDIR);
 	(void) textdomain (PACKAGE);
 
-	process_root_flag ("-R", argc, argv);
-	prefix = process_prefix_flag ("-P", argc, argv);
+	process_root_flag(argc, argv, long_options);
+	prefix = process_prefix_flag(argc, argv, long_options);
 
-	OPENLOG ("groupadd");
+	OPENLOG (Prog);
 #ifdef WITH_AUDIT
 	audit_help_open ();
 #endif

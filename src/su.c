@@ -56,10 +56,19 @@
 #include "exitcodes.h"
 #include "shadowlog.h"
 
-/*
- * Global variables
- */
-const char *Prog;
+
+static const char Prog[] = "su";
+
+static const char           short_opts[] = "c:hlmps:";
+static const struct option  long_options[] = {
+	{"command",              required_argument, NULL, 'c'},
+	{"help",                 no_argument,       NULL, 'h'},
+	{"login",                no_argument,       NULL, 'l'},
+	{"preserve-environment", no_argument,       NULL, 'p'},
+	{"shell",                required_argument, NULL, 's'},
+	{NULL, 0, NULL, '\0'}
+};
+
 static /*@observer@*/const char *caller_tty = NULL;	/* Name of tty SU is run from */
 static bool caller_is_root = false;
 static uid_t caller_uid;
@@ -91,9 +100,6 @@ static int caught = 0;
 static pid_t pid_child = 0;
 #endif
 
-/*
- * External identifiers
- */
 
 extern char **newenvp; /* libmisc/env.c */
 extern size_t newenvc; /* libmisc/env.c */
@@ -706,11 +712,6 @@ static void save_caller_context (char **argv)
 	const char *password = NULL;
 #endif				/* SU_ACCESS */
 #endif				/* !USE_PAM */
-	/*
-	 * Get the program name. The program name is used as a prefix to
-	 * most error messages.
-	 */
-	Prog = Basename (argv[0]);
 	log_set_progname(Prog);
 	log_set_logfd(stderr);
 
@@ -784,17 +785,9 @@ static void save_caller_context (char **argv)
 static void process_flags (int argc, char **argv)
 {
 	int c;
-	static struct option long_options[] = {
-		{"command",              required_argument, NULL, 'c'},
-		{"help",                 no_argument,       NULL, 'h'},
-		{"login",                no_argument,       NULL, 'l'},
-		{"preserve-environment", no_argument,       NULL, 'p'},
-		{"shell",                required_argument, NULL, 's'},
-		{NULL, 0, NULL, '\0'}
-	};
 
-	while ((c = getopt_long (argc, argv, "c:hlmps:",
-	                         long_options, NULL)) != -1) {
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+	{
 		switch (c) {
 		case 'c':
 			command = optarg;
@@ -986,14 +979,14 @@ int main (int argc, char **argv)
 
 	save_caller_context (argv);
 
-	OPENLOG ("su");
+	OPENLOG (Prog);
 
 	process_flags (argc, argv);
 
 	initenv ();
 
 #ifdef USE_PAM
-	ret = pam_start ("su", name, &conv, &pamh);
+	ret = pam_start (Prog, name, &conv, &pamh);
 	if (PAM_SUCCESS != ret) {
 		SYSLOG ((LOG_ERR, "pam_start: error %d", ret);
 		fprintf (stderr,

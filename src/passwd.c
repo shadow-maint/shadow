@@ -40,10 +40,29 @@
 #define E_MISSING	4	/* unexpected failure, passwd file missing */
 #define E_PWDBUSY	5	/* passwd file busy, try again later */
 #define E_BAD_ARG	6	/* invalid argument to option */
-/*
- * Global variables
- */
-const char *Prog;		/* Program name */
+
+
+static const char Prog[] = "passwd";	/* Program name */
+
+static const char           short_opts[] = "adehi:kln:qr:R:Suw:x:";
+static const struct option  long_options[] = {
+	{"all",         no_argument,       NULL, 'a'},
+	{"delete",      no_argument,       NULL, 'd'},
+	{"expire",      no_argument,       NULL, 'e'},
+	{"help",        no_argument,       NULL, 'h'},
+	{"inactive",    required_argument, NULL, 'i'},
+	{"keep-tokens", no_argument,       NULL, 'k'},
+	{"lock",        no_argument,       NULL, 'l'},
+	{"mindays",     required_argument, NULL, 'n'},
+	{"quiet",       no_argument,       NULL, 'q'},
+	{"repository",  required_argument, NULL, 'r'},
+	{"root",        required_argument, NULL, 'R'},
+	{"status",      no_argument,       NULL, 'S'},
+	{"unlock",      no_argument,       NULL, 'u'},
+	{"warndays",    required_argument, NULL, 'w'},
+	{"maxdays",     required_argument, NULL, 'x'},
+	{NULL, 0, NULL, '\0'}
+};
 
 static char *name;		/* The name of user whose password is being changed */
 static char *myname;		/* The current user's name */
@@ -99,11 +118,7 @@ static char crypt_passwd[256];
 static bool do_update_pwd = false;
 #endif				/* !USE_PAM */
 
-/*
- * External identifiers
- */
 
-/* local function prototypes */
 static /*@noreturn@*/void usage (int);
 
 #ifndef USE_PAM
@@ -721,11 +736,6 @@ int main (int argc, char **argv)
 
 	sanitize_env ();
 
-	/*
-	 * Get the program name. The program name is used as a prefix to
-	 * most error messages.
-	 */
-	Prog = Basename (argv[0]);
 	log_set_progname(Prog);
 	log_set_logfd(stderr);
 
@@ -733,7 +743,7 @@ int main (int argc, char **argv)
 	(void) bindtextdomain (PACKAGE, LOCALEDIR);
 	(void) textdomain (PACKAGE);
 
-	process_root_flag ("-R", argc, argv);
+	process_root_flag(argc, argv, long_options);
 
 	/*
 	 * The program behaves differently when executed by root than when
@@ -741,34 +751,13 @@ int main (int argc, char **argv)
 	 */
 	amroot = (getuid () == 0);
 
-	OPENLOG ("passwd");
+	OPENLOG (Prog);
 
 	{
-		/*
-		 * Parse the command line options.
-		 */
 		int c;
-		static struct option long_options[] = {
-			{"all",         no_argument,       NULL, 'a'},
-			{"delete",      no_argument,       NULL, 'd'},
-			{"expire",      no_argument,       NULL, 'e'},
-			{"help",        no_argument,       NULL, 'h'},
-			{"inactive",    required_argument, NULL, 'i'},
-			{"keep-tokens", no_argument,       NULL, 'k'},
-			{"lock",        no_argument,       NULL, 'l'},
-			{"mindays",     required_argument, NULL, 'n'},
-			{"quiet",       no_argument,       NULL, 'q'},
-			{"repository",  required_argument, NULL, 'r'},
-			{"root",        required_argument, NULL, 'R'},
-			{"status",      no_argument,       NULL, 'S'},
-			{"unlock",      no_argument,       NULL, 'u'},
-			{"warndays",    required_argument, NULL, 'w'},
-			{"maxdays",     required_argument, NULL, 'x'},
-			{NULL, 0, NULL, '\0'}
-		};
 
-		while ((c = getopt_long (argc, argv, "adehi:kln:qr:R:Suw:x:",
-		                         long_options, NULL)) != -1) {
+		while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+		{
 			switch (c) {
 			case 'a':
 				aflg = true;
@@ -957,7 +946,7 @@ int main (int argc, char **argv)
 #ifdef WITH_SELINUX
 	/* only do this check when getuid()==0 because it's a pre-condition for
 	   changing a password without entering the old one */
-	if (amroot && (check_selinux_permit ("passwd") != 0)) {
+	if (amroot && (check_selinux_permit (Prog) != 0)) {
 		SYSLOG ((LOG_ALERT,
 		         "root is not authorized by SELinux to change the password of %s",
 		         name));

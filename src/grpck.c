@@ -40,10 +40,19 @@
 #define	E_CANT_LOCK	4
 #define	E_CANT_UPDATE	5
 
-/*
- * Global variables
- */
-const char *Prog;
+
+static const char Prog[] = "grpck";
+
+static const char           short_opts[] = "hqrR:sS";
+static const struct option  long_options[] = {
+	{"help",             no_argument,       NULL, 'h'},
+	{"quiet",            no_argument,       NULL, 'q'},
+	{"read-only",        no_argument,       NULL, 'r'},
+	{"root",             required_argument, NULL, 'R'},
+	{"sort",             no_argument,       NULL, 's'},
+	{"silence-warnings", no_argument,       NULL, 'S'},
+	{NULL, 0, NULL, '\0'}
+};
 
 static const char *grp_file = GROUP_FILE;
 static bool use_system_grp_file = true;
@@ -60,7 +69,7 @@ static bool read_only = false;
 static bool sort_mode = false;
 static bool silence_warnings = false;
 
-/* local function prototypes */
+
 static void fail_exit (int status);
 static /*@noreturn@*/void usage (int status);
 static void delete_member (char **, const char *);
@@ -170,21 +179,9 @@ static void delete_member (char **list, const char *member)
 static void process_flags (int argc, char **argv)
 {
 	int c;
-	static struct option long_options[] = {
-		{"help",             no_argument,       NULL, 'h'},
-		{"quiet",            no_argument,       NULL, 'q'},
-		{"read-only",        no_argument,       NULL, 'r'},
-		{"root",             required_argument, NULL, 'R'},
-		{"silence-warnings", no_argument,       NULL, 'S'},
-		{"sort",             no_argument,       NULL, 's'},
-		{NULL, 0, NULL, '\0'}
-	};
 
-	/*
-	 * Parse the command line arguments
-	 */
-	while ((c = getopt_long (argc, argv, "hqrR:sS",
-	                         long_options, NULL)) != -1) {
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+	{
 		switch (c) {
 		case 'h':
 			usage (E_SUCCESS);
@@ -814,10 +811,6 @@ int main (int argc, char **argv)
 	int errors = 0;
 	bool changed = false;
 
-	/*
-	 * Get my name so that I can use it to report errors.
-	 */
-	Prog = Basename (argv[0]);
 	log_set_progname(Prog);
 	log_set_logfd(stderr);
 
@@ -825,9 +818,9 @@ int main (int argc, char **argv)
 	(void) bindtextdomain (PACKAGE, LOCALEDIR);
 	(void) textdomain (PACKAGE);
 
-	process_root_flag ("-R", argc, argv);
+	process_root_flag(argc, argv, long_options);
 
-	OPENLOG ("grpck");
+	OPENLOG (Prog);
 
 	/* Parse the command line arguments */
 	process_flags (argc, argv);

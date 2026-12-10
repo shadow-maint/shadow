@@ -1,9 +1,8 @@
-/*
- * SPDX-FileCopyrightText: 2011       , Julian Pidancet
- * SPDX-FileCopyrightText: 2011       , Nicolas François
- *
- * SPDX-License-Identifier: BSD-3-Clause
- */
+// SPDX-FileCopyrightText: 2011, Julian Pidancet
+// SPDX-FileCopyrightText: 2011, Nicolas François
+// SPDX-FileCopyrightText: 2026, Alejandro Colomar <alx@kernel.org>
+// SPDX-License-Identifier: BSD-3-Clause
+
 
 #include <config.h>
 
@@ -25,6 +24,7 @@
 #include "subordinateio.h"
 #endif				/* ENABLE_SUBIDS */
 #include "getdef.h"
+#include "getopt/getopt.h"
 #include "shadowlog.h"
 
 static char *passwd_db_file = NULL;
@@ -37,6 +37,7 @@ static char *def_conf_file = NULL;
 static FILE* fp_pwent = NULL;
 static FILE* fp_grent = NULL;
 
+
 /*
  * process_prefix_flag - prefix all paths if given the --prefix option
  *
@@ -46,20 +47,30 @@ static FILE* fp_grent = NULL;
  *
  * The audit, syslog, or locale files shall be open before
  */
-extern const char* process_prefix_flag (const char* short_opt, int argc, char **argv)
+extern const char *
+process_prefix_flag(int argc, char *argv[], const struct option lopts[])
 {
-	/*
-	 * Parse the command line options.
-	 */
-	int i;
-	const char *prefix = NULL, *val;
+	int         sopt;
+	const char *prefix = NULL;
 
-	for (i = 0; i < argc; i++) {
+	sopt = shortopt(lopts, "prefix");
+	if (sopt == -1) {
+		fprintf(log_get_logfd(), "%s: shortopt: ENOENT\n", log_get_progname());
+		exit(EXIT_FAILURE);
+	}
+
+	for (int i = 0; i < argc; i++) {
+		const char  *val;
+
+		if (streq(argv[i], "--"))
+			break;
+
 		val = NULL;
 		if (   (strcmp (argv[i], "--prefix") == 0)
 		    || ((strncmp (argv[i], "--prefix=", 9) == 0)
 			&& (val = argv[i] + 9))
-		    || (strcmp (argv[i], short_opt) == 0)) {
+		    || (strcmp (argv[i], ((const char []){'-', sopt, '\0'})) == 0))
+		{
 			if (NULL != prefix) {
 				fprintf (log_get_logfd(),
 				         _("%s: multiple --prefix options\n"),
@@ -79,8 +90,6 @@ extern const char* process_prefix_flag (const char* short_opt, int argc, char **
 			}
 		}
 	}
-
-
 
 	if (prefix != NULL) {
 		if ( prefix[0] == '\0' || !strcmp(prefix, "/"))

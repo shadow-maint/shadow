@@ -32,10 +32,26 @@
 
 #define IS_CRYPT_METHOD(str) ((crypt_method != NULL && strcmp(crypt_method, str) == 0) ? true : false)
 
-/*
- * Global variables
- */
-const char *Prog;
+
+static const char Prog[] = "chpasswd";
+
+static const char           short_opts[] = "c:ehmR:"
+#if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
+                                               "s:"
+#endif
+                                                   "";
+static const struct option  long_options[] = {
+	{"crypt-method", required_argument, NULL, 'c'},
+	{"encrypted",    no_argument,       NULL, 'e'},
+	{"help",         no_argument,       NULL, 'h'},
+	{"md5",          no_argument,       NULL, 'm'},
+	{"root",         required_argument, NULL, 'R'},
+#if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
+	{"sha-rounds",   required_argument, NULL, 's'},
+#endif				/* USE_SHA_CRYPT || USE_BCRYPT || USE_YESCRYPT */
+	{NULL, 0, NULL, '\0'}
+};
+
 static bool eflg   = false;
 static bool md5flg = false;
 #if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
@@ -58,7 +74,7 @@ static bool is_shadow_pwd;
 static bool pw_locked = false;
 static bool spw_locked = false;
 
-/* local function prototypes */
+
 static void fail_exit (int code);
 static /*@noreturn@*/void usage (int status);
 static void process_flags (int argc, char **argv);
@@ -140,27 +156,11 @@ static void process_flags (int argc, char **argv)
 {
 	int c;
 #if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
-        int bad_s;
-#endif				/* USE_SHA_CRYPT || USE_BCRYPT || USE_YESCRYPT */
-	static struct option long_options[] = {
-		{"crypt-method", required_argument, NULL, 'c'},
-		{"encrypted",    no_argument,       NULL, 'e'},
-		{"help",         no_argument,       NULL, 'h'},
-		{"md5",          no_argument,       NULL, 'm'},
-		{"root",         required_argument, NULL, 'R'},
-#if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
-		{"sha-rounds",   required_argument, NULL, 's'},
-#endif				/* USE_SHA_CRYPT || USE_BCRYPT || USE_YESCRYPT */
-		{NULL, 0, NULL, '\0'}
-	};
-
-	while ((c = getopt_long (argc, argv,
-#if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
-	                         "c:ehmR:s:",
-#else
-	                         "c:ehmR:",
+	int bad_s;
 #endif
-	                         long_options, NULL)) != -1) {
+
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+	{
 		switch (c) {
 		case 'c':
 			crypt_method = optarg;
@@ -179,7 +179,7 @@ static void process_flags (int argc, char **argv)
 #if defined(USE_SHA_CRYPT) || defined(USE_BCRYPT) || defined(USE_YESCRYPT)
 		case 's':
 			sflg = true;
-                        bad_s = 0;
+			bad_s = 0;
 #if defined(USE_SHA_CRYPT)
 			if ((IS_CRYPT_METHOD("SHA256") || IS_CRYPT_METHOD("SHA512"))
 			    && (0 == getlong(optarg, &sha_rounds))) {
@@ -198,7 +198,7 @@ static void process_flags (int argc, char **argv)
                             bad_s = 1;
                         }
 #endif				/* USE_YESCRYPT */
-                        if (bad_s != 0) {
+			if (bad_s != 0) {
 				fprintf (stderr,
 				         _("%s: invalid numeric argument '%s'\n"),
 				         Prog, optarg);
@@ -294,7 +294,7 @@ static void check_perms (void)
 		exit (1);
 	}
 
-	retval = pam_start ("chpasswd", pampw->pw_name, &conv, &pamh);
+	retval = pam_start (Prog, pampw->pw_name, &conv, &pamh);
 
 	if (PAM_SUCCESS == retval) {
 		retval = pam_authenticate (pamh, 0);
@@ -432,7 +432,6 @@ int main (int argc, char **argv)
 	char buf[BUFSIZ];
 	char *name;
 	char *newpwd;
-	char *cp;
 	const char *salt;
 
 #ifdef USE_PAM
@@ -442,7 +441,6 @@ int main (int argc, char **argv)
 	int errors = 0;
 	int line = 0;
 
-	Prog = Basename (argv[0]);
 	log_set_progname(Prog);
 	log_set_logfd(stderr);
 
@@ -450,10 +448,16 @@ int main (int argc, char **argv)
 	(void) bindtextdomain (PACKAGE, LOCALEDIR);
 	(void) textdomain (PACKAGE);
 
+#ifdef WITH_SELINUX
+	if (check_selinux_permit ("passwd") != 0) {
+		return (E_NOPERM);
+	}
+#endif				/* WITH_SELINUX */
+
 	process_flags (argc, argv);
 
+	process_root_flag(argc, argv, long_options);
 	salt = get_salt();
-	process_root_flag ("-R", argc, argv);
 
 #ifdef USE_PAM
 	if (md5flg || eflg || cflg) {
@@ -461,7 +465,7 @@ int main (int argc, char **argv)
 	}
 #endif				/* USE_PAM */
 
-	OPENLOG ("chpasswd");
+	OPENLOG (Prog);
 
 	check_perms ();
 
@@ -483,6 +487,8 @@ int main (int argc, char **argv)
 	 * present.
 	 */
 	while (fgets (buf, (int) sizeof buf, stdin) != (char *) 0) {
+		char  *cp;
+
 		line++;
 		cp = strrchr (buf, '\n');
 		if (NULL != cp) {
@@ -531,7 +537,7 @@ int main (int argc, char **argv)
 
 #ifdef USE_PAM
 		if (use_pam) {
-			if (do_pam_passwd_non_interactive ("chpasswd", name, newpwd) != 0) {
+			if (do_pam_passwd_non_interactive (Prog, name, newpwd) != 0) {
 				fprintf (stderr,
 				         _("%s: (line %d, user %s) password not changed\n"),
 				         Prog, line, name);

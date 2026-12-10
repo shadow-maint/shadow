@@ -71,10 +71,55 @@
 #ifndef LASTLOG_FILE
 #define LASTLOG_FILE "/var/log/lastlog"
 #endif
-/*
- * Global variables
- */
-const char *Prog;
+
+
+static const char Prog[] = "useradd";
+
+static const char           short_opts[] =
+		       "b:c:d:De:f:g:G:hk:K:lmMNop:rR:P:s:u:U"
+#ifdef ENABLE_SUBIDS
+		                                              "F"
+#endif
+#ifdef WITH_SELINUX
+		                                                 "Z:"
+#endif
+					                             "";
+static const struct option  long_options[] = {
+	{"base-dir",       required_argument, NULL, 'b'},
+#ifdef WITH_BTRFS
+	{"btrfs-subvolume-home", no_argument, NULL, 200},
+#endif
+	{"badname",        no_argument,       NULL, 201},
+	{"comment",        required_argument, NULL, 'c'},
+	{"home-dir",       required_argument, NULL, 'd'},
+	{"defaults",       no_argument,       NULL, 'D'},
+	{"expiredate",     required_argument, NULL, 'e'},
+	{"inactive",       required_argument, NULL, 'f'},
+#ifdef ENABLE_SUBIDS
+	{"add-subids-for-system", no_argument,NULL, 'F'},
+#endif
+	{"gid",            required_argument, NULL, 'g'},
+	{"groups",         required_argument, NULL, 'G'},
+	{"help",           no_argument,       NULL, 'h'},
+	{"skel",           required_argument, NULL, 'k'},
+	{"key",            required_argument, NULL, 'K'},
+	{"no-log-init",    no_argument,       NULL, 'l'},
+	{"create-home",    no_argument,       NULL, 'm'},
+	{"no-create-home", no_argument,       NULL, 'M'},
+	{"no-user-group",  no_argument,       NULL, 'N'},
+	{"non-unique",     no_argument,       NULL, 'o'},
+	{"password",       required_argument, NULL, 'p'},
+	{"system",         no_argument,       NULL, 'r'},
+	{"root",           required_argument, NULL, 'R'},
+	{"prefix",         required_argument, NULL, 'P'},
+	{"shell",          required_argument, NULL, 's'},
+	{"uid",            required_argument, NULL, 'u'},
+	{"user-group",     no_argument,       NULL, 'U'},
+#ifdef WITH_SELINUX
+	{"selinux-user",   required_argument, NULL, 'Z'},
+#endif
+	{NULL, 0, NULL, '\0'}
+};
 
 /*
  * These defaults are used if there is no defaults file.
@@ -161,6 +206,7 @@ static bool
 #endif				/* WITH_SELINUX */
 
 static bool home_added = false;
+
 
 /*
  * exit status values
@@ -1186,56 +1232,10 @@ static void process_flags (int argc, char **argv)
 	struct stat st;
 
 	{
-		/*
-		 * Parse the command line options.
-		 */
 		int c;
-		static struct option long_options[] = {
-			{"base-dir",       required_argument, NULL, 'b'},
-#ifdef WITH_BTRFS
-			{"btrfs-subvolume-home", no_argument, NULL, 200},
-#endif
-			{"badname",        no_argument,       NULL, 201},
-			{"comment",        required_argument, NULL, 'c'},
-			{"home-dir",       required_argument, NULL, 'd'},
-			{"defaults",       no_argument,       NULL, 'D'},
-			{"expiredate",     required_argument, NULL, 'e'},
-			{"inactive",       required_argument, NULL, 'f'},
-#ifdef ENABLE_SUBIDS
-			{"add-subids-for-system", no_argument,NULL, 'F'},
-#endif
-			{"gid",            required_argument, NULL, 'g'},
-			{"groups",         required_argument, NULL, 'G'},
-			{"help",           no_argument,       NULL, 'h'},
-			{"skel",           required_argument, NULL, 'k'},
-			{"key",            required_argument, NULL, 'K'},
-			{"no-log-init",    no_argument,       NULL, 'l'},
-			{"create-home",    no_argument,       NULL, 'm'},
-			{"no-create-home", no_argument,       NULL, 'M'},
-			{"no-user-group",  no_argument,       NULL, 'N'},
-			{"non-unique",     no_argument,       NULL, 'o'},
-			{"password",       required_argument, NULL, 'p'},
-			{"system",         no_argument,       NULL, 'r'},
-			{"root",           required_argument, NULL, 'R'},
-			{"prefix",         required_argument, NULL, 'P'},
-			{"shell",          required_argument, NULL, 's'},
-			{"uid",            required_argument, NULL, 'u'},
-			{"user-group",     no_argument,       NULL, 'U'},
-#ifdef WITH_SELINUX
-			{"selinux-user",   required_argument, NULL, 'Z'},
-#endif				/* WITH_SELINUX */
-			{NULL, 0, NULL, '\0'}
-		};
-		while ((c = getopt_long (argc, argv,
-					 "b:c:d:De:f:g:G:hk:K:lmMNop:rR:P:s:u:U"
-#ifdef WITH_SELINUX
-		                         "Z:"
-#endif				/* WITH_SELINUX */
-#ifdef ENABLE_SUBIDS
-		                         "F"
-#endif				/* ENABLE_SUBIDS */
-					 "",
-		                         long_options, NULL)) != -1) {
+
+		while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+		{
 			switch (c) {
 			case 'b':
 				if (   ( !VALID (optarg) )
@@ -2461,10 +2461,6 @@ int main (int argc, char **argv)
 	unsigned long subuid_count = 0;
 	unsigned long subgid_count = 0;
 
-	/*
-	 * Get my name so that I can use it to report errors.
-	 */
-	Prog = Basename (argv[0]);
 	log_set_progname(Prog);
 	log_set_logfd(stderr);
 
@@ -2472,11 +2468,10 @@ int main (int argc, char **argv)
 	(void) bindtextdomain (PACKAGE, LOCALEDIR);
 	(void) textdomain (PACKAGE);
 
-	process_root_flag ("-R", argc, argv);
+	process_root_flag(argc, argv, long_options);
+	prefix = process_prefix_flag(argc, argv, long_options);
 
-	prefix = process_prefix_flag("-P", argc, argv);
-
-	OPENLOG ("useradd");
+	OPENLOG (Prog);
 #ifdef WITH_AUDIT
 	audit_help_open ();
 #endif
@@ -2528,7 +2523,7 @@ int main (int argc, char **argv)
 			fail_exit (1);
 		}
 
-		retval = pam_start ("useradd", pampw?pampw->pw_name:"root", &conv, &pamh);
+		retval = pam_start (Prog, pampw?pampw->pw_name:"root", &conv, &pamh);
 	}
 
 	if (PAM_SUCCESS == retval) {

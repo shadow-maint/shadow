@@ -36,10 +36,21 @@
 #define LASTLOG_FILE "/var/log/lastlog"
 #endif
 
-/*
- * Global variables
- */
-const char *Prog;		/* Program name */
+
+static const char Prog[] = "lastlog";	/* Program name */
+
+static const char           short_opts[] = "b:ChR:St:u:";
+static const struct option  long_options[] = {
+	{"before", required_argument, NULL, 'b'},
+	{"clear",  no_argument,       NULL, 'C'},
+	{"help",   no_argument,       NULL, 'h'},
+	{"root",   required_argument, NULL, 'R'},
+	{"set",    no_argument,       NULL, 'S'},
+	{"time",   required_argument, NULL, 't'},
+	{"user",   required_argument, NULL, 'u'},
+	{NULL, 0, NULL, '\0'}
+};
+
 static FILE *lastlogfile;	/* lastlog file stream */
 static unsigned long umin;	/* if uflg and has_umin, only display users with uid >= umin */
 static bool has_umin = false;
@@ -55,6 +66,7 @@ static bool tflg = false;	/* print is restricted to most recent days */
 static bool bflg = false;	/* print excludes most recent days */
 static bool Cflg = false;	/* clear record for user */
 static bool Sflg = false;	/* set record for user */
+
 
 #define	NOW	(time ((time_t *) 0))
 
@@ -288,7 +300,6 @@ int main (int argc, char **argv)
 	 * Get the program name. The program name is used as a prefix to
 	 * most error messages.
 	 */
-	Prog = Basename (argv[0]);
 	log_set_progname(Prog);
 	log_set_logfd(stderr);
 
@@ -296,7 +307,7 @@ int main (int argc, char **argv)
 	(void) bindtextdomain (PACKAGE, LOCALEDIR);
 	(void) textdomain (PACKAGE);
 
-	process_root_flag ("-R", argc, argv);
+	process_root_flag(argc, argv, long_options);
 
 #ifdef WITH_AUDIT
 	audit_help_open ();
@@ -304,19 +315,9 @@ int main (int argc, char **argv)
 
 	{
 		int c;
-		static struct option const longopts[] = {
-			{"before", required_argument, NULL, 'b'},
-			{"clear",  no_argument,       NULL, 'C'},
-			{"help",   no_argument,       NULL, 'h'},
-			{"root",   required_argument, NULL, 'R'},
-			{"set",    no_argument,       NULL, 'S'},
-			{"time",   required_argument, NULL, 't'},
-			{"user",   required_argument, NULL, 'u'},
-			{NULL, 0, NULL, '\0'}
-		};
 
-		while ((c = getopt_long (argc, argv, "b:ChR:St:u:", longopts,
-		                         NULL)) != -1) {
+		while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+		{
 			switch (c) {
 			case 'b':
 			{

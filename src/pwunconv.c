@@ -27,15 +27,20 @@
 #include "exitcodes.h"
 #include "shadowlog.h"
 
-/*
- * Global variables
- */
-const char *Prog;
+
+static const char Prog[] = "pwunconv";
+
+static const char           short_opts[] = "hR:";
+static const struct option  long_options[] = {
+	{"help", no_argument,       NULL, 'h'},
+	{"root", required_argument, NULL, 'R'},
+	{NULL, 0, NULL, '\0'}
+};
 
 static bool spw_locked = false;
 static bool pw_locked = false;
 
-/* local function prototypes */
+
 static void fail_exit (int status);
 static void usage (int status);
 static void process_flags (int argc, char **argv);
@@ -80,18 +85,10 @@ static void usage (int status)
  */
 static void process_flags (int argc, char **argv)
 {
-	/*
-	 * Parse the command line options.
-	 */
 	int c;
-	static struct option long_options[] = {
-		{"help", no_argument,       NULL, 'h'},
-		{"root", required_argument, NULL, 'R'},
-		{NULL, 0, NULL, '\0'}
-	};
 
-	while ((c = getopt_long (argc, argv, "hR:",
-	                         long_options, NULL)) != -1) {
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+	{
 		switch (c) {
 		case 'h':
 			usage (E_SUCCESS);
@@ -114,7 +111,6 @@ int main (int argc, char **argv)
 	struct passwd pwent;
 	const struct spwd *spwd;
 
-	Prog = Basename (argv[0]);
 	log_set_progname(Prog);
 	log_set_logfd(stderr);
 
@@ -122,9 +118,9 @@ int main (int argc, char **argv)
 	(void) bindtextdomain (PACKAGE, LOCALEDIR);
 	(void) textdomain (PACKAGE);
 
-	process_root_flag ("-R", argc, argv);
+	process_root_flag(argc, argv, long_options);
 
-	OPENLOG ("pwunconv");
+	OPENLOG (Prog);
 
 	process_flags (argc, argv);
 

@@ -1,9 +1,8 @@
-/*
- * SPDX-FileCopyrightText: 2011       , Julian Pidancet
- * SPDX-FileCopyrightText: 2011       , Nicolas François
- *
- * SPDX-License-Identifier: BSD-3-Clause
- */
+// SPDX-FileCopyrightText: 2011, Julian Pidancet
+// SPDX-FileCopyrightText: 2011, Nicolas François
+// SPDX-FileCopyrightText: 2026, Alejandro Colomar <alx@kernel.org>
+// SPDX-License-Identifier: BSD-3-Clause
+
 
 #include <config.h>
 
@@ -15,6 +14,7 @@
 #include "prototypes.h"
 /*@-exitarg@*/
 #include "exitcodes.h"
+#include "getopt/getopt.h"
 #include "shadowlog.h"
 
 static void change_root (const char* newroot);
@@ -28,20 +28,30 @@ static void change_root (const char* newroot);
  *
  * The audit, syslog, or locale files shall be open before
  */
-extern void process_root_flag (const char* short_opt, int argc, char **argv)
+extern void
+process_root_flag(int argc, char *argv[], const struct option lopts[])
 {
-	/*
-	 * Parse the command line options.
-	 */
-	int i;
-	const char *newroot = NULL, *val;
+	int         sopt;
+	const char *newroot = NULL;
 
-	for (i = 0; i < argc; i++) {
+	sopt = shortopt(lopts, "root");
+	if (sopt == -1) {
+		fprintf(log_get_logfd(), "%s: shortopt: ENOENT\n", log_get_progname());
+		exit(EXIT_FAILURE);
+	}
+
+	for (int i = 0; i < argc; i++) {
+		const char  *val;
+
+		if (streq(argv[i], "--"))
+			break;
+
 		val = NULL;
 		if (   (strcmp (argv[i], "--root") == 0)
 		    || ((strncmp (argv[i], "--root=", 7) == 0)
 			&& (val = argv[i] + 7))
-		    || (strcmp (argv[i], short_opt) == 0)) {
+		    || (strcmp (argv[i], ((const char []){'-', sopt, '\0'})) == 0))
+		{
 			if (NULL != newroot) {
 				fprintf (log_get_logfd(),
 				         _("%s: multiple --root options\n"),

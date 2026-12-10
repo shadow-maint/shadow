@@ -65,10 +65,25 @@
 #define E_SUB_GID_UPDATE 18	/* can't update the subordinate gid file */
 #endif				/* ENABLE_SUBIDS */
 
-/*
- * Global variables
- */
-const char *Prog;
+
+static const char Prog[] = "userdel";
+
+static const char           short_opts[] = "fhrR:P:"
+#ifdef WITH_SELINUX
+                                                    "Z"
+#endif
+                                                       "";
+static const struct option  long_options[] = {
+	{"force",        no_argument,       NULL, 'f'},
+	{"help",         no_argument,       NULL, 'h'},
+	{"remove",       no_argument,       NULL, 'r'},
+	{"root",         required_argument, NULL, 'R'},
+	{"prefix",       required_argument, NULL, 'P'},
+#ifdef WITH_SELINUX
+	{"selinux-user", no_argument,       NULL, 'Z'},
+#endif
+	{NULL, 0, NULL, '\0'}
+};
 
 static char *user_name;
 static uid_t user_id;
@@ -100,7 +115,7 @@ static bool sub_gid_locked = false;
 
 static const char* prefix = "";
 
-/* local function prototypes */
+
 static void usage (int status);
 static void update_groups (void);
 static void remove_usergroup (void);
@@ -989,47 +1004,25 @@ int main (int argc, char **argv)
 #endif				/* USE_PAM */
 #endif				/* ACCT_TOOLS_SETUID */
 
-	/*
-	 * Get my name so that I can use it to report errors.
-	 */
-	Prog = Basename (argv[0]);
 	log_set_progname(Prog);
 	log_set_logfd(stderr);
 	(void) setlocale (LC_ALL, "");
 	(void) bindtextdomain (PACKAGE, LOCALEDIR);
 	(void) textdomain (PACKAGE);
 
-	process_root_flag ("-R", argc, argv);
-	prefix = process_prefix_flag ("-P", argc, argv);
+	process_root_flag(argc, argv, long_options);
+	prefix = process_prefix_flag(argc, argv, long_options);
 
-	OPENLOG ("userdel");
+	OPENLOG (Prog);
 #ifdef WITH_AUDIT
 	audit_help_open ();
 #endif				/* WITH_AUDIT */
 
 	{
-		/*
-		 * Parse the command line options.
-		 */
 		int c;
-		static struct option long_options[] = {
-			{"force",        no_argument,       NULL, 'f'},
-			{"help",         no_argument,       NULL, 'h'},
-			{"remove",       no_argument,       NULL, 'r'},
-			{"root",         required_argument, NULL, 'R'},
-			{"prefix",       required_argument, NULL, 'P'},
-#ifdef WITH_SELINUX
-			{"selinux-user", no_argument,       NULL, 'Z'},
-#endif				/* WITH_SELINUX */
-			{NULL, 0, NULL, '\0'}
-		};
-		while ((c = getopt_long (argc, argv,
-#ifdef WITH_SELINUX
-		                         "fhrR:P:Z",
-#else				/* !WITH_SELINUX */
-		                         "fhrR:P:",
-#endif				/* !WITH_SELINUX */
-		                         long_options, NULL)) != -1) {
+
+		while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+		{
 			switch (c) {
 			case 'f':	/* force remove even if not owned by user */
 				fflg = true;
@@ -1086,7 +1079,7 @@ int main (int argc, char **argv)
 			exit (E_PW_UPDATE);
 		}
 
-		retval = pam_start ("userdel", pampw->pw_name, &conv, &pamh);
+		retval = pam_start (Prog, pampw->pw_name, &conv, &pamh);
 	}
 
 	if (PAM_SUCCESS == retval) {

@@ -31,10 +31,21 @@
 #include "exitcodes.h"
 #include "shadowlog.h"
 
-/*
- * Global variables.
- */
-const char *Prog;
+
+static const char Prog[] = "chfn";
+
+static const char           short_opts[] = "f:h:o:r:R:uw:";
+static const struct option  long_options[] = {
+	{"full-name",  required_argument, NULL, 'f'},
+	{"home-phone", required_argument, NULL, 'h'},
+	{"other",      required_argument, NULL, 'o'},
+	{"room",       required_argument, NULL, 'r'},
+	{"root",       required_argument, NULL, 'R'},
+	{"help",       no_argument,       NULL, 'u'},
+	{"work-phone", required_argument, NULL, 'w'},
+	{NULL, 0, NULL, '\0'}
+};
+
 static char fullnm[BUFSIZ];
 static char roomno[BUFSIZ];
 static char workph[BUFSIZ];
@@ -49,11 +60,7 @@ static bool hflg = false;		/* -h - set home phone number        */
 static bool oflg = false;		/* -o - set other information        */
 static bool pw_locked = false;
 
-/*
- * External identifiers
- */
 
-/* local function prototypes */
 static void fail_exit (int code);
 static /*@noreturn@*/void usage (int status);
 static bool may_change_field (int);
@@ -242,17 +249,7 @@ static char *copy_field (char *in, char *out, char *extra)
  */
 static void process_flags (int argc, char **argv)
 {
-	int c;		/* flag currently being processed    */
-	static struct option long_options[] = {
-		{"full-name",  required_argument, NULL, 'f'},
-		{"home-phone", required_argument, NULL, 'h'},
-		{"other",      required_argument, NULL, 'o'},
-		{"room",       required_argument, NULL, 'r'},
-		{"root",       required_argument, NULL, 'R'},
-		{"help",       no_argument,       NULL, 'u'},
-		{"work-phone", required_argument, NULL, 'w'},
-		{NULL, 0, NULL, '\0'}
-	};
+	int c;
 
 	/*
 	 * The remaining arguments will be processed one by one and executed
@@ -261,8 +258,8 @@ static void process_flags (int argc, char **argv)
 	 * environment and must agree with the real UID. Also, the UID will
 	 * be checked for any commands which are restricted to root only.
 	 */
-	while ((c = getopt_long (argc, argv, "f:h:o:r:R:uw:",
-	                         long_options, NULL)) != -1) {
+	while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+	{
 		switch (c) {
 		case 'f':
 			if (!may_change_field ('f')) {
@@ -358,7 +355,7 @@ static void check_perms (const struct passwd *pw)
 	 * check if the change is allowed by SELinux policy.
 	 */
 	if ((pw->pw_uid != getuid ())
-	    && (check_selinux_permit ("chfn") != 0)) {
+	    && (check_selinux_permit (Prog) != 0)) {
 		fprintf (stderr, _("%s: Permission denied.\n"), Prog);
 		closelog ();
 		exit (E_NOPERM);
@@ -373,7 +370,7 @@ static void check_perms (const struct passwd *pw)
 	 * --marekm
 	 */
 	if (!amroot && getdef_bool ("CHFN_AUTH")) {
-		passwd_check (pw->pw_name, pw->pw_passwd, "chfn");
+		passwd_check (pw->pw_name, pw->pw_passwd, Prog);
 	}
 
 #else				/* !USE_PAM */
@@ -385,7 +382,7 @@ static void check_perms (const struct passwd *pw)
 		exit (E_NOPERM);
 	}
 
-	retval = pam_start ("chfn", pampw->pw_name, &conv, &pamh);
+	retval = pam_start (Prog, pampw->pw_name, &conv, &pamh);
 
 	if (PAM_SUCCESS == retval) {
 		retval = pam_authenticate (pamh, 0);
@@ -612,11 +609,6 @@ int main (int argc, char **argv)
 	char new_gecos[BUFSIZ];	/* buffer for new GECOS fields       */
 	char *user;
 
-	/*
-	 * Get the program name. The program name is used as a
-	 * prefix to most error messages.
-	 */
-	Prog = Basename (argv[0]);
 	log_set_progname(Prog);
 	log_set_logfd(stderr);
 
@@ -625,7 +617,7 @@ int main (int argc, char **argv)
 	(void) bindtextdomain (PACKAGE, LOCALEDIR);
 	(void) textdomain (PACKAGE);
 
-	process_root_flag ("-R", argc, argv);
+	process_root_flag(argc, argv, long_options);
 
 	/*
 	 * This command behaves different for root and non-root
@@ -633,7 +625,7 @@ int main (int argc, char **argv)
 	 */
 	amroot = (getuid () == 0);
 
-	OPENLOG ("chfn");
+	OPENLOG (Prog);
 
 	/* parse the command line options */
 	process_flags (argc, argv);
