@@ -89,10 +89,52 @@
 
 #define	VALID(s)	(strcspn (s, ":\n") == strlen (s))
 
-/*
- * Global variables
- */
+
 static const char Prog[] = "usermod";
+
+static const char           short_opts[] =
+                    "abc:d:e:f:g:G:hl:Lmop:rR:P:s:u:U"
+#ifdef ENABLE_SUBIDS
+		                                      "v:V:w:W:"
+#endif
+#ifdef WITH_SELINUX
+                                                                 "Z:"
+#endif
+                                                                     "";
+static const struct option  long_options[] = {
+	{"append",       no_argument,       NULL, 'a'},
+	{"badname",      no_argument,       NULL, 'b'},
+	{"badnames",     no_argument,       NULL, 'b'},
+	{"comment",      required_argument, NULL, 'c'},
+	{"home",         required_argument, NULL, 'd'},
+	{"expiredate",   required_argument, NULL, 'e'},
+	{"inactive",     required_argument, NULL, 'f'},
+	{"gid",          required_argument, NULL, 'g'},
+	{"groups",       required_argument, NULL, 'G'},
+	{"help",         no_argument,       NULL, 'h'},
+	{"login",        required_argument, NULL, 'l'},
+	{"lock",         no_argument,       NULL, 'L'},
+	{"move-home",    no_argument,       NULL, 'm'},
+	{"non-unique",   no_argument,       NULL, 'o'},
+	{"password",     required_argument, NULL, 'p'},
+	{"remove",       no_argument,       NULL, 'r'},
+	{"root",         required_argument, NULL, 'R'},
+	{"prefix",       required_argument, NULL, 'P'},
+	{"shell",        required_argument, NULL, 's'},
+	{"uid",          required_argument, NULL, 'u'},
+	{"unlock",       no_argument,       NULL, 'U'},
+#ifdef ENABLE_SUBIDS
+	{"add-subuids",  required_argument, NULL, 'v'},
+	{"del-subuids",  required_argument, NULL, 'V'},
+	{"add-subgids",  required_argument, NULL, 'w'},
+	{"del-subgids",  required_argument, NULL, 'W'},
+#endif
+#ifdef WITH_SELINUX
+	{"selinux-user",  required_argument, NULL, 'Z'},
+	{"selinux-range", required_argument, NULL, 202},
+#endif
+	{NULL, 0, NULL, '\0'}
+};
 
 static char *user_name;
 static char *user_newname;
@@ -172,7 +214,6 @@ static bool sub_gid_locked = false;
 #endif				/* ENABLE_SUBIDS */
 
 
-/* local function prototypes */
 static int get_groups (char *);
 NORETURN static void usage (int status);
 static void new_pwent (struct passwd *);
@@ -987,53 +1028,10 @@ static void process_flags (int argc, char **argv)
 	bool anyflag = false;
 
 	{
-		/*
-		 * Parse the command line options.
-		 */
 		int c;
-		static struct option long_options[] = {
-			{"append",       no_argument,       NULL, 'a'},
-			{"badname",      no_argument,       NULL, 'b'},
-			{"badnames",     no_argument,       NULL, 'b'},
-			{"comment",      required_argument, NULL, 'c'},
-			{"home",         required_argument, NULL, 'd'},
-			{"expiredate",   required_argument, NULL, 'e'},
-			{"inactive",     required_argument, NULL, 'f'},
-			{"gid",          required_argument, NULL, 'g'},
-			{"groups",       required_argument, NULL, 'G'},
-			{"help",         no_argument,       NULL, 'h'},
-			{"login",        required_argument, NULL, 'l'},
-			{"lock",         no_argument,       NULL, 'L'},
-			{"move-home",    no_argument,       NULL, 'm'},
-			{"non-unique",   no_argument,       NULL, 'o'},
-			{"password",     required_argument, NULL, 'p'},
-			{"remove",       no_argument,       NULL, 'r'},
-			{"root",         required_argument, NULL, 'R'},
-			{"prefix",       required_argument, NULL, 'P'},
-			{"shell",        required_argument, NULL, 's'},
-			{"uid",          required_argument, NULL, 'u'},
-			{"unlock",       no_argument,       NULL, 'U'},
-#ifdef ENABLE_SUBIDS
-			{"add-subuids",  required_argument, NULL, 'v'},
-			{"del-subuids",  required_argument, NULL, 'V'},
-			{"add-subgids",  required_argument, NULL, 'w'},
-			{"del-subgids",  required_argument, NULL, 'W'},
-#endif				/* ENABLE_SUBIDS */
-#ifdef WITH_SELINUX
-			{"selinux-user",  required_argument, NULL, 'Z'},
-			{"selinux-range", required_argument, NULL, 202},
-#endif				/* WITH_SELINUX */
-			{NULL, 0, NULL, '\0'}
-		};
-		while ((c = getopt_long (argc, argv,
-		                         "abc:d:e:f:g:G:hl:Lmop:rR:s:u:UP:"
-#ifdef ENABLE_SUBIDS
-		                         "v:w:V:W:"
-#endif				/* ENABLE_SUBIDS */
-#ifdef WITH_SELINUX
-			                 "Z:"
-#endif				/* WITH_SELINUX */
-			                 , long_options, NULL)) != -1) {
+
+		while (-1 != (c = getopt_long(argc, argv, short_opts, long_options, NULL)))
+		{
 			switch (c) {
 			case 'a':
 				aflg = true;
@@ -2148,8 +2146,8 @@ int main (int argc, char **argv)
 	(void) bindtextdomain (PACKAGE, LOCALEDIR);
 	(void) textdomain (PACKAGE);
 
-	process_root_flag ("-R", argc, argv);
-	prefix = process_prefix_flag ("-P", argc, argv);
+	process_root_flag(argc, argv, long_options);
+	prefix = process_prefix_flag(argc, argv, long_options);
 
 	OPENLOG (Prog);
 #ifdef WITH_AUDIT
