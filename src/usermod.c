@@ -434,7 +434,7 @@ find_range(struct id_range_list_entry **head, uid_t uid,
 	if (find_fn(uid, &range.first, &count) != 0)
 		return 0;
 
-	range.last = range.first + count;
+	range.last = range.first + count - 1;
 
 	entry = malloc_T(1, struct id_range_list_entry);
 	if (entry == NULL) {
