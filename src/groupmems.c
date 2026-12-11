@@ -377,11 +377,10 @@ static void process_flags (int argc, char **argv)
 		{"help",   no_argument,       NULL, 'h'},
 		{"list",   no_argument,       NULL, 'l'},
 		{"purge",  no_argument,       NULL, 'p'},
-		{"root",   required_argument, NULL, 'R'},
 		{NULL, 0, NULL, '\0'}
 	};
 
-	while ((c = getopt_long (argc, argv, "a:d:g:hlpR:",
+	while ((c = getopt_long (argc, argv, "a:d:g:hlp",
 	                         long_options, NULL)) != EOF) {
 		switch (c) {
 		case 'a':
@@ -405,8 +404,6 @@ static void process_flags (int argc, char **argv)
 		case 'p':
 			purge = true;
 			++exclusive;
-			break;
-		case 'R': /* no-op, handled in process_root_flag () */
 			break;
 		default:
 			usage (EXIT_USAGE);
@@ -579,8 +576,6 @@ int main (int argc, char **argv)
 	(void) setlocale (LC_ALL, "");
 	(void) bindtextdomain (PACKAGE, LOCALEDIR);
 	(void) textdomain (PACKAGE);
-
-	process_root_flag ("-R", argc, argv);
 
 	OPENLOG (Prog);
 
