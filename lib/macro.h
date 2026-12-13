@@ -9,6 +9,11 @@
 #include "config.h"
 
 
+// CAT - catenate
+#define CAT(a, b)   CAT_(a, b)
+#define CAT_(a, b)  a ## b
+
+
 // DEFARG - default argument
 #define DEFARG(def, arg)    DEFARG_(def, arg)
 #define DEFARG_(def, ...)   DEFARG__(__VA_ARGS__ __VA_OPT__(,) def)
