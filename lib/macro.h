@@ -14,6 +14,9 @@
 #define CAT_(a, b)  a ## b
 
 
+// ARG_1 - first argument
+#define ARG_1(...)         ARG_1_(__VA_ARGS__)
+#define ARG_1_(a, ...)     a
 // ARG_2 - second argument
 #define ARG_2(...)         ARG_2_(__VA_ARGS__)
 #define ARG_2_(a, b, ...)  b
@@ -21,8 +24,7 @@
 
 // DEFARG - default argument
 #define DEFARG(def, arg)    DEFARG_(def, arg)
-#define DEFARG_(def, ...)   DEFARG__(__VA_ARGS__ __VA_OPT__(,) def)
-#define DEFARG__(x, ...)    (x)
+#define DEFARG_(def, ...)   ARG_1(__VA_ARGS__ __VA_OPT__(,) def)
 
 
 #endif  // include guard
