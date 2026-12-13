@@ -58,11 +58,11 @@ strisinteger(const char *s)
 	if (streq(s, ""))
 		return false;
 
-	a2i(int, &(int){0}, s, &end, 10,,);
+	a2i(int, &(int){0}, s, &end, 10, default, default);
 	if (streq(end, ""))
 		return true;
 
-	a2i(int, &(int){0}, s, &end, 0,,);
+	a2i(int, &(int){0}, s, &end, 0, default, default);
 	if (streq(end, ""))
 		return true;
 
