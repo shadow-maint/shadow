@@ -473,7 +473,7 @@ void setup_limits (const struct passwd *info)
 			if (val != NULL) {
 				int  inc;
 
-				if (a2i(int, &inc, val, NULL, 0, -20, 20) == 0) {
+				if (a2i(int, &inc, val, NULL, 0, (-20), 20) == 0) {
 					errno = 0;
 					if (   (nice (inc) != -1)
 					    || (0 != errno)) {
