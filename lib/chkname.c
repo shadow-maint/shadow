@@ -55,7 +55,7 @@ is_valid_name(const char *name, bool badnames)
 	 || strspn(name, "-")
 	 || strpbrk(name, " \"#',/:;")
 	 || strchriscntrl_c(name)
-	 || a2i(int, &(int){0}, name, &end, 0,,) == 0 || streq(end, ""))
+	 || a2i(int, &(int){0}, name, &end, 0, default, default) == 0 || streq(end, ""))
 	{
 		errno = EINVAL;
 		return false;
