@@ -29,21 +29,21 @@ inline int get_uid(const char *restrict uidstr, uid_t *restrict uid);
 inline int
 get_gid(const char *restrict gidstr, gid_t *restrict gid)
 {
-	return a2i(gid_t, gid, gidstr, NULL, 10,,);
+	return a2i(gid_t, gid, gidstr, NULL, 10, default, default);
 }
 
 
 inline int
 get_pid(const char *restrict pidstr, pid_t *restrict pid)
 {
-	return a2i(pid_t, pid, pidstr, NULL, 10, 1,);
+	return a2i(pid_t, pid, pidstr, NULL, 10, 1, default);
 }
 
 
 inline int
 get_uid(const char *restrict uidstr, uid_t *restrict uid)
 {
-	return a2i(uid_t, uid, uidstr, NULL, 10,,);
+	return a2i(uid_t, uid, uidstr, NULL, 10, default, default);
 }
 
 

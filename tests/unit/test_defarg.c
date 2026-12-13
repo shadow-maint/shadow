@@ -33,8 +33,8 @@ main(void)
 static void
 test_value(MAYBE_UNUSED void ** _1)
 {
-	assert_int_equal(DEFARG(6, 7), 7);
-	assert_int_equal(DEFARG(6,  ), 6);
+	assert_int_equal(DEFARG(6,       7), 7);
+	assert_int_equal(DEFARG(6, default), 6);
 }
 
 
@@ -48,7 +48,7 @@ test_evaluation(MAYBE_UNUSED void ** _1)
 	assert_int_equal(i, 6);
 
 	i = 6;
-	assert_int_equal(DEFARG(i++,   ), 6);
+	assert_int_equal(DEFARG(i++, default), 6);
 	assert_int_equal(i, 7);
 
 	i = 6;
