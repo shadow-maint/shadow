@@ -259,7 +259,7 @@ getdef_num(const char *item, int dflt)
 		return dflt;
 	}
 
-	if (a2i(int, &val, d->value, NULL, 0, -1,) == -1) {
+	if (a2i(int, &val, d->value, NULL, 0, (-1),) == -1) {
 		fprintf (log_get_logfd(),
 		         _("configuration error - cannot parse %s value: '%s'"),
 		         item, d->value);
@@ -326,7 +326,7 @@ long getdef_long (const char *item, long dflt)
 		return dflt;
 	}
 
-	if (a2i(long, &val, d->value, NULL, 0, -1,) == -1) {
+	if (a2i(long, &val, d->value, NULL, 0, (-1),) == -1) {
 		fprintf (log_get_logfd(),
 		         _("configuration error - cannot parse %s value: '%s'"),
 		         item, d->value);

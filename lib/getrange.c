@@ -61,7 +61,7 @@ parse_max:
 		if (!isdigit_c(*end))
 			return -1;
 
-		if (a2i(unsigned long, max, end, NULL, 10, *min,) == -1)
+		if (a2i(unsigned long, max, end, NULL, 10, (*min),) == -1)
 			return -1;
 		*has_max = true;
 

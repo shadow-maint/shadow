@@ -457,7 +457,7 @@ get_defaults(const struct option_flags *flags)
 		 * Default Password Inactive value
 		 */
 		else if (streq(buf, DINACT)) {
-			if (a2i(long, &def_inactive, ccp, NULL, 0, -1,) == -1) {
+			if (a2i(long, &def_inactive, ccp, NULL, 0, (-1),) == -1) {
 				eprintf(_("%s: invalid numeric argument '%s'\n"),
 				         Prog, ccp);
 				eprintf(_("%s: the %s= configuration in %s will be ignored\n"),
@@ -1264,7 +1264,7 @@ static void process_flags (int argc, char **argv, struct option_flags *flags)
 				eflg = true;
 				break;
 			case 'f':
-				if (a2i(long, &def_inactive, optarg, NULL, 0, -1,) == -1)
+				if (a2i(long, &def_inactive, optarg, NULL, 0, (-1),) == -1)
 				{
 					eprintf(_("%s: invalid numeric argument '%s'\n"),
 					         Prog, optarg);
