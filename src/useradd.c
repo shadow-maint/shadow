@@ -2214,7 +2214,6 @@ static void create_home(const struct option_flags *flags)
 	   owner root:root.
 	 */
 	for (cp = strtok(bhome, "/"); cp != NULL; cp = strtok(NULL, "/")) {
-		bool  dir_created;
 
 		/* Avoid turning a relative path into an absolute path. */
 		if (strprefix(bhome, "/") || !streq(path, ""))
@@ -2225,7 +2224,6 @@ static void create_home(const struct option_flags *flags)
 			continue;
 		}
 
-		dir_created = false;
 #if WITH_BTRFS
 		if (want_btrfs_subvolume(path)) {
 			char *btrfs_check = strdup(path);
@@ -2250,11 +2248,15 @@ static void create_home(const struct option_flags *flags)
 						Prog, path);
 					fail_exit(E_HOMEDIR, process_selinux);
 				}
-				dir_created = true;
+				home_added = true;
+# ifdef WITH_SELINUX
+				if (process_selinux && relabel_directory(path) == -1)
+					fail_exit(E_HOMEDIR, process_selinux);
+# endif
 			}
 		}
 #endif
-		if (!dir_created) {
+		if (!home_added) {
 			if (mkdir(path, 0) != 0) {
 				eprintf(_("%s: cannot create directory %s\n"),
 					Prog, path);

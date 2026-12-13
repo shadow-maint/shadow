@@ -8,7 +8,9 @@
 
 #ifdef WITH_SELINUX
 
+#include <fcntl.h>
 #include <stdio.h>
+#include <unistd.h>
 #include "defines.h"
 
 #include <selinux/selinux.h>
@@ -201,6 +203,42 @@ int check_selinux_permit (const char *perm_name)
 	r = selinux_check_access (user_context_raw, user_context_raw, "passwd", perm_name, NULL);
 	freecon (user_context_raw);
 	return r;
+}
+
+int relabel_directory(const char *path)
+{
+	int   fd;
+	char  *con;
+
+	if (!selinux_checked) {
+		selinux_enabled = is_selinux_enabled();
+		selinux_checked = true;
+	}
+	if (!selinux_enabled)
+		return 0;
+
+	if (getfscreatecon_raw(&con) == -1) {
+		eprinte("%s: getfscreatecon_raw(%s)", log_get_progname(), path);
+		return -1;
+	}
+	if (con == NULL)
+		return 0;
+
+	fd = open(path, O_RDONLY | O_DIRECTORY | O_NOFOLLOW | O_CLOEXEC);
+	if (fd == -1) {
+		eprinte("%s: open(%s)", log_get_progname(), path);
+		freecon(con);
+		return -1;
+	}
+	if (fsetfilecon_raw(fd, con) == -1) {
+		eprinte("%s: fsetfilecon_raw(%s)", log_get_progname(), path);
+		freecon(con);
+		close(fd);
+		return -1;
+	}
+	freecon(con);
+	close(fd);
+	return 0;
 }
 
 #else				/* !WITH_SELINUX */
