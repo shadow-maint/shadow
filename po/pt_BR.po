@@ -1,25 +1,29 @@
-# Brazilian Portuguese translation of Debian's shadow package.
-# Copyright (C) 2004 Free Software Foundation, Inc.
+# Brazilian Portuguese translation of shadow package.
+# Copyright (C) 2026 the authors of Shadow (msgids)
+# This file is distributed under the same license as the shadow package.
 # André Luís Lopes <andrelop@debian.org>, 2004.
+# Rafael Fontenelle <rafaelff@gnome.org>, 2025-2026.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: shadow 4.0.15\n"
+"Project-Id-Version: shadow 4.21.0-rc1\n"
 "Report-Msgid-Bugs-To: pkg-shadow-devel@lists.alioth.debian.org\n"
-"POT-Creation-Date: 2026-11-28 15:16+0100\n"
-"PO-Revision-Date: 2011-11-25 20:20+0100\n"
-"Last-Translator: Fred Ulisses Maranhão <fred.maranhao@gmail.com>\n"
-"Language-Team: Debian-BR Project <debian-l10n-portuguese@lists.debian.org>\n"
+"POT-Creation-Date: 2026-11-30 21:49+0100\n"
+"PO-Revision-Date: 2026-12-13 20:37-0300\n"
+"Last-Translator: Rafael Fontenelle <rafaelff@gnome.org>\n"
+"Language-Team: Brazilian Portuguese <ldpbr-translation@lists.sourceforge.net>\n"
 "Language: pt_BR\n"
+"X-Bugs: Report translation errors to the Language-Team address.\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Gtranslator 51.0\n"
 
 #: lib/addgrps.c:64
 #, c-format
 msgid "Warning: unknown group %s\n"
-msgstr "Aviso : grupo desconhecido %s\n"
+msgstr "Aviso: grupo desconhecido %s\n"
 
 #: lib/age.c:57
 msgid "Your password has expired."
@@ -35,7 +39,7 @@ msgstr "Seu login expirou."
 
 #: lib/age.c:75
 msgid "  Contact the system administrator."
-msgstr "  Entre em contato com o adminisrador do sistema."
+msgstr "  Entre em contato com o administrador do sistema."
 
 #: lib/age.c:78
 msgid "  Choose a new password."
@@ -60,13 +64,11 @@ msgstr "Sua senha irá expirar hoje."
 
 #: lib/audit_help.c:43
 msgid "Cannot open audit interface - aborting.\n"
-msgstr "Não posso abrir interface de audit - abortando.\n"
+msgstr "Não foi possível abrir interface de audit - abortando.\n"
 
 #: lib/chowntty.c:60
-#, fuzzy
-#| msgid "Unable to change owner or mode of tty stdin: %s"
 msgid "Unable to change owner or mode of tty stdin"
-msgstr "Não consegui mudar o proprietário ou modo do tty stdin: %s"
+msgstr "Não foi possível mudar o proprietário ou modo do tty stdin"
 
 #: lib/cleanup_group.c:178 lib/cleanup_group.c:200 lib/cleanup_user.c:101
 #: lib/cleanup_user.c:122 src/chage.c:98 src/chage.c:105 src/chage.c:541
@@ -98,17 +100,14 @@ msgid "%s: failed to unlock %s\n"
 msgstr "%s: falha ao destravar %s\n"
 
 #: lib/commonio.c:607
-#, fuzzy, c-format
+#, c-format
 msgid "%s: Non-text file.\n"
-msgstr "%s : não foi possível abrir arquivo\n"
+msgstr "%s: Arquivo em formato não-texto.\n"
 
 #: lib/commonio.c:1012 lib/commonio.c:1117
 #, c-format
-msgid ""
-"Multiple entries named '%s' in %s. Please fix this with pwck or grpck.\n"
-msgstr ""
-"Cadastro de nome multiplos '%s' in %s. Por Favor conserte-o com pwck ou "
-"grpck.\n"
+msgid "Multiple entries named '%s' in %s. Please fix this with pwck or grpck.\n"
+msgstr "Múltiplas entradas com nome \"%s\" em %s. Corrija isso com pwck ou grpck.\n"
 
 #: lib/copydir.c:109
 #, c-format
@@ -118,7 +117,7 @@ msgstr "%s: "
 #: lib/encrypt.c:68
 #, c-format
 msgid "crypt method not supported by libcrypt? (%s)\n"
-msgstr "metodo de encriptacao não suportado por libcrypt? (%s)\n"
+msgstr "método de criptografia não suportado por libcrypt? (%s)\n"
 
 #: lib/env.c:186
 #, c-format
@@ -134,7 +133,7 @@ msgid_plural ""
 "%d failures since last login.\n"
 "Last was %s on %s.\n"
 msgstr[0] ""
-"%d falhas desde o último login.\n"
+"%d falha desde o último login.\n"
 "O último foi %s em %s.\n"
 msgstr[1] ""
 "%d falhas desde o último login.\n"
@@ -142,12 +141,8 @@ msgstr[1] ""
 
 #: lib/find_new_gid.c:62
 #, c-format
-msgid ""
-"%s: Invalid configuration: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX "
-"(%lu)\n"
-msgstr ""
-"%s: Configuração inválida: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX "
-"(%lu)\n"
+msgid "%s: Invalid configuration: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX (%lu)\n"
+msgstr "%s: Configuração inválida: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX (%lu)\n"
 
 #: lib/find_new_gid.c:92
 #, c-format
@@ -157,28 +152,22 @@ msgstr "%s: Configuração inválida: GID_MIN (%lu), GID_MAX (%lu)\n"
 #: lib/find_new_gid.c:214
 #, c-format
 msgid "%s: Encountered error attempting to use preferred GID: %s\n"
-msgstr ""
+msgstr "%s: Encontrado erro ao tentar usar o GID preferido: %s\n"
 
 #: lib/find_new_gid.c:243 lib/find_new_uid.c:242 src/usermod.c:375
-#, fuzzy, c-format
-#| msgid "failed to allocate memory"
+#, c-format
 msgid "%s: failed to allocate memory"
-msgstr "falha ao alocar memória"
+msgstr "%s: falha ao alocar memória"
 
 #: lib/find_new_gid.c:325 lib/find_new_gid.c:371
-#, fuzzy, c-format
-#| msgid "%s: Can't get unique system GID (no more available GIDs)\n"
-msgid ""
-"%s: Can't get unique system GID (%s). Suppressing additional messages.\n"
-msgstr ""
-"%s: Não foi possível obter GID de sistema único (não há mais GIDs "
-"disponíveis)\n"
+#, c-format
+msgid "%s: Can't get unique system GID (%s). Suppressing additional messages.\n"
+msgstr "%s: Não foi possível obter GID de sistema único (%s). Suprimindo mensagens adicionais.\n"
 
 #: lib/find_new_gid.c:434 lib/find_new_gid.c:480
-#, fuzzy, c-format
-#| msgid "%s: Can't get unique GID (no more available GIDs)\n"
+#, c-format
 msgid "%s: Can't get unique GID (%s). Suppressing additional messages.\n"
-msgstr "%s: Não foi possível obter GID único (não há mais GIDs disponíveis)\n"
+msgstr "%s: Não foi possível obter GID único (%s). Suprimindo mensagens adicionais.\n"
 
 #: lib/find_new_gid.c:499
 #, c-format
@@ -187,98 +176,58 @@ msgstr "%s: Não foi possível obter GID único (não há mais GIDs disponíveis
 
 #: lib/find_new_sub_gids.c:78
 #, c-format
-msgid ""
-"%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic "
-"subordinate GIDs\n"
-msgstr ""
+msgid "%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic subordinate GIDs\n"
+msgstr "%s: UID %ju é menor que UID_MIN %lu, não é possível calcular GIDs determinísticos subordinados\n"
 
 #: lib/find_new_sub_gids.c:87
-#, fuzzy, c-format
-#| msgid ""
-#| "%s: Invalid configuration: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX "
-#| "(%lu)\n"
-msgid ""
-"%s: Invalid configuration: SUB_GID_MIN (%lu), SUB_GID_MAX (%lu), "
-"SUB_GID_COUNT (%lu)\n"
-msgstr ""
-"%s: Configuração inválida: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX "
-"(%lu)\n"
+#, c-format
+msgid "%s: Invalid configuration: SUB_GID_MIN (%lu), SUB_GID_MAX (%lu), SUB_GID_COUNT (%lu)\n"
+msgstr "%s: Configuração inválida: SUB_GID_MIN (%lu), SUB_GID_MAX (%lu), SUB_GID_COUNT (%lu)\n"
 
 #: lib/find_new_sub_gids.c:96
 #, c-format
 msgid "%s: SUB_GID range [%lu, %lu] is too large to represent\n"
-msgstr ""
+msgstr "%s: intervalo [%lu, %lu] de SUB_GID é grande demais para representar\n"
 
 #: lib/find_new_sub_gids.c:105
-#, fuzzy, c-format
-#| msgid ""
-#| "%s: Invalid configuration: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX "
-#| "(%lu)\n"
-msgid ""
-"%s: Not enough space for any subordinate GIDs (SUB_GID_MIN=%lu, "
-"SUB_GID_MAX=%lu, SUB_GID_COUNT=%lu)\n"
-msgstr ""
-"%s: Configuração inválida: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX "
-"(%lu)\n"
+#, c-format
+msgid "%s: Not enough space for any subordinate GIDs (SUB_GID_MIN=%lu, SUB_GID_MAX=%lu, SUB_GID_COUNT=%lu)\n"
+msgstr "%s: Espaço insuficiente para qualquer GID subordinado (SUB_GID_MIN=%lu, SUB_GID_MAX=%lu, SUB_GID_COUNT=%lu)\n"
 
 #: lib/find_new_sub_gids.c:122
 #, c-format
-msgid ""
-"%s: Deterministic subordinate GID range for UID %ju exceeds SUB_GID_MAX "
-"(%lu)\n"
-msgstr ""
+msgid "%s: Deterministic subordinate GID range for UID %ju exceeds SUB_GID_MAX (%lu)\n"
+msgstr "%s: Intervalo de GID determinístico subordinado para UID %ju excede SUB_GID_MAX (%lu)\n"
 
 #: lib/find_new_sub_uids.c:78
 #, c-format
-msgid ""
-"%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic "
-"subordinate UIDs\n"
-msgstr ""
+msgid "%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic subordinate UIDs\n"
+msgstr "%s: UID %ju é menor que UID_MIN %lu, não foi possível calcular UIDs determinísticos subordinados\n"
 
 #: lib/find_new_sub_uids.c:87
-#, fuzzy, c-format
-#| msgid ""
-#| "%s: Invalid configuration: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX "
-#| "(%lu)\n"
-msgid ""
-"%s: Invalid configuration: SUB_UID_MIN (%lu), SUB_UID_MAX (%lu), "
-"SUB_UID_COUNT (%lu)\n"
-msgstr ""
-"%s: Configuração inválida: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX "
-"(%lu)\n"
+#, c-format
+msgid "%s: Invalid configuration: SUB_UID_MIN (%lu), SUB_UID_MAX (%lu), SUB_UID_COUNT (%lu)\n"
+msgstr "%s: Configuração inválida: SUB_UID_MIN (%lu), SUB_UID_MAX (%lu), SUB_UID_COUNT (%lu)\n"
 
 #: lib/find_new_sub_uids.c:96
 #, c-format
 msgid "%s: SUB_UID range [%lu, %lu] is too large to represent\n"
-msgstr ""
+msgstr "%s: intervalo [%lu, %lu] de SUB_UID é grande demais para representar\n"
 
 #: lib/find_new_sub_uids.c:105
-#, fuzzy, c-format
-#| msgid ""
-#| "%s: Invalid configuration: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX "
-#| "(%lu)\n"
-msgid ""
-"%s: Not enough space for any subordinate UIDs (SUB_UID_MIN=%lu, "
-"SUB_UID_MAX=%lu, SUB_UID_COUNT=%lu)\n"
-msgstr ""
-"%s: Configuração inválida: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX "
-"(%lu)\n"
+#, c-format
+msgid "%s: Not enough space for any subordinate UIDs (SUB_UID_MIN=%lu, SUB_UID_MAX=%lu, SUB_UID_COUNT=%lu)\n"
+msgstr "%s: Espaço insuficiente para qualquer UID subordinado (SUB_UID_MIN=%lu, SUB_UID_MAX=%lu, SUB_UID_COUNT=%lu)\n"
 
 #: lib/find_new_sub_uids.c:122
 #, c-format
-msgid ""
-"%s: Deterministic subordinate UID range for UID %ju exceeds SUB_UID_MAX "
-"(%lu)\n"
-msgstr ""
+msgid "%s: Deterministic subordinate UID range for UID %ju exceeds SUB_UID_MAX (%lu)\n"
+msgstr "%s: Intervalo de UID determinístico subordinado para UID %ju excede SUB_UID_MAX (%lu)\n"
 
 #: lib/find_new_uid.c:61
 #, c-format
-msgid ""
-"%s: Invalid configuration: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX "
-"(%lu)\n"
-msgstr ""
-"%s: Configuração inválida: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX "
-"(%lu)\n"
+msgid "%s: Invalid configuration: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX (%lu)\n"
+msgstr "%s: Configuração inválida: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX (%lu)\n"
 
 #: lib/find_new_uid.c:91
 #, c-format
@@ -288,22 +237,17 @@ msgstr "%s: Configuração inválida: UID_MIN (%lu), UID_MAX (%lu)\n"
 #: lib/find_new_uid.c:213
 #, c-format
 msgid "%s: Encountered error attempting to use preferred UID: %s\n"
-msgstr ""
+msgstr "%s: Encontrado erro ao tentar usar o UID preferido: %s\n"
 
 #: lib/find_new_uid.c:324 lib/find_new_uid.c:370
-#, fuzzy, c-format
-#| msgid "%s: Can't get unique system UID (no more available UIDs)\n"
-msgid ""
-"%s: Can't get unique system UID (%s). Suppressing additional messages.\n"
-msgstr ""
-"%s: Não foi possível obter UID de sistema único (não há mais UIDs "
-"disponíveis)\n"
+#, c-format
+msgid "%s: Can't get unique system UID (%s). Suppressing additional messages.\n"
+msgstr "%s: Não foi possível obter UID de sistema único (%s). Suprimindo mensagens adicionais.\n"
 
 #: lib/find_new_uid.c:433 lib/find_new_uid.c:479
-#, fuzzy, c-format
-#| msgid "%s: Can't get unique UID (no more available UIDs)\n"
+#, c-format
 msgid "%s: Can't get unique UID (%s). Suppressing additional messages.\n"
-msgstr "%s: Não foi possível obter UID único (não há mais UIDs disponíveis)\n"
+msgstr "%s: Não foi possível obter UID único (%s). Suprimindo mensagens adicionais.\n"
 
 #: lib/find_new_uid.c:498
 #, c-format
@@ -313,7 +257,7 @@ msgstr "%s: Não foi possível obter UID único (não há mais UIDs disponíveis
 #: lib/getdef.c:264 lib/getdef.c:298 lib/getdef.c:331 lib/getdef.c:363
 #, c-format
 msgid "configuration error - cannot parse %s value: '%s'"
-msgstr "erro de configuração - não consigo verificar o valor %s: '%s'"
+msgstr "erro de configuração - não foi possível analisar o valor %s: \"%s\""
 
 #: lib/getdef.c:398
 msgid "Could not allocate space for config info.\n"
@@ -322,64 +266,57 @@ msgstr "Não foi possível alocar espaço para a informação de configuração.
 #: lib/getdef.c:444
 #, c-format
 msgid "configuration error - unknown item '%s' (notify administrator)\n"
-msgstr ""
-"erro de configuração - item '%s' desconhecido (notifique o administrador)\n"
+msgstr "erro de configuração - item \"%s\" desconhecido (notifique o administrador)\n"
 
 #: lib/idmapping.c:51
-#, fuzzy, c-format
-#| msgid "%s: Authentication failure\n"
+#, c-format
 msgid "%s: Memory allocation failure\n"
-msgstr "%s: Falha de autenticação\n"
+msgstr "%s: Falha de alocação de memória\n"
 
 #: lib/idmapping.c:62 lib/idmapping.c:69 lib/idmapping.c:76
 #, c-format
 msgid "%s: subuid overflow detected.\n"
-msgstr ""
+msgstr "%s: detectado overflow de subuid.\n"
 
 #: lib/idmapping.c:135
-#, fuzzy, c-format
-#| msgid "%s: invalid field '%s'\n"
+#, c-format
 msgid "%s: Invalid map file %s specified\n"
-msgstr "%s: campo '%s' inválido\n"
+msgstr "%s: Arquivo de mapa %s inválido especificado\n"
 
 #: lib/idmapping.c:167
 #, c-format
 msgid "%s: Could not prctl(PR_SET_KEEPCAPS)\n"
-msgstr ""
+msgstr "%s: Não foi possível executar prctl(PR_SET_KEEPCAPS)\n"
 
 #: lib/idmapping.c:172
-#, fuzzy, c-format
+#, c-format
 msgid "%s: Could not seteuid to %d\n"
-msgstr "Não foi possível alocar espaço para a informação de configuração.\n"
+msgstr "%s: Não foi possível aplicar seteuid para %d\n"
 
 #: lib/idmapping.c:188
-#, fuzzy, c-format
+#, c-format
 msgid "%s: Could not set caps\n"
-msgstr "Não foi possível alocar espaço para a informação de configuração.\n"
+msgstr "%s: Não foi possível definir caps\n"
 
 #: lib/idmapping.c:206
-#, fuzzy, c-format
-#| msgid "%s: can't open file\n"
+#, c-format
 msgid "%s: seprintf failed!\n"
-msgstr "%s : não foi possível abrir arquivo\n"
+msgstr "%s: seprintf falhou!\n"
 
 #: lib/idmapping.c:213
-#, fuzzy, c-format
-#| msgid "%s: line %d: chown %s failed: %s\n"
+#, c-format
 msgid "%s: open of %s failed"
-msgstr "%s: linha %d: chown %s falhou: %s\n"
+msgstr "%s: abertura de %s falhou"
 
 #: lib/idmapping.c:218
-#, fuzzy, c-format
-#| msgid "%s: line %d: chown %s failed: %s\n"
+#, c-format
 msgid "%s: write to %s failed"
-msgstr "%s: linha %d: chown %s falhou: %s\n"
+msgstr "%s: escrita para %s falhou"
 
 #: lib/idmapping.c:223
-#, fuzzy, c-format
-#| msgid "%s: line %d: chown %s failed: %s\n"
+#, c-format
 msgid "%s: closing %s failed"
-msgstr "%s: linha %d: chown %s falhou: %s\n"
+msgstr "%s: fechamento de %s falhou"
 
 #: lib/limits.c:463
 msgid "Too many logins.\n"
@@ -392,7 +329,7 @@ msgid ""
 "%s login: "
 msgstr ""
 "\n"
-"%s login : "
+"Login em %s: "
 
 #: lib/mail.c:43 lib/mail.c:61
 msgid "You have new mail."
@@ -409,12 +346,12 @@ msgstr "Você possui mensagens."
 #: lib/nscd.c:36
 #, c-format
 msgid "%s: nscd did not terminate normally (signal %d)\n"
-msgstr ""
+msgstr "%s: nscd não terminou normalmente (sinal %d)\n"
 
 #: lib/nscd.c:47
 #, c-format
 msgid "%s: nscd exited with status %d\n"
-msgstr ""
+msgstr "%s: nscd saiu com status %d\n"
 
 #: lib/obscure.c:88
 msgid "no change"
@@ -438,22 +375,22 @@ msgstr "rotacionado"
 
 #: lib/obscure.c:116
 msgid "too short"
-msgstr "muita pequena"
+msgstr "muito curta"
 
 #: lib/obscure.c:142
 #, c-format
 msgid "Bad password: %s.  "
-msgstr "Senha ruim : %s.  "
+msgstr "Senha ruim: %s.  "
 
 #: lib/pam_pass.c:44
 #, c-format
 msgid "passwd: pam_start() failed, error %d\n"
-msgstr "passwd : pam_start() falhou, erro %d\n"
+msgstr "passwd: pam_start() falhou, erro %d\n"
 
 #: lib/pam_pass.c:50
 #, c-format
 msgid "passwd: %s\n"
-msgstr "passwd : %s\n"
+msgstr "passwd: %s\n"
 
 #: lib/pam_pass.c:51
 msgid "passwd: password unchanged\n"
@@ -467,36 +404,35 @@ msgstr "passwd: senha atualizada com sucesso\n"
 #: lib/pam_pass_non_interactive.c:64
 #, c-format
 msgid "%s: PAM modules requesting echoing are not supported.\n"
-msgstr ""
+msgstr "%s: não há suporte para módulos PAM que solicitem eco.\n"
 
 #: lib/pam_pass_non_interactive.c:89
-#, fuzzy, c-format
-#| msgid "%s: repository %s not supported\n"
+#, c-format
 msgid "%s: conversation type %d not supported.\n"
-msgstr "%s : repositório %s não suportado\n"
+msgstr "%s: tipo de conversa %d não suportado.\n"
 
 #: lib/pam_pass_non_interactive.c:129
-#, fuzzy, c-format
-#| msgid "%s: pam_start: error %d\n"
+#, c-format
 msgid "%s: (user %s) pam_start failure %d\n"
-msgstr "%s : pam_start : erro %d\n"
+msgstr "%s: (usuário %s) pam_start falhou %d\n"
 
 #: lib/pam_pass_non_interactive.c:138
-#, fuzzy, c-format
-#| msgid "passwd: pam_start() failed, error %d\n"
+#, c-format
 msgid ""
 "%s: (user %s) pam_chauthtok() failed, error:\n"
 "%s\n"
-msgstr "passwd : pam_start() falhou, erro %d\n"
+msgstr ""
+"%s: (usuário %s) pam_chauthtok() falhou, erro:\n"
+"%s\n"
 
 #: lib/pwauth.c:36 src/newgrp.c:177
 msgid "Password: "
-msgstr "Senha : "
+msgstr "Senha: "
 
 #: lib/pwauth.c:38
 #, c-format
 msgid "%s's Password: "
-msgstr "Senha de %s : "
+msgstr "Senha de %s: "
 
 #: lib/pwdcheck.c:35 src/passwd.c:224
 #, c-format
@@ -506,189 +442,180 @@ msgstr "Senha incorreta para %s.\n"
 #: lib/root_flag.c:50
 #, c-format
 msgid "%s: multiple --root options\n"
-msgstr ""
+msgstr "%s: múltiplas opções --root\n"
 
 #: lib/root_flag.c:59
 #, c-format
 msgid "%s: option '%s' requires an argument\n"
-msgstr ""
+msgstr "%s: a opção \"%s\" requer um argumento\n"
 
 #: lib/root_flag.c:78 src/chage.c:728
-#, fuzzy, c-format
-#| msgid "failed to drop privileges"
+#, c-format
 msgid "%s: failed to drop privileges"
-msgstr "falha ao remover privilégios"
+msgstr "%s: falha ao remover privilégios"
 
 #: lib/root_flag.c:85
-#, fuzzy, c-format
+#, c-format
 msgid "%s: invalid chroot path '%s', only absolute paths are supported.\n"
-msgstr "%s: telefone residencial inválido: '%s'\n"
+msgstr "%s: caminho de chroot inválido \"%s\", só há suporte a caminhos absolutos.\n"
 
 #: lib/root_flag.c:91
-#, fuzzy, c-format
+#, c-format
 msgid "%s: cannot access chroot directory %s"
-msgstr "%s: não foi possível criar o diretório %s: %s\n"
+msgstr "%s: não foi possível acessar o diretório de chroot %s"
 
 #: lib/root_flag.c:97
-#, fuzzy, c-format
+#, c-format
 msgid "%s: unable to chroot to directory %s"
-msgstr "%s: Falha ao criar diretório tcb para %s\n"
+msgstr "%s: não foi possível fazer chroot para o diretório %s"
 
 #: lib/root_flag.c:103
-#, fuzzy, c-format
+#, c-format
 msgid "%s: cannot chdir in chroot directory %s"
-msgstr "%s: não foi possível criar o diretório %s: %s\n"
+msgstr "%s: não foi possível fazer chdir no diretório de chroot %s"
 
 #: lib/salt.c:400
-#, fuzzy, c-format
-#| msgid ""
-#| "Invalid ENCRYPT_METHOD value: '%s'.\n"
-#| "Defaulting to DES.\n"
+#, c-format
 msgid ""
 "Invalid ENCRYPT_METHOD value: '%s'.\n"
 "Defaulting to SHA512.\n"
 msgstr ""
-"inválido ENCRYPT_METHOD valor: '%s'.\n"
-"falta de DES.\n"
+"Valor ENCRYPT_METHOD inválido: \"%s\".\n"
+"Recorrendo ao padrão SHA512.\n"
 
 #: lib/salt.c:415
 #, c-format
-msgid ""
-"Unable to generate a salt from setting \"%s\", check your settings in "
-"ENCRYPT_METHOD and the corresponding configuration for your selected hash "
-"method.\n"
-msgstr ""
+msgid "Unable to generate a salt from setting \"%s\", check your settings in ENCRYPT_METHOD and the corresponding configuration for your selected hash method.\n"
+msgstr "Não foi possível gerar um salt a partir da configuração \"%s\"; verifique as configurações em ENCRYPT_METHOD e a configuração correspondente para o método de hash selecionado.\n"
 
 #: lib/selinux.c:141
-#, fuzzy
-#| msgid "Cannot open audit interface - aborting.\n"
 msgid "Cannot open audit interface.\n"
-msgstr "Não posso abrir interface de audit - abortando.\n"
+msgstr "Não foi possível abrir interface de auditoria.\n"
 
 #: lib/selinux.c:195
 #, c-format
 msgid "%s: can not get previous SELinux process context"
-msgstr ""
+msgstr "%s: não é possível obter contexto de processo SELinux anterior"
 
 #: lib/semanage.c:47
 #, c-format
 msgid "[libsemanage]: %s\n"
-msgstr ""
+msgstr "[libsemanage]: %s\n"
 
 #: lib/semanage.c:66
 #, c-format
 msgid "Cannot create SELinux management handle\n"
-msgstr ""
+msgstr "Não foi possível criar o identificador de gerenciamento SELinux\n"
 
 #: lib/semanage.c:74
 #, c-format
 msgid "SELinux policy not managed\n"
-msgstr ""
+msgstr "Política SELinux não gerenciada\n"
 
 #: lib/semanage.c:80
 #, c-format
 msgid "Cannot read SELinux policy store\n"
-msgstr ""
+msgstr "Não foi possível ler o repositório de políticas SELinux\n"
 
 #: lib/semanage.c:87
 #, c-format
 msgid "Cannot establish SELinux management connection\n"
-msgstr ""
+msgstr "Não foi possível estabelecer conexão de gerenciamento SELinux\n"
 
 #: lib/semanage.c:93
 #, c-format
 msgid "Cannot begin SELinux transaction\n"
-msgstr ""
+msgstr "Não foi possível iniciar transação SELinux\n"
 
 #: lib/semanage.c:119
 #, c-format
 msgid "Could not query seuser for %s\n"
-msgstr ""
+msgstr "Não foi possível consultar seuser para %s\n"
 
 #: lib/semanage.c:128 lib/semanage.c:189
-#, fuzzy, c-format
+#, c-format
 msgid "Could not set serange for %s to %s\n"
-msgstr "Não foi possível alocar espaço para a informação de configuração.\n"
+msgstr "Não foi possível definir serange para %s para %s\n"
 
 #: lib/semanage.c:138
-#, fuzzy, c-format
+#, c-format
 msgid "Could not set sename for %s\n"
-msgstr "Não foi possível alocar espaço para a informação de configuração.\n"
+msgstr "Não foi possível definir sename para %s\n"
 
 #: lib/semanage.c:147
 #, c-format
 msgid "Could not modify login mapping for %s\n"
-msgstr ""
+msgstr "Não foi possível modificar o mapeamento de login para %s\n"
 
 #: lib/semanage.c:172
-#, fuzzy, c-format
+#, c-format
 msgid "Cannot create SELinux login mapping for %s\n"
-msgstr "Mudando a informação de idade para %s\n"
+msgstr "Não foi possível criar mapeamento de login SELinux para %s\n"
 
 #: lib/semanage.c:180
 #, c-format
 msgid "Could not set name for %s\n"
-msgstr ""
+msgstr "Não foi possível definir nome para %s\n"
 
 #: lib/semanage.c:199
 #, c-format
 msgid "Could not set SELinux user for %s\n"
-msgstr ""
+msgstr "Não foi possível definir usuário SELinux para %s\n"
 
 #: lib/semanage.c:208
 #, c-format
 msgid "Could not add login mapping for %s\n"
-msgstr ""
+msgstr "Não foi possível adicionar mapeamento de login para %s\n"
 
 #: lib/semanage.c:235 lib/semanage.c:300
 #, c-format
 msgid "Cannot init SELinux management\n"
-msgstr ""
+msgstr "Não foi possível iniciar o gerenciamento de SELinux\n"
 
 #: lib/semanage.c:242 lib/semanage.c:307
-#, fuzzy, c-format
+#, c-format
 msgid "Cannot create SELinux user key\n"
-msgstr "%s : Não foi possível determinar seu nome de usuário.\n"
+msgstr "Não foi possível criar chave de usuário SELinux\n"
 
 #: lib/semanage.c:249 lib/semanage.c:314 lib/semanage.c:329
-#, fuzzy, c-format
+#, c-format
 msgid "Cannot verify the SELinux user\n"
-msgstr "%s : linha %d : não foi possível encontrar usuário %s\n"
+msgstr "Não foi possível verificar o usuário SELinux\n"
 
 #: lib/semanage.c:258
 #, c-format
 msgid "Cannot modify SELinux user mapping\n"
-msgstr ""
+msgstr "Não foi possível modificar mapeamento de usuário SELinux\n"
 
 #: lib/semanage.c:266
 #, c-format
 msgid "Cannot add SELinux user mapping\n"
-msgstr ""
+msgstr "Não foi possível adicionar mapeamento de usuário SELinux\n"
 
 #: lib/semanage.c:274 lib/semanage.c:353
 #, c-format
 msgid "Cannot commit SELinux transaction\n"
-msgstr ""
+msgstr "Não foi possível confirmar a transação SELinux\n"
 
 #: lib/semanage.c:321
 #, c-format
 msgid "Login mapping for %s is not defined, OK if default mapping was used\n"
-msgstr ""
+msgstr "O mapeamento de login para %s não está definido, tudo bem se o mapeamento padrão foi usado\n"
 
 #: lib/semanage.c:336
 #, c-format
 msgid "Login mapping for %s is defined in policy, cannot be deleted\n"
-msgstr ""
+msgstr "O mapeamento de login para %s está definido na política, não é possível ser excluído\n"
 
 #: lib/semanage.c:345
 #, c-format
 msgid "Could not delete login mapping for %s"
-msgstr ""
+msgstr "Não foi possível excluir o mapeamento de login para %s"
 
 #: lib/setupenv.c:114
 #, c-format
 msgid "Unable to cd to '%s'\n"
-msgstr "Não consegui ir para o diretório '%s'\n"
+msgstr "Não foi possível mudar o diretório para \"%s\"\n"
 
 #: lib/setupenv.c:122
 msgid "No directory, logging in with HOME=/"
@@ -702,29 +629,28 @@ msgstr "Não foi possível executar %s"
 #: lib/sub.c:38
 #, c-format
 msgid "Maximum subsystem depth reached\n"
-msgstr ""
+msgstr "Profundidade máxima de subsistema atingida\n"
 
 #: lib/sub.c:49
 #, c-format
 msgid "Invalid root directory '%s'\n"
-msgstr "Diretório raíz inválido '%s'\n"
+msgstr "Diretório raiz inválido \"%s\"\n"
 
 #: lib/sub.c:62
 #, c-format
 msgid "Can't change root directory to '%s'\n"
-msgstr "Não foi possível mudar o diretório raíz para '%s'\n"
+msgstr "Não foi possível mudar o diretório raiz para \"%s\"\n"
 
 #: lib/tcbfuncs.c:67 lib/xgetXXbyYY.c:116 src/passwd.c:448
 #, c-format
 msgid "%s: out of memory\n"
-msgstr "%s : sem memória\n"
+msgstr "%s: sem memória\n"
 
 #: lib/tcbfuncs.c:105 lib/tcbfuncs.c:186 lib/tcbfuncs.c:300 lib/tcbfuncs.c:462
 #: lib/tcbfuncs.c:539
-#, fuzzy, c-format
-#| msgid "%s: Cannot stat %s: %s\n"
+#, c-format
 msgid "%s: Cannot stat %s"
-msgstr "%s: não foi possível fazer stat %s: %s\n"
+msgstr "%s: Não foi possível fazer stat %s"
 
 #: lib/tcbfuncs.c:120
 #, c-format
@@ -732,71 +658,61 @@ msgid "%s: %s is neither a directory, nor a symlink.\n"
 msgstr "%s: %s não é diretório, nem link simbólico.\n"
 
 #: lib/tcbfuncs.c:126
-#, fuzzy, c-format
-#| msgid "%s: Cannot read symbolic link %s: %s\n"
+#, c-format
 msgid "%s: Cannot read symbolic link %s"
-msgstr "%s: Não foi possível ler o link simbólico %s: %s\n"
+msgstr "%s: Não foi possível ler o link simbólico %s"
 
 #: lib/tcbfuncs.c:198
-#, fuzzy, c-format
-#| msgid "%s: cannot create directory %s\n"
+#, c-format
 msgid "%s: Cannot create directory %s"
-msgstr "%s : não foi possível criar diretório %s\n"
+msgstr "%s: Não foi possível criar diretório %s"
 
 #: lib/tcbfuncs.c:203 lib/tcbfuncs.c:496 lib/tcbfuncs.c:510 lib/tcbfuncs.c:573
 #: lib/tcbfuncs.c:583
-#, fuzzy, c-format
-#| msgid "%s: Cannot change owner of %s: %s\n"
+#, c-format
 msgid "%s: Cannot change owner of %s"
-msgstr "%s: não foi possível mudar o proprietário de %s: %s\n"
+msgstr "%s: Não foi possível mudar o proprietário de %s"
 
 #: lib/tcbfuncs.c:208 lib/tcbfuncs.c:472 lib/tcbfuncs.c:501 lib/tcbfuncs.c:515
 #: lib/tcbfuncs.c:578 lib/tcbfuncs.c:588
-#, fuzzy, c-format
-#| msgid "%s: Cannot change mode of %s: %s\n"
+#, c-format
 msgid "%s: Cannot change mode of %s"
-msgstr "%s: não foi possível mudar o modo de %s: %s\n"
+msgstr "%s: Não foi possível mudar o modo de %s"
 
 #: lib/tcbfuncs.c:267
-#, fuzzy, c-format
-#| msgid "%s: Cannot remove directory %s: %s\n"
+#, c-format
 msgid "%s: Cannot remove directory %s"
-msgstr "%s: não foi possível remover diretório %s: %s\n"
+msgstr "%s: Não foi possível remover diretório %s"
 
 #: lib/tcbfuncs.c:326
-#, fuzzy, c-format
-#| msgid "%s: Cannot rename %s to %s: %s\n"
+#, c-format
 msgid "%s: Cannot rename %s to %s"
-msgstr "%s: Não foi possível renomear %s para %s: %s\n"
+msgstr "%s: Não foi possível renomear %s para %s"
 
 #: lib/tcbfuncs.c:334
-#, fuzzy, c-format
-#| msgid "%s: Cannot remove %s: %s\n"
+#, c-format
 msgid "%s: Cannot remove %s"
-msgstr "%s: Não foi possível remover %s: %s\n"
+msgstr "%s: Não foi possível remover %s"
 
 #: lib/tcbfuncs.c:348
-#, fuzzy, c-format
-#| msgid "%s: Cannot create symbolic link %s: %s\n"
+#, c-format
 msgid "%s: Cannot create symbolic link %s"
-msgstr "%s: não foi possível criar link simbólico %s: %s\n"
+msgstr "%s: Não foi possível criar link simbólico %s"
 
 #: lib/tcbfuncs.c:467
-#, fuzzy, c-format
-#| msgid "%s: Cannot change owners of %s: %s\n"
+#, c-format
 msgid "%s: Cannot change owners of %s"
-msgstr "%s: Não foi possível mudar proprietários de %s: %s\n"
+msgstr "%s: Não foi possível mudar proprietários de %s"
 
 #: lib/tcbfuncs.c:478
-#, fuzzy, c-format
-#| msgid "%s: Cannot lstat %s: %s\n"
+#, c-format
 msgid "%s: Cannot lstat %s"
-msgstr "%s: Não foi possível fazer lstat %s: %s\n"
+msgstr "%s: Não foi possível fazer lstat %s"
 
 #: lib/tcbfuncs.c:483
 #, c-format
 msgid "%s: Warning, user %s has no tcb shadow file.\n"
-msgstr "%s: Atenção, usuário %s não tem arquivo tcb shadow.\n"
+msgstr "%s: Aviso, usuário %s não tem arquivo tcb shadow.\n"
 
 #: lib/tcbfuncs.c:489
 #, c-format
@@ -808,21 +724,19 @@ msgstr ""
 "A conta permanece travada.\n"
 
 #: lib/tcbfuncs.c:568 src/faillog.c:631
-#, fuzzy, c-format
-#| msgid "%s: cannot open %s\n"
+#, c-format
 msgid "%s: Cannot open %s"
-msgstr "%s: não consegui abrir %s\n"
+msgstr "%s: Não foi possível abrir %s"
 
 #: lib/user_busy.c:84
 #, c-format
 msgid "%s: user %s is currently logged in\n"
-msgstr "%s : o usuário %s está logado no momento\n"
+msgstr "%s: o usuário %s está logado no momento\n"
 
 #: lib/user_busy.c:234 lib/user_busy.c:257
-#, fuzzy, c-format
-#| msgid "%s: user %s is currently logged in\n"
+#, c-format
 msgid "%s: user %s is currently used by process %d\n"
-msgstr "%s : o usuário %s está logado no momento\n"
+msgstr "%s: o usuário %s é atualmente usado pelo processo %d\n"
 
 #: lib/utmp.c:70
 msgid "Unable to determine your tty name."
@@ -844,16 +758,11 @@ msgstr ""
 "Opções:\n"
 
 #: src/chage.c:135
-msgid ""
-"  -d, --lastday LAST_DAY        set date of last password change to "
-"LAST_DAY\n"
-msgstr ""
-"  -d, --lastday ULTIMO_DIA      define última mudança de senha para "
-"ULTIMO_DIA\n"
+msgid "  -d, --lastday LAST_DAY        set date of last password change to LAST_DAY\n"
+msgstr "  -d, --lastday ÚLTIMO_DIA      define última mudança de senha para ÚLTIMO_DIA\n"
 
 #: src/chage.c:136
-msgid ""
-"  -E, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
+msgid "  -E, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
 msgstr ""
 "  -E, --expiredate DATA_EXPIRAÇÃO\n"
 "                                define data de expiração de conta para\n"
@@ -866,14 +775,11 @@ msgstr ""
 #: src/pwconv.c:118 src/pwunconv.c:78 src/su.c:452 src/useradd.c:917
 #: src/userdel.c:149 src/usermod.c:435 src/vipw.c:92
 msgid "  -h, --help                    display this help message and exit\n"
-msgstr ""
-"  -h, --help                    mostrar esta mensagem de ajuda e sair\n"
+msgstr "  -h, --help                    mostra esta mensagem de ajuda e sai\n"
 
 #: src/chage.c:138
-#, fuzzy
-#| msgid "  -g, --group                   edit group database\n"
 msgid "  -i, --iso8601                 use YYYY-MM-DD when printing dates\n"
-msgstr "  -g, --group                   edita banco de dados de grupo\n"
+msgstr "  -i, --iso8601                 usa YYYY-MM-DD ao exibir datas\n"
 
 #: src/chage.c:139
 msgid ""
@@ -885,19 +791,15 @@ msgstr ""
 
 #: src/chage.c:141
 msgid "  -l, --list                    show account aging information\n"
-msgstr ""
-"  -l, --list                    exibe informação sobre idade da conta\n"
+msgstr "  -l, --list                    exibe informação sobre idade da conta\n"
 
 #: src/chage.c:142
-#, fuzzy
 msgid ""
 "  -M, --maxdays MAX_DAYS        set maximum number of days before password\n"
 "                                change to MAX_DAYS\n"
 msgstr ""
-"  -M, --maxdays MAX_DIAS        define número máximo de dias antes da\n"
-"                                troca de senha para MAX_DIAS\n"
-"  -W, --warndays AVISO_DIAS     define dias para aviso de expiração para\n"
-"                                AVISO_DIAS\n"
+"  -M, --maxdays MÁX_DIAS        define número máximo de dias antes da\n"
+"                                troca de senha para MÁX_DIAS\n"
 
 #: src/chage.c:144 src/chfn.c:116 src/chgpasswd.c:128 src/chpasswd.c:130
 #: src/chsh.c:112 src/faillog.c:85 src/groupadd.c:119 src/groupdel.c:86
@@ -906,16 +808,17 @@ msgstr ""
 #: src/pwconv.c:119 src/pwunconv.c:79 src/useradd.c:932 src/userdel.c:151
 #: src/usermod.c:446 src/vipw.c:95
 msgid "  -R, --root CHROOT_DIR         directory to chroot into\n"
-msgstr ""
+msgstr "  -R, --root DIR_CHROOT         diretório para fazer chroot\n"
 
 #: src/chage.c:145 src/chpasswd.c:131 src/groupadd.c:120 src/passwd.c:168
 msgid "  -P, --prefix PREFIX_DIR       directory prefix\n"
-msgstr ""
+msgstr "  -P, --prefix DIR_PREFIXO      prefixo de diretório\n"
 
 #: src/chage.c:146
-msgid ""
-"  -W, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
+msgid "  -W, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
 msgstr ""
+"  -W, --warndays DIAS_AVISO     define dias para aviso de expiração para\n"
+"                                DIAS_AVISO\n"
 
 #: src/chage.c:164 src/chfn.c:181 src/chsh.c:126
 msgid "Enter the new value, or press ENTER for the default"
@@ -939,7 +842,7 @@ msgstr "Senha Inativa"
 
 #: src/chage.c:204
 msgid "Account Expiration Date (YYYY-MM-DD)"
-msgstr "Data de Expiração de Senha (YYYY-MM-DD)"
+msgstr "Data de Expiração da Conta (YYYY-MM-DD)"
 
 #: src/chage.c:227 src/chage.c:280 src/chage.c:300
 msgid "never"
@@ -947,7 +850,7 @@ msgstr "nunca"
 
 #: src/chage.c:231 src/chage.c:236 src/chage.c:241
 msgid "future"
-msgstr ""
+msgstr "futuro"
 
 #: src/chage.c:262
 msgid "Last password change\t\t\t\t\t: "
@@ -955,7 +858,7 @@ msgstr "Última mudança de senha\t\t\t\t\t: "
 
 #: src/chage.c:264 src/chage.c:275 src/chage.c:293
 msgid "password must be changed"
-msgstr "Senha modificada"
+msgstr "a senha deve ser modificada"
 
 #: src/chage.c:273
 msgid "Password expires\t\t\t\t\t: "
@@ -977,12 +880,12 @@ msgstr "Número máximo de dias entre troca de senhas\t\t: %ld\n"
 #: src/chage.c:314
 #, c-format
 msgid "Number of days of warning before password expires\t: %ld\n"
-msgstr "Número de dias de avisos antes da expiração da senha\t: %ld\n"
+msgstr "Número de dias de aviso antes da expiração da senha\t: %ld\n"
 
 #: src/chage.c:350 src/chage.c:359 src/useradd.c:1245 src/usermod.c:1105
 #, c-format
 msgid "%s: invalid date '%s'\n"
-msgstr "%s: data `%s' inválida\n"
+msgstr "%s: data \"%s\" inválida\n"
 
 #: src/chage.c:373 src/chage.c:384 src/chage.c:398 src/chgpasswd.c:198
 #: src/chpasswd.c:197 src/faillog.c:548 src/faillog.c:557 src/faillog.c:571
@@ -991,12 +894,12 @@ msgstr "%s: data `%s' inválida\n"
 #: src/usermod.c:1113
 #, c-format
 msgid "%s: invalid numeric argument '%s'\n"
-msgstr "%s: argumento numérico `%s' inválido\n"
+msgstr "%s: argumento numérico \"%s\" inválido\n"
 
 #: src/chage.c:428
 #, c-format
 msgid "%s: do not include \"l\" with other flags\n"
-msgstr "%s : não inclua \"l\" com outras flags\n"
+msgstr "%s: não inclua \"l\" com outras flags\n"
 
 #: src/chage.c:455 src/chage.c:757 src/chfn.c:243 src/chfn.c:251 src/chfn.c:259
 #: src/chfn.c:271 src/chfn.c:285 src/chfn.c:320 src/chfn.c:331
@@ -1004,7 +907,7 @@ msgstr "%s : não inclua \"l\" com outras flags\n"
 #: src/passwd.c:1034
 #, c-format
 msgid "%s: Permission denied.\n"
-msgstr "%s : Permissão negada.\n"
+msgstr "%s: Permissão negada.\n"
 
 #: src/chage.c:479 src/chage.c:499 src/chfn.c:408 src/chgpasswd.c:259
 #: src/chgpasswd.c:273 src/chpasswd.c:262 src/chpasswd.c:275 src/chsh.c:386
@@ -1040,7 +943,7 @@ msgstr "%s: não foi possível travar %s; tente novamente mais tarde.\n"
 #: src/usermod.c:1612 src/usermod.c:1623 src/usermod.c:1637 src/usermod.c:1649
 #, c-format
 msgid "%s: cannot open %s\n"
-msgstr "%s: não consegui abrir %s\n"
+msgstr "%s: não foi possível abrir %s\n"
 
 #: src/chage.c:526 src/chage.c:536 src/chfn.c:452 src/chgpasswd.c:297
 #: src/chgpasswd.c:312 src/chpasswd.c:298 src/chpasswd.c:312 src/chsh.c:431
@@ -1071,18 +974,18 @@ msgstr "%s: falha ao escrever mudanças em %s\n"
 #: src/usermod.c:981 src/usermod.c:1730 src/usermod.c:1742
 #, c-format
 msgid "%s: failed to prepare the new %s entry '%s'\n"
-msgstr "%s: falha ao preparar a nova entrada %s '%s'\n"
+msgstr "%s: falha ao preparar a nova entrada %s \"%s\"\n"
 
 #: src/chage.c:718
 #, c-format
 msgid "%s: the shadow password file is not present\n"
-msgstr "%s : o arquivo de senhas shadow não está presente\n"
+msgstr "%s: o arquivo de senhas shadow não está presente\n"
 
 #: src/chage.c:734 src/chfn.c:426 src/chsh.c:405 src/groupmod.c:742
 #: src/passwd.c:565 src/passwd.c:613 src/usermod.c:1677
 #, c-format
 msgid "%s: user '%s' does not exist in %s\n"
-msgstr "%s: usuário '%s' não existe em %s\n"
+msgstr "%s: usuário \"%s\" não existe em %s\n"
 
 #: src/chage.c:770
 #, c-format
@@ -1092,7 +995,7 @@ msgstr "Mudando a informação de idade para %s\n"
 #: src/chage.c:773
 #, c-format
 msgid "%s: error changing fields\n"
-msgstr "%s : erro modificando campos\n"
+msgstr "%s: erro ao modificar campos\n"
 
 #: src/chfn.c:108 src/chsh.c:107 src/passwd.c:153
 #, c-format
@@ -1107,28 +1010,33 @@ msgstr ""
 
 #: src/chfn.c:112
 msgid "  -f, --full-name FULL_NAME     change user's full name\n"
-msgstr ""
+msgstr "  -f, --full-name NOME_COMPL.   muda o nome completo do usuário\n"
 
 #: src/chfn.c:113
 msgid "  -h, --home-phone HOME_PHONE   change user's home phone number\n"
 msgstr ""
+"  -h, --home-phone FONE_RESIDENCIAL\n"
+"                                muda o número do telefone residencial\n"
+"                                do usuário\n"
 
 #: src/chfn.c:114
 msgid "  -o, --other OTHER_INFO        change user's other GECOS information\n"
-msgstr ""
+msgstr "  -o, --other OUTRAS_INFO       muda as outras informações GECOS do usuário\n"
 
 #: src/chfn.c:115
 msgid "  -r, --room ROOM_NUMBER        change user's room number\n"
-msgstr ""
+msgstr "  -r, --room NÚMERO_SALA        muda o número da sala do usuário\n"
 
 #: src/chfn.c:117
 msgid "  -u, --help                    display this help message and exit\n"
-msgstr ""
-"  -u, --help                    mostrar esta mensagem de ajuda e sair\n"
+msgstr "  -u, --help                    mostra esta mensagem de ajuda e sai\n"
 
 #: src/chfn.c:118
 msgid "  -w, --work-phone WORK_PHONE   change user's office phone number\n"
 msgstr ""
+"  -w, --work-phone FONE_TRABALHO\n"
+"                                muda o número de telefone comercial\n"
+"                                do usuário\n"
 
 #: src/chfn.c:184 src/chfn.c:186
 msgid "Full Name"
@@ -1158,19 +1066,19 @@ msgstr "Outro"
 #: src/chfn.c:264 src/chfn.c:645
 #, c-format
 msgid "%s: fields too long\n"
-msgstr "%s : campos muito extensos\n"
+msgstr "%s: campos muito longos\n"
 
 #: src/chfn.c:351 src/chfn.c:603 src/chsh.c:327 src/chsh.c:497
 #: src/gpasswd.c:897 src/newgidmap.c:172 src/newgrp.c:438 src/newuidmap.c:107
 #: src/passwd.c:896 src/su.c:761
 #, c-format
 msgid "%s: Cannot determine your user name.\n"
-msgstr "%s : Não foi possível determinar seu nome de usuário.\n"
+msgstr "%s: Não foi possível determinar seu nome de usuário.\n"
 
 #: src/chfn.c:366 src/chsh.c:342
-#, fuzzy, c-format
+#, c-format
 msgid "%s: PAM: %s\n"
-msgstr "%s: %s\n"
+msgstr "%s: PAM: %s\n"
 
 #: src/chfn.c:397 src/chsh.c:376 src/gpasswd.c:1070 src/passwd.c:1106
 msgid "Cannot change ID to root.\n"
@@ -1179,54 +1087,53 @@ msgstr "Não foi possível mudar o ID para root.\n"
 #: src/chfn.c:508
 #, c-format
 msgid "%s: name with non-ASCII characters: '%s'\n"
-msgstr "%s: nome com caracteres não-ASCII: '%s'\n"
+msgstr "%s: nome com caracteres não-ASCII: \"%s\"\n"
 
 #: src/chfn.c:510
 #, c-format
 msgid "%s: invalid name: '%s'\n"
-msgstr "%s: nome inválido: '%s'\n"
+msgstr "%s: nome inválido: \"%s\"\n"
 
 #: src/chfn.c:515
 #, c-format
 msgid "%s: room number with non-ASCII characters: '%s'\n"
-msgstr "%s: número da sala com caracteres não-ASCII: '%s'\n"
+msgstr "%s: número da sala com caracteres não-ASCII: \"%s\"\n"
 
 #: src/chfn.c:517
 #, c-format
 msgid "%s: invalid room number: '%s'\n"
-msgstr "%s: número de sala inválido: '%s'\n"
+msgstr "%s: número da sala inválido: \"%s\"\n"
 
 #: src/chfn.c:521
 #, c-format
 msgid "%s: invalid work phone: '%s'\n"
-msgstr "%s: telefone do trabalho inválido: '%s'\n"
+msgstr "%s: telefone de trabalho inválido: \"%s\"\n"
 
 #: src/chfn.c:525
 #, c-format
 msgid "%s: invalid home phone: '%s'\n"
-msgstr "%s: telefone residencial inválido: '%s'\n"
+msgstr "%s: telefone residencial inválido: \"%s\"\n"
 
 #: src/chfn.c:530
 #, c-format
 msgid "%s: '%s' contains non-ASCII characters\n"
-msgstr "%s: '%s' contém caracteres não-ASCII\n"
+msgstr "%s: \"%s\" contém caracteres não-ASCII\n"
 
 #: src/chfn.c:532
 #, c-format
 msgid "%s: '%s' contains illegal characters\n"
-msgstr "%s: '%s' contém caracteres ilegais\n"
+msgstr "%s: \"%s\" contém caracteres ilegais\n"
 
 #: src/chfn.c:591 src/chsh.c:485 src/passwd.c:904
-#, fuzzy, c-format
-#| msgid "%s: '%s' is not a valid group name\n"
+#, c-format
 msgid "%s: Provided user name is not a valid name\n"
-msgstr "%s: '%s' não é um nome de grupo válido\n"
+msgstr "%s: Nome de usuário fornecido não é um nome válido\n"
 
 #: src/chfn.c:597 src/chsh.c:491 src/gpasswd.c:199 src/gpasswd.c:242
 #: src/newusers.c:355 src/passwd.c:980 src/userdel.c:978 src/usermod.c:1291
 #, c-format
 msgid "%s: user '%s' does not exist\n"
-msgstr "%s: usuário '%s' não existe\n"
+msgstr "%s: usuário \"%s\" não existe\n"
 
 #: src/chfn.c:625
 #, c-format
@@ -1247,31 +1154,26 @@ msgstr ""
 "Opções:\n"
 
 #: src/chgpasswd.c:117 src/chpasswd.c:119 src/newusers.c:134
-#, fuzzy, c-format
+#, c-format
 msgid "  -c, --crypt-method METHOD     the crypt method (one of %s)\n"
-msgstr "  -c, --crypt-method <MÉTODO>   método de criptografia (dentre %s)\n"
+msgstr "  -c, --crypt-method MÉTODO     método de criptografia (dentre %s)\n"
 
 #: src/chgpasswd.c:126 src/chpasswd.c:128
 msgid "  -e, --encrypted               supplied passwords are encrypted\n"
 msgstr "  -e, --encrypted               senhas fornecidas são criptografadas\n"
 
 #: src/chgpasswd.c:129 src/chpasswd.c:132 src/newusers.c:148
-#, fuzzy
-#| msgid ""
-#| "  -s, --sha-rounds              number of SHA rounds for the SHA*\n"
-#| "                                crypt algorithms\n"
 msgid ""
 "  -s, --sha-rounds              number of rounds for the SHA, BCRYPT\n"
 "                                or YESCRYPT crypt algorithms\n"
 msgstr ""
-"-s, --sha-rounds                Números de SHA rodadas para a SHA *\n"
-"                                algoritmos criptografados\n"
+"  -s, --sha-rounds              número de rodadas para os algoritmos\n"
+"                                de criptografia SHA, BCRYPT ou YESCRYPT\n"
 
 #: src/chgpasswd.c:174
-#, fuzzy, c-format
-#| msgid "%s: unsupported crypt method: %s\n"
+#, c-format
 msgid "%s: no crypt method defined\n"
-msgstr "%s: metodo de encriptação não suportado : %s\n"
+msgstr "%s: nenhum método de criptografia definido\n"
 
 #: src/chgpasswd.c:221 src/chpasswd.c:220 src/newusers.c:707 src/useradd.c:1444
 #: src/useradd.c:1449 src/useradd.c:1470 src/usermod.c:1340 src/usermod.c:1346
@@ -1281,95 +1183,84 @@ msgid "%s: %s flag is only allowed with the %s flag\n"
 msgstr "%s: flag %s é permitida somente com a flag %s\n"
 
 #: src/chgpasswd.c:227 src/chpasswd.c:226
-#, fuzzy, c-format
-#| msgid "%s: the -c, -e, and -m flags are exclusive\n"
+#, c-format
 msgid "%s: the -c and -e flags are exclusive\n"
-msgstr "%s: the -c, -e, and -m flags são exclusivos\n"
+msgstr "%s: as flags -c e -e são exclusivas\n"
 
 #: src/chgpasswd.c:242 src/chpasswd.c:241 src/newusers.c:723
 #, c-format
 msgid "%s: unsupported crypt method: %s\n"
-msgstr "%s: metodo de encriptação não suportado : %s\n"
+msgstr "%s: método de criptografia não suportado: %s\n"
 
 #: src/chgpasswd.c:378 src/chpasswd.c:421 src/newusers.c:980
-#, fuzzy, c-format
-#| msgid "%s: line %d: line too long\n"
+#, c-format
 msgid "%s: line %jd: line too long\n"
-msgstr "%s : linha %d : linha muito extensa\n"
+msgstr "%s: linha %jd: linha muito longa\n"
 
 #: src/chgpasswd.c:395 src/chpasswd.c:440
-#, fuzzy, c-format
-#| msgid "%s: line %d: missing new password\n"
+#, c-format
 msgid "%s: line %jd: missing new password\n"
-msgstr "%s : linha %d : nova senha faltando\n"
+msgstr "%s: linha %jd: nova senha faltando\n"
 
 #: src/chgpasswd.c:423 src/chpasswd.c:480 src/gpasswd.c:831 src/newusers.c:441
 #: src/newusers.c:512 src/newusers.c:562 src/passwd.c:331
-#, fuzzy, c-format
+#, c-format
 msgid "%s: failed to crypt password with salt '%s'"
-msgstr "%s: falha ao remover %s\n"
+msgstr "%s: falha ao criptografar a senha com salt \"%s\""
 
 #: src/chgpasswd.c:435
-#, fuzzy, c-format
-#| msgid "%s: line %d: group '%s' does not exist\n"
+#, c-format
 msgid "%s: line %jd: group '%s' does not exist\n"
-msgstr "%s: linha %d: grupo %s não existe\n"
+msgstr "%s: linha %jd: grupo \"%s\" não existe\n"
 
 #: src/chgpasswd.c:494 src/chgpasswd.c:505 src/chpasswd.c:557
 #: src/chpasswd.c:566
-#, fuzzy, c-format
-#| msgid "%s: line %d: failed to prepare the new %s entry '%s'\n"
+#, c-format
 msgid "%s: line %jd: failed to prepare the new %s entry '%s'\n"
-msgstr "%s: linha %d: falhou ao preparar a nova entrada %s '%s'\n"
+msgstr "%s: linha %jd: falha ao preparar a nova entrada %s \"%s\"\n"
 
 #: src/chgpasswd.c:521 src/chpasswd.c:590
 #, c-format
 msgid "%s: error detected, changes ignored\n"
-msgstr "%s : erro detectado, mudanças ignoradas\n"
+msgstr "%s: erro detectado, mudanças ignoradas\n"
 
 #: src/chpasswd.c:450 src/newusers.c:1176
-#, fuzzy, c-format
-#| msgid "%s: (line %d, user %s) password not changed\n"
+#, c-format
 msgid "%s: (line %jd, user %s) password not changed\n"
-msgstr "%s: (linha %d, usuário %s) senha inalterada\n"
+msgstr "%s: (linha %jd, usuário %s) senha inalterada\n"
 
 #: src/chpasswd.c:466
-#, fuzzy, c-format
-#| msgid "%s: (line %d, user %s) password not changed\n"
+#, c-format
 msgid "%s: (line %jd, user %s) invalid password hash\n"
-msgstr "%s: (linha %d, usuário %s) senha inalterada\n"
+msgstr "%s: (linha %jd, usuário %s) hash de senha inválido\n"
 
 #: src/chpasswd.c:492
-#, fuzzy, c-format
-#| msgid "%s: line %d: user '%s' does not exist\n"
+#, c-format
 msgid "%s: line %jd: user '%s' does not exist\n"
-msgstr "%s: linha %d: usuário '%s' não existe\n"
+msgstr "%s: linha %jd: usuário \"%s\" não existe\n"
 
 #: src/chsh.c:113 src/usermod.c:447
 msgid "  -s, --shell SHELL             new login shell for the user account\n"
-msgstr ""
-"  -s, --shell SHELL             novo shell de login para a conta de usuário\n"
+msgstr "  -s, --shell SHELL             novo shell de login para a conta de usuário\n"
 
 #: src/chsh.c:127
 msgid "Login Shell"
 msgstr "Shell de Login"
 
 #: src/chsh.c:173
-#, fuzzy, c-format
-#| msgid "%s: Cannot get the size of %s: %s\n"
+#, c-format
 msgid "Cannot parse shell files: %s"
-msgstr "%s: Não foi possível obter o tamanho de %s: %s\n"
+msgstr "Não foi possível analisar arquivos de shell: %s"
 
 #: src/chsh.c:180
-#, fuzzy, c-format
-#| msgid "%s: cannot create new defaults file\n"
+#, c-format
 msgid "Cannot evaluate entries in shell files: %s"
-msgstr "%s: não foi possível criar novo arquivo de padrões\n"
+msgstr "Não foi possível avaliar entradas nos arquivos de shell: %s"
 
 #: src/chsh.c:287 src/chsh.c:297 src/chsh.c:308
 #, c-format
 msgid "You may not change the shell for '%s'.\n"
-msgstr "Você não pode mudar o shell para '%s'.\n"
+msgstr "Você não pode mudar o shell para \"%s\".\n"
 
 #: src/chsh.c:521
 #, c-format
@@ -1379,13 +1270,12 @@ msgstr "Mudando o shell de login para %s\n"
 #: src/chsh.c:532
 #, c-format
 msgid "%s: Invalid entry: %s\n"
-msgstr "%s : Entrada inválida : %s\n"
+msgstr "%s: Entrada inválida: %s\n"
 
 #: src/chsh.c:541
-#, fuzzy, c-format
-#| msgid "%s: %s is an invalid shell\n"
+#, c-format
 msgid "%s: Warning: %s is an invalid shell\n"
-msgstr "%s: %s é um shell inválido\n"
+msgstr "%s: Aviso: %s é um shell inválido\n"
 
 #: src/chsh.c:543
 #, c-format
@@ -1395,46 +1285,32 @@ msgstr "%s: %s é um shell inválido\n"
 #: src/chsh.c:552
 #, c-format
 msgid "%s: Warning: %s does not exist\n"
-msgstr "%s: Atenção: %s não existe\n"
+msgstr "%s: Aviso: %s não existe\n"
 
 #: src/chsh.c:554
 #, c-format
 msgid "%s: Warning: %s is not executable\n"
-msgstr "%s: Atenção: %s não é executável\n"
+msgstr "%s: Aviso: %s não é executável\n"
 
 #: src/faillog.c:80
 msgid "  -a, --all                     display faillog records for all users\n"
-msgstr ""
-"  -a, --all                     mostrar registros de faillog de todos os "
-"usuários\n"
+msgstr "  -a, --all                     mostra registros de faillog de todos os usuários\n"
 
 #: src/faillog.c:82
-msgid ""
-"  -l, --lock-secs SEC           after failed login lock account for SEC "
-"seconds\n"
-msgstr ""
-"  -l, --lock-secs SEG           depois de login falhar, travar a conta por "
-"SEG segundos\n"
+msgid "  -l, --lock-secs SEC           after failed login lock account for SEC seconds\n"
+msgstr "  -l, --lock-secs SEG           depois de login falhar, trava a conta por SEG segundos\n"
 
 #: src/faillog.c:83
-msgid ""
-"  -m, --maximum MAX             set maximum failed login counters to MAX\n"
-msgstr ""
-"  -m, --maximum MAX             ajustar o máximo de contadores de falha de "
-"logins para MAX\n"
+msgid "  -m, --maximum MAX             set maximum failed login counters to MAX\n"
+msgstr "  -m, --maximum MÁX             define o máximo de contadores de falha de logins para MÁX\n"
 
 #: src/faillog.c:84
 msgid "  -r, --reset                   reset the counters of login failures\n"
-msgstr ""
-"  -r, --reset                   zera os contadores de falhas de login\n"
+msgstr "  -r, --reset                   zera os contadores de falha de login\n"
 
 #: src/faillog.c:86
-msgid ""
-"  -t, --time DAYS               display faillog records more recent than "
-"DAYS\n"
-msgstr ""
-"  -t, --time DIAS               mostra os registros do faillog mais recentes "
-"que DIAS dias\n"
+msgid "  -t, --time DAYS               display faillog records more recent than DAYS\n"
+msgstr "  -t, --time DIAS               mostra os registros do faillog mais recentes que DIAS\n"
 
 #: src/faillog.c:87
 msgid ""
@@ -1442,10 +1318,9 @@ msgid ""
 "                                counters and limits (if used with -r, -m,\n"
 "                                or -l) only for the specified LOGIN(s)\n"
 msgstr ""
-"  -u, --user LOGIN/RANGE        mostra o registro do faillog ou mantém\n"
-"                                contadores e limites de falhas (se usado "
-"com\n"
-"                                -r, -m ou -l) apenas para os LOGIN(s)\n"
+"  -u, --user LOGIN/INTERVALO    mostra o registro do faillog ou mantém\n"
+"                                contadores e limites de falhas (se usado\n"
+"                                com -r, -m ou -l) apenas para os LOGIN(s)\n"
 "                                especificados\n"
 
 #: src/faillog.c:104 src/faillog.c:119 src/lastlog.c:125
@@ -1460,17 +1335,17 @@ msgstr "Login       Falhas   Máximo  Último                   Em\n"
 #: src/faillog.c:184
 #, c-format
 msgid " [%lus left]"
-msgstr " [%lus restante]"
+msgstr " [%lus restantes]"
 
 #: src/faillog.c:187
 #, c-format
 msgid " [%lds lock]"
-msgstr " [%lds lock]"
+msgstr " [%lds travado]"
 
 #: src/faillog.c:252
 #, c-format
 msgid "%s: Failed to reset fail count for UID %lu\n"
-msgstr "%s: Falha em zerar o contador de falhas para o UID %lu\n"
+msgstr "%s: Falha ao zerar o contador de falhas para o UID %lu\n"
 
 #: src/faillog.c:347
 #, c-format
@@ -1493,15 +1368,14 @@ msgid "%s: unexpected argument: %s\n"
 msgstr "%s: argumento inesperado: %s\n"
 
 #: src/faillog.c:637 src/lastlog.c:433
-#, fuzzy, c-format
-#| msgid "%s: Cannot get the size of %s: %s\n"
+#, c-format
 msgid "%s: Cannot get the size of %s"
-msgstr "%s: Não foi possível obter o tamanho de %s: %s\n"
+msgstr "%s: Não foi possível obter o tamanho de %s"
 
 #: src/faillog.c:662
-#, fuzzy, c-format
+#, c-format
 msgid "%s: Failed to write %s"
-msgstr "%s: falha ao remover %s\n"
+msgstr "%s: Falha ao escrever %s"
 
 #: src/gpasswd.c:128
 #, c-format
@@ -1524,21 +1398,19 @@ msgstr "  -d, --delete USUÁRIO          remove USUÁRIO do GRUPO\n"
 
 #: src/gpasswd.c:135
 msgid "  -Q, --root CHROOT_DIR         directory to chroot into\n"
-msgstr ""
+msgstr "  -Q, --root DIR_CHROOT         diretório para fazer chroot\n"
 
 #: src/gpasswd.c:136
 msgid "  -r, --remove-password         remove the GROUP's password\n"
 msgstr "  -r, --remove-password         remove a senha do GRUPO\n"
 
 #: src/gpasswd.c:137
-msgid ""
-"  -R, --restrict                restrict access to GROUP to its members\n"
-msgstr ""
-"  -R, --restrict                restringe acesso dos membros ao GRUPO\n"
+msgid "  -R, --restrict                restrict access to GROUP to its members\n"
+msgstr "  -R, --restrict                restringe acesso dos membros ao GRUPO\n"
 
 #: src/gpasswd.c:138
 msgid "  -M, --members USER,...        set the list of members of GROUP\n"
-msgstr "  -M, --members USUÁRIO,...     ajusta a lista de membros do GRUPO\n"
+msgstr "  -M, --members USUÁRIO,...     define a lista de membros do GRUPO\n"
 
 #: src/gpasswd.c:140
 msgid ""
@@ -1546,8 +1418,7 @@ msgid ""
 "                                set the list of administrators for GROUP\n"
 msgstr ""
 "  -A, --administrators ADMIN,...\n"
-"                                ajusta a lista de administradores para o "
-"GRUPO\n"
+"                                define a lista de administradores para o GRUPO\n"
 
 #: src/gpasswd.c:142
 msgid "Except for the -A and -M options, the options cannot be combined.\n"
@@ -1560,12 +1431,12 @@ msgstr "As opções não podem ser combinadas.\n"
 #: src/gpasswd.c:250
 #, c-format
 msgid "%s: shadow group passwords required for -A\n"
-msgstr "%s : senhas de grupo shadow requeridas para -A\n"
+msgstr "%s: senhas de grupo shadow requeridas para -A\n"
 
 #: src/gpasswd.c:714 src/groupmod.c:220
 #, c-format
 msgid "%s: group '%s' does not exist in %s\n"
-msgstr "%s: grupo '%s' não existe em %s\n"
+msgstr "%s: grupo \"%s\" não existe em %s\n"
 
 #: src/gpasswd.c:725 src/gpasswd.c:758
 #, c-format
@@ -1579,11 +1450,11 @@ msgstr "Mudando a senha para o grupo %s\n"
 
 #: src/gpasswd.c:796
 msgid "New Password: "
-msgstr "Nova Senha : "
+msgstr "Nova Senha: "
 
 #: src/gpasswd.c:803 src/passwd.c:300
 msgid "Re-enter new password: "
-msgstr "Informe a nova senha novamente : "
+msgstr "Informe a nova senha novamente: "
 
 #: src/gpasswd.c:818
 msgid "They don't match; try again"
@@ -1592,7 +1463,7 @@ msgstr "As senhas não são iguais; tente novamente"
 #: src/gpasswd.c:823
 #, c-format
 msgid "%s: Try again later\n"
-msgstr "%s : Tente novamente mais tarde\n"
+msgstr "%s: Tente novamente mais tarde\n"
 
 #: src/gpasswd.c:972
 #, c-format
@@ -1607,12 +1478,12 @@ msgstr "Removendo usuário %s do grupo %s\n"
 #: src/gpasswd.c:1004
 #, c-format
 msgid "%s: user '%s' is not a member of '%s'\n"
-msgstr "%s: usuário '%s' não é um membro de '%s'\n"
+msgstr "%s: usuário \"%s\" não é um membro de \"%s\"\n"
 
 #: src/gpasswd.c:1043
 #, c-format
 msgid "%s: Not a tty\n"
-msgstr "%s : Não é um tty\n"
+msgstr "%s: Não é um tty\n"
 
 #: src/groupadd.c:106 src/groupdel.c:81 src/groupmod.c:121
 #, c-format
@@ -1627,8 +1498,7 @@ msgstr ""
 
 #: src/groupadd.c:110
 msgid ""
-"  -f, --force                   exit successfully if the group already "
-"exists,\n"
+"  -f, --force                   exit successfully if the group already exists,\n"
 "                                and cancel -g if the GID is already used\n"
 msgstr ""
 "  -f, --force                   sai com sucesso se o grupo já existe,\n"
@@ -1640,8 +1510,7 @@ msgstr "  -g, --gid GID                 usa GID para o novo grupo\n"
 
 #: src/groupadd.c:114 src/useradd.c:919
 msgid "  -K, --key KEY=VALUE           override /etc/login.defs defaults\n"
-msgstr ""
-"  -K, --key CHAVE=VALOR         sobreescreve os padrões de /etc/login.defs\n"
+msgstr "  -K, --key CHAVE=VALOR         sobrescreve os padrões de /etc/login.defs\n"
 
 #: src/groupadd.c:115
 msgid ""
@@ -1652,119 +1521,96 @@ msgstr ""
 "                                (não-único)\n"
 
 #: src/groupadd.c:117
-msgid ""
-"  -p, --password PASSWORD       use this encrypted password for the new "
-"group\n"
-msgstr ""
-"  -p, --password SENHA          usa a senha criptografada para o novo grupo\n"
+msgid "  -p, --password PASSWORD       use this encrypted password for the new group\n"
+msgstr "  -p, --password SENHA          usa a senha criptografada para o novo grupo\n"
 
 #: src/groupadd.c:118
-#, fuzzy
-#| msgid "  -r, --system                  create a system account\n"
 msgid "  -r, --system                  create a system group\n"
-msgstr "  -r, --system                  cria uma conta de sistema\n"
+msgstr "  -r, --system                  cria um grupo de sistema\n"
 
 #: src/groupadd.c:121
-#, fuzzy
-#| msgid "  -l, --list                    list the members of the group\n"
 msgid ""
 "  -U, --users USERS             comma-separated list of users to add as\n"
 "\t                         members of this group\n"
-msgstr "  -l, --list                    lista os membros do grupo\n"
+msgstr ""
+"  -U, --users USUÁRIOS          lista de usuários separados por vírgula\n"
+"                                para adicionar como membros deste grupo\n"
 
 #: src/groupadd.c:219 src/groupmod.c:287
-#, fuzzy, c-format
-#| msgid "invalid user name '%s'\n"
+#, c-format
 msgid "Invalid member username %s\n"
-msgstr "nome de usuário '%s' inválido\n"
+msgstr "Nome inválido de usuário membro %s\n"
 
 #: src/groupadd.c:269
 #, c-format
 msgid "%s: '%s' is not a valid group name\n"
-msgstr "%s: '%s' não é um nome de grupo válido\n"
+msgstr "%s: \"%s\" não é um nome de grupo válido\n"
 
 #: src/groupadd.c:374 src/groupadd.c:382 src/newgidmap.c:200
 #: src/newuidmap.c:135
-#, fuzzy, c-format
-#| msgid "%s: cannot open %s\n"
+#, c-format
 msgid "%s: cannot open %s"
-msgstr "%s: não consegui abrir %s\n"
+msgstr "%s: não foi possível abrir %s"
 
 #: src/groupadd.c:433 src/groupmod.c:440 src/newusers.c:246 src/newusers.c:263
 #, c-format
 msgid "%s: invalid group ID '%s'\n"
-msgstr "%s: ID de grupo '%s' inválido\n"
+msgstr "%s: ID de grupo \"%s\" inválido\n"
 
 #: src/groupadd.c:449 src/useradd.c:1329
 #, c-format
 msgid "%s: -K requires KEY=VALUE\n"
-msgstr "%s : -K requer CHAVE=VALOR\n"
+msgstr "%s: -K requer CHAVE=VALOR\n"
 
 #: src/groupadd.c:516 src/groupmod.c:401
 #, c-format
 msgid "%s: group '%s' already exists\n"
-msgstr "%s: grupo '%s' já existe\n"
+msgstr "%s: grupo \"%s\" já existe\n"
 
 #: src/groupadd.c:534 src/groupmod.c:372
 #, c-format
 msgid "%s: GID '%lu' already exists\n"
-msgstr "%s: GID '%lu' já existe\n"
+msgstr "%s: GID \"%lu\" já existe\n"
 
 #: src/groupadd.c:564 src/groupdel.c:365 src/groupmod.c:783
-#, fuzzy, c-format
+#, c-format
 msgid "%s: Cannot setup cleanup service.\n"
-msgstr "%s : Não foi possível determinar seu nome de usuário.\n"
+msgstr "%s: Não foi possível configurar o serviço de limpeza.\n"
 
 #: src/groupdel.c:87 src/groupmod.c:134 src/useradd.c:933 src/userdel.c:152
 #: src/usermod.c:442
-msgid ""
-"  -P, --prefix PREFIX_DIR       prefix directory where are located the /etc/"
-"* files\n"
-msgstr ""
+msgid "  -P, --prefix PREFIX_DIR       prefix directory where are located the /etc/* files\n"
+msgstr "  -P, --prefix DIR_PREFIXO      diretório prefixo onde ficam os arquivos /etc/*\n"
 
 #: src/groupdel.c:88
-#, fuzzy
-msgid ""
-"  -f, --force                   delete group even if it is the primary group "
-"of a user\n"
-msgstr ""
-"  -r, --reset                   zera os contadores de falhas de login\n"
+msgid "  -f, --force                   delete group even if it is the primary group of a user\n"
+msgstr "  -f, --force                   exclui grupo mesmo se ele for o grupo primário de um usuário\n"
 
 #: src/groupdel.c:125 src/groupdel.c:136 src/groupmod.c:309 src/groupmod.c:328
 #: src/grpconv.c:193 src/pwconv.c:225 src/userdel.c:346 src/userdel.c:363
 #: src/userdel.c:631 src/userdel.c:638 src/usermod.c:1735 src/usermod.c:1747
 #, c-format
 msgid "%s: cannot remove entry '%s' from %s\n"
-msgstr "%s: não é possível remover entrada '%s' de %s\n"
+msgstr "%s: não é possível remover entrada \"%s\" de %s\n"
 
 #: src/groupdel.c:285
 #, c-format
 msgid "%s: cannot remove the primary group of user '%s'\n"
-msgstr "%s: não é possível remover o grupo primário do usuário '%s'\n"
+msgstr "%s: não é possível remover o grupo primário do usuário \"%s\"\n"
 
 #: src/groupdel.c:383 src/groupmod.c:799 src/newgrp.c:605 src/useradd.c:374
 #: src/useradd.c:815 src/useradd.c:1293 src/usermod.c:277 src/usermod.c:1125
 #, c-format
 msgid "%s: group '%s' does not exist\n"
-msgstr "%s: grupo '%s' não existe\n"
+msgstr "%s: grupo \"%s\" não existe\n"
 
 #: src/groupmod.c:125
-#, fuzzy
-#| msgid ""
-#| "  -a, --append                  append the user to the supplemental "
-#| "GROUPS\n"
-#| "                                mentioned by the -G option without "
-#| "removing\n"
-#| "                                the user from other groups\n"
 msgid ""
-"  -a, --append                  append the users mentioned by -U option to "
-"the group \n"
+"  -a, --append                  append the users mentioned by -U option to the group \n"
 "                                without removing existing user members\n"
 msgstr ""
-"  -a, --append                  anexa o usuário para os GRUPOS "
-"suplementares\n"
-"                                mencionados pela opção -G sem remove-lo de\n"
-"                                outros grupos\n"
+"  -a, --append                  anexa os usuários mencionados pela opção -U para\n"
+"                                o grupo sem remover membros usuários existentes\n"
 
 #: src/groupmod.c:127
 msgid "  -g, --gid GID                 change the group ID to GID\n"
@@ -1775,35 +1621,29 @@ msgid "  -n, --new-name NEW_GROUP      change the name to NEW_GROUP\n"
 msgstr "  -n, --new-name NOVO_GRUPO     muda o nome para NOVO_GRUPO\n"
 
 #: src/groupmod.c:130
-#, fuzzy
-#| msgid ""
-#| "  -o, --non-unique              allow using duplicate (non-unique) UID\n"
-msgid ""
-"  -o, --non-unique              allow using a duplicate (non-unique) GID\n"
-msgstr ""
-"  -o, --non-unique              permitir usar UID duplicados (não-únicos)\n"
+msgid "  -o, --non-unique              allow using a duplicate (non-unique) GID\n"
+msgstr "  -o, --non-unique              permite usar GID duplicado (não único)\n"
 
 #: src/groupmod.c:131
 msgid ""
 "  -p, --password PASSWORD       change the password to this (encrypted)\n"
 "                                PASSWORD\n"
-msgstr ""
-"  -p, --password SENHA          muda a senha para esta SENHA "
-"(criptografada)\n"
+msgstr "  -p, --password SENHA          muda a senha para esta SENHA (criptografada)\n"
 
 #: src/groupmod.c:135
-#, fuzzy
-#| msgid "  -l, --list                    list the members of the group\n"
 msgid ""
 "  -U, --users USERS             comma-separated list of users to add as\n"
 "                                members of this group\n"
-msgstr "  -l, --list                    lista os membros do grupo\n"
+msgstr ""
+"  -U, --users USUÁRIOS          lista de usuários separados por vírgula\n"
+"                                para adicionar como membros deste grupo\n"
 
 #: src/groupmod.c:395 src/newusers.c:288
 #, c-format
 msgid "%s: invalid group name '%s'\n"
-msgstr "%s: nome de grupo '%s' inválido\n"
+msgstr "%s: nome de grupo \"%s\" inválido\n"
 
+# group é um arquivo, e.g. /etc/group
 #: src/grpck.c:140
 #, c-format
 msgid ""
@@ -1815,6 +1655,7 @@ msgstr ""
 "\n"
 "Opções:\n"
 
+# group é um arquivo, e.g. /etc/group
 #: src/grpck.c:146
 #, c-format
 msgid ""
@@ -1831,15 +1672,16 @@ msgid ""
 "  -r, --read-only               display errors and warnings\n"
 "                                but do not change files\n"
 msgstr ""
+"  -r, --read-only               exibe erros e avisos,\n"
+"                                mas não altera os arquivos\n"
 
 #: src/grpck.c:155 src/pwck.c:151
 msgid "  -s, --sort                    sort entries by UID\n"
-msgstr ""
+msgstr "  -s, --sort                    ordena entradas por UID\n"
 
 #: src/grpck.c:156
-msgid ""
-"  -S, --silence-warnings        silence controversial/paranoid warnings\n"
-msgstr ""
+msgid "  -S, --silence-warnings        silence controversial/paranoid warnings\n"
+msgstr "  -S, --silence-warnings        silencia avisos controversos/paranoicos\n"
 
 #: src/grpck.c:231 src/pwck.c:206
 #, c-format
@@ -1855,7 +1697,7 @@ msgstr "entrada inválida no arquivo de grupo"
 #: src/pwck.c:805
 #, c-format
 msgid "delete line '%s'? "
-msgstr "remover a linha '%s'? "
+msgstr "remover a linha \"%s\"? "
 
 #: src/grpck.c:565
 msgid "duplicate group entry"
@@ -1864,40 +1706,37 @@ msgstr "entrada de grupo duplicada"
 #: src/grpck.c:582
 #, c-format
 msgid "invalid group name '%s'\n"
-msgstr "nome de grupo '%s' inválido\n"
+msgstr "nome de grupo \"%s\" inválido\n"
 
 #: src/grpck.c:589
 #, c-format
 msgid "invalid group ID '%lu'\n"
-msgstr "ID de grupo '%lu' inválido\n"
+msgstr "ID de grupo \"%lu\" inválido\n"
 
 #: src/grpck.c:606
 #, c-format
 msgid "group %s: no user %s\n"
-msgstr "grupo %s : nenhum usuário %s\n"
+msgstr "grupo %s: nenhum usuário %s\n"
 
 #: src/grpck.c:607 src/grpck.c:816
 #, c-format
 msgid "delete member '%s'? "
-msgstr "remover membro '%s'? "
+msgstr "remover membro \"%s\"? "
 
 #: src/grpck.c:623 src/grpck.c:781
 #, c-format
 msgid "no matching group file entry in %s\n"
-msgstr "não há entrada no arquivo de grupos em %s compatível\n"
+msgstr "nenhuma entrada correspondente no arquivo de grupos em %s\n"
 
 #: src/grpck.c:625
 #, c-format
 msgid "add group '%s' in %s? "
-msgstr "adicionar grupo '%s' em %s? "
+msgstr "adicionar grupo \"%s\" em %s? "
 
 #: src/grpck.c:668
 #, c-format
-msgid ""
-"group %s has an entry in %s, but its password field in %s is not set to 'x'\n"
-msgstr ""
-"o grupo %s tem uma entrada em %s, mas seu campo de senha em %s não está com "
-"o valor 'x'\n"
+msgid "group %s has an entry in %s, but its password field in %s is not set to 'x'\n"
+msgstr "o grupo %s tem uma entrada em %s, mas seu campo de senha em %s não está com o valor 'x'\n"
 
 #: src/grpck.c:705
 msgid "invalid shadow group file entry"
@@ -1910,93 +1749,74 @@ msgstr "entrada de grupo shadow duplicada"
 #: src/grpck.c:802
 #, c-format
 msgid "shadow group %s: no administrative user %s\n"
-msgstr "grupo shadow %s : nenhum usuário administrativo %s\n"
+msgstr "grupo shadow %s: nenhum usuário administrativo %s\n"
 
 #: src/grpck.c:803
 #, c-format
 msgid "delete administrative member '%s'? "
-msgstr "remover membro administrativo '%s'? "
+msgstr "remover membro administrativo \"%s\"? "
 
 #: src/grpck.c:815
 #, c-format
 msgid "shadow group %s: no user %s\n"
-msgstr "grupo shadow %s : nenhum usuário %s\n"
+msgstr "grupo shadow %s: nenhum usuário %s\n"
 
 #: src/grpck.c:884 src/pwck.c:892
 #, c-format
 msgid "%s: the files have been updated\n"
-msgstr "%s : os arquivos foram atualizados\n"
+msgstr "%s: os arquivos foram atualizados\n"
 
 #: src/grpck.c:886 src/pwck.c:893
 #, c-format
 msgid "%s: no changes\n"
-msgstr "%s : nenhuma mudança\n"
+msgstr "%s: nenhuma mudança\n"
 
 #: src/grpunconv.c:211 src/pwunconv.c:209
 #, c-format
 msgid "%s: cannot delete %s\n"
-msgstr "%s: não é possível apagar %s\n"
+msgstr "%s: não é possível remover %s\n"
 
 #: src/lastlog.c:75
-msgid ""
-"  -b, --before DAYS             print only lastlog records older than DAYS\n"
+msgid "  -b, --before DAYS             print only lastlog records older than DAYS\n"
 msgstr ""
-"  -b, --before DIAS             imprime somente registros lastlog mais\n"
+"  -b, --before DIAS             exibe somente registros de lastlog mais\n"
 "                                antigos que DIAS\n"
 
 #: src/lastlog.c:76
-#, fuzzy
-msgid ""
-"  -C, --clear                   clear lastlog record of a user (usable only "
-"with -u)\n"
+msgid "  -C, --clear                   clear lastlog record of a user (usable only with -u)\n"
 msgstr ""
-"  -a, --all                     mostrar registros de faillog de todos os "
-"usuários\n"
+"  -C, --clear                   limpa o registro de lastlog de um usuário\n"
+"                                (usável apenas com -u)\n"
 
 #: src/lastlog.c:79
-#, fuzzy
-msgid ""
-"  -S, --set                     set lastlog record to current time (usable "
-"only with -u)\n"
+msgid "  -S, --set                     set lastlog record to current time (usable only with -u)\n"
 msgstr ""
-"  -a, --all                     mostrar registros de faillog de todos os "
-"usuários\n"
+"  -S, --set                     define registro de lastlog para o tempo atual\n"
+"                                (usável apenas com -u)\n"
 
 #: src/lastlog.c:80
-msgid ""
-"  -t, --time DAYS               print only lastlog records more recent than "
-"DAYS\n"
+msgid "  -t, --time DAYS               print only lastlog records more recent than DAYS\n"
 msgstr ""
-"  -t, --time DIAS               imprime somente registros lastlog mais\n"
+"  -t, --time DIAS               exibe somente registros de lastlog mais\n"
 "                                recentes que DIAS\n"
 
 #: src/lastlog.c:81
-msgid ""
-"  -u, --user LOGIN              print lastlog record of the specified LOGIN\n"
-msgstr ""
-"  -u, --user LOGIN              imprime registro lastlog para usuário com\n"
-"                                LOGIN especificado\n"
+msgid "  -u, --user LOGIN              print lastlog record of the specified LOGIN\n"
+msgstr "  -u, --user LOGIN              exibe registro de lastlog do LOGIN especificado\n"
 
 #: src/lastlog.c:82
-#, fuzzy
-#| msgid ""
-#| "  -a, --all                     display faillog records for all users\n"
-msgid ""
-"  -a, --active                  print lastlog excluding '**Never logged "
-"in**' users"
-msgstr ""
-"  -a, --all                     mostrar registros de faillog de todos os "
-"usuários\n"
+msgid "  -a, --active                  print lastlog excluding '**Never logged in**' users"
+msgstr "  -a, --active                  exibe lastlog excluindo usuários '**Nunca logou**'"
 
+# %*s é comprimento de IPv6, manter espaços de 'De  ' para alinhamento
 #: src/lastlog.c:150
-#, fuzzy, c-format
-#| msgid "Username                Port     Latest"
+#, c-format
 msgid "Username         Port     From%*sLatest\n"
-msgstr "Nome de Usuário               Porta    Último"
+msgstr "Nome de Usuário  Porta    De  %*sÚltimo\n"
 
 #: src/lastlog.c:152
 msgid "Username                Port     Latest"
-msgstr "Nome de Usuário               Porta    Último"
+msgstr "Nome de Usuário         Porta    Último"
 
 #: src/lastlog.c:169
 msgid "**Never logged in**"
@@ -2008,11 +1828,13 @@ msgid ""
 "%s: Selected uid(s) are higher than LASTLOG_UID_MAX (%lu),\n"
 "\tthe output might be incorrect.\n"
 msgstr ""
+"%s: Os uid(s) selecionados são maiores que LASTLOG_UID_MAX (%lu),\n"
+"\ta saída pode estar incorreta.\n"
 
 #: src/lastlog.c:249
-#, fuzzy, c-format
+#, c-format
 msgid "%s: Failed to update the entry for UID %lu\n"
-msgstr "%s: Falha ao obter a entrada para o UID %lu\n"
+msgstr "%s: Falha ao atualizar a entrada para o UID %lu\n"
 
 #: src/lastlog.c:266
 #, c-format
@@ -2020,36 +1842,39 @@ msgid ""
 "%s: Selected uid(s) are higher than LASTLOG_UID_MAX (%lu),\n"
 "\tthey will not be updated.\n"
 msgstr ""
+"%s: Os uid(s) selecionados são maiores que LASTLOG_UID_MAX (%lu),\n"
+"\teles não serão atualizados.\n"
 
 #: src/lastlog.c:286
-#, fuzzy, c-format
+#, c-format
 msgid "%s: Failed to update the lastlog file\n"
-msgstr "%s : não foi possível atualizar arquivo de senhas\n"
+msgstr "%s: Falha ao atualizar o arquivo lastlog\n"
 
 #: src/lastlog.c:414
 #, c-format
 msgid "%s: Option -C cannot be used together with option -S\n"
-msgstr ""
+msgstr "%s: A opção -C não pode ser usada junto com a opção -S\n"
 
 #: src/lastlog.c:419
 #, c-format
 msgid "%s: Options -C and -S require option -u to specify the user\n"
-msgstr ""
+msgstr "%s: As opções -C e -S requerem a opção -u para especificar o usuário\n"
 
 #: src/login.c:139
 #, c-format
 msgid "Usage: %s [-p] [name]\n"
-msgstr "Uso : %s [-p] [nome]\n"
+msgstr "Uso: %s [-p] [nome]\n"
 
+# Alinhamento diferente do original por a mensagem ser sequência da mensagem "Uso:" acima, portanto alinhei a esta ao invés de "Usage:"
 #: src/login.c:143
 #, c-format
 msgid "       %s [-p] [-h host] [-f name]\n"
-msgstr "      %s [-p] [-h host] [-f nome]\n"
+msgstr "     %s [-p] [-h host] [-f nome]\n"
 
 #: src/login.c:180 src/login.c:185
 #, c-format
 msgid "configuration error - cannot parse %s value: '%d'"
-msgstr "erro de configuração - não foi possível verificar o valor %s: '%d'"
+msgstr "erro de configuração - não foi possível analisar o valor %s: \"%d\""
 
 #: src/login.c:205
 msgid "Invalid login time"
@@ -2071,12 +1896,12 @@ msgstr ""
 "\n"
 "[Desconexão contornada -- login de root permitido.]"
 
-#: src/login.c:497
+#: src/login.c:499
 #, c-format
 msgid "%s: Cannot possibly work without effective root\n"
-msgstr "%s: talvez não seja possível trabalhar sem o root efetivamente\n"
+msgstr "%s: Não é possível funcionar sem privilégios efetivos de root\n"
 
-#: src/login.c:606
+#: src/login.c:608
 #, c-format
 msgid ""
 "\n"
@@ -2085,59 +1910,58 @@ msgstr ""
 "\n"
 "Login expirou após %u segundos.\n"
 
-#: src/login.c:619
+#: src/login.c:621
 #, c-format
 msgid "login: PAM Failure, aborting: %s\n"
 msgstr "login: Falha do PAM, abortando: %s\n"
 
-#: src/login.c:649
+#: src/login.c:651
 #, c-format
 msgid "%s login: "
-msgstr "Login %s: "
+msgstr "Login em %s: "
 
-#: src/login.c:651
+#: src/login.c:653
 msgid "login: "
-msgstr "login:"
+msgstr "login: "
 
-#: src/login.c:694 src/login.c:737
+#: src/login.c:696 src/login.c:739
 #, c-format
 msgid "Maximum number of tries exceeded (%u)\n"
 msgstr "Número máximo de tentativas excedido (%u)\n"
 
-#: src/login.c:700
+#: src/login.c:702
 msgid "login: abort requested by PAM\n"
-msgstr "login: abortar requesitado pelo PAM\n"
+msgstr "login: interrupção requisitada pelo PAM\n"
 
-#: src/login.c:731 src/login.c:978 src/sulogin.c:174
+#: src/login.c:733 src/login.c:980 src/sulogin.c:174
 msgid "Login incorrect"
 msgstr "Login incorreto"
 
-#: src/login.c:777
-#, fuzzy, c-format
+#: src/login.c:779
+#, c-format
 msgid "Cannot find user (%s)\n"
-msgstr "%s : linha %d : não foi possível encontrar usuário %s\n"
+msgstr "Não foi possível encontrar o usuário (%s)\n"
 
-#: src/login.c:1090 src/newgrp.c:297
-#, fuzzy, c-format
-#| msgid "%s: failure forking: %s"
+#: src/login.c:1094 src/newgrp.c:297
+#, c-format
 msgid "%s: failure forking"
-msgstr "%s: falha iniciando: %s"
+msgstr "%s: falha ao criar processo filho"
 
-#: src/login.c:1111
+#: src/login.c:1115
 #, c-format
 msgid "TIOCSCTTY failed on %s"
-msgstr "TIOCSCTTY falha na %s"
+msgstr "TIOCSCTTY falhou no %s"
 
-#: src/login.c:1185
+#: src/login.c:1189
 msgid "Warning: login re-enabled after temporary lockout."
-msgstr "Aviso : login rehabilitado após travamento temporário."
-
-#: src/login.c:1201
-#, c-format
-msgid "Last login: %s on %s"
-msgstr "Último login : %s em %s"
+msgstr "Aviso: login reabilitado após travamento temporário."
 
 #: src/login.c:1205
+#, c-format
+msgid "Last login: %s on %s"
+msgstr "Último login: %s em %s"
+
+#: src/login.c:1209
 #, c-format
 msgid " from %.*s"
 msgstr " de %.*s"
@@ -2145,102 +1969,88 @@ msgstr " de %.*s"
 #: src/newgidmap.c:64
 #, c-format
 msgid "%s: gid range [%lu-%lu) -> [%lu-%lu) not allowed\n"
-msgstr ""
+msgstr "%s: intervalo de gid [%lu-%lu) -> [%lu-%lu) não permitido\n"
 
 #: src/newgidmap.c:77
 #, c-format
-msgid ""
-"usage: %s <pid> <gid> <lowergid> <count> [ <gid> <lowergid> <count> ] ... \n"
-msgstr ""
+msgid "usage: %s <pid> <gid> <lowergid> <count> [ <gid> <lowergid> <count> ] ... \n"
+msgstr "uso: %s <pid> <gid> <gidmenor> <contagem> [ <gid> <gidmenor> <contagem> ] ... \n"
 
 #: src/newgidmap.c:104
 #, c-format
 msgid "%s: kernel doesn't support setgroups restrictions\n"
-msgstr ""
+msgstr "%s: o kernel não oferece suporte a restrições de setgroups\n"
 
 #: src/newgidmap.c:107
-#, fuzzy, c-format
-#| msgid "%s: can't open group file\n"
+#, c-format
 msgid "%s: couldn't open process setgroups"
-msgstr "%s : não foi possível abrir arquivo de grupo\n"
+msgstr "%s: não foi possível abrir setgroups do processo"
 
 #: src/newgidmap.c:117
-#, fuzzy, c-format
-#| msgid "%s: failed to remove %s\n"
+#, c-format
 msgid "%s: failed to read setgroups"
-msgstr "%s: falha ao remover %s\n"
+msgstr "%s: falha ao ler setgroups"
 
 #: src/newgidmap.c:125
-#, fuzzy, c-format
-#| msgid "%s: failed to remove %s\n"
+#, c-format
 msgid "%s: failed to seek setgroups"
-msgstr "%s: falha ao remover %s\n"
+msgstr "%s: falha ao buscar setgroups"
 
 #: src/newgidmap.c:129
-#, fuzzy, c-format
-#| msgid "%s: failed to unlock %s\n"
+#, c-format
 msgid "%s: failed to setgroups %s policy"
-msgstr "%s: falha ao destravar %s\n"
+msgstr "%s: falha ao aplicar setgroups na política %s"
 
 #: src/newgidmap.c:180 src/newuidmap.c:115
-#, fuzzy, c-format
-#| msgid "%s: Failed to create tcb directory for %s\n"
+#, c-format
 msgid "%s: Could not stat directory for target process"
-msgstr "%s: Falha ao criar diretório tcb para %s\n"
+msgstr "%s: Não foi possível obter estado do diretório do processo alvo"
 
 #: src/newgidmap.c:192 src/newuidmap.c:127
 #, c-format
-msgid ""
-"%s: Target process is owned by a different user: uid:%lu pw_uid:%lu st_uid:"
-"%lu, gid:%lu pw_gid:%lu st_gid:%lu\n"
-msgstr ""
+msgid "%s: Target process is owned by a different user: uid:%lu pw_uid:%lu st_uid:%lu, gid:%lu pw_gid:%lu st_gid:%lu\n"
+msgstr "%s: Processo alvo é de um usuário diferente: uid:%lu pw_uid:%lu st_uid:%lu, gid:%lu pw_gid:%lu st_gid:%lu\n"
 
 #: src/newgrp.c:74
 msgid "Usage: newgrp [-] [group]\n"
-msgstr "Uso : newgrp [-] [grupo]\n"
+msgstr "Uso: newgrp [-] [grupo]\n"
 
 #: src/newgrp.c:76
-#, fuzzy
-#| msgid "Usage: sg group [[-c] command]\n"
 msgid "Usage: sg [-] group [[-c] command]\n"
-msgstr "Uso : sg group [[-c] comando]\n"
+msgstr "Uso: sg [-] grupo [[-c] comando]\n"
 
 #: src/newgrp.c:191 src/passwd.c:211
-#, fuzzy, c-format
+#, c-format
 msgid "%s: failed to crypt password with previous salt"
-msgstr "%s: falha ao remover %s\n"
+msgstr "%s: falha ao criptografar senha com salt anterior"
 
 #: src/newgrp.c:211
 msgid "Invalid password.\n"
 msgstr "Senha inválida.\n"
 
 #: src/newgrp.c:481 src/newgrp.c:516
-#, fuzzy, c-format
-#| msgid "%s: '%s' is not a valid group name\n"
+#, c-format
 msgid "%s: provided group is not a valid group name\n"
-msgstr "%s: '%s' não é um nome de grupo válido\n"
+msgstr "%s: o grupo fornecido não é um nome de grupo válido\n"
 
 #: src/newgrp.c:531
 #, c-format
 msgid "%s: GID '%lu' does not exist\n"
-msgstr "%s: GID '%lu' não existe\n"
+msgstr "%s: GID \"%lu\" não existe\n"
 
 #: src/newuidmap.c:57
 #, c-format
 msgid "%s: uid range [%lu-%lu) -> [%lu-%lu) not allowed\n"
-msgstr ""
+msgstr "%s: intervalo de uid [%lu-%lu) -> [%lu-%lu) não permitido\n"
 
 #: src/newuidmap.c:70
 #, c-format
-msgid ""
-"usage: %s <pid> <uid> <loweruid> <count> [ <uid> <loweruid> <count> ] ... \n"
-msgstr ""
+msgid "usage: %s <pid> <uid> <loweruid> <count> [ <uid> <loweruid> <count> ] ... \n"
+msgstr "uso: %s <pid> <uid> <uidmenor> <contagem> [ <uid> <uidmenor> <contagem> ] ... \n"
 
 #: src/newusers.c:131 src/pwck.c:141 src/usermod.c:427
-#, fuzzy
-#| msgid "  -q, --quiet                   quiet mode\n"
 msgid "  -b, --badname                 allow bad names\n"
-msgstr "  -q, --quiet                   modo silencioso\n"
+msgstr "  -b, --badname                 permite nomes inválidos\n"
 
 #: src/newusers.c:145
 msgid "  -r, --system                  create system accounts\n"
@@ -2249,173 +2059,144 @@ msgstr "  -r, --system                  cria contas de sistema\n"
 #: src/newusers.c:304
 #, c-format
 msgid "%s: group '%s' is a shadow group, but does not exist in /etc/group\n"
-msgstr "%s: grupo '%s' é um grupo shadow, mas não existe em /etc/group\n"
+msgstr "%s: grupo \"%s\" é um grupo shadow, mas não existe em /etc/group\n"
 
 #: src/newusers.c:343 src/useradd.c:1395 src/usermod.c:1204
 #, c-format
 msgid "%s: invalid user ID '%s'\n"
-msgstr "%s: ID de usuário '%s' inválido\n"
+msgstr "%s: ID de usuário \"%s\" inválido\n"
 
 #: src/newusers.c:380 src/useradd.c:1496 src/usermod.c:1146
-#, fuzzy, c-format
-#| msgid "%s: invalid user name '%s'\n"
+#, c-format
 msgid "%s: invalid user name '%s': use --badname to ignore\n"
-msgstr "%s : nome de usuário '%s' inválido\n"
+msgstr "%s: nome de usuário \"%s\" inválido: use --badname para ignorar\n"
 
 #: src/newusers.c:383 src/useradd.c:1499 src/usermod.c:1149
 #, c-format
 msgid "%s: invalid user name '%s'\n"
-msgstr "%s : nome de usuário '%s' inválido\n"
+msgstr "%s: nome de usuário \"%s\" inválido\n"
 
 #: src/newusers.c:646
 #, c-format
 msgid "%s: Provide '--crypt-method' before number of rounds\n"
-msgstr ""
+msgstr "%s: Forneça \"--crypt-method\" antes do número de rodadas\n"
 
 #: src/newusers.c:985
-#, fuzzy, c-format
-#| msgid "%s: line %d: invalid line\n"
+#, c-format
 msgid "%s: line %jd: invalid line\n"
-msgstr "%s : linha %d : linha inválida\n"
+msgstr "%s: linha %jd: linha inválida\n"
 
 #: src/newusers.c:995
 #, c-format
 msgid "%s: cannot update the entry of user %s (not in the passwd database)\n"
-msgstr ""
-"%s: não conseguiu atualizar a entrada do usuário %s (não está no banco de "
-"dados passwd)\n"
+msgstr "%s: não foi possível atualizar a entrada do usuário %s (não está no banco de dados passwd)\n"
 
 #: src/newusers.c:1001 src/newusers.c:1034
-#, fuzzy, c-format
-#| msgid "%s: line %d: can't create user\n"
+#, c-format
 msgid "%s: line %jd: can't create user\n"
-msgstr "%s: linha %d: não foi possível criar usuário\n"
+msgstr "%s: linha %jd: não foi possível criar usuário\n"
 
 #: src/newusers.c:1020
-#, fuzzy, c-format
-#| msgid "%s: line %d: can't create group\n"
+#, c-format
 msgid "%s: line %jd: can't create group\n"
-msgstr "%s: linha %d: não foi possível criar grupo\n"
+msgstr "%s: linha %jd: não foi possível criar grupo\n"
 
 #: src/newusers.c:1045
-#, fuzzy, c-format
-#| msgid "%s: line %d: user '%s' does not exist in %s\n"
+#, c-format
 msgid "%s: line %jd: user '%s' does not exist in %s\n"
-msgstr "%s: linha %d: usuário '%s' não existe em %s\n"
+msgstr "%s: linha %jd: usuário \"%s\" não existe em %s\n"
 
 #: src/newusers.c:1058
-#, fuzzy, c-format
-#| msgid "%s: unlink: %s: %s\n"
+#, c-format
 msgid "%s: line %jd"
-msgstr "%s: removendo link: %s: %s\n"
+msgstr "%s: linha %jd"
 
 #: src/newusers.c:1066
-#, fuzzy, c-format
-#| msgid "%s: line %d: can't update password\n"
+#, c-format
 msgid "%s: line %jd: can't update password\n"
-msgstr "%s : linha %d : não foi possível atualizar a senha\n"
+msgstr "%s: linha %jd: não foi possível atualizar a senha\n"
 
 #: src/newusers.c:1088
-#, fuzzy, c-format
-#| msgid "%s: line %d: mkdir %s failed: %s\n"
+#, c-format
 msgid "%s: line %jd: homedir must be an absolute path\n"
-msgstr "%s: linha %d: mkdir %s falhou: %s\n"
+msgstr "%s: linha %jd: o diretório pessoal deve ser um caminho absoluto\n"
 
 #: src/newusers.c:1093
-#, fuzzy, c-format
-#| msgid "%s: line %d: mkdir %s failed: %s\n"
+#, c-format
 msgid "%s: line %jd: mkdir %s failed"
-msgstr "%s: linha %d: mkdir %s falhou: %s\n"
+msgstr "%s: linha %jd: mkdir %s falhou"
 
 #: src/newusers.c:1101
-#, fuzzy, c-format
-#| msgid "%s: line %d: chown %s failed: %s\n"
+#, c-format
 msgid "%s: line %jd: chown %s failed"
-msgstr "%s: linha %d: chown %s falhou: %s\n"
+msgstr "%s: linha %jd: chown %s falhou"
 
 #: src/newusers.c:1111
-#, fuzzy, c-format
-#| msgid "%s: line %d: can't update entry\n"
+#, c-format
 msgid "%s: line %jd: can't update entry\n"
-msgstr "%s : linha %d : não foi possível atualizar entrada\n"
+msgstr "%s: linha %jd: não foi possível atualizar a entrada\n"
 
 #: src/newusers.c:1125
-#, fuzzy, c-format
+#, c-format
 msgid "%s: can't find subordinate user range"
-msgstr "%s: não foi possível criar usuário\n"
+msgstr "%s: não foi possível encontrar intervalo de usuário subordinado"
 
 #: src/newusers.c:1131 src/newusers.c:1149
-#, fuzzy, c-format
+#, c-format
 msgid "%s: failed to prepare new %s entry\n"
-msgstr "%s: falha ao preparar a nova entrada %s '%s'\n"
+msgstr "%s: falha ao preparar a nova entrada %s\n"
 
 #: src/newusers.c:1144
-#, fuzzy, c-format
+#, c-format
 msgid "%s: can't find subordinate group range"
-msgstr "%s : não foi possível atualizar arquivo de grupo\n"
+msgstr "%s: não foi possível encontrar o intervalo de grupo subordinado"
 
 #: src/passwd.c:157
-msgid ""
-"  -a, --all                     report password status on all accounts\n"
-msgstr ""
-"  -a, --all                     reportar estado de senhas em toda as contas\n"
+msgid "  -a, --all                     report password status on all accounts\n"
+msgstr "  -a, --all                     reporta estado de senhas em todas as contas\n"
 
 #: src/passwd.c:158
-msgid ""
-"  -d, --delete                  delete the password for the named account\n"
-msgstr ""
-"  -d, --delete                  remover a senha para a conta indicada\n"
+msgid "  -d, --delete                  delete the password for the named account\n"
+msgstr "  -d, --delete                  remove a senha para a conta indicada\n"
 
 #: src/passwd.c:159
-msgid ""
-"  -e, --expire                  force expire the password for the named "
-"account\n"
-msgstr ""
-"  -e, --expire                  forçar expiração da senha para a conta "
-"indicada\n"
+msgid "  -e, --expire                  force expire the password for the named account\n"
+msgstr "  -e, --expire                  força expiração da senha para a conta indicada\n"
 
 #: src/passwd.c:161
 msgid "  -k, --keep-tokens             change password only if expired\n"
-msgstr "  -k, --keep-tokens             mudar senha somente caso expirada\n"
+msgstr "  -k, --keep-tokens             muda senha somente caso expirada\n"
 
 #: src/passwd.c:162
 msgid ""
 "  -i, --inactive INACTIVE       set password inactive after expiration\n"
 "                                to INACTIVE\n"
 msgstr ""
-"  -i, --inactive INATIVO        definir senha inativa após expiração para\n"
-"                                INATIVO\n"
+"  -i, --inactive INATIVA        define senha inativa após expiração para\n"
+"                                INATIVA\n"
 
 #: src/passwd.c:164
-msgid ""
-"  -l, --lock                    lock the password of the named account\n"
-msgstr "  -l, --lock                    trava a conta indicada\n"
+msgid "  -l, --lock                    lock the password of the named account\n"
+msgstr "  -l, --lock                    trava a senha da conta indicada\n"
 
 #: src/passwd.c:165 src/vipw.c:94
 msgid "  -q, --quiet                   quiet mode\n"
 msgstr "  -q, --quiet                   modo silencioso\n"
 
 #: src/passwd.c:166
-msgid ""
-"  -r, --repository REPOSITORY   change password in REPOSITORY repository\n"
-msgstr ""
-"  -r, --repository REPOSITÓRIO  mudar senha no repositório REPOSITÓRIO\n"
+msgid "  -r, --repository REPOSITORY   change password in REPOSITORY repository\n"
+msgstr "  -r, --repository REPOSITÓRIO  muda senha no repositório REPOSITÓRIO\n"
 
 #: src/passwd.c:169
-msgid ""
-"  -S, --status                  report password status on the named account\n"
-msgstr ""
-"  -S, --status                  reportar estado de senha para a conta "
-"indicada\n"
+msgid "  -S, --status                  report password status on the named account\n"
+msgstr "  -S, --status                  reporta estado de senha para a conta indicada\n"
 
 #: src/passwd.c:170
-msgid ""
-"  -u, --unlock                  unlock the password of the named account\n"
-msgstr "  -u, --unlock                  destravar a conta indicada\n"
+msgid "  -u, --unlock                  unlock the password of the named account\n"
+msgstr "  -u, --unlock                  destrava a senha da conta indicada\n"
 
 #: src/passwd.c:171
-msgid ""
-"  -w, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
+msgid "  -w, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
 msgstr ""
 "  -w, --warndays DIAS_AVISO     define dias de aviso de expiração para\n"
 "                                DIAS_AVISO\n"
@@ -2425,42 +2206,33 @@ msgid ""
 "  -x, --maxdays MAX_DAYS        set maximum number of days before password\n"
 "                                change to MAX_DAYS\n"
 msgstr ""
-"  -x, --maxdays MAX_DIAS        define número máximo de dias antes da troca\n"
-"                                de senhas para MAX_DIAS\n"
+"  -x, --maxdays MÁX_DIAS        define número máximo de dias antes da troca\n"
+"                                de senhas para MÁX_DIAS\n"
 
 #: src/passwd.c:174
-#, fuzzy
-#| msgid "  -l, --list                    show account aging information\n"
 msgid "  -s, --stdin                   read new token from stdin\n"
-msgstr ""
-"  -l, --list                    exibe informação sobre idade da conta\n"
+msgstr "  -s, --stdin                   lê novo token a partir da stdin\n"
 
 #: src/passwd.c:202
 msgid "Old password: "
-msgstr "Senha antiga : "
+msgstr "Senha antiga: "
 
 #: src/passwd.c:243
-#, fuzzy, c-format
-#| msgid ""
-#| "Enter the new password (minimum of %d characters)\n"
-#| "Please use a combination of upper and lower case letters and numbers.\n"
+#, c-format
 msgid ""
 "Enter the new password (minimum of %zu characters)\n"
 "Please use a combination of upper and lower case letters and numbers.\n"
 msgstr ""
-"Informe a nova senha (mínimo de %d caracteres)\n"
-"Por favor, use uma combinação de letras em maiúsculas e minúsculas\n"
-"e de números.\n"
+"Informe a nova senha (mínimo de %zu caracteres)\n"
+"Use uma combinação de letras em maiúsculas e minúsculas e de números.\n"
 
 #: src/passwd.c:259 src/passwd.c:278
-#, fuzzy
-#| msgid "%s: fields too long\n"
 msgid "Password is too long.\n"
-msgstr "%s : campos muito extensos\n"
+msgstr "Senha muito extensa.\n"
 
 #: src/passwd.c:266
 msgid "New password: "
-msgstr "Nova senha : "
+msgstr "Nova senha: "
 
 #: src/passwd.c:285
 msgid "Try again."
@@ -2472,7 +2244,7 @@ msgid ""
 "Warning: weak password (enter it again to use it anyway)."
 msgstr ""
 "\n"
-"Aviso : senha fraca (informe-a novamente para usá-la de qualquer forma)."
+"Aviso: senha fraca (informe-a novamente para usá-la de qualquer forma)."
 
 #: src/passwd.c:308
 msgid "They don't match; try again.\n"
@@ -2484,43 +2256,38 @@ msgid "The password for %s cannot be changed.\n"
 msgstr "A senha para %s não pode ser modificada.\n"
 
 #: src/passwd.c:415
-#, fuzzy, c-format
-#| msgid "%s: shadow passwords required for -e\n"
+#, c-format
 msgid "%s: malformed password data obtained for user %s\n"
-msgstr "%s : senhas shadow necessárias para -e\n"
+msgstr "%s: dados de senha malformados obtidos para o usuário %s\n"
 
 #: src/passwd.c:532
 #, c-format
 msgid ""
 "%s: unlocking the password would result in a passwordless account.\n"
-"You should set a password with usermod -p to unlock the password of this "
-"account.\n"
+"You should set a password with usermod -p to unlock the password of this account.\n"
 msgstr ""
-"%s: Desbloquear a senha pode resultar em uma conta sem senha.\n"
-"Você deve ajustar a senha com usermod -p para desbloquear esta conta.\n"
+"%s: destravar a senha pode resultar em uma conta sem senha.\n"
+"Você deve definir a senha com usermod -p para destravar a senha desta conta.\n"
 
 #: src/passwd.c:838
 #, c-format
 msgid "%s: repository %s not supported\n"
-msgstr "%s : repositório %s não suportado\n"
+msgstr "%s: repositório %s não suportado\n"
 
 #: src/passwd.c:876
-#, fuzzy, c-format
-#| msgid "%s: only root can use the -g/--group option\n"
+#, c-format
 msgid "%s: only root can use --stdin/-s option\n"
-msgstr "%s: apenas o root pode usar a opção -g/--group\n"
+msgstr "%s: apenas o root pode usar a opção --stdin/-s\n"
 
 #: src/passwd.c:996
-#, fuzzy, c-format
-#| msgid "%s: %s is not authorized to change the password of %s\n"
+#, c-format
 msgid "%s: root is not authorized by SELinux to change the password of %s\n"
-msgstr "%s: %s não está autorizado a trocar a senha de %s\n"
+msgstr "%s: root não está autorizado pelo SELinux a trocar a senha de %s\n"
 
 #: src/passwd.c:1013
 #, c-format
 msgid "%s: You may not view or modify password information for %s.\n"
-msgstr ""
-"%s: Você não pode visualizar ou modificar informações de senha para %s.\n"
+msgstr "%s: Você não pode visualizar ou modificar informações de senha para %s.\n"
 
 #: src/passwd.c:1059
 #, c-format
@@ -2560,16 +2327,13 @@ msgstr ""
 "Opções:\n"
 
 #: src/pwck.c:143
-#, fuzzy
 msgid "  -q, --quiet                   report errors only\n"
-msgstr "  -q, --quiet                   modo silencioso\n"
+msgstr "  -q, --quiet                   reporta somente erros\n"
 
 #: src/pwck.c:228
 #, c-format
 msgid "%s: no alternative shadow file allowed when USE_TCB is enabled.\n"
-msgstr ""
-"%s: não é permitido arquivo shadow alternativo quando USE_TCB está "
-"habilitado.\n"
+msgstr "%s: não é permitido arquivo shadow alternativo quando USE_TCB está habilitado.\n"
 
 #: src/pwck.c:404
 msgid "invalid password file entry"
@@ -2580,36 +2344,34 @@ msgid "duplicate password entry"
 msgstr "entrada de senha duplicada"
 
 #: src/pwck.c:483
-#, fuzzy, c-format
-#| msgid "%s: invalid user name '%s'\n"
+#, c-format
 msgid "invalid user name '%s': use --badname to ignore\n"
-msgstr "%s : nome de usuário '%s' inválido\n"
+msgstr "nome de usuário \"%s\" inválido: use --badname para ignorar\n"
 
 #: src/pwck.c:486
-#, fuzzy, c-format
-#| msgid "%s: invalid user name '%s'\n"
+#, c-format
 msgid "invalid user name '%s'\n"
-msgstr "%s : nome de usuário '%s' inválido\n"
+msgstr "nome de usuário \"%s\" inválido\n"
 
 #: src/pwck.c:496
 #, c-format
 msgid "invalid user ID '%lu'\n"
-msgstr "ID de usuário '%lu' inválido\n"
+msgstr "ID de usuário \"%lu\" inválido\n"
 
 #: src/pwck.c:510
 #, c-format
 msgid "user '%s': no group %lu\n"
-msgstr "usuário '%s': nenhum grupo %lu\n"
+msgstr "usuário \"%s\": nenhum grupo %lu\n"
 
 #: src/pwck.c:529
 #, c-format
 msgid "user '%s': directory '%s' does not exist\n"
-msgstr "usuário '%s': diretório '%s' não existe\n"
+msgstr "usuário \"%s\": diretório \"%s\" não existe\n"
 
 #: src/pwck.c:546
 #, c-format
 msgid "user '%s': program '%s' does not exist\n"
-msgstr "usuário '%s': programa '%s' não existe\n"
+msgstr "usuário \"%s\": programa \"%s\" não existe\n"
 
 #: src/pwck.c:559
 #, c-format
@@ -2624,12 +2386,12 @@ msgstr "criar diretório tcb para %s?"
 #: src/pwck.c:567
 #, c-format
 msgid "failed to create tcb directory for %s\n"
-msgstr "falhou ao criar diretório tcb para %s\n"
+msgstr "falha ao criar diretório tcb para %s\n"
 
 #: src/pwck.c:576
 #, c-format
 msgid "%s: cannot lock %s.\n"
-msgstr "%s: não posso travar %s.\n"
+msgstr "%s: não foi possível travar %s.\n"
 
 #: src/pwck.c:601 src/pwck.c:803
 #, c-format
@@ -2639,28 +2401,25 @@ msgstr "não há entrada no arquivo de senhas em %s compatível\n"
 #: src/pwck.c:603
 #, c-format
 msgid "add user '%s' in %s? "
-msgstr "adicionar usuário '%s' em %s? "
+msgstr "adicionar usuário \"%s\" em %s? "
 
 #: src/pwck.c:649
 #, c-format
-msgid ""
-"user %s has an entry in %s, but its password field in %s is not set to 'x'\n"
-msgstr ""
-"usuário %s tem uma entrada em %s, mas seu campo de senha em %s não está com "
-"o valor 'x'\n"
+msgid "user %s has an entry in %s, but its password field in %s is not set to 'x'\n"
+msgstr "usuário %s tem uma entrada em %s, mas seu campo de senha em %s não está com o valor 'x'\n"
 
 #: src/pwck.c:721
 msgid "invalid shadow password file entry"
-msgstr "entrada de arquivos de senhas shadow inválida"
+msgstr "entrada de arquivo de senhas shadow inválida"
 
 #: src/pwck.c:782
 msgid "duplicate shadow password entry"
-msgstr "entrada de senha shadow inválida"
+msgstr "entrada de senha shadow duplicada"
 
 #: src/pwck.c:823
 #, c-format
 msgid "user %s: last password change in the future\n"
-msgstr "usuário %s : última mudança de senha no futuro\n"
+msgstr "usuário %s: última mudança de senha no futuro\n"
 
 #: src/pwck.c:860 src/pwck.c:866
 #, c-format
@@ -2696,17 +2455,17 @@ msgstr " ...morto.\n"
 #: src/su.c:298 src/su.c:342 src/su.c:397
 #, c-format
 msgid "%s: signal masking malfunction\n"
-msgstr "%s: al funcionamento da máscara do sinal\n"
+msgstr "%s: mau funcionamento do mascaramento do sinal\n"
 
 #: src/su.c:309
 #, c-format
 msgid "%s: Cannot fork user shell\n"
-msgstr "%s: Não posso ramificar shell de usuário\n"
+msgstr "%s: Não foi possível ramificar o shell de usuário\n"
 
 #: src/su.c:319
 #, c-format
 msgid "%s: signal malfunction\n"
-msgstr "%s: mal funcionamento do sinal\n"
+msgstr "%s: mau funcionamento do sinal\n"
 
 #: src/su.c:389
 msgid "Session terminated, terminating shell..."
@@ -2723,56 +2482,40 @@ msgid "%s: %s\n"
 msgstr "%s: %s\n"
 
 #: src/su.c:448
-#, fuzzy
-#| msgid ""
-#| "Usage: %s [options] [group [gshadow]]\n"
-#| "\n"
-#| "Options:\n"
 msgid ""
 "Usage: su [options] [-] [username [args]]\n"
 "\n"
 "Options:\n"
 msgstr ""
-"Uso: %s [opções] [group [gshadow]]\n"
+"Uso: su [opções] [-] [nome-de-usuário [args]]\n"
 "\n"
 "Opções:\n"
 
 #: src/su.c:451
-#, fuzzy
-#| msgid "  -c, --comment COMMENT         GECOS field of the new account\n"
 msgid "  -c, --command COMMAND         pass COMMAND to the invoked shell\n"
-msgstr "  -c, --comment COMENTÁRIO      campo GECOS da nova conta\n"
+msgstr "  -c, --command COMANDO         passa COMANDO para o shell invocado\n"
 
 #: src/su.c:453
-#, fuzzy
-#| msgid "  -L, --lock                    lock the user account\n"
 msgid "  -, -l, --login                make the shell a login shell\n"
-msgstr "  -L, --lock                    trava a conta de usuário\n"
+msgstr "  -, -l, --login                torna o shell um shell de login\n"
 
 #: src/su.c:454
-#, fuzzy
-#| msgid ""
-#| "  -N, --no-user-group           do not create a group with the same name "
-#| "as\n"
-#| "                                the user\n"
 msgid ""
 "  -m, -p,\n"
 "  --preserve-environment        do not reset environment variables, and\n"
 "                                keep the same shell\n"
 msgstr ""
-"  -N, --no-user-group           não cria um grupo com o mesmo nome do "
-"usuário\n"
+"  -m, -p,\n"
+"  --preserve-environment        não redefine as variáveis de ambiente, e\n"
+"                                mantém o mesmo shell\n"
 
 #: src/su.c:457
-#, fuzzy
-#| msgid "  -s, --shell SHELL             login shell of the new account\n"
-msgid ""
-"  -s, --shell SHELL             use SHELL instead of the default in passwd\n"
-msgstr "  -s, --shell SHELL             shell de login da nova conta\n"
+msgid "  -s, --shell SHELL             use SHELL instead of the default in passwd\n"
+msgstr "  -s, --shell SHELL             usa SHELL em vez do padrão em passwd\n"
 
 #: src/su.c:459
 msgid "If no username is given, assume root.\n"
-msgstr ""
+msgstr "Se nenhum usuário é fornecido, presume root.\n"
 
 #: src/su.c:479
 #, c-format
@@ -2780,16 +2523,16 @@ msgid ""
 "%s: %s\n"
 "(Ignored)\n"
 msgstr ""
-"%s : %s\n"
+"%s: %s\n"
 "(Ignorado)\n"
 
 #: src/su.c:517
 msgid "Password field is empty, this is forbidden for all accounts.\n"
-msgstr ""
+msgstr "O campo de senha está vazio, isso é proibido para todas as contas.\n"
 
 #: src/su.c:521
 msgid "Password field is empty, this is forbidden for super-user.\n"
-msgstr ""
+msgstr "O campo de senha está vazio, isso é proibido para o superusuário.\n"
 
 #: src/su.c:547 src/su.c:569
 #, c-format
@@ -2798,7 +2541,7 @@ msgstr "Você não está autorizado a usar o su para %s\n"
 
 #: src/su.c:565
 msgid "(Enter your own password)"
-msgstr "{Informe sua própria senha)"
+msgstr "(Informe sua própria senha)"
 
 #: src/su.c:587
 #, c-format
@@ -2811,30 +2554,29 @@ msgid "%s: You are not authorized to su at that time\n"
 msgstr "%s: Você não está autorizado a usar o su agora\n"
 
 #: src/su.c:651 src/su.c:682
-#, fuzzy, c-format
+#, c-format
 msgid "No passwd entry for user '%s'\n"
-msgstr "Nenhuma entrada de senha para 'root'"
+msgstr "Nenhuma entrada passwd para \"%s\"\n"
 
 #: src/su.c:676
-#, fuzzy, c-format
-#| msgid "invalid user name '%s'\n"
+#, c-format
 msgid "Overlong user name '%s'\n"
-msgstr "nome de usuário '%s' inválido\n"
+msgstr "Nome de usuário \"%s\" longo demais\n"
 
 #: src/su.c:749
 #, c-format
 msgid "%s: must be run from a terminal\n"
-msgstr "%s : deve ser executado a partir de um terminal\n"
+msgstr "%s: deve ser executado a partir de um terminal\n"
 
 #: src/su.c:1034
 #, c-format
 msgid "%s: pam_start: error %d\n"
-msgstr "%s : pam_start : erro %d\n"
+msgstr "%s: pam_start: erro %d\n"
 
 #: src/su.c:1176
-#, fuzzy, c-format
+#, c-format
 msgid "%s: Cannot drop the controlling terminal\n"
-msgstr "%s: Não é possível remover o conteúdo de %s: %s\n"
+msgstr "%s: Não foi possível descartar o terminal de controle\n"
 
 #: src/su.c:1228
 #, c-format
@@ -2861,7 +2603,7 @@ msgid ""
 msgstr ""
 "\n"
 "Digite Control-D para continuar com a inicialização normal,\n"
-"(ou forneça a senha de root para administração do sistema) :"
+"(ou forneça a senha de root para administração do sistema):"
 
 #: src/sulogin.c:181
 msgid "Entering System Maintenance Mode"
@@ -2870,33 +2612,27 @@ msgstr "Entrando em Modo de Manutenção do Sistema"
 #: src/useradd.c:272
 #, c-format
 msgid "%s: %s was created, but could not be removed\n"
-msgstr "%s: %s foi criado, mas não pode ser removido\n"
+msgstr "%s: %s foi criado, mas não pôde ser removido\n"
 
 #: src/useradd.c:376 src/useradd.c:417
-#, fuzzy, c-format
-#| msgid "%s: the %s configuration in %s will be ignored\n"
+#, c-format
 msgid "%s: the %s= configuration in %s will be ignored\n"
-msgstr "%s: a configuração %s em %s será ignorada\n"
+msgstr "%s: a configuração %s= em %s será ignorada\n"
 
 #: src/useradd.c:388
-#, fuzzy, c-format
-#| msgid "%s: the %s configuration in %s will be ignored\n"
-msgid ""
-"%s: the '%s=' configuration in %s has an invalid group, ignoring the bad "
-"group\n"
-msgstr "%s: a configuração %s em %s será ignorada\n"
+#, c-format
+msgid "%s: the '%s=' configuration in %s has an invalid group, ignoring the bad group\n"
+msgstr "%s: a configuração \"%s=\" em %s tem um grupo inválido, ignorando o grupo inválido\n"
 
 #: src/useradd.c:557 src/useradd.c:564
-#, fuzzy, c-format
-#| msgid "%s: cannot create new defaults file\n"
+#, c-format
 msgid "%s: cannot create new defaults file"
-msgstr "%s: não foi possível criar novo arquivo de padrões\n"
+msgstr "%s: não foi possível criar novo arquivo de padrões"
 
 #: src/useradd.c:571 src/useradd.c:579
-#, fuzzy, c-format
-#| msgid "%s: cannot create new defaults file\n"
+#, c-format
 msgid "%s: cannot create directory for defaults file\n"
-msgstr "%s: não foi possível criar novo arquivo de padrões\n"
+msgstr "%s: não foi possível criar diretório para arquivo de padrões\n"
 
 #: src/useradd.c:589
 #, c-format
@@ -2909,22 +2645,21 @@ msgid "%s: line too long in %s: %s..."
 msgstr "%s: linha muito longa em %s: %s..."
 
 #: src/useradd.c:724
-#, fuzzy, c-format
+#, c-format
 msgid "%s: Cannot create backup file (%s)"
-msgstr "%s: não foi possível criar link simbólico %s: %s\n"
+msgstr "%s: Não foi possível criar arquivo de backup (%s)"
 
 #: src/useradd.c:828 src/usermod.c:290
-#, fuzzy, c-format
-#| msgid "%s: too many groups specified (max %d).\n"
+#, c-format
 msgid "%s: too many groups specified (max %zu).\n"
-msgstr "%s: muitos grupos especificados (máximo %d).\n"
+msgstr "%s: muitos grupos especificados (máximo %zu).\n"
 
 #: src/useradd.c:877
-#, fuzzy, c-format
-#| msgid "%s: Out of memory. Cannot update %s.\n"
+#, c-format
 msgid "%s: Out of memory. Cannot find group '%s'.\n"
-msgstr "%s: Sem memória. Não pode atualizar %s.\n"
+msgstr "%s: Sem memória. Não foi possível encontrar o grupo \"%s\".\n"
 
+# Alinhei as linhas após a primeira conforme "Uso:", e não conforme "Usage:"
 #: src/useradd.c:893
 #, c-format
 msgid ""
@@ -2941,25 +2676,24 @@ msgstr ""
 "Opções:\n"
 
 #: src/useradd.c:899
-#, fuzzy
-#| msgid "  -s, --shadow                  edit shadow or gshadow database\n"
 msgid "      --badname                 do not check for bad names\n"
-msgstr ""
-"  -s, --shadow                  editar o banco de dados shadow ou gshadow\n"
+msgstr "      --badname                 não verifica por nomes inválidos\n"
 
 #: src/useradd.c:900
+#, fuzzy
+#| msgid ""
+#| "  -b, --base-dir DIR_BASE       base directory for the home directory of the\n"
+#| "                                new account\n"
 msgid ""
-"  -b, --base-dir BASE_DIR       base directory for the home directory of "
-"the\n"
+"  -b, --base-dir BASE_DIR       base directory for the home directory of the\n"
 "                                new account\n"
 msgstr ""
-"  -b, --base-dir BASE_DIR       diretório base para o diretório pessoal da\n"
+"  -b, --base-dir DIR_BASE       diretório base para o diretório pessoal da\n"
 "                                nova conta\n"
 
 #: src/useradd.c:903
-msgid ""
-"      --btrfs-subvolume-home    use BTRFS subvolume for home directory\n"
-msgstr ""
+msgid "      --btrfs-subvolume-home    use BTRFS subvolume for home directory\n"
+msgstr "      --btrfs-subvolume-home    usa subvolume BTRFS como diretório pessoal\n"
 
 #: src/useradd.c:905
 msgid "  -c, --comment COMMENT         GECOS field of the new account\n"
@@ -2970,33 +2704,24 @@ msgid "  -d, --home-dir HOME_DIR       home directory of the new account\n"
 msgstr "  -d, --home-dir DIR_PESSOAL    diretório pessoal da nova conta\n"
 
 #: src/useradd.c:907
-msgid ""
-"  -D, --defaults                print or change default useradd "
-"configuration\n"
-msgstr ""
-"  -D, --defaults                exibe ou altera configuração padrão do "
-"useradd\n"
+msgid "  -D, --defaults                print or change default useradd configuration\n"
+msgstr "  -D, --defaults                exibe ou altera configuração padrão do useradd\n"
 
 #: src/useradd.c:908
 msgid "  -e, --expiredate EXPIRE_DATE  expiration date of the new account\n"
 msgstr ""
-"  -e, --expiredate DATA_DE_EXPIRAÇÃO  data de expiração da nova conta\n"
+"  -e, --expiredate DATA_EXPIRAÇÃO\n"
+"                                data de expiração da nova conta\n"
 
 #: src/useradd.c:909
-msgid ""
-"  -f, --inactive INACTIVE       password inactivity period of the new "
-"account\n"
-msgstr ""
-"  -f, --inactive INATIVO        período de inatividade de senha da nova "
-"conta\n"
+msgid "  -f, --inactive INACTIVE       password inactivity period of the new account\n"
+msgstr "  -f, --inactive INATIVO        período de inatividade de senha da nova conta\n"
 
 #: src/useradd.c:911
-#, fuzzy
-#| msgid "  -r, --system                  create system accounts\n"
-msgid ""
-"  -F, --add-subids-for-system   add entries to sub[ug]id even when adding a "
-"system user\n"
-msgstr "  -r, --system                  cria contas de sistema\n"
+msgid "  -F, --add-subids-for-system   add entries to sub[ug]id even when adding a system user\n"
+msgstr ""
+"  -F, --add-subids-for-system   adiciona entradas para sub[ug]id mesmo ao\n"
+"                                adicionar um usuário do sistema\n"
 
 #: src/useradd.c:913
 msgid ""
@@ -3015,11 +2740,8 @@ msgstr ""
 "                                conta\n"
 
 #: src/useradd.c:918
-msgid ""
-"  -k, --skel SKEL_DIR           use this alternative skeleton directory\n"
-msgstr ""
-"  -k, --skel SKEL_DIR           use este diretório esqueleto (skeleton) "
-"alternativo\n"
+msgid "  -k, --skel SKEL_DIR           use this alternative skeleton directory\n"
+msgstr "  -k, --skel DIR_ESQUELETO      usa um diretório esqueleto alternativo\n"
 
 #: src/useradd.c:921
 msgid ""
@@ -3034,18 +2756,14 @@ msgid "  -m, --create-home             create the user's home directory\n"
 msgstr "  -m, --create-home             cria o diretório pessoal do usuário\n"
 
 #: src/useradd.c:925
-msgid ""
-"  -M, --no-create-home          do not create the user's home directory\n"
-msgstr ""
-"  -M, --no-create-home          não cria o diretório pessoal do usuário\n"
+msgid "  -M, --no-create-home          do not create the user's home directory\n"
+msgstr "  -M, --no-create-home          não cria o diretório pessoal do usuário\n"
 
 #: src/useradd.c:926
 msgid ""
 "  -N, --no-user-group           do not create a group with the same name as\n"
 "                                the user\n"
-msgstr ""
-"  -N, --no-user-group           não cria um grupo com o mesmo nome do "
-"usuário\n"
+msgstr "  -N, --no-user-group           não cria um grupo com o mesmo nome do usuário\n"
 
 #: src/useradd.c:928
 msgid ""
@@ -3072,32 +2790,20 @@ msgid "  -u, --uid UID                 user ID of the new account\n"
 msgstr "  -u, --uid UID                 ID de usuário da nova conta\n"
 
 #: src/useradd.c:936
-msgid ""
-"  -U, --user-group              create a group with the same name as the "
-"user\n"
-msgstr ""
-"  -U, --user-group              cria um grupo com o mesmo nome do usuário\n"
+msgid "  -U, --user-group              create a group with the same name as the user\n"
+msgstr "  -U, --user-group              cria um grupo com o mesmo nome do usuário\n"
 
 #: src/useradd.c:938
-msgid ""
-"  -Z, --selinux-user SEUSER     use a specific SEUSER for the SELinux user "
-"mapping\n"
+msgid "  -Z, --selinux-user SEUSER     use a specific SEUSER for the SELinux user mapping\n"
 msgstr ""
-"  -Z, --selinux-user USUÁRIO_SE  usa um USUÁRIO_SE específico para o "
-"mapeamento de\n"
+"  -Z, --selinux-user USUÁRIO_SE  usa um USUÁRIO_SE específico para o mapeamento de\n"
 "                                 usuário SELinux\n"
 
 #: src/useradd.c:939
-#, fuzzy
-#| msgid ""
-#| "  -Z, --selinux-user SEUSER     use a specific SEUSER for the SELinux "
-#| "user mapping\n"
-msgid ""
-"      --selinux-range SERANGE   use a specific MLS range for the SELinux "
-"user mapping\n"
+msgid "      --selinux-range SERANGE   use a specific MLS range for the SELinux user mapping\n"
 msgstr ""
-"  -Z, --selinux-user USUÁRIO_SE  usa um USUÁRIO_SE específico para o "
-"mapeamento de\n"
+"      --selinux-range INTERVALO_SE\n"
+"                                 usa um intervalo MLS específico para o mapeamento de\n"
 "                                 usuário SELinux\n"
 
 #: src/useradd.c:1042 src/useradd.c:1102 src/userdel.c:200 src/userdel.c:257
@@ -3109,49 +2815,47 @@ msgstr "%s: Sem memória. Não pode atualizar %s.\n"
 #: src/useradd.c:1203
 #, c-format
 msgid "%s: invalid base directory '%s'\n"
-msgstr "%s: diretório base '%s' inválido\n"
+msgstr "%s: diretório base \"%s\" inválido\n"
 
 #: src/useradd.c:1218
 #, c-format
 msgid "%s: invalid comment '%s'\n"
-msgstr "%s: comentário '%s' inválido\n"
+msgstr "%s: comentário \"%s\" inválido\n"
 
 #: src/useradd.c:1228
 #, c-format
 msgid "%s: invalid home directory '%s'\n"
-msgstr "%s: diretório pessoal '%s' inválido\n"
+msgstr "%s: diretório pessoal \"%s\" inválido\n"
 
 #: src/useradd.c:1258
 #, c-format
 msgid "%s: shadow passwords required for -e\n"
-msgstr "%s : senhas shadow necessárias para -e\n"
+msgstr "%s: senhas shadow necessárias para -e\n"
 
 #: src/useradd.c:1279
 #, c-format
 msgid "%s: shadow passwords required for -f\n"
-msgstr "%s : senhas shadow necessárias para -f\n"
+msgstr "%s: senhas shadow necessárias para -f\n"
 
 #: src/useradd.c:1354 src/usermod.c:1081 src/usermod.c:1090
 #, c-format
 msgid "%s: invalid field '%s'\n"
-msgstr "%s: campo '%s' inválido\n"
+msgstr "%s: campo \"%s\" inválido\n"
 
 #: src/useradd.c:1374 src/usermod.c:1184
 #, c-format
 msgid "%s: invalid shell '%s'\n"
-msgstr "%s: shell '%s' inválida\n"
+msgstr "%s: shell \"%s\" inválido\n"
 
 #: src/useradd.c:1385 src/usermod.c:1195
-#, fuzzy, c-format
-#| msgid "%s: Warning: %s is not executable\n"
+#, c-format
 msgid "%s: Warning: missing or non-executable shell '%s'\n"
-msgstr "%s: Atenção: %s não é executável\n"
+msgstr "%s: Aviso: shell \"%s\" não executável ou em falta\n"
 
 #: src/useradd.c:1407 src/userdel.c:929 src/usermod.c:1256
-#, fuzzy, c-format
-#| msgid "%s: cannot rewrite password file\n"
+#, c-format
 msgid "%s: -Z cannot be used with --prefix\n"
-msgstr "%s : não foi possível reescrever arquivo de senhas\n"
+msgstr "%s: -Z não pode ser usado com --prefix\n"
 
 #: src/useradd.c:1414 src/userdel.c:936 src/usermod.c:1264
 #, c-format
@@ -3164,151 +2868,128 @@ msgid "%s: options %s and %s conflict\n"
 msgstr "%s: opções %s e %s em conflito\n"
 
 #: src/useradd.c:1947
-#, fuzzy, c-format
-#| msgid "%s: failed to reset the faillog entry of UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to open the faillog file for UID %lu"
-msgstr "%s: falha ao zerar a entrada do faillog de UID %lu: %s\n"
+msgstr "%s: falha ao abrir o arquivo faillog do UID %lu"
 
 #: src/useradd.c:1955
-#, fuzzy, c-format
-#| msgid "%s: failed to reset the faillog entry of UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to reset the faillog entry of UID %lu"
-msgstr "%s: falha ao zerar a entrada do faillog de UID %lu: %s\n"
+msgstr "%s: falha ao zerar a entrada do faillog do UID %lu"
 
 #: src/useradd.c:1960
-#, fuzzy, c-format
-#| msgid "%s: failed to reset the faillog entry of UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to close the faillog file for UID %lu"
-msgstr "%s: falha ao zerar a entrada do faillog de UID %lu: %s\n"
+msgstr "%s: falha ao fechar o arquivo faillog do UID %lu"
 
 #: src/useradd.c:1989
-#, fuzzy, c-format
-#| msgid "%s: failed to reset the lastlog entry of UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to open the lastlog file for UID %lu"
-msgstr "%s: falha ao zerar a entrada do lastlog do UID %lu: %s\n"
+msgstr "%s: falha ao abrir o arquivo lastlog do UID %lu"
 
 #: src/useradd.c:1997
-#, fuzzy, c-format
-#| msgid "%s: failed to reset the lastlog entry of UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to reset the lastlog entry of UID %lu"
-msgstr "%s: falha ao zerar a entrada do lastlog do UID %lu: %s\n"
+msgstr "%s: falha ao zerar a entrada do lastlog do UID %lu"
 
 #: src/useradd.c:2003
-#, fuzzy, c-format
-#| msgid "%s: failed to reset the lastlog entry of UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to close the lastlog file for UID %lu"
-msgstr "%s: falha ao zerar a entrada do lastlog do UID %lu: %s\n"
+msgstr "%s: falha ao fechar o arquivo lastlog do UID %lu"
 
 #: src/useradd.c:2047
-#, fuzzy, c-format
-#| msgid "%s: failed to reset the faillog entry of UID %lu: %s\n"
+#, c-format
 msgid "%s: failed to reset the tallylog entry of user \"%s\"\n"
-msgstr "%s: falha ao zerar a entrada do faillog de UID %lu: %s\n"
+msgstr "%s: falha ao zerar a entrada do tallylog do usuário \"%s\"\n"
 
 #: src/useradd.c:2124 src/useradd.c:2130
-#, fuzzy, c-format
+#, c-format
 msgid "%s: failed to prepare the new %s entry\n"
-msgstr "%s: falha ao preparar a nova entrada %s '%s'\n"
+msgstr "%s: falha ao preparar a nova entrada %s\n"
 
 #: src/useradd.c:2198
-#, fuzzy, c-format
-#| msgid "%s: error updating files\n"
+#, c-format
 msgid "%s: error while duplicating string %s\n"
-msgstr "%s : erro atualizando arquivos\n"
+msgstr "%s: erro ao duplicar a string %s\n"
 
 #: src/useradd.c:2206
-#, fuzzy, c-format
-#| msgid "%s: cannot create directory %s\n"
+#, c-format
 msgid "%s: cannot set SELinux context for home directory %s\n"
-msgstr "%s : não foi possível criar diretório %s\n"
+msgstr "%s: não foi possível definir o contexto SELinux para o diretório pessoal %s\n"
 
 #: src/useradd.c:2236
 #, c-format
 msgid "%s: error while duplicating string in BTRFS check %s\n"
-msgstr ""
+msgstr "%s: erro ao duplicar string na verificação BTRFS %s\n"
 
 #: src/useradd.c:2246
 #, c-format
-msgid ""
-"%s: warning: \"%s\" is not on BTRFS; creating regular directory instead of "
-"subvolume\n"
-msgstr ""
+msgid "%s: warning: \"%s\" is not on BTRFS; creating regular directory instead of subvolume\n"
+msgstr "%s: aviso: \"%s\" não está em BTRFS; criando diretório regular em vez de subvolume\n"
 
 #: src/useradd.c:2250
-#, fuzzy, c-format
-#| msgid "%s: failed to allocate memory: %s\n"
+#, c-format
 msgid "%s: failed to create BTRFS subvolume: %s\n"
-msgstr "%s: falha ao alocar memória: %s\n"
+msgstr "%s: falha ao criar subvolume BTRFS: %s\n"
 
 #: src/useradd.c:2260
 #, c-format
 msgid "%s: cannot create directory %s\n"
-msgstr "%s : não foi possível criar diretório %s\n"
+msgstr "%s: não foi possível criar diretório %s\n"
 
 #: src/useradd.c:2266 src/useradd.c:2268 src/useradd.c:2276
 msgid "warning"
-msgstr ""
+msgstr "aviso"
 
 #: src/useradd.c:2287 src/useradd.c:2376
 #, c-format
 msgid "%s: cannot reset SELinux file creation context\n"
-msgstr ""
+msgstr "%s: não foi possível zerar o contexto de criação de arquivo do SELinux\n"
 
 #: src/useradd.c:2334
-#, fuzzy, c-format
+#, c-format
 msgid "%s: cannot set SELinux context for mailbox file %s\n"
-msgstr "Mudando a informação de idade para %s\n"
+msgstr "%s: não foi possível definir o contexto SELinux para arquivo de caixa postal %s\n"
 
 #: src/useradd.c:2345
 msgid "Creating mailbox file"
-msgstr "Criando caixa-postal"
+msgstr "Criando arquivo de caixa postal"
 
 #: src/useradd.c:2351
-msgid ""
-"Group 'mail' not found. Creating the user mailbox file with 0600 mode.\n"
-msgstr ""
-"Grupo 'mail' não encontrado.Criando o usuário caixa-postal arquivo no modo "
-"0600.\n"
+msgid "Group 'mail' not found. Creating the user mailbox file with 0600 mode.\n"
+msgstr "Grupo 'mail' não encontrado. Criando o arquivo de caixa postal do usuário no modo 0600.\n"
 
 #: src/useradd.c:2363
 msgid "Setting mailbox file permissions"
-msgstr "Configurando caixa-postal arquivos de permissao"
+msgstr "Configurando permissões do arquivo de caixa postal"
 
 #: src/useradd.c:2367
-#, fuzzy
-#| msgid "Creating mailbox file"
 msgid "Synchronize mailbox file"
-msgstr "Criando caixa-postal"
+msgstr "Sincronizar arquivo de caixa postal"
 
 #: src/useradd.c:2370
-#, fuzzy
-#| msgid "Creating mailbox file"
 msgid "Closing mailbox file"
-msgstr "Criando caixa-postal"
+msgstr "Fechando arquivo de caixa postal"
 
 #: src/useradd.c:2391
 #, c-format
 msgid "%s warning: %s's uid %d is greater than SYS_UID_MAX %d\n"
-msgstr ""
+msgstr "%s aviso: O uid de %s, %d, é maior que SYS_UID_MAX %d\n"
 
 #: src/useradd.c:2398
 #, c-format
-msgid ""
-"%s warning: %s's uid %d outside of the UID_MIN %d and UID_MAX %d range.\n"
-msgstr ""
+msgid "%s warning: %s's uid %d outside of the UID_MIN %d and UID_MAX %d range.\n"
+msgstr "%s aviso: o uid de %s, %d, está fora do intervalo UID_MIN %d e UID_MAX %d.\n"
 
 #: src/useradd.c:2533 src/usermod.c:1432
 #, c-format
 msgid "%s: user '%s' already exists\n"
-msgstr "%s: usuário '%s' já existe\n"
+msgstr "%s: usuário \"%s\" já existe\n"
 
 #: src/useradd.c:2546
 #, c-format
-msgid ""
-"%s: group %s exists - if you want to add this user to that group, use -g.\n"
-msgstr ""
-"%s : grupo %s existe - caso você ueira adicionar esse usuário a esse\n"
-"grupo, utilize -g.\n"
+msgid "%s: group %s exists - if you want to add this user to that group, use -g.\n"
+msgstr "%s: grupo %s existe - caso você queira adicionar esse usuário a esse grupo, utilize -g.\n"
 
 #: src/useradd.c:2569
 #, c-format
@@ -3328,127 +3009,105 @@ msgstr "%s: Falha ao criar diretório tcb para %s\n"
 #: src/useradd.c:2607
 #, c-format
 msgid "%s: can't create group\n"
-msgstr "%s: não é possível criar grupo\n"
+msgstr "%s: não foi possível criar grupo\n"
 
 #: src/useradd.c:2616
-#, fuzzy, c-format
+#, c-format
 msgid "%s: can't create subordinate user IDs"
-msgstr "%s: não foi possível criar usuário\n"
+msgstr "%s: não foi possível criar IDs de usuário subordinado"
 
 #: src/useradd.c:2623
-#, fuzzy, c-format
+#, c-format
 msgid "%s: can't create subordinate group IDs"
-msgstr "%s: não é possível criar grupo\n"
+msgstr "%s: não foi possível criar IDs de grupo subordinado"
 
 #: src/useradd.c:2650 src/usermod.c:2250
 #, c-format
 msgid "%s: warning: the user name %s to %s SELinux user mapping failed.\n"
-msgstr ""
-"%s: atenção: o relacionamento do nome de usuário %s para o usuário SELinux "
-"%s falhou.\n"
+msgstr "%s: aviso: o mapeamento do nome de usuário %s para o usuário SELinux %s falhou.\n"
 
 #: src/useradd.c:2672
-#, fuzzy, c-format
-#| msgid ""
-#| "%s: warning: the home directory already exists.\n"
-#| "Not copying any file from skel directory into it.\n"
+#, c-format
 msgid ""
 "%s: warning: the home directory %s already exists.\n"
 "%s: Not copying any file from skel directory into it.\n"
 msgstr ""
-"%s: aviso: o diretório pessoal já existe.\n"
-"Não copiando nenhum arquivo do diretótio skel.\n"
+"%s: aviso: o diretório pessoal %s já existe.\n"
+"%s: Não será copiado nenhum arquivo do diretório skel para ele.\n"
 
 #: src/userdel.c:145
-#, fuzzy
-#| msgid ""
-#| "  -f, --force                   force removal of files,\n"
-#| "                                even if not owned by user\n"
 msgid ""
-"  -f, --force                   force some actions that would fail "
-"otherwise\n"
+"  -f, --force                   force some actions that would fail otherwise\n"
 "                                e.g. removal of user still logged in\n"
 "                                or files, even if not owned by the user\n"
 msgstr ""
-"  -f, --force                   força remoção dos arquivos,\n"
-"                                mesmo se não forem do usuário\n"
+"  -f, --force                   força umas ações que, do contrário, falhariam,\n"
+"                                como, por exemplo, remoção de usuário mesmo se\n"
+"                                ainda estivesse logado ou arquivos, mesmo se\n"
+"                                forem de outro usuário\n"
 
 #: src/userdel.c:150
 msgid "  -r, --remove                  remove home directory and mail spool\n"
-msgstr ""
-"  -r, --remove                  remove o diretório pessoal e spool de "
-"mensagens\n"
+msgstr "  -r, --remove                  remove o diretório pessoal e spool de mensagens\n"
 
 #: src/userdel.c:154
-#, fuzzy
-msgid ""
-"  -Z, --selinux-user            remove any SELinux user mapping for the "
-"user\n"
-msgstr ""
-"  -Z, --selinux-user            novo mapeamento de usuário SELinux para a "
-"conta de usuário\n"
+msgid "  -Z, --selinux-user            remove any SELinux user mapping for the user\n"
+msgstr "  -Z, --selinux-user            remove qualquer mapeamento de usuário SELinux do usuário\n"
 
 #: src/userdel.c:309
-#, fuzzy, c-format
-msgid ""
-"%s: group %s not removed because it is not the primary group of user %s.\n"
-msgstr "%s: não é possível remover o grupo primário do usuário '%s'\n"
+#, c-format
+msgid "%s: group %s not removed because it is not the primary group of user %s.\n"
+msgstr "%s: grupo %s não removido porque ele não é o grupo primário do usuário %s.\n"
 
 #: src/userdel.c:316
 #, c-format
 msgid "%s: group %s not removed because it has other members.\n"
-msgstr ""
+msgstr "%s: grupo %s não removido porque ele tem outros membros.\n"
 
 #: src/userdel.c:332
 #, c-format
 msgid "%s: group %s is the primary group of another user and is not removed.\n"
-msgstr ""
-"%s: grupo %s é o grupo primário de outro usuário e não será removido.\n"
+msgstr "%s: o grupo %s é o grupo primário de outro usuário e não será removido.\n"
 
 #: src/userdel.c:644 src/userdel.c:649
-#, fuzzy, c-format
+#, c-format
 msgid "%s: cannot remove entry %lu from %s\n"
-msgstr "%s: não é possível remover entrada '%s' de %s\n"
+msgstr "%s: não foi possível remover a entrada %lu de %s\n"
 
 #: src/userdel.c:743
-#, fuzzy, c-format
+#, c-format
 msgid "%s: %s mail spool (%s) not found\n"
-msgstr "%s: diretório pessoal %s (%s) não encontrado\n"
+msgstr "%s: spool de mensagens %s (%s) não encontrado\n"
 
 #: src/userdel.c:748 src/userdel.c:762 src/userdel.c:800
-#, fuzzy, c-format
-#| msgid "%s: warning: can't remove %s: %s\n"
+#, c-format
 msgid "%s: warning: can't remove %s"
-msgstr "%s: atenção: não é possível remover %s: %s\n"
+msgstr "%s: aviso: não foi possível remover %s"
 
 #: src/userdel.c:785 src/userdel.c:1040
 #, c-format
 msgid "%s: %s not owned by %s, not removing\n"
-msgstr "%s : %s não é propriedade de %s, não removendo\n"
+msgstr "%s: %s não é propriedade de %s, não removendo\n"
 
 #: src/userdel.c:834
 #, c-format
 msgid "%s: Can't allocate memory, tcb entry for %s not removed.\n"
-msgstr ""
-"%s: Não é possível alocar memória, a entrada tcb para %s não foi removida.\n"
+msgstr "%s: Não foi possível alocar memória, a entrada tcb para %s não foi removida.\n"
 
 #: src/userdel.c:839
-#, fuzzy, c-format
-#| msgid "%s: Cannot drop privileges: %s\n"
+#, c-format
 msgid "%s: Cannot drop privileges"
-msgstr "%s: Não é possível retirar privilégios: %s\n"
+msgstr "%s: Não foi possível remover privilégios"
 
 #: src/userdel.c:848
-#, fuzzy, c-format
-#| msgid "%s: Cannot remove the content of %s: %s\n"
+#, c-format
 msgid "%s: Cannot remove the content of %s"
-msgstr "%s: Não é possível remover o conteúdo de %s: %s\n"
+msgstr "%s: Não foi possível remover o conteúdo de %s"
 
 #: src/userdel.c:856
-#, fuzzy, c-format
-#| msgid "%s: Cannot remove tcb files for %s: %s\n"
+#, c-format
 msgid "%s: Cannot remove tcb files for %s"
-msgstr "%s: Não é possível remover arquivos tcb para %s: %s\n"
+msgstr "%s: Não foi possível remover arquivos tcb para %s"
 
 #: src/userdel.c:1036
 #, c-format
@@ -3458,25 +3117,22 @@ msgstr "%s: diretório pessoal %s (%s) não encontrado\n"
 #: src/userdel.c:1065
 #, c-format
 msgid "%s: not removing directory %s (would remove home of user %s)\n"
-msgstr "%s : não removendo diretório %s (removeria o home do usuário %s)\n"
+msgstr "%s: não removendo diretório %s (removeria o diretório pessoal do usuário %s)\n"
 
 #: src/userdel.c:1086
-#, fuzzy, c-format
-#| msgid "%s: error removing directory %s\n"
+#, c-format
 msgid "%s: error removing subvolume %s\n"
-msgstr "%s : erro removendo diretório %s\n"
+msgstr "%s: erro ao remover o subvolume %s\n"
 
 #: src/userdel.c:1095
 #, c-format
 msgid "%s: error removing directory %s\n"
-msgstr "%s : erro removendo diretório %s\n"
+msgstr "%s: erro ao remover o diretório %s\n"
 
 #: src/userdel.c:1121 src/usermod.c:2262
-#, fuzzy, c-format
+#, c-format
 msgid "%s: warning: the user name %s to SELinux user mapping removal failed.\n"
-msgstr ""
-"%s: atenção: o relacionamento do nome de usuário %s para o usuário SELinux "
-"%s falhou.\n"
+msgstr "%s: aviso: a remoção do mapeamento do nome de usuário %s para o usuário SELinux falhou.\n"
 
 #: src/usermod.c:424
 msgid ""
@@ -3484,9 +3140,8 @@ msgid ""
 "                                mentioned by the -G option without removing\n"
 "                                the user from other groups\n"
 msgstr ""
-"  -a, --append                  anexa o usuário para os GRUPOS "
-"suplementares\n"
-"                                mencionados pela opção -G sem remove-lo de\n"
+"  -a, --append                  anexa o usuário para os GRUPOS suplementares\n"
+"                                mencionados pela opção -G sem removê-lo de\n"
 "                                outros grupos\n"
 
 #: src/usermod.c:428
@@ -3494,19 +3149,17 @@ msgid "  -c, --comment COMMENT         new value of the GECOS field\n"
 msgstr "  -c, --comment COMENTÁRIO      novo valor do campo GECOS\n"
 
 #: src/usermod.c:429
-msgid ""
-"  -d, --home HOME_DIR           new home directory for the user account\n"
+msgid "  -d, --home HOME_DIR           new home directory for the user account\n"
 msgstr ""
-"  -d, --home DIR_PESSOAL        novo diretório de login para a nova conta "
-"de\n"
-"                                usuário\n"
+"  -d, --home DIR_PESSOAL        novo diretório pessoal para a conta\n"
+"                                de usuário\n"
 
 #: src/usermod.c:430
-msgid ""
-"  -e, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
+msgid "  -e, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
 msgstr ""
-"  -e, --expiredate DATA_EXPIRA  define data de expiração de conta para\n"
-"                                DATA_EXPIRA\n"
+"  -e, --expiredate DATA_EXPIRAÇÃO\n"
+"                                define data de expiração de conta para\n"
+"                                DATA_EXPIRAÇÃO\n"
 
 #: src/usermod.c:431
 msgid ""
@@ -3518,8 +3171,7 @@ msgstr ""
 
 #: src/usermod.c:433
 msgid "  -g, --gid GROUP               force use GROUP as new primary group\n"
-msgstr ""
-"  -g, --gid GRUPO               forçar usar GRUPO como novo grupo primário\n"
+msgstr "  -g, --gid GRUPO               força usar GRUPO como novo grupo primário\n"
 
 #: src/usermod.c:434
 msgid "  -G, --groups GROUPS           new list of supplementary GROUPS\n"
@@ -3539,37 +3191,24 @@ msgid ""
 "                                new location (use only with -d)\n"
 msgstr ""
 "  -m, --move-home               move o conteúdo do diretório pessoal para\n"
-"                                a novo localização (use somente com -d)\n"
+"                                a nova localização (use somente com -d)\n"
 
 #: src/usermod.c:440
-msgid ""
-"  -o, --non-unique              allow using duplicate (non-unique) UID\n"
-msgstr ""
-"  -o, --non-unique              permitir usar UID duplicados (não-únicos)\n"
+msgid "  -o, --non-unique              allow using duplicate (non-unique) UID\n"
+msgstr "  -o, --non-unique              permite usar UID duplicado (não-único)\n"
 
 #: src/usermod.c:441
-msgid ""
-"  -p, --password PASSWORD       use encrypted password for the new password\n"
-msgstr ""
-"  -p, --password SENHA          usar senha criptografada para a nova senha\n"
+msgid "  -p, --password PASSWORD       use encrypted password for the new password\n"
+msgstr "  -p, --password SENHA          usa senha criptografada para a nova senha\n"
 
 #: src/usermod.c:443
-#, fuzzy
-#| msgid ""
-#| "  -a, --append                  append the user to the supplemental "
-#| "GROUPS\n"
-#| "                                mentioned by the -G option without "
-#| "removing\n"
-#| "                                the user from other groups\n"
 msgid ""
-"  -r, --remove                  remove the user from only the supplemental "
-"GROUPS\n"
+"  -r, --remove                  remove the user from only the supplemental GROUPS\n"
 "                                mentioned by the -G option without removing\n"
 "                                the user from other groups\n"
 msgstr ""
-"  -a, --append                  anexa o usuário para os GRUPOS "
-"suplementares\n"
-"                                mencionados pela opção -G sem remove-lo de\n"
+"  -r, --remove                  remove o usuário apenas de GRUPOS suplementares\n"
+"                                mencionados pela opção -G sem removê-lo de\n"
 "                                outros grupos\n"
 
 #: src/usermod.c:448
@@ -3578,48 +3217,47 @@ msgstr "  -u, --uid UID                 novo UID para a conta de usuário\n"
 
 #: src/usermod.c:449
 msgid "  -U, --unlock                  unlock the user account\n"
-msgstr "  -U, --unlock                  destravar a conta de usuário\n"
+msgstr "  -U, --unlock                  destrava a conta de usuário\n"
 
 #: src/usermod.c:451
 msgid "  -v, --add-subuids FIRST-LAST  add range of subordinate uids\n"
 msgstr ""
+"  -v, --add-subuids PRIMEIRO-ÚLTIMO\n"
+"                                adiciona intervalo de uids subordinados\n"
 
 #: src/usermod.c:452
 msgid "  -V, --del-subuids FIRST-LAST  remove range of subordinate uids\n"
 msgstr ""
+"  -V, --del-subuids PRIMEIRO-ÚLTIMO\n"
+"                                remove intervalo de uids subordinados\n"
 
 #: src/usermod.c:453
 msgid "  -w, --add-subgids FIRST-LAST  add range of subordinate gids\n"
 msgstr ""
+"  -w, --add-subgids PRIMEIRO-ÚLTIMO\n"
+"                                adiciona intervalo de gids subordinados\n"
 
 #: src/usermod.c:454
 msgid "  -W, --del-subgids FIRST-LAST  remove range of subordinate gids\n"
 msgstr ""
+"  -W, --del-subgids PRIMEIRO-ÚLTIMO\n"
+"                                remove intervalo de gids subordinados\n"
 
 #: src/usermod.c:455
-#, fuzzy
-#| msgid "  -r, --system                  create system accounts\n"
-msgid ""
-"  -S, --add-subids              add entries to sub[ug]id based on system "
-"defaults\n"
-msgstr "  -r, --system                  cria contas de sistema\n"
+msgid "  -S, --add-subids              add entries to sub[ug]id based on system defaults\n"
+msgstr "  -S, --add-subids              adiciona entradas a sub[ug]id baseadas nos padrões do sistema\n"
 
 #: src/usermod.c:458
-#, fuzzy
-msgid ""
-"  -Z, --selinux-user SEUSER     new SELinux user mapping for the user "
-"account\n"
+msgid "  -Z, --selinux-user SEUSER     new SELinux user mapping for the user account\n"
 msgstr ""
-"  -Z, --selinux-user            novo mapeamento de usuário SELinux para a "
-"conta de usuário\n"
+"  -Z, --selinux-user USUÁRIO_SE\n"
+"                                novo mapeamento de usuário SELinux para a conta de usuário\n"
 
 #: src/usermod.c:459
-#, fuzzy
-msgid ""
-"      --selinux-range SERANGE   new SELinux MLS range for the user account\n"
+msgid "      --selinux-range SERANGE   new SELinux MLS range for the user account\n"
 msgstr ""
-"  -Z, --selinux-user            novo mapeamento de usuário SELinux para a "
-"conta de usuário\n"
+"      --selinux-range INTERVALO_SE\n"
+"                                novo intervalo de MLS SELinux para a conta de usuário\n"
 
 #: src/usermod.c:481
 #, c-format
@@ -3627,73 +3265,68 @@ msgid ""
 "%s: unlocking the user's password would result in a passwordless account.\n"
 "You should set a password with usermod -p to unlock this user's password.\n"
 msgstr ""
-"%s: Desbloquear a senha do usuario pode resultar em conta sem senha.\n"
-"Você deve ajustar a senha com usermod -p para desbloquear a senha\n"
-"deste usuário.\n"
+"%s: destravar a senha do usuário pode resultar em conta sem senha.\n"
+"Você deve definir a senha com usermod -p para destravar a senha do usuário.\n"
 
 #: src/usermod.c:518 src/usermod.c:603
 #, c-format
 msgid "%s: user '%s' already exists in %s\n"
-msgstr "%s: usuário '%s' já existe em %s\n"
+msgstr "%s: usuário \"%s\" já existe em %s\n"
 
 #: src/usermod.c:1097
 #, c-format
 msgid "%s: homedir must be an absolute path\n"
-msgstr ""
+msgstr "%s: o diretório pessoal deve ser um caminho absoluto\n"
 
 #: src/usermod.c:1216 src/usermod.c:1224
-#, fuzzy, c-format
+#, c-format
 msgid "%s: invalid subordinate uid range '%s'\n"
-msgstr "%s: data `%s' inválida\n"
+msgstr "%s: intervalo de uid subordinado \"%s\" inválido\n"
 
 #: src/usermod.c:1232 src/usermod.c:1240
-#, fuzzy, c-format
+#, c-format
 msgid "%s: invalid subordinate gid range '%s'\n"
-msgstr "%s: data `%s' inválida\n"
+msgstr "%s: intervalo de gid subordinado \"%s\" inválido\n"
 
 #: src/usermod.c:1335
-#, fuzzy, c-format
+#, c-format
 msgid "%s: no options\n"
-msgstr "%s: não consegui abrir %s\n"
+msgstr "%s: nenhuma opção\n"
 
 #: src/usermod.c:1352
 #, c-format
 msgid "%s: %s and %s are mutually exclusive flags\n"
-msgstr ""
+msgstr "%s: %s e %s são flags mutuamente exclusivas\n"
 
 #: src/usermod.c:1358
 #, c-format
 msgid "%s: the -L, -p, and -U flags are exclusive\n"
-msgstr "%s: the -L, -p, and -U flags são exclusivas\n"
+msgstr "%s: as flags -L, -p e -U são exclusivas\n"
 
 #: src/usermod.c:1426
 #, c-format
 msgid "%s: shadow passwords required for -e and -f\n"
-msgstr "%s : senhas shadow necessárias para -e e -f\n"
+msgstr "%s: senhas shadow necessárias para -e e -f\n"
 
 #: src/usermod.c:1438
 #, c-format
 msgid "%s: UID '%lu' already exists\n"
-msgstr "%s: UID '%lu' já existe\n"
+msgstr "%s: UID \"%lu\" já existe\n"
 
 #: src/usermod.c:1446 src/usermod.c:1453
-#, fuzzy, c-format
+#, c-format
 msgid "%s: %s does not exist, you cannot use the flags %s or %s\n"
-msgstr "%s: %s não está autorizado a trocar a senha de %s\n"
+msgstr "%s: %s não existe, você não pode usar as flags %s ou %s\n"
 
 #: src/usermod.c:1769
 #, c-format
 msgid "%s: directory %s exists\n"
-msgstr "%s : diretório %s existe\n"
+msgstr "%s: diretório %s existe\n"
 
 #: src/usermod.c:1779
 #, c-format
-msgid ""
-"%s: The previous home directory (%s) was not a directory. It is not removed "
-"and no home directories are created.\n"
-msgstr ""
-"%s: O diretório pessoal anterior (%s) não é um diretório. Ele não foi "
-"removido e nenhum diretório pessoal foi criado.\n"
+msgid "%s: The previous home directory (%s) was not a directory. It is not removed and no home directories are created.\n"
+msgstr "%s: O diretório pessoal anterior (%s) não era um diretório. Ele não foi removido e nenhum diretório pessoal foi criado.\n"
 
 #: src/usermod.c:1801 src/usermod.c:2319
 #, c-format
@@ -3703,98 +3336,85 @@ msgstr "%s: Falha ao mudar o proprietário do diretório pessoal"
 #: src/usermod.c:1815
 #, c-format
 msgid "%s: error: cannot move subvolume from %s to %s - different device\n"
-msgstr ""
+msgstr "%s: erro: não foi possível mover o subvolume de %s para %s - dispositivo diferente\n"
 
 #: src/usermod.c:1827
 #, c-format
 msgid "%s: warning: failed to completely remove old home directory %s"
-msgstr "%s: aviso: falha completa ao remover antigo diretório pessoal %s"
+msgstr "%s: aviso: falha ao remover completamente o diretório pessoal antigo %s"
 
 #: src/usermod.c:1842
 #, c-format
 msgid "%s: cannot rename directory %s to %s\n"
-msgstr "%s : não foi possível renomear diretório %s para %s\n"
+msgstr "%s: não foi possível renomear diretório %s para %s\n"
 
 #: src/usermod.c:1847
-#, fuzzy, c-format
-#| msgid ""
-#| "%s: The previous home directory (%s) was not a directory. It is not "
-#| "removed and no home directories are created.\n"
-msgid ""
-"%s: The previous home directory (%s) does not exist or is inaccessible. Move "
-"cannot be completed.\n"
-msgstr ""
-"%s: O diretório pessoal anterior (%s) não é um diretório. Ele não foi "
-"removido e nenhum diretório pessoal foi criado.\n"
+#, c-format
+msgid "%s: The previous home directory (%s) does not exist or is inaccessible. Move cannot be completed.\n"
+msgstr "%s: O diretório pessoal anterior (%s) não existe ou está inacessível. Não foi possível concluir a movimentação.\n"
 
 #: src/usermod.c:1882 src/usermod.c:1893 src/usermod.c:1908
-#, fuzzy, c-format
-#| msgid "%s: failed to copy the lastlog entry of user %lu to user %lu: %s\n"
+#, c-format
 msgid "%s: failed to copy the lastlog entry of user %lu to user %lu"
-msgstr ""
-"%s: falha ao copiar a entrada lastlog do usuário %lu para o usuário %lu: %s\n"
+msgstr "%s: falha ao copiar a entrada lastlog do usuário %lu para o usuário %lu"
 
 #: src/usermod.c:1915
-#, fuzzy, c-format
-#| msgid "%s: failed to copy the lastlog entry of user %lu to user %lu: %s\n"
+#, c-format
 msgid "%s: failed to copy the lastlog entry of user %ju to user %ju"
-msgstr ""
-"%s: falha ao copiar a entrada lastlog do usuário %lu para o usuário %lu: %s\n"
+msgstr "%s: falha ao copiar a entrada lastlog do usuário %ju para o usuário %ju"
 
 #: src/usermod.c:1942 src/usermod.c:1953 src/usermod.c:1968
-#, fuzzy, c-format
-#| msgid "%s: failed to copy the faillog entry of user %lu to user %lu: %s\n"
+#, c-format
 msgid "%s: failed to copy the faillog entry of user %lu to user %lu"
-msgstr "%s: falha ao copiar a entrada faillog do usuário %lu para o %lu: %s\n"
+msgstr "%s: falha ao copiar a entrada faillog do usuário %lu para o usuário %lu"
 
 #: src/usermod.c:1975
-#, fuzzy, c-format
-#| msgid "%s: failed to copy the faillog entry of user %lu to user %lu: %s\n"
+#, c-format
 msgid "%s: failed to copy the faillog entry of user %ju to user %ju"
-msgstr "%s: falha ao copiar a entrada faillog do usuário %lu para o %lu: %s\n"
+msgstr "%s: falha ao copiar a entrada faillog do usuário %ju para o usuário %ju"
 
 #: src/usermod.c:2034
 #, c-format
 msgid "%s: warning: %s not owned by %s\n"
-msgstr "%s : aviso : %s não é propriedade de %s\n"
+msgstr "%s: aviso: %s não é propriedade de %s\n"
 
 #: src/usermod.c:2042
 msgid "failed to change mailbox owner"
-msgstr "falha au mudar o dono da caixa-postal"
+msgstr "falha ao alterar o proprietário da caixa postal"
 
 #: src/usermod.c:2066
 msgid "failed to rename mailbox"
-msgstr "falha ao renomear caixa-postal"
+msgstr "falha ao renomear a caixa postal"
 
 #: src/usermod.c:2157
-#, fuzzy, c-format
+#, c-format
 msgid "%s: unable to find new subordinate uid range"
-msgstr "%s: data `%s' inválida\n"
+msgstr "%s: não foi possível encontrar intervalo de novo uid subordinado"
 
 #: src/usermod.c:2162
-#, fuzzy, c-format
+#, c-format
 msgid "%s: unable to find new subordinate gid range"
-msgstr "%s: data `%s' inválida\n"
+msgstr "%s: não foi possível encontrar intervalo de novo gid subordinado"
 
 #: src/usermod.c:2175
-#, fuzzy, c-format
+#, c-format
 msgid "%s: failed to remove uid range %ju-%ju from '%s'\n"
-msgstr "%s: falha ao preparar a nova entrada %s '%s'\n"
+msgstr "%s: falha ao remover intervalo de uids %ju-%ju de \"%s\"\n"
 
 #: src/usermod.c:2191
-#, fuzzy, c-format
+#, c-format
 msgid "%s: failed to add uid range %ju-%ju to '%s'\n"
-msgstr "%s: falha ao preparar a nova entrada %s '%s'\n"
+msgstr "%s: falha ao adicionar intervalo de uids %ju-%ju para \"%s\"\n"
 
 #: src/usermod.c:2207
-#, fuzzy, c-format
+#, c-format
 msgid "%s: failed to remove gid range %ju-%ju from '%s'\n"
-msgstr "%s: falha ao preparar a nova entrada %s '%s'\n"
+msgstr "%s: falha ao remover intervalo de gids %ju-%ju de \"%s\"\n"
 
 #: src/usermod.c:2223
-#, fuzzy, c-format
+#, c-format
 msgid "%s: failed to add gid range %ju-%ju to '%s'\n"
-msgstr "%s: falha ao preparar a nova entrada %s '%s'\n"
+msgstr "%s: falha ao adicionar intervalo de gids %ju-%ju para \"%s\"\n"
 
 #: src/vipw.c:54
 #, c-format
@@ -3805,25 +3425,23 @@ msgid ""
 msgstr ""
 "Você modificou %s.\n"
 "Talvez você precise modificar %s para ter coerência.\n"
-"Por favor use o comando '%s' para faze-lo.\n"
+"Por favor use o comando \"%s\" para fazê-lo.\n"
 
 #: src/vipw.c:91
 msgid "  -g, --group                   edit group database\n"
-msgstr "  -g, --group                   edita banco de dados de grupo\n"
+msgstr "  -g, --group                   edita banco de dados de grupos\n"
 
 #: src/vipw.c:93
 msgid "  -p, --passwd                  edit passwd database\n"
-msgstr "  -p, --passwd                  edita banco de dados passwd\n"
+msgstr "  -p, --passwd                  edita banco de dados de senhas\n"
 
 #: src/vipw.c:96
 msgid "  -s, --shadow                  edit shadow or gshadow database\n"
-msgstr ""
-"  -s, --shadow                  editar o banco de dados shadow ou gshadow\n"
+msgstr "  -s, --shadow                  edita o banco de dados shadow ou gshadow\n"
 
 #: src/vipw.c:98
 msgid "  -u, --user                    which user's tcb shadow file to edit\n"
-msgstr ""
-"  -u, --user                    que arquivo shadow tcb de usuário editar\n"
+msgstr "  -u, --user                    que arquivo shadow tcb de usuário editar\n"
 
 #: src/vipw.c:100
 msgid "\n"
@@ -3849,7 +3467,7 @@ msgstr "falha ao remover privilégios"
 
 #: src/vipw.c:242
 msgid "Couldn't get file context"
-msgstr "Não posso obter contexto de arquivo"
+msgstr "Não foi possível obter contexto de arquivo"
 
 #: src/vipw.c:247 src/vipw.c:400
 msgid "setfscreatecon () failed"
@@ -3861,7 +3479,7 @@ msgstr "falha ao obter privilégios"
 
 #: src/vipw.c:257
 msgid "Couldn't lock file"
-msgstr "Não foi possível obter lock em arquivo"
+msgstr "Não foi possível travar o arquivo"
 
 #: src/vipw.c:279
 msgid "Couldn't make backup"
@@ -3870,7 +3488,7 @@ msgstr "Não foi possível fazer backup"
 #: src/vipw.c:385
 #, c-format
 msgid "%s: %s killed by signal %d\n"
-msgstr ""
+msgstr "%s: %s morto pelo sinal %d\n"
 
 #: src/vipw.c:415
 msgid "failed to open scratch file"
@@ -3882,23 +3500,20 @@ msgstr "falha ao desvincular arquivo de rascunho"
 
 #: src/vipw.c:424
 msgid "failed to stat edited file"
-msgstr "falha ao fazer stat de arquivo editado"
+msgstr "falha ao obter estado do arquivo editado"
 
 #: src/vipw.c:428
-#, fuzzy
-#| msgid "%s: can't open file\n"
 msgid "aprintf() failed"
-msgstr "%s : não foi possível abrir arquivo\n"
+msgstr "aprintf() falhou"
 
 #: src/vipw.c:432
 msgid "failed to create backup file"
 msgstr "falha ao criar arquivo de backup"
 
 #: src/vipw.c:444
-#, fuzzy, c-format
-#| msgid "%s: can't restore %s: %s (your changes are in %s)\n"
+#, c-format
 msgid "%s: can't restore %s (your changes are in %s)"
-msgstr "%s : não foi possível restaurar %s : %s (suas mudanças estão em %s)\n"
+msgstr "%s: não foi possível restaurar %s (suas mudanças estão em %s)"
 
 #: src/vipw.c:572
 #, c-format
@@ -3909,16 +3524,12 @@ msgstr "%s: falha ao procurar o diretório tcb para %s\n"
 #~ msgstr ": "
 
 #, c-format
-#~ msgid "%s: failed to allocate memory: %s\n"
-#~ msgstr "%s: falha ao alocar memória: %s\n"
-
-#, c-format
 #~ msgid "%s: failed to drop privileges (%s)\n"
-#~ msgstr "%s: falha ao abandonar privilégios (%s)\n"
+#~ msgstr "%s: falha ao descartar privilégios (%s)\n"
 
 #, c-format
 #~ msgid "%s: Cannot create directory %s: %s\n"
-#~ msgstr "%s: não foi possível criar o diretório %s: %s\n"
+#~ msgstr "%s: Não foi possível criar o diretório %s: %s\n"
 
 #, c-format
 #~ msgid "%s: unlink: %s: %s\n"
@@ -3933,12 +3544,11 @@ msgstr "%s: falha ao procurar o diretório tcb para %s\n"
 #~ msgstr "%s: Não foi possível abrir %s: %s\n"
 
 #~ msgid ""
-#~ "  -m, --mindays MIN_DAYS        set minimum number of days before "
-#~ "password\n"
+#~ "  -m, --mindays MIN_DAYS        set minimum number of days before password\n"
 #~ "                                change to MIN_DAYS\n"
 #~ msgstr ""
-#~ "  -m, --mindays MIN_DIAS        define número mínimo de dias antes da\n"
-#~ "                                troca de senha para MIN_DIAS\n"
+#~ "  -m, --mindays MÍN_DIAS        define número mínimo de dias antes da\n"
+#~ "                                troca de senha para MÍN_DIAS\n"
 
 #~ msgid "Minimum Password Age"
 #~ msgstr "Idade Mínima da Senha"
@@ -3947,30 +3557,23 @@ msgstr "%s: falha ao procurar o diretório tcb para %s\n"
 #~ msgid "Minimum number of days between password change\t\t: %ld\n"
 #~ msgstr "Número mínimo de dias entre troca de senhas\t\t: %ld\n"
 
-#, fuzzy, c-format
-#~| msgid "%s: Cannot open %s: %s\n"
+#, c-format
 #~ msgid "%s: cannot open %s: %s\n"
-#~ msgstr "%s: Não foi possível abrir %s: %s\n"
+#~ msgstr "%s: não foi possível abrir %s: %s\n"
 
-#~ msgid ""
-#~ "  -o, --non-unique              allow to use a duplicate (non-unique) "
-#~ "GID\n"
-#~ msgstr ""
-#~ "  -o, --non-unique              permite usar um GID (não-único) "
-#~ "duplicado\n"
+#~ msgid "  -o, --non-unique              allow to use a duplicate (non-unique) GID\n"
+#~ msgstr "  -o, --non-unique              permite usar um GID (não-único) duplicado\n"
 
 #, c-format
 #~ msgid "%s: failure forking: %s\n"
 #~ msgstr "%s: falha ramificando: %s\n"
 
 #~ msgid ""
-#~ "  -n, --mindays MIN_DAYS        set minimum number of days before "
-#~ "password\n"
+#~ "  -n, --mindays MIN_DAYS        set minimum number of days before password\n"
 #~ "                                change to MIN_DAYS\n"
 #~ msgstr ""
-#~ "  -n, --mindays MIN_DIAS        define número mínimo de dias antes da "
-#~ "troca\n"
-#~ "                                de senhas para MIN_DIAS\n"
+#~ "  -n, --mindays MÍN_DIAS        define número mínimo de dias antes da troca\n"
+#~ "                                de senhas para MÍN_DIAS\n"
 
 #, c-format
 #~ msgid ""
@@ -3978,1279 +3581,32 @@ msgstr "%s: falha ao procurar o diretório tcb para %s\n"
 #~ "Please use a combination of upper and lower case letters and numbers.\n"
 #~ msgstr ""
 #~ "Informe a nova senha (mínimo de %d, máximo de %d caracteres)\n"
-#~ "Por favor, use uma combinação de letras em maiúsculas e minúsculas\n"
-#~ "e de números.\n"
+#~ "Use uma combinação de letras em maiúsculas e minúsculas e de números.\n"
 
 #, c-format
 #~ msgid "The password for %s cannot be changed yet.\n"
 #~ msgstr "A senha para %s ainda não pode ser modificada.\n"
 
-#, fuzzy, c-format
-#~| msgid "%s: cannot create new defaults file\n"
-#~ msgid "%s: cannot create new defaults file: %s\n"
-#~ msgstr "%s: não foi possível criar novo arquivo de padrões\n"
-
 #, c-format
 #~ msgid "%s: rename: %s: %s\n"
 #~ msgstr "%s: renomear: %s: %s\n"
 
-#, fuzzy, c-format
-#~| msgid "%s: line %d: chown %s failed: %s\n"
+#, c-format
 #~ msgid "%s: warning: chown on `%s' failed: %m\n"
-#~ msgstr "%s: linha %d: chown %s falhou: %s\n"
+#~ msgstr "%s: aviso: chown em '%s' falhou: %m\n"
 
-#, fuzzy, c-format
-#~| msgid "%s: line %d: chown %s failed: %s\n"
+#, c-format
 #~ msgid "%s: warning: chmod on `%s' failed: %m\n"
-#~ msgstr "%s: linha %d: chown %s falhou: %s\n"
+#~ msgstr "%s: aviso: chmod em '%s' falhou: %m\n"
 
-#, fuzzy, c-format
-#~| msgid "%s: line %d: chown %s failed: %s\n"
+#, c-format
 #~ msgid "%s: warning: chown on '%s' failed: %m\n"
-#~ msgstr "%s: linha %d: chown %s falhou: %s\n"
+#~ msgstr "%s: aviso: chown em '%s' falhou: %m\n"
 
-#, fuzzy, c-format
+#, c-format
 #~ msgid "%s: %s: %s\n"
-#~ msgstr "%s: %s\n"
+#~ msgstr "%s: %s: %s\n"
 
-#, fuzzy, c-format
+#, c-format
 #~ msgid "%s: %s returned with status %d\n"
-#~ msgstr "%s : %s não encontrado em /etc/passwd\n"
-
-#, fuzzy
-#~| msgid ""
-#~| "Usage: su [options] [LOGIN]\n"
-#~| "\n"
-#~| "Options:\n"
-#~| "  -c, --command COMMAND         pass COMMAND to the invoked shell\n"
-#~| "  -h, --help                    display this help message and exit\n"
-#~| "  -, -l, --login                make the shell a login shell\n"
-#~| "  -m, -p,\n"
-#~| "  --preserve-environment        do not reset environment variables, and\n"
-#~| "                                keep the same shell\n"
-#~| "  -s, --shell SHELL             use SHELL instead of the default in "
-#~| "passwd\n"
-#~| "\n"
-#~ msgid ""
-#~ "Usage: su [options] [-] [username [args]]\n"
-#~ "\n"
-#~ "Options:\n"
-#~ "  -c, --command COMMAND         pass COMMAND to the invoked shell\n"
-#~ "  -h, --help                    display this help message and exit\n"
-#~ "  -, -l, --login                make the shell a login shell\n"
-#~ "  -m, -p,\n"
-#~ "  --preserve-environment        do not reset environment variables, and\n"
-#~ "                                keep the same shell\n"
-#~ "  -s, --shell SHELL             use SHELL instead of the default in "
-#~ "passwd\n"
-#~ "\n"
-#~ "If no username is given, assume root.\n"
-#~ msgstr ""
-#~ "Uso: su [opções] [LOGIN]\n"
-#~ "\n"
-#~ "Opções:\n"
-#~ "  -c, --command COMANDO         passa COMANDO para o shell invocado\n"
-#~ "  -h, --help                    exibe esta mensagem de ajuda e finaliza\n"
-#~ "  -, -l, --login                torna o shell um shell de login\n"
-#~ "  -m, -p,\n"
-#~ "  --preserve-environment       não zera variáveis de ambiente e\n"
-#~ "                                mantém o mesmo shell\n"
-#~ "  -s, --shell SHELL             utiliza SHELL ao invés do padrão no "
-#~ "passwd\n"
-#~ "\n"
-
-#, fuzzy, c-format
-#~ msgid "%s: Can't get unique subordinate GID range\n"
-#~ msgstr "%s: não foi possível criar usuário\n"
-
-#, fuzzy, c-format
-#~ msgid "%s: Can't get unique subordinate UID range\n"
-#~ msgstr "%s: não foi possível criar usuário\n"
-
-#~ msgid ""
-#~ "  -m, --md5                     encrypt the clear text password using\n"
-#~ "                                the MD5 algorithm\n"
-#~ msgstr ""
-#~ "  -m, --md5                     criptografa a senha em texto plano usando "
-#~ "o\n"
-#~ "                                algoritmo MD5\n"
-
-#, c-format
-#~ msgid "%s: user '%s' is already a member of '%s'\n"
-#~ msgstr "%s: usuário '%s' já é um membro de '%s'\n"
-
-#, c-format
-#~ msgid ""
-#~ "Usage: %s [options] [action]\n"
-#~ "\n"
-#~ "Options:\n"
-#~ msgstr ""
-#~ "Uso: %s [opções] [ação]\n"
-#~ "\n"
-#~ "Opções:\n"
-
-#~ msgid ""
-#~ "  -g, --group groupname         change groupname instead of the user's "
-#~ "group\n"
-#~ "                                (root only)\n"
-#~ msgstr ""
-#~ "  -g, --group nome_do_grupo     muda nome_do_grupo ao invés do grupo do "
-#~ "usuário\n"
-#~ "                                (apenas root)\n"
-
-#~ msgid "Actions:\n"
-#~ msgstr "Ações:\n"
-
-#~ msgid ""
-#~ "  -a, --add username            add username to the members of the group\n"
-#~ msgstr ""
-#~ "  -a, --add username            adiciona username aos membros do grupo\n"
-
-#~ msgid ""
-#~ "  -d, --delete username         remove username from the members of the "
-#~ "group\n"
-#~ msgstr ""
-#~ "  -d, --delete username         remove username dos membros do grupo\n"
-
-#~ msgid "  -p, --purge                   purge all members from the group\n"
-#~ msgstr "  -p, --purge                   remove todos os membros do grupo\n"
-
-#~ msgid "  -l, --list                    list the members of the group\n"
-#~ msgstr "  -l, --list                    lista os membros do grupo\n"
-
-#, c-format
-#~ msgid "%s: your groupname does not match your username\n"
-#~ msgstr "%s: seu nome de grupo não casa com seu nome de usuário\n"
-
-#, c-format
-#~ msgid "%s: only root can use the -g/--group option\n"
-#~ msgstr "%s: apenas o root pode usar a opção -g/--group\n"
-
-#~ msgid ""
-#~ "login time exceeded\n"
-#~ "\n"
-#~ msgstr ""
-#~ "tempo de login excedido\n"
-#~ "\n"
-
-#~ msgid "Usage: logoutd\n"
-#~ msgstr "Uso: logoutd\n"
-
-#~ msgid " ...waiting for child to terminate.\n"
-#~ msgstr " ...esperando o filho terminar.\n"
-
-#, fuzzy, c-format
-#~| msgid "%s: %s home directory (%s) not found\n"
-#~ msgid "%s: home directory \"%s\" must be mounted on BTRFS\n"
-#~ msgstr "%s: diretório pessoal %s (%s) não encontrado\n"
-
-#~ msgid "Warning: too many groups\n"
-#~ msgstr "Aviso : muitos grupos\n"
-
-#~ msgid "Environment overflow\n"
-#~ msgstr "Overflow de ambiente\n"
-
-#, c-format
-#~ msgid "%s: Suspiciously long symlink: %s\n"
-#~ msgstr "%s: link simbólico longo suspeito: %s\n"
-
-#, c-format
-#~ msgid "%s: cannot change user '%s' on NIS client.\n"
-#~ msgstr "%s: não foi possível mudar o usuário '%s' no cliente NIS.\n"
-
-#, c-format
-#~ msgid "%s: '%s' is the NIS master for this client.\n"
-#~ msgstr "%s: '%s' é o NIS mestre para este cliente.\n"
-
-#, c-format
-#~ msgid "%s: group '%s' is a NIS group\n"
-#~ msgstr "%s: grupo '%s' é um grupo NIS\n"
-
-#, c-format
-#~ msgid "%s: %s is the NIS master\n"
-#~ msgstr "%s : %s é o mestre NIS\n"
-
-#, c-format
-#~ msgid "%s: group %s is a NIS group\n"
-#~ msgstr "%s : grupo %s é um grupo NIS\n"
-
-#, c-format
-#~ msgid "%s: unknown user %s\n"
-#~ msgstr "%s : usuário %s desconhecido\n"
-
-#~ msgid "Usage: id [-a]\n"
-#~ msgstr "Uso : id [-a]\n"
-
-#~ msgid " groups="
-#~ msgstr " grupos="
-
-#, c-format
-#~ msgid "       %s [-p] -r host\n"
-#~ msgstr "      %s [-p] -r host\n"
-
-#, fuzzy, c-format
-#~| msgid "%s: Failed to create tcb directory for %s\n"
-#~ msgid "%s: Could not stat directory for process\n"
-#~ msgstr "%s: Falha ao criar diretório tcb para %s\n"
-
-#~ msgid "too many groups\n"
-#~ msgstr "muitos grupos\n"
-
-#, c-format
-#~ msgid "%s: group '%s' is a NIS group.\n"
-#~ msgstr "%s: grupo '%s' é um grupo NIS.\n"
-
-#, c-format
-#~ msgid "%s: user %s is a NIS user\n"
-#~ msgstr "%s : usuário %s é um usuário NIS\n"
-
-#~ msgid "too simple"
-#~ msgstr "muito simples"
-
-#~ msgid "No utmp entry.  You must exec \"login\" from the lowest level \"sh\""
-#~ msgstr ""
-#~ "Nenhuma entrada utmp. Voce deve executar \"login\" do \"sh\" de nível "
-#~ "mais baixo"
-
-#, fuzzy, c-format
-#~| msgid "%s: failed to find tcb directory for %s\n"
-#~ msgid "%s: Could not open proc directory for target %u\n"
-#~ msgstr "%s: falha ao procurar o diretório tcb para %s\n"
-
-#~ msgid "Usage: id\n"
-#~ msgstr "Uso : id\n"
-
-#, c-format
-#~ msgid "Last login: %.19s on %s"
-#~ msgstr "Último login : %.19s em %s"
-
-#, c-format
-#~ msgid "%s: password expiry information changed.\n"
-#~ msgstr "%s: informação de expiração de senha alterada.\n"
-
-#~ msgid "Username         Port     From             Latest"
-#~ msgstr "Nome de Usuário         Porta     De             Último"
-
-#~ msgid "  -c, --crypt-method            the crypt method (one of %s)\n"
-#~ msgstr ""
-#~ "  -c, --crypt-method            o método de criptografia (dentre %s)\n"
-
-#~ msgid ""
-#~ "Usage: vipw [options]\n"
-#~ "\n"
-#~ "Options:\n"
-#~ msgstr ""
-#~ "Uso: vipw [opções]\n"
-#~ "\n"
-#~ "Opções:\n"
-
-#~ msgid "malloc(%d) failed\n"
-#~ msgstr "malloc(%d) falhou\n"
-
-#~ msgid ""
-#~ "Usage: chage [options] [LOGIN]\n"
-#~ "\n"
-#~ "Options:\n"
-#~ "  -d, --lastday LAST_DAY        set date of last password change to "
-#~ "LAST_DAY\n"
-#~ "  -E, --expiredate EXPIRE_DATE  set account expiration date to "
-#~ "EXPIRE_DATE\n"
-#~ "  -h, --help                    display this help message and exit\n"
-#~ "  -I, --inactive INACTIVE       set password inactive after expiration\n"
-#~ "                                to INACTIVE\n"
-#~ "  -l, --list                    show account aging information\n"
-#~ "  -m, --mindays MIN_DAYS        set minimum number of days before "
-#~ "password\n"
-#~ "                                change to MIN_DAYS\n"
-#~ "  -M, --maxdays MAX_DAYS        set maximim number of days before "
-#~ "password\n"
-#~ "                                change to MAX_DAYS\n"
-#~ "  -W, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
-#~ "\n"
-#~ msgstr ""
-#~ "Uso: chage [opções] [LOGIN]\n"
-#~ "\n"
-#~ "Opções:\n"
-#~ "  -d, --lastday ULTIMO_DIA         define última mudança de senha para "
-#~ "ULTIMO_DIA\n"
-#~ "  -E, --expiredate DATA_EXPIRAÇÃO  define data de expiração de conta "
-#~ "para\n"
-#~ "                                   DATA_EXPIRAÇÃO\n"
-#~ "  -h, --help                       exibe esta mensagem de ajuda e sai\n"
-#~ "  -I, --inactive INATIVO           define senha inativa após expiração\n"
-#~ "                                   para INATIVO\n"
-#~ "  -l, --list                       exibe informação sobre idade da conta\n"
-#~ "  -m, --mindays MIN_DIAS           define número mínimo de dias antes da\n"
-#~ "                                   troca de senha para MIN_DIAS\n"
-#~ "  -M, --maxdays MAX_DIAS           define número máximo de dias antes da\n"
-#~ "                                   troca de senha para MAX_DIAS\n"
-#~ "  -W, --warndays AVISO_DIAS        define dias para aviso de expiração "
-#~ "para\n"
-#~ "                                   AVISO_DIAS\n"
-#~ "\n"
-
-#~ msgid "%s: PAM authentication failed\n"
-#~ msgstr "%s : autenticação PAM falhou\n"
-
-#~ msgid ""
-#~ "Usage: %s [-f full_name] [-r room_no] [-w work_ph]\n"
-#~ "\t[-h home_ph] [-o other] [user]\n"
-#~ msgstr ""
-#~ "Uso : %s [-f nome_completo] [-r número_sala] [-w fone_trabalho]\n"
-#~ "\t[-h fone_residencial] [-o outro] [usuário]\n"
-
-#~ msgid "Usage: %s [-f full_name] [-r room_no] [-w work_ph] [-h home_ph]\n"
-#~ msgstr ""
-#~ "Uso : %s [-f nome_completo] [-r número_sala] [-w fone_rabalho] [-h "
-#~ "fone_residencial]\n"
-
-#~ msgid ""
-#~ "Usage: %s [options]\n"
-#~ "\n"
-#~ "Options:\n"
-#~ "  -c, --crypt-method            the crypt method (one of %s)\n"
-#~ "  -e, --encrypted               supplied passwords are encrypted\n"
-#~ "  -h, --help                    display this help message and exit\n"
-#~ "  -m, --md5                     encrypt the clear text password using\n"
-#~ "                                the MD5 algorithm\n"
-#~ "%s\n"
-#~ msgstr ""
-#~ "Uso: %s [opções]\n"
-#~ "\n"
-#~ "Opções:\n"
-#~ "  -c, --crypt-method            o método de criptografia (dentre %s)\n"
-#~ "  -e, --encrypted               senhas fornecidas estão criptografadas\n"
-#~ "  -h, --help                    exibir esta mensagem de ajuda e "
-#~ "finalizar\n"
-#~ "  -m, --md5                     criptografar a senha em texto plano "
-#~ "usando\n"
-#~ "                                o algoritmo MD5\n"
-#~ "%s\n"
-
-#~ msgid ""
-#~ "Usage: chsh [options] [LOGIN]\n"
-#~ "\n"
-#~ "Options:\n"
-#~ "  -h, --help                    display this help message and exit\n"
-#~ "  -s, --shell SHELL             new login shell for the user account\n"
-#~ "\n"
-#~ msgstr ""
-#~ "Use: chsh [options] [LOGIN]\n"
-#~ "\n"
-#~ "Options:\n"
-#~ "  -h, --help                    exibir a mensagem de ajuda e sair\n"
-#~ "  -s, --shell SHELL             novo login shell para conta de usuario\n"
-#~ "\n"
-
-#~ msgid "Usage: expiry {-f|-c}\n"
-#~ msgstr "Uso : expiry {-f|-c}\n"
-
-#~ msgid "faillog: Failed to get the entry for UID %lu\n"
-#~ msgstr "faillog: Falha em conseguir a entrada para o UID %lu\n"
-
-#~ msgid "faillog: Cannot open %s: %s\n"
-#~ msgstr "faillog: não foi possível abrir %s: %s\n"
-
-#~ msgid "faillog: Cannot get the size of %s: %s\n"
-#~ msgstr "faillog: Não foi possível obter o tamanho de %s: %s\n"
-
-#~ msgid "Usage: groupdel group\n"
-#~ msgstr "Uso: groupdel grupo\n"
-
-#~ msgid "Usage: %s [-r] [-s] [group [gshadow]]\n"
-#~ msgstr "Uso : %s [-r] [-s] [grupo [gshadow]]\n"
-
-#~ msgid "Usage: %s [-r] [-s] [group]\n"
-#~ msgstr "Uso : %s [-r] [-s] [grupo]\n"
-
-#~ msgid "%s: -s and -r are incompatibile\n"
-#~ msgstr "%s : -s e -r são incompatíveis\n"
-
-#~ msgid "Usage: grpconv\n"
-#~ msgstr "Uso: grpconv\n"
-
-#~ msgid "Usage: grpunconv\n"
-#~ msgstr "Uso: grpunconv\n"
-
-#~ msgid ""
-#~ "Usage: lastlog [options]\n"
-#~ "\n"
-#~ "Options:\n"
-#~ "  -b, --before DAYS             print only lastlog records older than "
-#~ "DAYS\n"
-#~ "  -h, --help                    display this help message and exit\n"
-#~ "  -t, --time DAYS               print only lastlog records more recent "
-#~ "than DAYS\n"
-#~ "  -u, --user LOGIN              print lastlog record of the specified "
-#~ "LOGIN\n"
-#~ "\n"
-#~ msgstr ""
-#~ "Uso: lastlog [opções]\n"
-#~ "\n"
-#~ "Opções:\n"
-#~ "  -b, --before DIAS             imprime somente registros lastlog mais\n"
-#~ "                                antigos que DIAS\n"
-#~ "  -h, --help                    exibe esta mensagem de ajuda e finaliza\n"
-#~ "  -t, --time DIAS               imprime somente registros lastlog mais\n"
-#~ "                                recentes que DIAS\n"
-#~ "  -u, --user LOGIN              imprime registro lastlog para usuário "
-#~ "com\n"
-#~ "                                LOGIN especificado\n"
-#~ "\n"
-
-#~ msgid ""
-#~ "Usage: passwd [options] [LOGIN]\n"
-#~ "\n"
-#~ "Options:\n"
-#~ "  -a, --all                     report password status on all accounts\n"
-#~ "  -d, --delete                  delete the password for the named "
-#~ "account\n"
-#~ "  -e, --expire                  force expire the password for the named "
-#~ "account\n"
-#~ "  -h, --help                    display this help message and exit\n"
-#~ "  -k, --keep-tokens             change password only if expired\n"
-#~ "  -i, --inactive INACTIVE       set password inactive after expiration\n"
-#~ "                                to INACTIVE\n"
-#~ "  -l, --lock                    lock the password of the named account\n"
-#~ "  -n, --mindays MIN_DAYS        set minimum number of days before "
-#~ "password\n"
-#~ "                                change to MIN_DAYS\n"
-#~ "  -q, --quiet                   quiet mode\n"
-#~ "  -r, --repository REPOSITORY   change password in REPOSITORY repository\n"
-#~ "  -S, --status                  report password status on the named "
-#~ "account\n"
-#~ "  -u, --unlock                  unlock the password of the named account\n"
-#~ "  -w, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
-#~ "  -x, --maxdays MAX_DAYS        set maximum number of days before "
-#~ "password\n"
-#~ "                                change to MAX_DAYS\n"
-#~ "\n"
-#~ msgstr ""
-#~ "Uso: passwd [opções] [LOGIN]\n"
-#~ "\n"
-#~ "Opções:\n"
-#~ "  -a, --all                     reportar estado de senhas em toda as "
-#~ "contas\n"
-#~ "  -d, --delete                  remover a senha para a conta indicada\n"
-#~ "  -e, --expire                  forçar expiração da senha para a conta "
-#~ "indicada\n"
-#~ "  -h, --help                    exibir esta mensagem de ajuda e sai\n"
-#~ "  -k, --keep-tokens             mudar senha somente caso expirada\n"
-#~ "  -i, --inactive INATIVO        definir senha inativa após expiração "
-#~ "para\n"
-#~ "                                INATIVO\n"
-#~ "  -l, --lock                    trava a conta indicada\n"
-#~ "  -n, --mindays MIN_DIAS        define número mínimo de dias antes da "
-#~ "troca\n"
-#~ "                                de senhas para MIN_DIAS\n"
-#~ "  -q, --quiet                   modo silencioso\n"
-#~ "  -r, --repository REPOSITÓRIO  mudar senha no repositório REPOSITÓRIO\n"
-#~ "  -S, --status                  reportar estado de senha para a conta "
-#~ "indicada\n"
-#~ "  -u, --unlock                  destravar a conta indicada\n"
-#~ "  -w, --warndays DIAS_AVISO     define dias de aviso de expiração para\n"
-#~ "                                DIAS_AVISO\n"
-#~ "  -x, --maxdays MAX_DIAS        define número máximo de dias antes da "
-#~ "troca\n"
-#~ "                                de senhas para MAX_DIAS\n"
-#~ "\n"
-
-#~ msgid "Usage: %s [-q] [-r] [passwd]\n"
-#~ msgstr "Uso: %s [-q] [-r] [passwd]\n"
-
-#~ msgid "Usage: %s [-q] [-r] [-s] [passwd [shadow]]\n"
-#~ msgstr "Uso : %s [-q] [-r] [-s] [passwd [shadow]]\n"
-
-#~ msgid "Usage: pwconv\n"
-#~ msgstr "Uso: pwconv\n"
-
-#~ msgid "Usage: pwunconv\n"
-#~ msgstr "Uso: pwunconv\n"
-
-#~ msgid "Unknown id: %s\n"
-#~ msgstr "Id desconhecido : %s\n"
-
-#~ msgid "No shell\n"
-#~ msgstr "Sem shell\n"
-
-#~ msgid ""
-#~ "Usage: userdel [options] LOGIN\n"
-#~ "\n"
-#~ "Options:\n"
-#~ "  -f, --force                   force removal of files,\n"
-#~ "                                even if not owned by user\n"
-#~ "  -h, --help                    display this help message and exit\n"
-#~ "  -r, --remove                  remove home directory and mail spool\n"
-#~ "\n"
-#~ msgstr ""
-#~ "Uso: userdel [options] LOGIN\n"
-#~ "\n"
-#~ "Opções:\n"
-#~ "  -f, --force                   força remoção dos arquivos,\n"
-#~ "                                mesmo se não forem do usuário\n"
-#~ "  -h, --help                    exibe esta mensagem de ajuda e sai\n"
-#~ "  -r, --remove                  remove o diretório pessoal e spool de "
-#~ "mensagens\n"
-
-#~ msgid ""
-#~ "Usage: usermod [options] LOGIN\n"
-#~ "\n"
-#~ "Options:\n"
-#~ "  -c, --comment COMMENT         new value of the GECOS field\n"
-#~ "  -d, --home HOME_DIR           new home directory for the user account\n"
-#~ "  -e, --expiredate EXPIRE_DATE  set account expiration date to "
-#~ "EXPIRE_DATE\n"
-#~ "  -f, --inactive INACTIVE       set password inactive after expiration\n"
-#~ "                                to INACTIVE\n"
-#~ "  -g, --gid GROUP               force use GROUP as new primary group\n"
-#~ "  -G, --groups GROUPS           new list of supplementary GROUPS\n"
-#~ "  -a, --append                  append the user to the supplemental "
-#~ "GROUPS\n"
-#~ "                                mentioned by the -G option without "
-#~ "removing\n"
-#~ "                                the user from other groups\n"
-#~ "  -h, --help                    display this help message and exit\n"
-#~ "  -l, --login NEW_LOGIN         new value of the login name\n"
-#~ "  -L, --lock                    lock the user account\n"
-#~ "  -m, --move-home               move contents of the home directory to "
-#~ "the\n"
-#~ "                                new location (use only with -d)\n"
-#~ "  -o, --non-unique              allow using duplicate (non-unique) UID\n"
-#~ "  -p, --password PASSWORD       use encrypted password for the new "
-#~ "password\n"
-#~ "  -s, --shell SHELL             new login shell for the user account\n"
-#~ "  -u, --uid UID                 new UID for the user account\n"
-#~ "  -U, --unlock                  unlock the user account\n"
-#~ "%s\n"
-#~ msgstr ""
-#~ "Uso: usermod [opções] LOGIN\n"
-#~ "\n"
-#~ "Opções:\n"
-#~ "  -c, --comment COMENTÁRIO      novo valor do campo GECOS\n"
-#~ "  -d, --home DIR_PESSOAL        novo diretório de login para a nova conta "
-#~ "de\n"
-#~ "                                usuário\n"
-#~ "  -e, --expiredate DATA_EXPIRA  define data de expiração de conta para\n"
-#~ "                                DATA_EXPIRA\n"
-#~ "  -f, --inactive INATIVO        define inatividade de senha após "
-#~ "expiração\n"
-#~ "                                para INATIVO\n"
-#~ "  -g, --gid GRUPO               forçar usar GRUPO como novo grupo "
-#~ "primário\n"
-#~ "  -G, --groups GRUPOS           nova lista de GRUPOS suplementares\n"
-#~ "  -a, --append                  anexa o usuário para os GRUPOS "
-#~ "suplementares\n"
-#~ "                                mencionados pela opção -G sem remove-lo "
-#~ "de\n"
-#~ "                                outros grupos\n"
-#~ "  -h, --help                    exibe esta mensagem de ajuda e sai\n"
-#~ "  -l, --login LOGIN             novo valor do nome de login\n"
-#~ "  -L, --lock                    trava a conta de usuário\n"
-#~ "  -m, --move-home               move o conteúdo do diretório pessoal "
-#~ "para\n"
-#~ "                                a novo localização (use somente com -d)\n"
-#~ "  -o, --non-unique              permitir usar UID duplicados (não-"
-#~ "únicos)\n"
-#~ "  -p, --password SENHA          usar senha criptografada para a nova "
-#~ "senha\n"
-#~ "  -s, --shell SHELL             novo shell de login para a conta de "
-#~ "usuário\n"
-#~ "  -u, --uid UID                 novo UID para a conta de usuário\n"
-#~ "  -U, --unlock                  destravar a conta de usuário\n"
-#~ "%s\n"
-
-#~ msgid "%s: no flags given\n"
-#~ msgstr "%s : nenhuma flag informada\n"
-
-#~| msgid ""
-#~| "Usage: vipw [options]\n"
-#~| "\n"
-#~| "Options:\n"
-#~| "  -g, --group                   edit group database\n"
-#~| "  -h, --help                    display this help message and exit\n"
-#~| "  -p, --passwd                  edit passwd database\n"
-#~| "  -q, --quiet                   quiet mode\n"
-#~| "  -s, --shadow                  edit shadow or gshadow database\n"
-#~| "\n"
-#~ msgid ""
-#~ "Usage: vipw [options]\n"
-#~ "\n"
-#~ "Options:\n"
-#~ "  -g, --group                   edit group database\n"
-#~ "  -h, --help                    display this help message and exit\n"
-#~ "  -p, --passwd                  edit passwd database\n"
-#~ "  -q, --quiet                   quiet mode\n"
-#~ "  -s, --shadow                  edit shadow or gshadow database\n"
-#~ "  -u, --user                    which user's tcb shadow file to edit\n"
-#~ "\n"
-#~ msgstr ""
-#~ "Uso: vipw [opções]\n"
-#~ "\n"
-#~ "Opções:\n"
-#~ "  -g, --group                   editar base de dados de grupo\n"
-#~ "  -h, --help                    exibir esta mensagem de ajuda e "
-#~ "finalizar\n"
-#~ "  -p, --passwd                  editar base de dados de senhas\n"
-#~ "  -q, --quiet                   modo quieto\n"
-#~ "  -s, --shadow                  editar base de dados shadow ou gshadow\n"
-#~ "\n"
-
-#~| msgid "Usage: %s [input]\n"
-#~ msgid ""
-#~ "Usage: useradd [options] LOGIN\n"
-#~ "\n"
-#~ "Options:\n"
-#~ msgstr "Uso : %s [entrada]\n"
-
-#~ msgid "%s: can't create %s\n"
-#~ msgstr "%s : não foi possível criar %s\n"
-
-#~ msgid "%s: can't chown %s\n"
-#~ msgstr "%s : não foi possível executar chown %s\n"
-
-#~| msgid ""
-#~| "Usage: faillog [options]\n"
-#~| "\n"
-#~| "Options:\n"
-#~| "  -a, --all                     display faillog records for all users\n"
-#~| "  -h, --help                    display this help message and exit\n"
-#~| "  -l, --lock-time SEC           after failed login lock accout to SEC "
-#~| "seconds\n"
-#~| "  -m, --maximum MAX             set maximum failed login counters to "
-#~| "MAX\n"
-#~| "  -r, --reset                   reset the counters of login failures\n"
-#~| "  -t, --time DAYS               display faillog records more recent than "
-#~| "DAYS\n"
-#~| "  -u, --user LOGIN              display faillog record or maintains "
-#~| "failure\n"
-#~| "                                counters and limits (if used with -r, -m "
-#~| "or -l\n"
-#~| "                                options) only for user with LOGIN\n"
-#~| "\n"
-#~ msgid ""
-#~ "Usage: faillog [options]\n"
-#~ "\n"
-#~ "Options:\n"
-#~ "  -a, --all                     display faillog records for all users\n"
-#~ "  -h, --help                    display this help message and exit\n"
-#~ "  -l, --lock-time SEC           after failed login lock account to SEC "
-#~ "seconds\n"
-#~ "  -m, --maximum MAX             set maximum failed login counters to MAX\n"
-#~ "  -r, --reset                   reset the counters of login failures\n"
-#~ "  -t, --time DAYS               display faillog records more recent than "
-#~ "DAYS\n"
-#~ "  -u, --user LOGIN              display faillog record or maintains "
-#~ "failure\n"
-#~ "                                counters and limits (if used with -r, -m "
-#~ "or -l\n"
-#~ "                                options) only for user with LOGIN\n"
-#~ "\n"
-#~ msgstr ""
-#~ "Uso: faillog [opções]\n"
-#~ "\n"
-#~ "Opções:\n"
-#~ "  -a, --all             exibir registros faillog para todos os usuários\n"
-#~ "  -h, --help            exibiri esta mensagem de ajuda e finalizar\n"
-#~ "  -l, --lock-time SEG   após falha de login travar conta por SEG "
-#~ "segundos\n"
-#~ "  -m, --maximum MAX     define contadores de logins falhos para MAX\n"
-#~ "  -r, --reset           zerar os contadores de falhas de login\n"
-#~ "  -t, --time DIAS       exibir registros faillog mais recentes que DIAS\n"
-#~ "  -u, --user LOGIN      exibir registros faillog ou manter somente\n"
-#~ "                        contadores de falhas e limites (caso usado com\n"
-#~ "                        as opções -r, -m ou -l) para usuário com LOGIN\n"
-#~ "\n"
-
-#, fuzzy
-#~ msgid ""
-#~ "Usage: groupadd [options] GROUP\n"
-#~ "\n"
-#~ "Options:\n"
-#~ "  -f, --force                   force exit with success status if the\n"
-#~ "                                specified group already exists\n"
-#~ "  -g, --gid GID                 use GID for the new group\n"
-#~ "  -h, --help                    display this help message and exit\n"
-#~ "  -K, --key KEY=VALUE           overrides /etc/login.defs defaults\n"
-#~ "  -o, --non-unique              allow create group with duplicate\n"
-#~ "                                (non-unique) GID\n"
-#~ "  -p, --password PASSWORD       use encrypted password for the new group\n"
-#~ "  -r, --system                  create a system account\n"
-#~ "\n"
-#~ msgstr ""
-#~ "Uso: groupadd [opções] grupo\n"
-#~ "\n"
-#~ "Opções:\n"
-#~ "  -f, --force                   forçar sair com estado de sucesso caso\n"
-#~ "                                grupo especificado já exista\n"
-#~ "  -g, --gid GID                 utilizar GID para o novo grupo\n"
-#~ "  -h, --help                    exibir esta mensagem de ajuda e "
-#~ "finalizar\n"
-#~ "  -K, --key CHAVE=VALOR         sobrepõe os padrões em /etc/login.defs\n"
-#~ "  -o, --non-unique              permiti criar grupo com GID duplicado\n"
-#~ "                                (não-único)\n"
-#~ "\n"
-
-#, fuzzy
-#~ msgid ""
-#~ "Usage: groupmod [options] GROUP\n"
-#~ "\n"
-#~ "Options:\n"
-#~ "  -g, --gid GID                 force use new GID by GROUP\n"
-#~ "  -h, --help                    display this help message and exit\n"
-#~ "  -n, --new-name NEW_GROUP      force use NEW_GROUP name by GROUP\n"
-#~ "  -o, --non-unique              allow using duplicate (non-unique) GID by "
-#~ "GROUP\n"
-#~ "  -p, --password PASSWORD       use encrypted password for the new "
-#~ "password\n"
-#~ "\n"
-#~ msgstr ""
-#~ "Uso: groupadd [opções] grupo\n"
-#~ "\n"
-#~ "Opções:\n"
-#~ "  -f, --force                   forçar sair com estado de sucesso caso\n"
-#~ "                                grupo especificado já exista\n"
-#~ "  -g, --gid GID                 utilizar GID para o novo grupo\n"
-#~ "  -h, --help                    exibir esta mensagem de ajuda e "
-#~ "finalizar\n"
-#~ "  -K, --key CHAVE=VALOR         sobrepõe os padrões em /etc/login.defs\n"
-#~ "  -o, --non-unique              permiti criar grupo com GID duplicado\n"
-#~ "                                (não-único)\n"
-#~ "\n"
-
-#, fuzzy
-#~ msgid ""
-#~ "Usage: useradd [options] LOGIN\n"
-#~ "\n"
-#~ "Options:\n"
-#~ "  -b, --base-dir BASE_DIR       base directory for the new user account\n"
-#~ "                                home directory\n"
-#~ "  -c, --comment COMMENT         set the GECOS field for the new user "
-#~ "account\n"
-#~ "  -d, --home-dir HOME_DIR       home directory for the new user account\n"
-#~ "  -D, --defaults                print or save modified default useradd\n"
-#~ "                                configuration\n"
-#~ "  -e, --expiredate EXPIRE_DATE  set account expiration date to "
-#~ "EXPIRE_DATE\n"
-#~ "  -f, --inactive INACTIVE       set password inactive after expiration\n"
-#~ "                                to INACTIVE\n"
-#~ "  -g, --gid GROUP               force use GROUP for the new user account\n"
-#~ "  -G, --groups GROUPS           list of supplementary groups for the new\n"
-#~ "                                user account\n"
-#~ "  -h, --help                    display this help message and exit\n"
-#~ "  -k, --skel SKEL_DIR           specify an alternative skel directory\n"
-#~ "  -K, --key KEY=VALUE           overrides /etc/login.defs defaults\n"
-#~ "  -l, --no-log-init             do not add the user to the lastlog and\n"
-#~ "                                faillog databases\n"
-#~ "  -m, --create-home             create home directory for the new user\n"
-#~ "                                account\n"
-#~ "  -M, --no-create-home          do not create user's home directory\n"
-#~ "                                (overrides /etc/login.defs)\n"
-#~ "  -N, --no-user-group           do not create a group with the same name "
-#~ "as\n"
-#~ "                                the user\n"
-#~ "  -o, --non-unique              allow create user with duplicate\n"
-#~ "                                (non-unique) UID\n"
-#~ "  -p, --password PASSWORD       use encrypted password for the new user\n"
-#~ "                                account\n"
-#~ "  -r, --system                  create a system account\n"
-#~ "  -s, --shell SHELL             the login shell for the new user account\n"
-#~ "  -u, --uid UID                 force use the UID for the new user "
-#~ "account\n"
-#~ "  -U, --user-group              create a group with the same name as the "
-#~ "user\n"
-#~ "%s\n"
-#~ msgstr ""
-#~ "Uso: useradd [opções] LOGIN\n"
-#~ "\n"
-#~ "Opções:\n"
-#~ "  -b, --base-dir DIR_BASE       diretório base para o diretório pessoal\n"
-#~ "                                da nova conta de usuário\n"
-#~ "  -c, --comment COMENTÁRIO      define o campo GECOS para a nova conta "
-#~ "de\n"
-#~ "                                usuário\n"
-#~ "  -d, --home-dir DIR_PESSOAL    diretório pessoal para a nova conta de\n"
-#~ "                                usuário\n"
-#~ "  -D, --defaults                imprime ou salva configuração padrão do\n"
-#~ "                                useradd modificada\n"
-#~ "  -e, --expiredate DATA_EXPIRA  define data de expiração de conta para\n"
-#~ "                                DATA_EXPIRA\n"
-#~ "  -f, --inactive INATIVO        define inatividade de senha após "
-#~ "expiração\n"
-#~ "                                para INATIVO\n"
-#~ "  -g, --gid GRUPO               força utilização de GRUPO para nova "
-#~ "conta\n"
-#~ "                                de usuário\n"
-#~ "  -G, --groups GRUPOS           lista de grupos suplementares para a "
-#~ "nova\n"
-#~ "                                conta de usuário\n"
-#~ "  -h, --help                    exibe esta mensagem de ajuda e finaliza\n"
-#~ "  -k, --skel DIR_SKEL           especifica um diretório skel alternativo\n"
-#~ "  -K, --key CHAVE=VALOR         sobrepões os padrões do /etc/login.defs\n"
-#~ "  -m, --create-home             cria diretório pessoal para a nova conta "
-#~ "de\n"
-#~ "                                usuário\n"
-#~ "  -o, --non-unique              permite cirar usuário com UID duplicado\n"
-#~ "                                (não-único)\n"
-#~ "  -p, --password SENHA          utiliza senha encriptada para a nova "
-#~ "conta\n"
-#~ "                                de usuário\n"
-#~ "  -s, --shell SHELL             o shell de login para a nova conta\n"
-#~ "                                de usuário\n"
-#~ "  -u, --uid UID                 força o uso de UID para a nova conta\n"
-#~ "                                de usuário\n"
-#~ "\n"
-
-#~ msgid ""
-#~ "Usage: %s [options] [input]\n"
-#~ "\n"
-#~ "  -c, --crypt-method            the crypt method (one of %s)\n"
-#~ "  -r, --system                  create system accounts\n"
-#~ "%s\n"
-#~ msgstr ""
-#~ "Use: %s [opções] [input]\n"
-#~ "\n"
-#~ "  -c, --crypt-method            metodo de criptacao (um de %s)\n"
-#~ "  -r, --system                  criar sistema de contas\n"
-#~ "%s\n"
-
-#~ msgid "Password set to expire."
-#~ msgstr "Senha configurada para expirar."
-
-#~ msgid "%s: can't lock password file\n"
-#~ msgstr "%s : não foi possível obter lock em arquivo de senhas\n"
-
-#~ msgid "%s: can't open password file\n"
-#~ msgstr "%s : não foi possível abrir o arquivo de senhas\n"
-
-#~ msgid "%s: can't lock shadow password file\n"
-#~ msgstr "%s : não foi possível obter lock em arquivos de senhas shadow\n"
-
-#~ msgid "%s: can't open shadow password file\n"
-#~ msgstr "%s : não foi possível abrir arquivo de senhas shadow\n"
-
-#~ msgid "%s: can't rewrite shadow password file\n"
-#~ msgstr "%s : não foi possível reescrever arquivo de senhas shadow\n"
-
-#~ msgid "%s: can't rewrite password file\n"
-#~ msgstr "%s : não foi possível reescrever arquivo de senhas\n"
-
-#~ msgid "%s: can't update shadow password file\n"
-#~ msgstr "%s : não foi possível atualizar arquivos de senhas shadow\n"
-
-#~ msgid "\tFull Name: %s\n"
-#~ msgstr "\tNome Completo : %s\n"
-
-#~ msgid "\tRoom Number: %s\n"
-#~ msgstr "\tNúmero da Sala: %s\n"
-
-#~ msgid "\tWork Phone: %s\n"
-#~ msgstr "\tFone de Trabalho: %s\n"
-
-#~ msgid "\tHome Phone: %s\n"
-#~ msgstr "\tFone Doméstico: %s\n"
-
-#~ msgid "Cannot lock the password file; try again later.\n"
-#~ msgstr ""
-#~ "Não foi possível fazer local em arquivo de senhas; tente novamente mais "
-#~ "tarde.\n"
-
-#~ msgid "Cannot open the password file.\n"
-#~ msgstr "Não foi possível abrir arquivo de senhas.\n"
-
-#~ msgid "Error updating the password entry.\n"
-#~ msgstr "Erro atualizando a entrada de senha.\n"
-
-#~ msgid "Cannot commit password file changes.\n"
-#~ msgstr "Não foi possível gravar as mudanças no arquivo de senhas.\n"
-
-#~ msgid "Cannot unlock the password file.\n"
-#~ msgstr "Não foi possível remover o locak do arquivo de senhas.\n"
-
-#~ msgid "%s: can't lock group file\n"
-#~ msgstr "%s : não foi possível obter lock no arquivo de grupo\n"
-
-#~ msgid "%s: can't lock gshadow file\n"
-#~ msgstr "%s : nao foi possível obter lock no arquivo gshadow\n"
-
-#~ msgid "%s: can't open shadow file\n"
-#~ msgstr "%s : não foi possível abrir arquivo shadow\n"
-
-#, fuzzy
-#~ msgid "%s: error updating gshadow file\n"
-#~ msgstr "%s : erro atualizando arquivo shadow\n"
-
-#, fuzzy
-#~ msgid "%s: error updating group file\n"
-#~ msgstr "%s : erro atualizando entrada de grupo\n"
-
-#~ msgid "%s: line %d: unknown group %s\n"
-#~ msgstr "%s : linha %d : grupo %s desconhecido\n"
-
-#, fuzzy
-#~ msgid "%s: line %d: cannot update group entry\n"
-#~ msgstr "%s : linha %d : não foi possível atualizar entrada\n"
-
-#~ msgid "%s: can't lock shadow file\n"
-#~ msgstr "%s : nao foi possível obter lock em arquivo shadow\n"
-
-#~ msgid "%s: error updating shadow file\n"
-#~ msgstr "%s : erro atualizando arquivo shadow\n"
-
-#~ msgid "%s: error updating password file\n"
-#~ msgstr "%s : erro atualizando arquivo de senhas\n"
-
-#~ msgid "%s: line %d: unknown user %s\n"
-#~ msgstr "%s : linha %d : usuário %s desconhecido\n"
-
-#~ msgid "%s: line %d: cannot update password entry\n"
-#~ msgstr "%s : linha %d : não foi possível atualizar entrada de senha\n"
-
-#~ msgid "%s: unknown user\n"
-#~ msgstr "%s : usuário desconhecido\n"
-
-#~ msgid "Unknown User: %s\n"
-#~ msgstr "Usuário Desconhecido : %s\n"
-
-#~ msgid "Usage: %s [-r|-R] group\n"
-#~ msgstr "Uso : %s [-r|-R] grupo\n"
-
-#~ msgid "       %s [-a user] group\n"
-#~ msgstr "      %s [-a usuário] grupo\n"
-
-#~ msgid "       %s [-d user] group\n"
-#~ msgstr "      %s [-d usuário] grupo\n"
-
-#~ msgid "       %s [-A user,...] [-M user,...] group\n"
-#~ msgstr "      %s [-A usuário,...] [-M usuário,...] grupo\n"
-
-#~ msgid "       %s [-M user,...] group\n"
-#~ msgstr "      %s [-M usuário,...] grupo\n"
-
-#~ msgid "%s: can't get lock\n"
-#~ msgstr "%s : não foi possível obter lock\n"
-
-#~ msgid "%s: can't get shadow lock\n"
-#~ msgstr "%s : nõ foi possível obter lock shadow\n"
-
-#~ msgid "%s: can't re-write shadow file\n"
-#~ msgstr "%s : não foi possível regravar arquivo shadow\n"
-
-#~ msgid "%s: can't unlock file\n"
-#~ msgstr "%s : não foi possível remover o lock do arquivo\n"
-
-#~ msgid "%s: can't update entry\n"
-#~ msgstr "%s : não foi possível atualizar entrada\n"
-
-#~ msgid "%s: can't update shadow entry\n"
-#~ msgstr "%s : não foi possível atualizar entrada shadow\n"
-
-#~ msgid "unknown group: %s\n"
-#~ msgstr "grupo desconhecido : %s\n"
-
-#, fuzzy
-#~ msgid "%s: can't close shadow file\n"
-#~ msgstr "%s : não foi possível abrir arquivo shadow\n"
-
-#~ msgid "Who are you?\n"
-#~ msgstr "Quem é você ?\n"
-
-#~ msgid "%s: unknown member %s\n"
-#~ msgstr "%s : membro %s desconhecido\n"
-
-#~ msgid "%s: error adding new group entry\n"
-#~ msgstr "%s : erro adicionando nova entrada de grupo\n"
-
-#~ msgid "%s: cannot rewrite group file\n"
-#~ msgstr "%s : não foi possível regravar arquivo de grupo\n"
-
-#~ msgid "%s: cannot rewrite shadow group file\n"
-#~ msgstr "%s : não foi possível regravar arquivo de grupo shadow\n"
-
-#~ msgid "%s: unable to lock group file\n"
-#~ msgstr "%s : não foi possível obter lock em arquivo de grupo\n"
-
-#~ msgid "%s: unable to open group file\n"
-#~ msgstr "%s : não foi possível abrir arquivo de grupo\n"
-
-#~ msgid "%s: unable to lock shadow group file\n"
-#~ msgstr "%s : não foi possível obter lock em arquivo de grupo shadow\n"
-
-#~ msgid "%s: unable to open shadow group file\n"
-#~ msgstr "%s : não foi possível abrir arquivo de grupo shadow\n"
-
-#~ msgid "%s: GID %u is not unique\n"
-#~ msgstr "%s : GID %u não é único\n"
-
-#~ msgid "%s: error removing group entry\n"
-#~ msgstr "%s : erro removendo entrada de grupo\n"
-
-#~ msgid "%s: error removing shadow group entry\n"
-#~ msgstr "%s : erro removendo entrada de grupo shadow\n"
-
-#~ msgid "%s: cannot remove user's primary group.\n"
-#~ msgstr "%s : não foi possível remover grupo primário do usuário.\n"
-
-#~ msgid "Member to remove could not be found\n"
-#~ msgstr "Não foi possivel encontrar membro para remover\n"
-
-#~ msgid ""
-#~ "Usage: groupmems -a username | -d username | -D | -l [-g groupname]\n"
-#~ msgstr ""
-#~ "Uso :  membrosdogrupo -a nomedousuario | -d nomedousuario | -D | -l [-g "
-#~ "nomedogrupo]\n"
-
-#~ msgid "Only root can add members to different groups\n"
-#~ msgstr "Somente o root pode adicionar membros para diferentes grupos\n"
-
-#~ msgid "Group access is required\n"
-#~ msgstr "Acesso ao grupo é necessário\n"
-
-#~ msgid "Not primary owner of current group\n"
-#~ msgstr "proprietario do grupo atual\n"
-
-#, fuzzy
-#~ msgid "PAM authentication failed for\n"
-#~ msgstr "%s : autenticação PAM falhou\n"
-
-#, fuzzy
-#~ msgid "Unable to lock group file\n"
-#~ msgstr "%s : não foi possível obter lock em arquivo de grupo\n"
-
-#, fuzzy
-#~ msgid "Cannot close group file\n"
-#~ msgstr "%s : não foi possível abrir arquivo de grupo\n"
-
-#~ msgid "%s: %s not found in /etc/group\n"
-#~ msgstr "%s : %s não encontrado em /etc/group\n"
-
-#~ msgid "%s: %u is not a unique GID\n"
-#~ msgstr "%s : %u não é um GID único\n"
-
-#~ msgid "%s: %s is not a unique name\n"
-#~ msgstr "%s : %s não é um nome único\n"
-
-#, fuzzy
-#~ msgid "%s: cannot rewrite passwd file\n"
-#~ msgstr "%s : não foi possível reescrever arquivo de senhas\n"
-
-#~ msgid "%s: unable to lock password file\n"
-#~ msgstr "%s : não foi possível obter lock em arquivo de senhas\n"
-
-#~ msgid "%s: unable to open password file\n"
-#~ msgstr "%s : não foi possível abrir arquivo de senhas\n"
-
-#~ msgid ""
-#~ "%s: cannot change the primary group of user '%s' from %u to %u, since it "
-#~ "is not in the passwd file.\n"
-#~ msgstr ""
-#~ "%s: não foi possivel mudar o grupo primário do usuario '%s' de %u para "
-#~ "%u, uma vez que  não se encontra no arquivo passwd.\n"
-
-#~ msgid "%s: can't update shadow entry for %s\n"
-#~ msgstr "%s : não foi possível atualizar entrada shadow para %s\n"
-
-#~ msgid "%s: can't update entry for group %s\n"
-#~ msgstr "%s : não foi possível atualizar entrada para grupo %s\n"
-
-#~ msgid "%s: can't lock shadow group file\n"
-#~ msgstr "%s : não foi possível obter lock em arquivo de grupo shadow\n"
-
-#~ msgid "%s: can't open shadow group file\n"
-#~ msgstr "%s : não foi possível abrir arquivo de grupo shadow\n"
-
-#~ msgid "%s: can't remove shadow group %s\n"
-#~ msgstr "%s : não foi possível remover grupo shadow %s\n"
-
-#~ msgid "%s: can't update shadow group file\n"
-#~ msgstr "%s : não foi possível atualizar arquivo de grupo shadow\n"
-
-#~ msgid "%s: can't delete shadow group file\n"
-#~ msgstr "%s : não foi possível remover arquivo de grupo shadow\n"
-
-#~ msgid "unknown UID: %u\n"
-#~ msgstr "GID desconhecido : %u\n"
-
-#~ msgid "unknown GID: %lu\n"
-#~ msgstr "GID desconhecido : %lu\n"
-
-#, fuzzy
-#~ msgid "%s: group ID `%s' is not valid\n"
-#~ msgstr "%s : grupo %s não existe\n"
-
-#~ msgid ""
-#~ "%s: group %s created, failure during the creation of the corresponding "
-#~ "gshadow group\n"
-#~ msgstr ""
-#~ "%s: grupo %s criado, falha durante a criação do grupo correspondente ao "
-#~ "gshadow\n"
-
-#, fuzzy
-#~ msgid "%s: user ID `%s' is not valid\n"
-#~ msgstr "%s : usuário %s não existe\n"
-
-#, fuzzy
-#~ msgid "%s: invalid user name `%s'\n"
-#~ msgstr "%s : nome de usuário '%s' inválido\n"
-
-#~ msgid "%s: can't lock /etc/passwd.\n"
-#~ msgstr "%s : não foi possível obter de /etc/passwd.\n"
-
-#, fuzzy
-#~ msgid "%s: can't lock /etc/shadow.\n"
-#~ msgstr "%s : não foi possível obter de /etc/passwd.\n"
-
-#, fuzzy
-#~ msgid "%s: can't lock /etc/group.\n"
-#~ msgstr "%s : não foi possível obter de /etc/passwd.\n"
-
-#, fuzzy
-#~ msgid "%s: can't lock /etc/gshadow.\n"
-#~ msgstr "%s : não foi possível obter de /etc/passwd.\n"
-
-#~ msgid "%s: can't open files\n"
-#~ msgstr "%s : não foi possível abrir arquivos\n"
-
-#~ msgid "%s: can't update passwd entry for %s\n"
-#~ msgstr "%s : não foi possível atualizar entrada passwd para %s\n"
-
-#~ msgid "%s: can't lock passwd file\n"
-#~ msgstr "%s : não foi possível obter lock em arquivo passwd\n"
-
-#~ msgid "%s: can't open passwd file\n"
-#~ msgstr "%s : não foi possível abrir arquivo passwd.\n"
-
-#~ msgid "%s: can't remove shadow entry for %s\n"
-#~ msgstr "%s : não foi possível remover entrada shadow para %s\n"
-
-#~ msgid "%s: can't update passwd file\n"
-#~ msgstr "%s : não foi possível atualizar arquivo passwd\n"
-
-#~ msgid "%s: can't update entry for user %s\n"
-#~ msgstr "%s : não foi possível atualizar entrada para usuário %s\n"
-
-#~ msgid "%s: can't delete shadow password file\n"
-#~ msgstr "%s : não foi possível remover arquivo de senhas shadow\n"
-
-#~ msgid "%s: unknown GID %s\n"
-#~ msgstr "%s : GID %s desconhecido\n"
-
-#~ msgid "%s: unknown group %s\n"
-#~ msgstr "%s : grupo %s desconhecido\n"
-
-#, fuzzy
-#~ msgid "%s: Out of memory. Cannot update the shadow group database.\n"
-#~ msgstr "%s : sem memória em update_gshadow\n"
-
-#~ msgid "%s: cannot rewrite shadow password file\n"
-#~ msgstr "%s : não foi possível reescrever arquivo de senhas shadow\n"
-
-#~ msgid "%s: cannot lock shadow password file\n"
-#~ msgstr "%s : não foi possível obter lock em arquivo de senhas shadow\n"
-
-#~ msgid "%s: cannot open shadow password file\n"
-#~ msgstr "%s : não foi possível abrir arquivo de senhas shadow\n"
-
-#~ msgid "%s: error locking group file\n"
-#~ msgstr "%s : erro obtendo lock em arquivo de grupo\n"
-
-#~ msgid "%s: error opening group file\n"
-#~ msgstr "%s : erro abrindo arquivo de grupo\n"
-
-#~ msgid "%s: error locking shadow group file\n"
-#~ msgstr "%s : erro obtendo lock em arquivo de grupo shadow\n"
-
-#~ msgid "%s: error opening shadow group file\n"
-#~ msgstr "%s : erro abrindo arquivo de grupo shadow\n"
-
-#~ msgid "%s: error adding new password entry\n"
-#~ msgstr "%s : erro adicionando nova entrada de senha\n"
-
-#~ msgid "%s: error adding new shadow password entry\n"
-#~ msgstr "%s : erro adicionando nova entrada de senha shadow\n"
-
-#~ msgid "%s: warning: CREATE_HOME not supported, please use -m instead.\n"
-#~ msgstr "%s : aviso CREATE_HOME não é suportado, por favor, utilize -m.\n"
-
-#~ msgid "%s: error updating group entry\n"
-#~ msgstr "%s : erro atualizando entrada de grupo\n"
-
-#, fuzzy
-#~ msgid "%s: error updating shadow group entry\n"
-#~ msgstr "%s : erro atualizando entrada de grupo\n"
-
-#~ msgid "%s: cannot open group file\n"
-#~ msgstr "%s : não foi possível abrir arquivo de grupo\n"
-
-#~ msgid "%s: cannot open shadow group file\n"
-#~ msgstr "%s : não foi possível abrir arquivo de grupo shadow\n"
-
-#~ msgid "%s: error deleting password entry\n"
-#~ msgstr "%s : erro removendo entrada de senha\n"
-
-#~ msgid "%s: error deleting shadow password entry\n"
-#~ msgstr "%s : erro removendo entrada de senha shadow\n"
-
-#, fuzzy
-#~ msgid "%s: error adding new shadow group entry\n"
-#~ msgstr "%s : erro adicionando nova entrada de grupo\n"
-
-#~ msgid "%s: uid %lu is not unique\n"
-#~ msgstr "%s : o uid %lu não é único\n"
-
-#~ msgid "%s: error changing password entry\n"
-#~ msgstr "%s : erro modificando entrada de senha\n"
-
-#~ msgid "%s: error removing password entry\n"
-#~ msgstr "%s : erro removendo entrada de senha\n"
-
-#~ msgid "%s: error removing shadow password entry\n"
-#~ msgstr "%s erro removendo entrada de senha shadow\n"
-
-#~ msgid "%s: can't get unique GID\n"
-#~ msgstr "%s : não foi possível obter GID único\n"
-
-#, fuzzy
-#~ msgid " on '%.100s' from '%.200s'"
-#~ msgstr " em `%.100s' de `%.200s'"
-
-#, fuzzy
-#~ msgid " on '%.100s'"
-#~ msgstr " em `%.100s'"
-
-#~ msgid "%s: line %d: can't create UID\n"
-#~ msgstr "%s : linha %d : não foi possível criar UID\n"
-
-#~ msgid "%s: name %s is not unique\n"
-#~ msgstr "%s : o nome %s não é único\n"
-
-#~ msgid ""
-#~ "Usage: chgpasswd [options]\n"
-#~ "\n"
-#~ "Options:\n"
-#~ "  -e, --encrypted\tsupplied passwords are encrypted\n"
-#~ "  -h, --help\t\tdisplay this help message and exit\n"
-#~ "  -m, --md5\t\tuse MD5 encryption instead DES when the supplied\n"
-#~ "\t\t\tpasswords are not encrypted\n"
-#~ "\n"
-#~ msgstr ""
-#~ "Uso: chgpasswd [opções]\n"
-#~ "\n"
-#~ "Opções:\n"
-#~ "  -e, --encrypted\tsenhas fornecidas estão encriptadas\n"
-#~ "  -h, --help\t\texibir esta mensagem de ajuda e finalizar\n"
-#~ "  -m, --md5\t\tutilizar encriptação MD5 ao invés de DES quando as\n"
-#~ "\t\t\tsenhas fornecidas não estiverem encriptadas\n"
-#~ "\n"
-
-#, fuzzy
-#~ msgid "No password.\n"
-#~ msgstr "Sem arquivo de senhas\n"
-
-#~ msgid "Sorry.\n"
-#~ msgstr "Desculpe.\n"
-
-#~ msgid "Sorry, the password for %s cannot be changed yet.\n"
-#~ msgstr "Desculpe, a senha para %s ainda não pode ser modificada.\n"
-
-#~ msgid "Sorry."
-#~ msgstr "Desculpe."
+#~ msgstr "%s: %s retornou com status %d\n"
