@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: shadow 4.21.0-rc1\n"
 "Report-Msgid-Bugs-To: pkg-shadow-devel@lists.alioth.debian.org\n"
 "POT-Creation-Date: 2026-11-30 21:49+0100\n"
-"PO-Revision-Date: 2026-12-13 21:01-0300\n"
+"PO-Revision-Date: 2026-12-14 14:12-0300\n"
 "Last-Translator: Rafael Fontenelle <rafaelff@gnome.org>\n"
 "Language-Team: Brazilian Portuguese <ldpbr-translation@lists.sourceforge.net>\n"
 "Language: pt_BR\n"
@@ -2945,27 +2945,27 @@ msgstr "%s: não foi possível zerar o contexto de criação de arquivo do SELin
 #: src/useradd.c:2334
 #, c-format
 msgid "%s: cannot set SELinux context for mailbox file %s\n"
-msgstr "%s: não foi possível definir o contexto SELinux para arquivo de caixa postal %s\n"
+msgstr "%s: não foi possível definir o contexto SELinux para arquivo mailbox %s\n"
 
 #: src/useradd.c:2345
 msgid "Creating mailbox file"
-msgstr "Criando arquivo de caixa postal"
+msgstr "Criando arquivo mailbox"
 
 #: src/useradd.c:2351
 msgid "Group 'mail' not found. Creating the user mailbox file with 0600 mode.\n"
-msgstr "Grupo 'mail' não encontrado. Criando o arquivo de caixa postal do usuário no modo 0600.\n"
+msgstr "Grupo 'mail' não encontrado. Criando o arquivo mailbox do usuário no modo 0600.\n"
 
 #: src/useradd.c:2363
 msgid "Setting mailbox file permissions"
-msgstr "Configurando permissões do arquivo de caixa postal"
+msgstr "Configurando permissões do arquivo mailbox"
 
 #: src/useradd.c:2367
 msgid "Synchronize mailbox file"
-msgstr "Sincronizar arquivo de caixa postal"
+msgstr "Sincronizar arquivo mailbox"
 
 #: src/useradd.c:2370
 msgid "Closing mailbox file"
-msgstr "Fechando arquivo de caixa postal"
+msgstr "Fechando arquivo mailbox"
 
 #: src/useradd.c:2391
 #, c-format
@@ -3376,11 +3376,11 @@ msgstr "%s: aviso: %s não é propriedade de %s\n"
 
 #: src/usermod.c:2042
 msgid "failed to change mailbox owner"
-msgstr "falha ao alterar o proprietário da caixa postal"
+msgstr "falha ao alterar o proprietário do mailbox"
 
 #: src/usermod.c:2066
 msgid "failed to rename mailbox"
-msgstr "falha ao renomear a caixa postal"
+msgstr "falha ao renomear o mailbox"
 
 #: src/usermod.c:2157
 #, c-format
