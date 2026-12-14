@@ -351,7 +351,6 @@ int main (int argc, char **argv)
 	char buf[BUFSIZ];
 	char *name;
 	char *newpwd;
-	const char *salt;
 
 #ifdef USE_PAM
 	bool use_pam = true;
@@ -380,7 +379,6 @@ int main (int argc, char **argv)
 
 	process_root_flag(argc, argv, long_options);
 	prefix = process_prefix_flag(argc, argv, long_options);
-	salt = get_salt();
 
 #ifdef USE_PAM
 	if (eflg || cflg || prefix[0]) {
@@ -474,7 +472,9 @@ int main (int argc, char **argv)
 		struct spwd newsp;
 		const struct passwd *pw;
 		struct passwd newpw;
+		const char *salt;
 
+		salt = get_salt();
 		if (salt) {
 			cp = pw_encrypt (newpwd, salt);
 			if (NULL == cp) {
