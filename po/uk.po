@@ -2028,7 +2028,7 @@ msgstr "%s: діапазон uid [%lu-%lu) -> [%lu-%lu) заборонено\n"
 #: src/newuidmap.c:70
 #, c-format
 msgid "usage: %s <pid> <uid> <loweruid> <count> [ <uid> <loweruid> <count> ] ... \n"
-msgstr "користуванняe: %s <pid> <uid> <нижній_uid> <кількість> [ <uid> <нижній_uid> <кількість> ] ... \n"
+msgstr "користування: %s <pid> <uid> <нижній_uid> <кількість> [ <uid> <нижній_uid> <кількість> ] ... \n"
 
 #: src/newusers.c:131 src/pwck.c:141 src/usermod.c:427
 msgid "  -b, --badname                 allow bad names\n"
