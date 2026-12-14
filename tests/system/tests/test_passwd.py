@@ -157,3 +157,25 @@ def test_passwd__status_empty_password(shadow: Shadow):
     assert result.rc == 0, f"Expected rc=0, got {result.rc}"
     status = PasswdStatusEntry.FromOutput(result.stdout)
     assert status.has_no_password, f"Expected empty password in status, got {status.status}"
+
+
+@pytest.mark.topology(KnownTopology.Shadow)
+def test_passwd__status_no_shadow_file(shadow: Shadow):
+    """
+    :title: Show account status for user when shadow file doesn't exist
+    :setup:
+        1. Create a test user
+        2. Remove /etc/shadow file
+    :steps:
+        1. Run passwd -S command to check account status
+    :expectedresults:
+        1. Command succeeds and shows the user entry
+    :customerscenario: False
+    """
+    shadow.useradd("tuser")
+    shadow.fs.rm("/etc/shadow")
+
+    result = shadow.passwd("-S tuser")
+    assert result.rc == 0, f"Expected rc=0, got {result.rc}"
+    status = PasswdStatusEntry.FromOutput(result.stdout)
+    assert status.name == "tuser", f"Expected username in output: {result.stdout}"
