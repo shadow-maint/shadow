@@ -114,3 +114,24 @@ def test_passwd__status_locked_account(shadow: Shadow):
     assert result.rc == 0, f"Expected rc=0, got {result.rc}"
     status = PasswdStatusEntry.FromOutput(result.stdout)
     assert status.is_locked, f"Expected locked status, got {status.status}"
+
+
+@pytest.mark.topology(KnownTopology.Shadow)
+def test_passwd__status_valid_account(shadow: Shadow):
+    """
+    :title: Show account status for valid user
+    :setup:
+        1. Create a test user with password
+    :steps:
+        1. Run passwd -S command to check account status
+    :expectedresults:
+        1. Output shows status as 'P' (has usable password)
+    :customerscenario: False
+    """
+    shadow.useradd("tuser")
+    shadow.passwd("--stdin tuser", new_password="Secret123")
+
+    result = shadow.passwd("-S tuser")
+    assert result.rc == 0, f"Expected rc=0, got {result.rc}"
+    status = PasswdStatusEntry.FromOutput(result.stdout)
+    assert status.has_usable_password, f"Expected usable password in status, got {status.status}"
