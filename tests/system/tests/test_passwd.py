@@ -135,3 +135,25 @@ def test_passwd__status_valid_account(shadow: Shadow):
     assert result.rc == 0, f"Expected rc=0, got {result.rc}"
     status = PasswdStatusEntry.FromOutput(result.stdout)
     assert status.has_usable_password, f"Expected usable password in status, got {status.status}"
+
+
+@pytest.mark.topology(KnownTopology.Shadow)
+def test_passwd__status_empty_password(shadow: Shadow):
+    """
+    :title: Show account status for user with empty password
+    :setup:
+        1. Create a test user
+        2. Delete the password
+    :steps:
+        1. Run passwd -S command to check account status
+    :expectedresults:
+        1. Output shows status as 'NP' (has no password)
+    :customerscenario: False
+    """
+    shadow.useradd("tuser")
+    shadow.passwd("-d tuser")
+
+    result = shadow.passwd("-S tuser")
+    assert result.rc == 0, f"Expected rc=0, got {result.rc}"
+    status = PasswdStatusEntry.FromOutput(result.stdout)
+    assert status.has_no_password, f"Expected empty password in status, got {status.status}"
