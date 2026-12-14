@@ -9,6 +9,7 @@ import pytest
 from framework.misc import days_since_epoch
 from framework.roles.shadow import Shadow
 from framework.topology import KnownTopology
+from framework.utils.tools import PasswdStatusEntry
 
 
 @pytest.mark.topology(KnownTopology.Shadow)
@@ -90,3 +91,26 @@ def test_passwd__lock_password(shadow: Shadow):
     assert shadow_entry.name == "tuser", "Incorrect username"
     assert shadow_entry.password is not None, "Password should not be None"
     shadow.tools.password.assert_locked(shadow_entry.password)
+
+
+@pytest.mark.topology(KnownTopology.Shadow)
+def test_passwd__status_locked_account(shadow: Shadow):
+    """
+    :title: Show account status for locked user
+    :setup:
+        1. Create a test user with password
+        2. Lock the user account
+    :steps:
+        1. Run passwd -S command to check status
+    :expectedresults:
+        1. Output shows status as 'L' (has locked password)
+    :customerscenario: False
+    """
+    shadow.useradd("tuser")
+    shadow.passwd("--stdin tuser", new_password="Secret123")
+    shadow.passwd("-l tuser")
+
+    result = shadow.passwd("-S tuser")
+    assert result.rc == 0, f"Expected rc=0, got {result.rc}"
+    status = PasswdStatusEntry.FromOutput(result.stdout)
+    assert status.is_locked, f"Expected locked status, got {status.status}"
