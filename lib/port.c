@@ -127,20 +127,15 @@ static struct port *getportent (void)
 	 *      - parse off a list of days and times
 	 */
 
-again:
-
-	/*
-	 * Get the next line and remove optional trailing '\n'.
-	 * Lines which begin with '#' are all ignored.
-	 */
-
-	if (fgets (buf, sizeof buf, ports) == 0) {
+next:
+	if (fgets(buf, sizeof(buf), ports) == NULL) {
 		errno = saveerr;
-		return 0;
+		return NULL;
 	}
-	if ('#' == buf[0]) {
-		goto again;
-	}
+	if ('#' == buf[0])
+		goto next;
+
+	stpcpy(strchrnul(buf, '\n'), "");
 
 	/*
 	 * Get the name of the TTY device.  It is the first colon
@@ -149,25 +144,22 @@ again:
 	 * TTY devices.
 	 */
 
-	buf[strcspn (buf, "\n")] = 0;
+	if (strchr(buf, ':') == NULL)
+		goto next;
 
 	port.pt_names = ttys;
 	for (cp = buf, j = 0; j < PORT_TTY; j++) {
 		port.pt_names[j] = cp;
 		cp = strpbrk(cp, ":,");
-		if (cp == NULL)
-			goto again;	/* line format error */
-
-		if (':' == *cp) {	/* end of tty name list */
+		if (':' == *cp)		/* end of tty name list */
 			break;
-		}
-
-		if (',' == *cp) {	/* end of current tty name */
-			*cp++ = '\0';
-		}
+		if (',' == *cp)		/* end of current tty name */
+			stpcpy(cp++, "");
 	}
-	*cp = '\0';
-	cp++;
+	if (':' != *cp)
+		goto next;
+
+	stpcpy(cp++, "");
 	port.pt_names[j] = NULL;
 
 	/*
@@ -176,6 +168,9 @@ again:
 	 * names.  The entry '*' is used to specify all usernames.
 	 * The last entry in the list is a NULL pointer.
 	 */
+
+	if (strchr(cp, ':') == NULL)
+		goto next;
 
 	if (':' != *cp) {
 		port.pt_users = users;
@@ -193,10 +188,8 @@ again:
 	} else {
 		port.pt_users = 0;
 	}
-
-	if (':' != *cp) {
-		goto again;
-	}
+	if (':' != *cp)
+		goto next;
 
 	*cp = '\0';
 	cp++;
@@ -293,7 +286,7 @@ again:
 		}
 
 		if (('-' != cp[i]) || (dtime > 2400) || ((dtime % 100) > 59)) {
-			goto again;
+			goto next;
 		}
 		port.pt_times[j].t_start = dtime;
 		cp = cp + i + 1;
@@ -305,7 +298,7 @@ again:
 		if (   ((',' != cp[i]) && ('\0' != cp[i]))
 		    || (dtime > 2400)
 		    || ((dtime % 100) > 59)) {
-			goto again;
+			goto next;
 		}
 
 		port.pt_times[j].t_end = dtime;
@@ -339,10 +332,8 @@ static struct port *getttyuser (const char *tty, const char *user)
 	setportent ();
 
 	while ((port = getportent ()) != NULL) {
-		if (   (0 == port->pt_names)
-		    || (0 == port->pt_users)) {
+		if (NULL == port->pt_users)
 			continue;
-		}
 
 		for (i = 0; NULL != port->pt_names[i]; i++) {
 			if (portcmp (port->pt_names[i], tty) == 0) {
@@ -356,15 +347,13 @@ static struct port *getttyuser (const char *tty, const char *user)
 
 		for (j = 0; NULL != port->pt_users[j]; j++) {
 			if (   (strcmp (user, port->pt_users[j]) == 0)
-			    || (strcmp (port->pt_users[j], "*") == 0)) {
-				break;
+			    || (strcmp (port->pt_users[j], "*") == 0))
+			{
+				goto end;
 			}
 		}
-
-		if (port->pt_users[j] != 0) {
-			break;
-		}
 	}
+end:
 	endportent ();
 	return port;
 }
