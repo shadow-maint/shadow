@@ -56,7 +56,18 @@ class Shadow(BaseLinuxRole[ShadowHost]):
         return {"name": name}
 
     def _has_non_interactive_passwd_flags(self, args_str: str) -> bool:
-        non_interactive_flags = ["--delete", "-d", "--expire", "-e", "--lock", "-l", "--unlock", "-u"]
+        non_interactive_flags = [
+            "--delete",
+            "-d",
+            "--expire",
+            "-e",
+            "--lock",
+            "-l",
+            "--unlock",
+            "-u",
+            "--status",
+            "-S",
+        ]
         return any(flag in args_str for flag in non_interactive_flags)
 
     def _passwd_as_root(self, *args, new_password: str | None = None) -> ProcessResult:
