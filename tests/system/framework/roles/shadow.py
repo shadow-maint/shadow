@@ -85,7 +85,7 @@ class Shadow(BaseLinuxRole[ShadowHost]):
             cmd = self.host.conn.run(f"passwd {args[0]}", log_level=ProcessLogLevel.Error)
         else:
             if new_password is None:
-                raise ValueError("new_password is required when using --stdin")
+                raise ValueError("new_password is required for interactive password change")
             result = self.host.conn.expect(
                 rf"""
                 set timeout {DEFAULT_INTERACTIVE_TIMEOUT}
