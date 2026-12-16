@@ -4,7 +4,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: shadow 4.8.1-1\n"
-"POT-Creation-Date: 2026-11-30 13:11+0100\n"
+"POT-Creation-Date: 2026-12-18 01:13+0100\n"
 "PO-Revision-Date: 2020-08-12 19:33+0000\n"
 "Last-Translator: Américo Monteiro <a_monteiro@gmx.com>\n"
 "Language-Team: Portuguese <>\n"
@@ -84,7 +84,7 @@ msgid "shadow-utils"
 msgstr "shadow-utils"
 
 #. (itstool) path: refmeta/refmiscinfo
-msgid "4.21.0-rc1"
+msgid "4.21.0-rc2"
 msgstr ""
 
 #. (itstool) path: refnamediv/refpurpose
@@ -95,6 +95,13 @@ msgstr "muda a informação de expiração da palavra passe do utilizador"
 #. (itstool) path: cmdsynopsis/arg
 msgid "options"
 msgstr "opções"
+
+#. (itstool) path: cmdsynopsis/arg
+#. (itstool) path: para/option
+#, fuzzy
+#| msgid "-"
+msgid "--"
+msgstr "-"
 
 #. (itstool) path: arg/replaceable
 #. (itstool) path: para/replaceable
@@ -10095,12 +10102,6 @@ msgstr ""
 "àquele que o utilizador iria esperar como se tivesse feito o login "
 "diretamente. A opção <option>-c</option> pode ser usada para tratar o "
 "próximo argumento como um comando na maioria das shells."
-
-#. (itstool) path: para/option
-#, fuzzy
-#| msgid "-"
-msgid "--"
-msgstr "-"
 
 #. (itstool) path: refsect1/para
 #, fuzzy

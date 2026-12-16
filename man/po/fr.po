@@ -21,7 +21,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: shadow-man-pages 4.0.18\n"
-"POT-Creation-Date: 2026-11-30 13:11+0100\n"
+"POT-Creation-Date: 2026-12-18 01:13+0100\n"
 "PO-Revision-Date: 2019-01-30 21:55+0100\n"
 "Last-Translator: Jean-Philippe MENGUAL <mengualjeanphi@free.fr>\n"
 "Language-Team: French <debian-l10n-french@lists.debian.org>\n"
@@ -103,7 +103,7 @@ msgid "shadow-utils"
 msgstr "shadow-utils"
 
 #. (itstool) path: refmeta/refmiscinfo
-msgid "4.21.0-rc1"
+msgid "4.21.0-rc2"
 msgstr ""
 
 #. (itstool) path: refnamediv/refpurpose
@@ -114,6 +114,13 @@ msgstr "Modifier les informations de validité d'un mot de passe"
 #. (itstool) path: cmdsynopsis/arg
 msgid "options"
 msgstr "options"
+
+#. (itstool) path: cmdsynopsis/arg
+#. (itstool) path: para/option
+#, fuzzy
+#| msgid "-"
+msgid "--"
+msgstr "-"
 
 #. (itstool) path: arg/replaceable
 #. (itstool) path: para/replaceable
@@ -10222,12 +10229,6 @@ msgstr ""
 "superutilisateur. Le paramètre optionnel <option>-</option> permet d'obtenir "
 "un environnement similaire à celui que l'utilisateur aurait obtenu lors "
 "d'une connexion directe."
-
-#. (itstool) path: para/option
-#, fuzzy
-#| msgid "-"
-msgid "--"
-msgstr "-"
 
 #. (itstool) path: refsect1/para
 msgid ""

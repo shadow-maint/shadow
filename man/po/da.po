@@ -20,7 +20,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: shadow-man\n"
-"POT-Creation-Date: 2026-11-30 13:11+0100\n"
+"POT-Creation-Date: 2026-12-18 01:13+0100\n"
 "PO-Revision-Date: 2013-08-23 01:35+0200\n"
 "Last-Translator: Joe Hansen <joedalton2@yahoo.dk>\n"
 "Language-Team: Danish <debian-l10n-danish@lists.debian.org>\n"
@@ -98,7 +98,7 @@ msgid "shadow-utils"
 msgstr "shadow-utils"
 
 #. (itstool) path: refmeta/refmiscinfo
-msgid "4.21.0-rc1"
+msgid "4.21.0-rc2"
 msgstr ""
 
 #. (itstool) path: refnamediv/refpurpose
@@ -109,6 +109,11 @@ msgstr "ændr udløbsinformation om brugeradgangskode"
 #. (itstool) path: cmdsynopsis/arg
 msgid "options"
 msgstr "tilvalg"
+
+#. (itstool) path: cmdsynopsis/arg
+#. (itstool) path: para/option
+msgid "--"
+msgstr ""
 
 #. (itstool) path: arg/replaceable
 #. (itstool) path: para/replaceable
@@ -7245,10 +7250,6 @@ msgid ""
 "environment similar to what the user would expect had the user logged in "
 "directly. The <_:option-5/> option may be used to treat the next argument as "
 "a command by most shells."
-msgstr ""
-
-#. (itstool) path: para/option
-msgid "--"
 msgstr ""
 
 #. (itstool) path: refsect1/para

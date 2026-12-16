@@ -8,7 +8,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: shadow-man-pages\n"
-"POT-Creation-Date: 2026-11-30 13:11+0100\n"
+"POT-Creation-Date: 2026-12-18 01:13+0100\n"
 "PO-Revision-Date: 2023-02-08 22:03+0100\n"
 "Last-Translator: Markus Hiereth <translation@hiereth.de>\n"
 "Language-Team: debian-l10n-german <debian-l10n-german@lists.debian.org>\n"
@@ -88,7 +88,7 @@ msgid "shadow-utils"
 msgstr "shadow-utils"
 
 #. (itstool) path: refmeta/refmiscinfo
-msgid "4.21.0-rc1"
+msgid "4.21.0-rc2"
 msgstr ""
 
 # ENDE Teil 38 weiter mit chage
@@ -105,6 +105,13 @@ msgstr "ändert das Ablaufdatum des Passworts und damit verknüpfte Fristen"
 #. (itstool) path: cmdsynopsis/arg
 msgid "options"
 msgstr "Optionen"
+
+#. (itstool) path: cmdsynopsis/arg
+#. (itstool) path: para/option
+#, fuzzy
+#| msgid "-"
+msgid "--"
+msgstr "-"
 
 #. (itstool) path: arg/replaceable
 #. (itstool) path: para/replaceable
@@ -10766,12 +10773,6 @@ msgstr ""
 "bereitgestellt, die der entspricht, die der Benutzer nach einer direkten "
 "Anmeldung erwarten würde. Mit der Option <option>-c</option> behandeln die "
 "meisten Shells das nächste Argument als Befehl."
-
-#. (itstool) path: para/option
-#, fuzzy
-#| msgid "-"
-msgid "--"
-msgstr "-"
 
 # MH64 perphaps mention, that after »--« options are regarded a options for
 # the shell command. The first phrase says almost nothing and should

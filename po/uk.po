@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: shadow 4.21.0-rc1\n"
 "Report-Msgid-Bugs-To: pkg-shadow-devel@lists.alioth.debian.org\n"
-"POT-Creation-Date: 2026-11-30 21:49+0100\n"
+"POT-Creation-Date: 2026-12-16 15:34+0100\n"
 "PO-Revision-Date: 2026-12-03 18:29+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -18,7 +18,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"Plural-Forms:  nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Plural-Forms:  nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Generator: Lokalize 25.12.1\n"
 
 #: lib/addgrps.c:64
@@ -69,46 +70,51 @@ msgstr "Не вдалося відкрити інтерфейс рецензув
 
 #: lib/chowntty.c:60
 msgid "Unable to change owner or mode of tty stdin"
-msgstr "Не вдалося змінити власника або режим доступу до стандартного джерела вхідних даних tty"
+msgstr ""
+"Не вдалося змінити власника або режим доступу до стандартного джерела "
+"вхідних даних tty"
 
 #: lib/cleanup_group.c:178 lib/cleanup_group.c:200 lib/cleanup_user.c:101
-#: lib/cleanup_user.c:122 src/chage.c:98 src/chage.c:105 src/chage.c:541
-#: src/chage.c:547 src/chfn.c:87 src/chfn.c:457 src/chgpasswd.c:84
-#: src/chgpasswd.c:93 src/chgpasswd.c:303 src/chgpasswd.c:318 src/chpasswd.c:88
-#: src/chpasswd.c:96 src/chpasswd.c:304 src/chpasswd.c:318 src/chsh.c:87
-#: src/chsh.c:436 src/grpck.c:109 src/grpck.c:118 src/grpck.c:358
-#: src/grpck.c:367 src/grpconv.c:68 src/grpconv.c:76 src/grpconv.c:257
-#: src/grpconv.c:262 src/grpunconv.c:67 src/grpunconv.c:75 src/grpunconv.c:217
-#: src/grpunconv.c:223 src/newusers.c:164 src/newusers.c:171 src/newusers.c:178
-#: src/newusers.c:186 src/newusers.c:195 src/newusers.c:202 src/newusers.c:840
-#: src/newusers.c:854 src/newusers.c:881 src/newusers.c:896 src/newusers.c:906
-#: src/newusers.c:914 src/passwd.c:427 src/passwd.c:435 src/passwd.c:499
-#: src/passwd.c:511 src/pwck.c:95 src/pwck.c:105 src/pwck.c:346 src/pwck.c:357
-#: src/pwck.c:586 src/pwck.c:669 src/pwconv.c:93 src/pwconv.c:101
-#: src/pwconv.c:303 src/pwconv.c:309 src/pwunconv.c:55 src/pwunconv.c:62
-#: src/pwunconv.c:215 src/pwunconv.c:220 src/useradd.c:278 src/useradd.c:283
-#: src/useradd.c:288 src/useradd.c:294 src/useradd.c:301 src/useradd.c:306
-#: src/useradd.c:1601 src/useradd.c:1614 src/useradd.c:1631 src/useradd.c:1645
-#: src/useradd.c:1696 src/useradd.c:1710 src/userdel.c:399 src/userdel.c:412
-#: src/userdel.c:425 src/userdel.c:440 src/userdel.c:456 src/userdel.c:470
-#: src/userdel.c:486 src/userdel.c:493 src/userdel.c:500 src/userdel.c:508
-#: src/userdel.c:517 src/userdel.c:524 src/usermod.c:667 src/usermod.c:674
-#: src/usermod.c:683 src/usermod.c:691 src/usermod.c:698 src/usermod.c:705
-#: src/usermod.c:1480 src/usermod.c:1493 src/usermod.c:1512 src/usermod.c:1527
-#: src/usermod.c:1541 src/usermod.c:1553 src/vipw.c:168 src/vipw.c:464
+#: lib/cleanup_user.c:122 src/chage.c:111 src/chage.c:118 src/chage.c:538
+#: src/chage.c:544 src/chfn.c:94 src/chfn.c:454 src/chgpasswd.c:93
+#: src/chgpasswd.c:102 src/chgpasswd.c:305 src/chgpasswd.c:320
+#: src/chpasswd.c:98 src/chpasswd.c:106 src/chpasswd.c:305 src/chpasswd.c:319
+#: src/chsh.c:92 src/chsh.c:435 src/grpck.c:118 src/grpck.c:127 src/grpck.c:355
+#: src/grpck.c:364 src/grpconv.c:73 src/grpconv.c:81 src/grpconv.c:254
+#: src/grpconv.c:259 src/grpunconv.c:72 src/grpunconv.c:80 src/grpunconv.c:214
+#: src/grpunconv.c:220 src/newusers.c:179 src/newusers.c:186 src/newusers.c:193
+#: src/newusers.c:201 src/newusers.c:210 src/newusers.c:217 src/newusers.c:837
+#: src/newusers.c:851 src/newusers.c:878 src/newusers.c:893 src/newusers.c:903
+#: src/newusers.c:911 src/passwd.c:442 src/passwd.c:450 src/passwd.c:514
+#: src/passwd.c:526 src/pwck.c:104 src/pwck.c:114 src/pwck.c:343 src/pwck.c:354
+#: src/pwck.c:583 src/pwck.c:666 src/pwconv.c:98 src/pwconv.c:106
+#: src/pwconv.c:300 src/pwconv.c:306 src/pwunconv.c:60 src/pwunconv.c:67
+#: src/pwunconv.c:212 src/pwunconv.c:217 src/useradd.c:324 src/useradd.c:329
+#: src/useradd.c:334 src/useradd.c:340 src/useradd.c:347 src/useradd.c:352
+#: src/useradd.c:1600 src/useradd.c:1613 src/useradd.c:1630 src/useradd.c:1644
+#: src/useradd.c:1695 src/useradd.c:1709 src/userdel.c:414 src/userdel.c:427
+#: src/userdel.c:440 src/userdel.c:455 src/userdel.c:471 src/userdel.c:485
+#: src/userdel.c:501 src/userdel.c:508 src/userdel.c:515 src/userdel.c:523
+#: src/userdel.c:532 src/userdel.c:539 src/usermod.c:709 src/usermod.c:716
+#: src/usermod.c:725 src/usermod.c:733 src/usermod.c:740 src/usermod.c:747
+#: src/usermod.c:1478 src/usermod.c:1491 src/usermod.c:1510 src/usermod.c:1525
+#: src/usermod.c:1539 src/usermod.c:1551 src/vipw.c:184 src/vipw.c:480
 #, c-format
 msgid "%s: failed to unlock %s\n"
 msgstr "%s: не вдалося розблокувати %s\n"
 
-#: lib/commonio.c:607
+#: lib/commonio.c:605
 #, c-format
 msgid "%s: Non-text file.\n"
 msgstr "%s: нетекстовий файл.\n"
 
-#: lib/commonio.c:1012 lib/commonio.c:1117
+#: lib/commonio.c:1009 lib/commonio.c:1114
 #, c-format
-msgid "Multiple entries named '%s' in %s. Please fix this with pwck or grpck.\n"
-msgstr "Виявлено декілька записів із назвою «%s» у %s. Будь ласка, виправте це за допомогою pwck або grpck.\n"
+msgid ""
+"Multiple entries named '%s' in %s. Please fix this with pwck or grpck.\n"
+msgstr ""
+"Виявлено декілька записів із назвою «%s» у %s. Будь ласка, виправте це за "
+"допомогою pwck або grpck.\n"
 
 #: lib/copydir.c:109
 #, c-format
@@ -145,8 +151,12 @@ msgstr[2] ""
 
 #: lib/find_new_gid.c:62
 #, c-format
-msgid "%s: Invalid configuration: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX (%lu)\n"
-msgstr "%s: некоректні налаштування: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX (%lu)\n"
+msgid ""
+"%s: Invalid configuration: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX "
+"(%lu)\n"
+msgstr ""
+"%s: некоректні налаштування: SYS_GID_MIN (%lu), GID_MIN (%lu), SYS_GID_MAX "
+"(%lu)\n"
 
 #: lib/find_new_gid.c:92
 #, c-format
@@ -158,20 +168,25 @@ msgstr "%s: некоректні налаштування: GID_MIN (%lu), GID_MA
 msgid "%s: Encountered error attempting to use preferred GID: %s\n"
 msgstr "%s: під час спроби використання бажаного GID сталася помилка: %s\n"
 
-#: lib/find_new_gid.c:243 lib/find_new_uid.c:242 src/usermod.c:375
+#: lib/find_new_gid.c:243 lib/find_new_uid.c:242 src/usermod.c:417
 #, c-format
 msgid "%s: failed to allocate memory"
 msgstr "%s: не вдалося отримати пам'ять"
 
 #: lib/find_new_gid.c:325 lib/find_new_gid.c:371
 #, c-format
-msgid "%s: Can't get unique system GID (%s). Suppressing additional messages.\n"
-msgstr "%s: не вдалося отримати унікальний загальносистемний GID (%s). Подальші повідомлення придушено.\n"
+msgid ""
+"%s: Can't get unique system GID (%s). Suppressing additional messages.\n"
+msgstr ""
+"%s: не вдалося отримати унікальний загальносистемний GID (%s). Подальші "
+"повідомлення придушено.\n"
 
 #: lib/find_new_gid.c:434 lib/find_new_gid.c:480
 #, c-format
 msgid "%s: Can't get unique GID (%s). Suppressing additional messages.\n"
-msgstr "%s: не вдалося отримати унікальний GID (%s). Подальші повідомлення придушено.\n"
+msgstr ""
+"%s: не вдалося отримати унікальний GID (%s). Подальші повідомлення "
+"придушено.\n"
 
 #: lib/find_new_gid.c:499
 #, c-format
@@ -180,13 +195,21 @@ msgstr "%s: не вдалося отримати унікальний GID (бі�
 
 #: lib/find_new_sub_gids.c:78
 #, c-format
-msgid "%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic subordinate GIDs\n"
-msgstr "%s: UID %ju є меншим за UID_MIN %lu, не вдалося обчислити детерміністичні підлеглі GID\n"
+msgid ""
+"%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic "
+"subordinate GIDs\n"
+msgstr ""
+"%s: UID %ju є меншим за UID_MIN %lu, не вдалося обчислити детерміністичні "
+"підлеглі GID\n"
 
 #: lib/find_new_sub_gids.c:87
 #, c-format
-msgid "%s: Invalid configuration: SUB_GID_MIN (%lu), SUB_GID_MAX (%lu), SUB_GID_COUNT (%lu)\n"
-msgstr "%s: некоректні налаштування: SUB_GID_MIN (%lu), SUB_GID_MAX (%lu), SUB_GID_COUNT (%lu)\n"
+msgid ""
+"%s: Invalid configuration: SUB_GID_MIN (%lu), SUB_GID_MAX (%lu), "
+"SUB_GID_COUNT (%lu)\n"
+msgstr ""
+"%s: некоректні налаштування: SUB_GID_MIN (%lu), SUB_GID_MAX (%lu), "
+"SUB_GID_COUNT (%lu)\n"
 
 #: lib/find_new_sub_gids.c:96
 #, c-format
@@ -195,23 +218,39 @@ msgstr "%s: діапазон SUB_GID [%lu, %lu] є надто великим д�
 
 #: lib/find_new_sub_gids.c:105
 #, c-format
-msgid "%s: Not enough space for any subordinate GIDs (SUB_GID_MIN=%lu, SUB_GID_MAX=%lu, SUB_GID_COUNT=%lu)\n"
-msgstr "%s: недостатньо місця для жодного підлеглого GID (SUB_GID_MIN=%lu, SUB_GID_MAX=%lu, SUB_GID_COUNT=%lu)\n"
+msgid ""
+"%s: Not enough space for any subordinate GIDs (SUB_GID_MIN=%lu, "
+"SUB_GID_MAX=%lu, SUB_GID_COUNT=%lu)\n"
+msgstr ""
+"%s: недостатньо місця для жодного підлеглого GID (SUB_GID_MIN=%lu, "
+"SUB_GID_MAX=%lu, SUB_GID_COUNT=%lu)\n"
 
 #: lib/find_new_sub_gids.c:122
 #, c-format
-msgid "%s: Deterministic subordinate GID range for UID %ju exceeds SUB_GID_MAX (%lu)\n"
-msgstr "%s: детерміністичний діапазон підлеглих GID для UID %ju перевищує SUB_GID_MAX (%lu)\n"
+msgid ""
+"%s: Deterministic subordinate GID range for UID %ju exceeds SUB_GID_MAX "
+"(%lu)\n"
+msgstr ""
+"%s: детерміністичний діапазон підлеглих GID для UID %ju перевищує "
+"SUB_GID_MAX (%lu)\n"
 
 #: lib/find_new_sub_uids.c:78
 #, c-format
-msgid "%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic subordinate UIDs\n"
-msgstr "%s: UID %ju є меншим за UID_MIN %lu, не вдалося обчислити детерміністичні підлеглі UID\n"
+msgid ""
+"%s: UID %ju is less than UID_MIN %lu, cannot calculate deterministic "
+"subordinate UIDs\n"
+msgstr ""
+"%s: UID %ju є меншим за UID_MIN %lu, не вдалося обчислити детерміністичні "
+"підлеглі UID\n"
 
 #: lib/find_new_sub_uids.c:87
 #, c-format
-msgid "%s: Invalid configuration: SUB_UID_MIN (%lu), SUB_UID_MAX (%lu), SUB_UID_COUNT (%lu)\n"
-msgstr "%s: некоректні налаштування: SUB_UID_MIN (%lu), SUB_UID_MAX (%lu), SUB_UID_COUNT (%lu)\n"
+msgid ""
+"%s: Invalid configuration: SUB_UID_MIN (%lu), SUB_UID_MAX (%lu), "
+"SUB_UID_COUNT (%lu)\n"
+msgstr ""
+"%s: некоректні налаштування: SUB_UID_MIN (%lu), SUB_UID_MAX (%lu), "
+"SUB_UID_COUNT (%lu)\n"
 
 #: lib/find_new_sub_uids.c:96
 #, c-format
@@ -220,18 +259,30 @@ msgstr "%s: діапазон SUB_UID [%lu, %lu] є надто великим д�
 
 #: lib/find_new_sub_uids.c:105
 #, c-format
-msgid "%s: Not enough space for any subordinate UIDs (SUB_UID_MIN=%lu, SUB_UID_MAX=%lu, SUB_UID_COUNT=%lu)\n"
-msgstr "%s: недостатньо місця для жодного підлеглого UID (SUB_UID_MIN=%lu, SUB_UID_MAX=%lu, SUB_UID_COUNT=%lu)\n"
+msgid ""
+"%s: Not enough space for any subordinate UIDs (SUB_UID_MIN=%lu, "
+"SUB_UID_MAX=%lu, SUB_UID_COUNT=%lu)\n"
+msgstr ""
+"%s: недостатньо місця для жодного підлеглого UID (SUB_UID_MIN=%lu, "
+"SUB_UID_MAX=%lu, SUB_UID_COUNT=%lu)\n"
 
 #: lib/find_new_sub_uids.c:122
 #, c-format
-msgid "%s: Deterministic subordinate UID range for UID %ju exceeds SUB_UID_MAX (%lu)\n"
-msgstr "%s: детерміністичний діапазон підлеглих UID для UID %ju перевищує SUB_UID_MAX (%lu)\n"
+msgid ""
+"%s: Deterministic subordinate UID range for UID %ju exceeds SUB_UID_MAX "
+"(%lu)\n"
+msgstr ""
+"%s: детерміністичний діапазон підлеглих UID для UID %ju перевищує "
+"SUB_UID_MAX (%lu)\n"
 
 #: lib/find_new_uid.c:61
 #, c-format
-msgid "%s: Invalid configuration: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX (%lu)\n"
-msgstr "%s: некоректні налаштування: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX (%lu)\n"
+msgid ""
+"%s: Invalid configuration: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX "
+"(%lu)\n"
+msgstr ""
+"%s: некоректні налаштування: SYS_UID_MIN (%lu), UID_MIN (%lu), SYS_UID_MAX "
+"(%lu)\n"
 
 #: lib/find_new_uid.c:91
 #, c-format
@@ -245,13 +296,18 @@ msgstr "%s: під час спроби використання бажаного
 
 #: lib/find_new_uid.c:324 lib/find_new_uid.c:370
 #, c-format
-msgid "%s: Can't get unique system UID (%s). Suppressing additional messages.\n"
-msgstr "%s: не вдалося отримати унікальний загальносистемний UID (%s). Подальші повідомлення придушено.\n"
+msgid ""
+"%s: Can't get unique system UID (%s). Suppressing additional messages.\n"
+msgstr ""
+"%s: не вдалося отримати унікальний загальносистемний UID (%s). Подальші "
+"повідомлення придушено.\n"
 
 #: lib/find_new_uid.c:433 lib/find_new_uid.c:479
 #, c-format
 msgid "%s: Can't get unique UID (%s). Suppressing additional messages.\n"
-msgstr "%s: не вдалося отримати унікальний UID (%s). Подальші повідомлення придушено.\n"
+msgstr ""
+"%s: не вдалося отримати унікальний UID (%s). Подальші повідомлення "
+"придушено.\n"
 
 #: lib/find_new_uid.c:498
 #, c-format
@@ -270,7 +326,8 @@ msgstr "Не вдалося отримати пам'ять для даних н�
 #: lib/getdef.c:444
 #, c-format
 msgid "configuration error - unknown item '%s' (notify administrator)\n"
-msgstr "помилка у налаштуваннях - невідомий запис «%s» (повідомте адміністратора)\n"
+msgstr ""
+"помилка у налаштуваннях - невідомий запис «%s» (повідомте адміністратора)\n"
 
 #: lib/idmapping.c:51
 #, c-format
@@ -322,7 +379,7 @@ msgstr "%s: помилка під час спроби записати %s"
 msgid "%s: closing %s failed"
 msgstr "%s: не вдалося закрити %s"
 
-#: lib/limits.c:463
+#: lib/limits.c:462
 msgid "Too many logins.\n"
 msgstr "Забагато входів.\n"
 
@@ -400,7 +457,7 @@ msgstr "passwd: %s\n"
 msgid "passwd: password unchanged\n"
 msgstr "passwd: пароль не змінено\n"
 
-#: lib/pam_pass.c:56 src/passwd.c:1098
+#: lib/pam_pass.c:56 src/passwd.c:1091
 #, c-format
 msgid "passwd: password updated successfully\n"
 msgstr "passwd: пароль вдало змінено\n"
@@ -438,42 +495,39 @@ msgstr "Пароль: "
 msgid "%s's Password: "
 msgstr "Пароль користувача %s: "
 
-#: lib/pwdcheck.c:35 src/passwd.c:224
+#: lib/pwdcheck.c:35 src/passwd.c:239
 #, c-format
 msgid "Incorrect password for %s.\n"
 msgstr "Помилковий пароль для %s.\n"
 
-#: lib/root_flag.c:50
+#: lib/root_flag.c:53
 #, c-format
 msgid "%s: multiple --root options\n"
 msgstr "%s: декілька параметрів --root\n"
 
-#: lib/root_flag.c:59
-#, c-format
-msgid "%s: option '%s' requires an argument\n"
-msgstr "%s: до параметра «%s» слід додати аргумент\n"
-
-#: lib/root_flag.c:78 src/chage.c:728
+#: lib/root_flag.c:72 src/chage.c:725
 #, c-format
 msgid "%s: failed to drop privileges"
 msgstr "%s: не вдалося скинути привілеї"
 
-#: lib/root_flag.c:85
+#: lib/root_flag.c:79
 #, c-format
 msgid "%s: invalid chroot path '%s', only absolute paths are supported.\n"
-msgstr "%s: некоректний шлях chroot «%s», можна використовувати лише абсолютні шляхи.\n"
+msgstr ""
+"%s: некоректний шлях chroot «%s», можна використовувати лише абсолютні "
+"шляхи.\n"
 
-#: lib/root_flag.c:91
+#: lib/root_flag.c:85
 #, c-format
 msgid "%s: cannot access chroot directory %s"
 msgstr "%s: не вдалося отримати доступ до каталогу chroot %s"
 
-#: lib/root_flag.c:97
+#: lib/root_flag.c:91
 #, c-format
 msgid "%s: unable to chroot to directory %s"
 msgstr "%s: не вдалося виконати chroot до каталогу %s"
 
-#: lib/root_flag.c:103
+#: lib/root_flag.c:97
 #, c-format
 msgid "%s: cannot chdir in chroot directory %s"
 msgstr "%s: не вдалося змінити каталог на каталог chroot %s"
@@ -489,14 +543,20 @@ msgstr ""
 
 #: lib/salt.c:415
 #, c-format
-msgid "Unable to generate a salt from setting \"%s\", check your settings in ENCRYPT_METHOD and the corresponding configuration for your selected hash method.\n"
-msgstr "Не вдалося створити базу випадковості з параметра «%s», перевірте параметри у ENCRYPT_METHOD і відповідні налаштування для вибраного вами методу хешування.\n"
+msgid ""
+"Unable to generate a salt from setting \"%s\", check your settings in "
+"ENCRYPT_METHOD and the corresponding configuration for your selected hash "
+"method.\n"
+msgstr ""
+"Не вдалося створити базу випадковості з параметра «%s», перевірте параметри "
+"у ENCRYPT_METHOD і відповідні налаштування для вибраного вами методу "
+"хешування.\n"
 
-#: lib/selinux.c:141
+#: lib/selinux.c:143
 msgid "Cannot open audit interface.\n"
 msgstr "Не вдалося відкрити інтерфейс рецензування.\n"
 
-#: lib/selinux.c:195
+#: lib/selinux.c:197
 #, c-format
 msgid "%s: can not get previous SELinux process context"
 msgstr "%s: не вдалося отримати попередній контекст процесу SELinux"
@@ -604,7 +664,9 @@ msgstr "Не вдалося внести операцію SELinux\n"
 #: lib/semanage.c:321
 #, c-format
 msgid "Login mapping for %s is not defined, OK if default mapping was used\n"
-msgstr "Прив'язку облікового запису для %s не визначено. Це нормально, якщо використано типову прив'язку\n"
+msgstr ""
+"Прив'язку облікового запису для %s не визначено. Це нормально, якщо "
+"використано типову прив'язку\n"
 
 #: lib/semanage.c:336
 #, c-format
@@ -645,7 +707,7 @@ msgstr "Некоректний кореневий каталог «%s»\n"
 msgid "Can't change root directory to '%s'\n"
 msgstr "Не вдалося змінити кореневий каталог на «%s»\n"
 
-#: lib/tcbfuncs.c:67 lib/xgetXXbyYY.c:116 src/passwd.c:448
+#: lib/tcbfuncs.c:67 lib/xgetXXbyYY.c:118 src/passwd.c:463
 #, c-format
 msgid "%s: out of memory\n"
 msgstr "%s: брак пам'яті\n"
@@ -727,7 +789,7 @@ msgstr ""
 "%s: критична ситуація: shadow tcb %s не є звичайним файлом з st_nlink=1.\n"
 "Обліковий запис залишився заблокованим.\n"
 
-#: lib/tcbfuncs.c:568 src/faillog.c:631
+#: lib/tcbfuncs.c:568 src/faillog.c:634
 #, c-format
 msgid "%s: Cannot open %s"
 msgstr "%s: не вдалося відкрити %s"
@@ -742,15 +804,15 @@ msgstr "%s: користувач %s зараз працює у системі\n"
 msgid "%s: user %s is currently used by process %d\n"
 msgstr "%s: користувача %s зараз використовує процес %d\n"
 
-#: lib/utmp.c:70
+#: lib/utmp.c:71
 msgid "Unable to determine your tty name."
 msgstr "Не вдалося визначити назву вашого термінала."
 
-#: lib/yesno.c:60
+#: lib/yesno.c:61
 msgid "No"
 msgstr "Ні"
 
-#: src/chage.c:131 src/userdel.c:141 src/usermod.c:420
+#: src/chage.c:144 src/userdel.c:156 src/usermod.c:462
 #, c-format
 msgid ""
 "Usage: %s [options] LOGIN\n"
@@ -761,40 +823,52 @@ msgstr ""
 "\n"
 "Параметри:\n"
 
-#: src/chage.c:135
-msgid "  -d, --lastday LAST_DAY        set date of last password change to LAST_DAY\n"
-msgstr "  -d, --lastday ДЕНЬ            встановити дату останньої зміни пароля у ДЕНЬ\n"
+#: src/chage.c:148
+msgid ""
+"  -d, --lastday LAST_DAY        set date of last password change to "
+"LAST_DAY\n"
+msgstr ""
+"  -d, --lastday ДЕНЬ            встановити дату останньої зміни пароля у "
+"ДЕНЬ\n"
 
-#: src/chage.c:136
-msgid "  -E, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
-msgstr "  -E, --expiredate ДАТА        встановити строк дії облікового запису у ДАТА\n"
+#: src/chage.c:149
+msgid ""
+"  -E, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
+msgstr ""
+"  -E, --expiredate ДАТА        встановити строк дії облікового запису у "
+"ДАТА\n"
 
-#: src/chage.c:137 src/chgpasswd.c:127 src/chpasswd.c:129 src/chsh.c:111
-#: src/faillog.c:81 src/gpasswd.c:134 src/groupadd.c:113 src/groupdel.c:85
-#: src/groupmod.c:128 src/grpck.c:151 src/grpconv.c:93 src/grpunconv.c:92
-#: src/lastlog.c:77 src/newusers.c:144 src/passwd.c:160 src/pwck.c:142
-#: src/pwconv.c:118 src/pwunconv.c:78 src/su.c:452 src/useradd.c:917
-#: src/userdel.c:149 src/usermod.c:435 src/vipw.c:92
+#: src/chage.c:150 src/chgpasswd.c:136 src/chpasswd.c:139 src/chsh.c:116
+#: src/faillog.c:94 src/gpasswd.c:147 src/groupadd.c:126 src/groupdel.c:93
+#: src/groupmod.c:140 src/grpck.c:160 src/grpconv.c:98 src/grpunconv.c:97
+#: src/lastlog.c:89 src/newusers.c:159 src/passwd.c:175 src/pwck.c:151
+#: src/pwconv.c:123 src/pwunconv.c:83 src/su.c:457 src/useradd.c:963
+#: src/userdel.c:164 src/usermod.c:477 src/vipw.c:108
 msgid "  -h, --help                    display this help message and exit\n"
-msgstr "  -h, --help                    вивести це довідкове повідомлення і вийти\n"
+msgstr ""
+"  -h, --help                    вивести це довідкове повідомлення і вийти\n"
 
-#: src/chage.c:138
+#: src/chage.c:151
 msgid "  -i, --iso8601                 use YYYY-MM-DD when printing dates\n"
-msgstr "  -i, --iso8601                 скористатися РРРР-ММ-ДД при виведенні дат\n"
+msgstr ""
+"  -i, --iso8601                 скористатися РРРР-ММ-ДД при виведенні дат\n"
 
-#: src/chage.c:139
+#: src/chage.c:152
 msgid ""
 "  -I, --inactive INACTIVE       set password inactive after expiration\n"
 "                                to INACTIVE\n"
 msgstr ""
-"  -I, --inactive НЕАКТИВНИЙ     встановити неактивність пароль після завершення\n"
+"  -I, --inactive НЕАКТИВНИЙ     встановити неактивність пароль після "
+"завершення\n"
 "                                строку дії у стан НЕАКТИВНИЙ\n"
 
-#: src/chage.c:141
+#: src/chage.c:154
 msgid "  -l, --list                    show account aging information\n"
-msgstr "  -l, --list                    показати дані щодо застарівання облікового запису\n"
+msgstr ""
+"  -l, --list                    показати дані щодо застарівання облікового "
+"запису\n"
 
-#: src/chage.c:142
+#: src/chage.c:155
 msgid ""
 "  -M, --maxdays MAX_DAYS        set maximum number of days before password\n"
 "                                change to MAX_DAYS\n"
@@ -802,201 +876,204 @@ msgstr ""
 "  -M, --maxdays ДНІ             встановити максимальну кількість днів до\n"
 "                                зміни пароля у ДНІ\n"
 
-#: src/chage.c:144 src/chfn.c:116 src/chgpasswd.c:128 src/chpasswd.c:130
-#: src/chsh.c:112 src/faillog.c:85 src/groupadd.c:119 src/groupdel.c:86
-#: src/groupmod.c:133 src/grpck.c:154 src/grpconv.c:94 src/grpunconv.c:93
-#: src/lastlog.c:78 src/newusers.c:146 src/passwd.c:167 src/pwck.c:146
-#: src/pwconv.c:119 src/pwunconv.c:79 src/useradd.c:932 src/userdel.c:151
-#: src/usermod.c:446 src/vipw.c:95
+#: src/chage.c:157 src/chfn.c:123 src/chgpasswd.c:137 src/chpasswd.c:140
+#: src/chsh.c:117 src/faillog.c:98 src/groupadd.c:132 src/groupdel.c:94
+#: src/groupmod.c:145 src/grpck.c:163 src/grpconv.c:99 src/grpunconv.c:98
+#: src/lastlog.c:90 src/newusers.c:161 src/passwd.c:182 src/pwck.c:155
+#: src/pwconv.c:124 src/pwunconv.c:84 src/useradd.c:978 src/userdel.c:166
+#: src/usermod.c:488 src/vipw.c:111
 msgid "  -R, --root CHROOT_DIR         directory to chroot into\n"
 msgstr "  -R, --root КАТ_CHROOT         каталог для зміни кореневого\n"
 
-#: src/chage.c:145 src/chpasswd.c:131 src/groupadd.c:120 src/passwd.c:168
+#: src/chage.c:158 src/chpasswd.c:141 src/groupadd.c:133 src/passwd.c:183
 msgid "  -P, --prefix PREFIX_DIR       directory prefix\n"
 msgstr "  -P, --prefix ПРЕФІКС_КАТ      префікс каталогів\n"
 
-#: src/chage.c:146
-msgid "  -W, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
-msgstr "  -W, --warndays ДНІ           встановити темні попередження щодо строку дії у ДНІ\n"
+#: src/chage.c:159
+msgid ""
+"  -W, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
+msgstr ""
+"  -W, --warndays ДНІ           встановити темні попередження щодо строку дії "
+"у ДНІ\n"
 
-#: src/chage.c:164 src/chfn.c:181 src/chsh.c:126
+#: src/chage.c:177 src/chfn.c:188 src/chsh.c:131
 msgid "Enter the new value, or press ENTER for the default"
 msgstr "Введіть нове значення або натисніть ENTER для типового значення"
 
-#: src/chage.c:168
+#: src/chage.c:181
 msgid "Maximum Password Age"
 msgstr "Максимальний вік пароля"
 
-#: src/chage.c:177
+#: src/chage.c:190
 msgid "Last Password Change (YYYY-MM-DD)"
 msgstr "Остання зміна пароля (РРРР-ММ-ДД)"
 
-#: src/chage.c:189
+#: src/chage.c:202
 msgid "Password Expiration Warning"
 msgstr "Попередження про прострочення пароля"
 
-#: src/chage.c:194
+#: src/chage.c:207
 msgid "Password Inactive"
 msgstr "Пароль неактивний"
 
-#: src/chage.c:204
+#: src/chage.c:217
 msgid "Account Expiration Date (YYYY-MM-DD)"
 msgstr "Дата прострочення облікового запису (РРРР-ММ-ДД)"
 
-#: src/chage.c:227 src/chage.c:280 src/chage.c:300
+#: src/chage.c:240 src/chage.c:293 src/chage.c:313
 msgid "never"
 msgstr "ніколи"
 
-#: src/chage.c:231 src/chage.c:236 src/chage.c:241
+#: src/chage.c:244 src/chage.c:249 src/chage.c:254
 msgid "future"
 msgstr "у майбутньому"
 
-#: src/chage.c:262
+#: src/chage.c:275
 msgid "Last password change\t\t\t\t\t: "
 msgstr "Остання зміна пароля\t\t\t\t\t: "
 
-#: src/chage.c:264 src/chage.c:275 src/chage.c:293
+#: src/chage.c:277 src/chage.c:288 src/chage.c:306
 msgid "password must be changed"
 msgstr "Пароль змінено"
 
-#: src/chage.c:273
+#: src/chage.c:286
 msgid "Password expires\t\t\t\t\t: "
 msgstr "Пароль стає простроченим\t\t\t\t\t: "
 
-#: src/chage.c:291
+#: src/chage.c:304
 msgid "Password inactive\t\t\t\t\t: "
 msgstr "Пароль неактивний\t\t\t\t\t: "
 
-#: src/chage.c:309
+#: src/chage.c:322
 msgid "Account expires\t\t\t\t\t\t: "
 msgstr "Строк дії облікового запису завершується: "
 
-#: src/chage.c:312
+#: src/chage.c:325
 #, c-format
 msgid "Maximum number of days between password change\t\t: %ld\n"
 msgstr "Максимальна кількість днів між змінами паролю\t\t: %ld\n"
 
-#: src/chage.c:314
+#: src/chage.c:327
 #, c-format
 msgid "Number of days of warning before password expires\t: %ld\n"
 msgstr "Кількість днів для попередження про прострочення паролю\t: %ld\n"
 
-#: src/chage.c:350 src/chage.c:359 src/useradd.c:1245 src/usermod.c:1105
+#: src/chage.c:347 src/chage.c:356 src/useradd.c:1244 src/usermod.c:1103
 #, c-format
 msgid "%s: invalid date '%s'\n"
 msgstr "%s: некоректна дата «%s»\n"
 
-#: src/chage.c:373 src/chage.c:384 src/chage.c:398 src/chgpasswd.c:198
-#: src/chpasswd.c:197 src/faillog.c:548 src/faillog.c:557 src/faillog.c:571
-#: src/lastlog.c:333 src/lastlog.c:361 src/newusers.c:667 src/passwd.c:816
-#: src/passwd.c:858 src/passwd.c:867 src/useradd.c:415 src/useradd.c:1270
-#: src/usermod.c:1113
+#: src/chage.c:370 src/chage.c:381 src/chage.c:395 src/chgpasswd.c:200
+#: src/chpasswd.c:198 src/faillog.c:551 src/faillog.c:560 src/faillog.c:574
+#: src/lastlog.c:334 src/lastlog.c:362 src/newusers.c:664 src/passwd.c:809
+#: src/passwd.c:851 src/passwd.c:860 src/useradd.c:461 src/useradd.c:1269
+#: src/usermod.c:1111
 #, c-format
 msgid "%s: invalid numeric argument '%s'\n"
 msgstr "%s: некоректний числовий аргумент «%s»\n"
 
-#: src/chage.c:428
+#: src/chage.c:425
 #, c-format
 msgid "%s: do not include \"l\" with other flags\n"
 msgstr "%s: не використовуйте «l» з іншими прапорцями\n"
 
-#: src/chage.c:455 src/chage.c:757 src/chfn.c:243 src/chfn.c:251 src/chfn.c:259
-#: src/chfn.c:271 src/chfn.c:285 src/chfn.c:320 src/chfn.c:331
-#: src/gpasswd.c:211 src/login.c:304 src/passwd.c:928 src/passwd.c:974
-#: src/passwd.c:1034
+#: src/chage.c:452 src/chage.c:754 src/chfn.c:240 src/chfn.c:248 src/chfn.c:256
+#: src/chfn.c:268 src/chfn.c:282 src/chfn.c:317 src/chfn.c:328
+#: src/gpasswd.c:224 src/login.c:304 src/passwd.c:921 src/passwd.c:967
+#: src/passwd.c:1027
 #, c-format
 msgid "%s: Permission denied.\n"
 msgstr "%s: у доступі відмовлено.\n"
 
-#: src/chage.c:479 src/chage.c:499 src/chfn.c:408 src/chgpasswd.c:259
-#: src/chgpasswd.c:273 src/chpasswd.c:262 src/chpasswd.c:275 src/chsh.c:386
-#: src/gpasswd.c:345 src/gpasswd.c:354 src/groupadd.c:349 src/groupadd.c:358
-#: src/groupdel.c:214 src/groupdel.c:222 src/groupmod.c:669 src/groupmod.c:679
-#: src/groupmod.c:689 src/grpck.c:281 src/grpck.c:289 src/grpconv.c:159
-#: src/grpconv.c:170 src/grpunconv.c:161 src/grpunconv.c:172 src/newusers.c:743
-#: src/newusers.c:750 src/newusers.c:757 src/newusers.c:765 src/newusers.c:775
-#: src/newusers.c:783 src/passwd.c:460 src/passwd.c:473 src/pwck.c:262
-#: src/pwck.c:269 src/pwconv.c:191 src/pwconv.c:202 src/pwunconv.c:155
-#: src/pwunconv.c:166 src/useradd.c:1733 src/useradd.c:1753 src/useradd.c:1766
-#: src/useradd.c:1783 src/useradd.c:1796 src/useradd.c:1815 src/userdel.c:549
-#: src/userdel.c:560 src/userdel.c:571 src/userdel.c:583 src/userdel.c:597
-#: src/userdel.c:609 src/usermod.c:1578 src/usermod.c:1589 src/usermod.c:1606
-#: src/usermod.c:1617 src/usermod.c:1631 src/usermod.c:1643
+#: src/chage.c:476 src/chage.c:496 src/chfn.c:405 src/chgpasswd.c:261
+#: src/chgpasswd.c:275 src/chpasswd.c:263 src/chpasswd.c:276 src/chsh.c:385
+#: src/gpasswd.c:345 src/gpasswd.c:354 src/groupadd.c:362 src/groupadd.c:371
+#: src/groupdel.c:222 src/groupdel.c:230 src/groupmod.c:670 src/groupmod.c:680
+#: src/groupmod.c:690 src/grpck.c:278 src/grpck.c:286 src/grpconv.c:156
+#: src/grpconv.c:167 src/grpunconv.c:158 src/grpunconv.c:169 src/newusers.c:740
+#: src/newusers.c:747 src/newusers.c:754 src/newusers.c:762 src/newusers.c:772
+#: src/newusers.c:780 src/passwd.c:475 src/passwd.c:488 src/pwck.c:259
+#: src/pwck.c:266 src/pwconv.c:188 src/pwconv.c:199 src/pwunconv.c:152
+#: src/pwunconv.c:163 src/useradd.c:1732 src/useradd.c:1752 src/useradd.c:1765
+#: src/useradd.c:1782 src/useradd.c:1795 src/useradd.c:1814 src/userdel.c:564
+#: src/userdel.c:575 src/userdel.c:586 src/userdel.c:598 src/userdel.c:612
+#: src/userdel.c:624 src/usermod.c:1576 src/usermod.c:1587 src/usermod.c:1604
+#: src/usermod.c:1615 src/usermod.c:1629 src/usermod.c:1641
 #, c-format
 msgid "%s: cannot lock %s; try again later.\n"
 msgstr "%s: не вдалося заблокувати %s; повторіть пізніше.\n"
 
-#: src/chage.c:486 src/chage.c:506 src/chfn.c:414 src/chgpasswd.c:265
-#: src/chgpasswd.c:279 src/chpasswd.c:268 src/chpasswd.c:281 src/chsh.c:392
+#: src/chage.c:483 src/chage.c:503 src/chfn.c:411 src/chgpasswd.c:267
+#: src/chgpasswd.c:281 src/chpasswd.c:269 src/chpasswd.c:282 src/chsh.c:391
 #: src/gpasswd.c:365 src/gpasswd.c:373 src/gpasswd.c:707 src/gpasswd.c:734
-#: src/groupdel.c:238 src/groupdel.c:245 src/groupmod.c:706 src/groupmod.c:715
-#: src/groupmod.c:724 src/grpck.c:303 src/grpck.c:311 src/grpconv.c:165
-#: src/grpconv.c:176 src/grpunconv.c:167 src/grpunconv.c:178 src/newusers.c:792
-#: src/newusers.c:796 src/newusers.c:800 src/newusers.c:805 src/newusers.c:812
-#: src/newusers.c:818 src/passwd.c:465 src/passwd.c:478 src/pwck.c:282
-#: src/pwck.c:290 src/pwck.c:582 src/pwconv.c:197 src/pwconv.c:208
-#: src/pwunconv.c:161 src/pwunconv.c:172 src/useradd.c:1739 src/useradd.c:1759
-#: src/useradd.c:1772 src/useradd.c:1789 src/useradd.c:1802 src/useradd.c:1821
-#: src/userdel.c:555 src/userdel.c:566 src/userdel.c:577 src/userdel.c:589
-#: src/userdel.c:603 src/userdel.c:615 src/usermod.c:1584 src/usermod.c:1595
-#: src/usermod.c:1612 src/usermod.c:1623 src/usermod.c:1637 src/usermod.c:1649
+#: src/groupdel.c:246 src/groupdel.c:253 src/groupmod.c:707 src/groupmod.c:716
+#: src/groupmod.c:725 src/grpck.c:300 src/grpck.c:308 src/grpconv.c:162
+#: src/grpconv.c:173 src/grpunconv.c:164 src/grpunconv.c:175 src/newusers.c:789
+#: src/newusers.c:793 src/newusers.c:797 src/newusers.c:802 src/newusers.c:809
+#: src/newusers.c:815 src/passwd.c:480 src/passwd.c:493 src/pwck.c:279
+#: src/pwck.c:287 src/pwck.c:579 src/pwconv.c:194 src/pwconv.c:205
+#: src/pwunconv.c:158 src/pwunconv.c:169 src/useradd.c:1738 src/useradd.c:1758
+#: src/useradd.c:1771 src/useradd.c:1788 src/useradd.c:1801 src/useradd.c:1820
+#: src/userdel.c:570 src/userdel.c:581 src/userdel.c:592 src/userdel.c:604
+#: src/userdel.c:618 src/userdel.c:630 src/usermod.c:1582 src/usermod.c:1593
+#: src/usermod.c:1610 src/usermod.c:1621 src/usermod.c:1635 src/usermod.c:1647
 #, c-format
 msgid "%s: cannot open %s\n"
 msgstr "%s: не вдалося відкрити %s\n"
 
-#: src/chage.c:526 src/chage.c:536 src/chfn.c:452 src/chgpasswd.c:297
-#: src/chgpasswd.c:312 src/chpasswd.c:298 src/chpasswd.c:312 src/chsh.c:431
-#: src/gpasswd.c:596 src/gpasswd.c:609 src/groupadd.c:292 src/groupadd.c:312
-#: src/groupdel.c:158 src/groupdel.c:179 src/groupmod.c:497 src/groupmod.c:517
-#: src/groupmod.c:545 src/grpck.c:339 src/grpck.c:345 src/grpconv.c:245
-#: src/grpconv.c:251 src/grpunconv.c:204 src/newusers.c:835 src/newusers.c:848
-#: src/newusers.c:862 src/newusers.c:869 src/newusers.c:874 src/newusers.c:890
-#: src/passwd.c:494 src/passwd.c:506 src/pwck.c:319 src/pwck.c:329
-#: src/pwck.c:658 src/pwconv.c:281 src/pwconv.c:287 src/pwunconv.c:202
-#: src/useradd.c:1575 src/useradd.c:1580 src/useradd.c:1589 src/useradd.c:1594
-#: src/useradd.c:1672 src/useradd.c:1679 src/userdel.c:394 src/userdel.c:407
-#: src/userdel.c:420 src/userdel.c:434 src/userdel.c:451 src/userdel.c:465
-#: src/usermod.c:1475 src/usermod.c:1488 src/usermod.c:1505 src/usermod.c:1520
-#: src/usermod.c:1535 src/usermod.c:1548
+#: src/chage.c:523 src/chage.c:533 src/chfn.c:449 src/chgpasswd.c:299
+#: src/chgpasswd.c:314 src/chpasswd.c:299 src/chpasswd.c:313 src/chsh.c:430
+#: src/gpasswd.c:596 src/gpasswd.c:609 src/groupadd.c:305 src/groupadd.c:325
+#: src/groupdel.c:166 src/groupdel.c:187 src/groupmod.c:498 src/groupmod.c:518
+#: src/groupmod.c:546 src/grpck.c:336 src/grpck.c:342 src/grpconv.c:242
+#: src/grpconv.c:248 src/grpunconv.c:201 src/newusers.c:832 src/newusers.c:845
+#: src/newusers.c:859 src/newusers.c:866 src/newusers.c:871 src/newusers.c:887
+#: src/passwd.c:509 src/passwd.c:521 src/pwck.c:316 src/pwck.c:326
+#: src/pwck.c:655 src/pwconv.c:278 src/pwconv.c:284 src/pwunconv.c:199
+#: src/useradd.c:1574 src/useradd.c:1579 src/useradd.c:1588 src/useradd.c:1593
+#: src/useradd.c:1671 src/useradd.c:1678 src/userdel.c:409 src/userdel.c:422
+#: src/userdel.c:435 src/userdel.c:449 src/userdel.c:466 src/userdel.c:480
+#: src/usermod.c:1473 src/usermod.c:1486 src/usermod.c:1503 src/usermod.c:1518
+#: src/usermod.c:1533 src/usermod.c:1546
 #, c-format
 msgid "%s: failure while writing changes to %s\n"
 msgstr "%s: помилка під час спроби записати зміни до %s\n"
 
-#: src/chage.c:580 src/chage.c:602 src/chfn.c:443 src/chsh.c:422
-#: src/gpasswd.c:671 src/gpasswd.c:677 src/groupadd.c:235 src/groupadd.c:244
-#: src/groupmod.c:304 src/groupmod.c:323 src/groupmod.c:749 src/grpck.c:642
-#: src/grpck.c:650 src/grpconv.c:230 src/grpconv.c:238 src/grpunconv.c:194
-#: src/passwd.c:597 src/passwd.c:699 src/pwck.c:630 src/pwck.c:638
-#: src/pwconv.c:265 src/pwconv.c:274 src/pwunconv.c:193 src/useradd.c:1054
-#: src/useradd.c:1114 src/useradd.c:1896 src/useradd.c:1911 src/useradd.c:2108
-#: src/useradd.c:2117 src/userdel.c:206 src/userdel.c:271 src/usermod.c:831
-#: src/usermod.c:981 src/usermod.c:1730 src/usermod.c:1742
+#: src/chage.c:577 src/chage.c:599 src/chfn.c:440 src/chsh.c:421
+#: src/gpasswd.c:671 src/gpasswd.c:677 src/groupadd.c:248 src/groupadd.c:257
+#: src/groupmod.c:316 src/groupmod.c:335 src/groupmod.c:750 src/grpck.c:639
+#: src/grpck.c:647 src/grpconv.c:227 src/grpconv.c:235 src/grpunconv.c:191
+#: src/passwd.c:612 src/passwd.c:714 src/pwck.c:627 src/pwck.c:635
+#: src/pwconv.c:262 src/pwconv.c:271 src/pwunconv.c:190 src/useradd.c:1100
+#: src/useradd.c:1160 src/useradd.c:1895 src/useradd.c:1910 src/useradd.c:2107
+#: src/useradd.c:2116 src/userdel.c:221 src/userdel.c:286 src/usermod.c:873
+#: src/usermod.c:1023 src/usermod.c:1728 src/usermod.c:1740
 #, c-format
 msgid "%s: failed to prepare the new %s entry '%s'\n"
 msgstr "%s: не вдалося приготувати новий запис %s «%s»\n"
 
-#: src/chage.c:718
+#: src/chage.c:715
 #, c-format
 msgid "%s: the shadow password file is not present\n"
 msgstr "%s: не вдалося відкрити файл прихованих паролів\n"
 
-#: src/chage.c:734 src/chfn.c:426 src/chsh.c:405 src/groupmod.c:742
-#: src/passwd.c:565 src/passwd.c:613 src/usermod.c:1677
+#: src/chage.c:731 src/chfn.c:423 src/chsh.c:404 src/groupmod.c:743
+#: src/passwd.c:580 src/passwd.c:628 src/usermod.c:1675
 #, c-format
 msgid "%s: user '%s' does not exist in %s\n"
 msgstr "%s: користувача «%s» у %s не існує\n"
 
-#: src/chage.c:770
+#: src/chage.c:767
 #, c-format
 msgid "Changing the aging information for %s\n"
 msgstr "Змінюємо дані щодо застарівання для %s\n"
 
-#: src/chage.c:773
+#: src/chage.c:770
 #, c-format
 msgid "%s: error changing fields\n"
 msgstr "%s: помилка під час спроби змінити поля\n"
 
-#: src/chfn.c:108 src/chsh.c:107 src/passwd.c:153
+#: src/chfn.c:115 src/chsh.c:112 src/passwd.c:168
 #, c-format
 msgid ""
 "Usage: %s [options] [LOGIN]\n"
@@ -1007,135 +1084,140 @@ msgstr ""
 "\n"
 "Параметри:\n"
 
-#: src/chfn.c:112
+#: src/chfn.c:119
 msgid "  -f, --full-name FULL_NAME     change user's full name\n"
 msgstr "  -f, --full-name ІМ'Я         змінити повне ім'я користувача\n"
 
-#: src/chfn.c:113
+#: src/chfn.c:120
 msgid "  -h, --home-phone HOME_PHONE   change user's home phone number\n"
-msgstr "  -h, --home-phone ДОМАШНІЙ_НОМЕР змінити домашній номер телефону користувача\n"
+msgstr ""
+"  -h, --home-phone ДОМАШНІЙ_НОМЕР змінити домашній номер телефону "
+"користувача\n"
 
-#: src/chfn.c:114
+#: src/chfn.c:121
 msgid "  -o, --other OTHER_INFO        change user's other GECOS information\n"
 msgstr "  -o, --other ІНШІ_ДАНІ         змінити інші дані GECOS користувача\n"
 
-#: src/chfn.c:115
+#: src/chfn.c:122
 msgid "  -r, --room ROOM_NUMBER        change user's room number\n"
 msgstr "  -r, --room НОМЕР_КІМНАТИ     змінити номер кімнати користувача\n"
 
-#: src/chfn.c:117
+#: src/chfn.c:124
 msgid "  -u, --help                    display this help message and exit\n"
-msgstr "  -u, --help                    вивести це довідкове повідомлення і вийти\n"
+msgstr ""
+"  -u, --help                    вивести це довідкове повідомлення і вийти\n"
 
-#: src/chfn.c:118
+#: src/chfn.c:125
 msgid "  -w, --work-phone WORK_PHONE   change user's office phone number\n"
-msgstr "  -w, --work-phone РОБОЧИЙ_ТЕЛЕФОН змінити робочий номер телефону користувача\n"
+msgstr ""
+"  -w, --work-phone РОБОЧИЙ_ТЕЛЕФОН змінити робочий номер телефону "
+"користувача\n"
 
-#: src/chfn.c:184 src/chfn.c:186
+#: src/chfn.c:191 src/chfn.c:193
 msgid "Full Name"
 msgstr "Ім'я повністю"
 
-#: src/chfn.c:186 src/chfn.c:192 src/chfn.c:198 src/chfn.c:204
+#: src/chfn.c:193 src/chfn.c:199 src/chfn.c:205 src/chfn.c:211
 #, c-format
 msgid "\t%s: %s\n"
 msgstr "\t%s: %s\n"
 
-#: src/chfn.c:190 src/chfn.c:192
+#: src/chfn.c:197 src/chfn.c:199
 msgid "Room Number"
 msgstr "Номер кімнати"
 
-#: src/chfn.c:196 src/chfn.c:198
+#: src/chfn.c:203 src/chfn.c:205
 msgid "Work Phone"
 msgstr "Робочий телефон"
 
-#: src/chfn.c:202 src/chfn.c:204
+#: src/chfn.c:209 src/chfn.c:211
 msgid "Home Phone"
 msgstr "Домашній телефон"
 
-#: src/chfn.c:208
+#: src/chfn.c:215
 msgid "Other"
 msgstr "Інше"
 
-#: src/chfn.c:264 src/chfn.c:645
+#: src/chfn.c:261 src/chfn.c:642
 #, c-format
 msgid "%s: fields too long\n"
 msgstr "%s: поля занадто довгі\n"
 
-#: src/chfn.c:351 src/chfn.c:603 src/chsh.c:327 src/chsh.c:497
+#: src/chfn.c:348 src/chfn.c:600 src/chsh.c:326 src/chsh.c:496
 #: src/gpasswd.c:897 src/newgidmap.c:172 src/newgrp.c:438 src/newuidmap.c:107
-#: src/passwd.c:896 src/su.c:761
+#: src/passwd.c:889 src/su.c:766
 #, c-format
 msgid "%s: Cannot determine your user name.\n"
 msgstr "%s: не вдалося визначити ваше ім'я користувача.\n"
 
-#: src/chfn.c:366 src/chsh.c:342
+#: src/chfn.c:363 src/chsh.c:341
 #, c-format
 msgid "%s: PAM: %s\n"
 msgstr "%s: PAM: %s\n"
 
-#: src/chfn.c:397 src/chsh.c:376 src/gpasswd.c:1070 src/passwd.c:1106
+#: src/chfn.c:394 src/chsh.c:375 src/gpasswd.c:1070 src/passwd.c:1099
 msgid "Cannot change ID to root.\n"
 msgstr "Не вдалося змінити ідентифікатор на root.\n"
 
-#: src/chfn.c:508
+#: src/chfn.c:505
 #, c-format
 msgid "%s: name with non-ASCII characters: '%s'\n"
 msgstr "%s: ім'я з символами поза ASCII: «%s»\n"
 
-#: src/chfn.c:510
+#: src/chfn.c:507
 #, c-format
 msgid "%s: invalid name: '%s'\n"
 msgstr "%s: некоректне ім'я: «%s»\n"
 
-#: src/chfn.c:515
+#: src/chfn.c:512
 #, c-format
 msgid "%s: room number with non-ASCII characters: '%s'\n"
 msgstr "%s: номер кімнати із символами поза ASCII: «%s»\n"
 
-#: src/chfn.c:517
+#: src/chfn.c:514
 #, c-format
 msgid "%s: invalid room number: '%s'\n"
 msgstr "%s: некоректний номер кімнати: «%s»\n"
 
-#: src/chfn.c:521
+#: src/chfn.c:518
 #, c-format
 msgid "%s: invalid work phone: '%s'\n"
 msgstr "%s: некоректний робочий телефон: «%s»\n"
 
-#: src/chfn.c:525
+#: src/chfn.c:522
 #, c-format
 msgid "%s: invalid home phone: '%s'\n"
 msgstr "%s: некоректний домашній телефон: «%s»\n"
 
-#: src/chfn.c:530
+#: src/chfn.c:527
 #, c-format
 msgid "%s: '%s' contains non-ASCII characters\n"
 msgstr "%s: «%s» містить символи поза ASCII\n"
 
-#: src/chfn.c:532
+#: src/chfn.c:529
 #, c-format
 msgid "%s: '%s' contains illegal characters\n"
 msgstr "%s: «%s» містить заборонені символи\n"
 
-#: src/chfn.c:591 src/chsh.c:485 src/passwd.c:904
+#: src/chfn.c:588 src/chsh.c:484 src/passwd.c:897
 #, c-format
 msgid "%s: Provided user name is not a valid name\n"
 msgstr "%s: надає ім'я користувача не є коректним іменем\n"
 
-#: src/chfn.c:597 src/chsh.c:491 src/gpasswd.c:199 src/gpasswd.c:242
-#: src/newusers.c:355 src/passwd.c:980 src/userdel.c:978 src/usermod.c:1291
+#: src/chfn.c:594 src/chsh.c:490 src/gpasswd.c:212 src/gpasswd.c:244
+#: src/newusers.c:370 src/passwd.c:973 src/userdel.c:975 src/usermod.c:1289
 #, c-format
 msgid "%s: user '%s' does not exist\n"
 msgstr "%s: запису користувача «%s» не існує\n"
 
-#: src/chfn.c:625
+#: src/chfn.c:622
 #, c-format
 msgid "Changing the user information for %s\n"
 msgstr "Зміна інформації про користувача %s\n"
 
-#: src/chgpasswd.c:112 src/chpasswd.c:114 src/faillog.c:76 src/grpconv.c:89
-#: src/grpunconv.c:88 src/lastlog.c:71 src/newusers.c:127 src/pwconv.c:114
-#: src/pwunconv.c:74 src/vipw.c:87
+#: src/chgpasswd.c:121 src/chpasswd.c:124 src/faillog.c:89 src/grpconv.c:94
+#: src/grpunconv.c:93 src/lastlog.c:83 src/newusers.c:142 src/pwconv.c:119
+#: src/pwunconv.c:79 src/vipw.c:103
 #, c-format
 msgid ""
 "Usage: %s [options]\n"
@@ -1146,16 +1228,17 @@ msgstr ""
 "\n"
 "Параметри:\n"
 
-#: src/chgpasswd.c:117 src/chpasswd.c:119 src/newusers.c:134
+#: src/chgpasswd.c:126 src/chpasswd.c:129 src/newusers.c:149
 #, c-format
 msgid "  -c, --crypt-method METHOD     the crypt method (one of %s)\n"
-msgstr "  -c, --crypt-method МЕТОД      метод шифрування (одне із значень %s)\n"
+msgstr ""
+"  -c, --crypt-method МЕТОД      метод шифрування (одне із значень %s)\n"
 
-#: src/chgpasswd.c:126 src/chpasswd.c:128
+#: src/chgpasswd.c:135 src/chpasswd.c:138
 msgid "  -e, --encrypted               supplied passwords are encrypted\n"
 msgstr "  -e, --encrypted               надані паролі зашифровано\n"
 
-#: src/chgpasswd.c:129 src/chpasswd.c:132 src/newusers.c:148
+#: src/chgpasswd.c:138 src/chpasswd.c:142 src/newusers.c:163
 msgid ""
 "  -s, --sha-rounds              number of rounds for the SHA, BCRYPT\n"
 "                                or YESCRYPT crypt algorithms\n"
@@ -1163,213 +1246,231 @@ msgstr ""
 "  -s, --sha-rounds              кількість проходів для алгоритмів\n"
 "                                шифрування SHA, BCRYPT та YESCRYPT\n"
 
-#: src/chgpasswd.c:174
+#: src/chgpasswd.c:176
 #, c-format
 msgid "%s: no crypt method defined\n"
 msgstr "%s: не визначено методу шифрування\n"
 
-#: src/chgpasswd.c:221 src/chpasswd.c:220 src/newusers.c:707 src/useradd.c:1444
-#: src/useradd.c:1449 src/useradd.c:1470 src/usermod.c:1340 src/usermod.c:1346
-#: src/usermod.c:1364 src/usermod.c:1370 src/usermod.c:1377
+#: src/chgpasswd.c:223 src/chpasswd.c:221 src/newusers.c:704 src/useradd.c:1443
+#: src/useradd.c:1448 src/useradd.c:1469 src/usermod.c:1338 src/usermod.c:1344
+#: src/usermod.c:1362 src/usermod.c:1368 src/usermod.c:1375
 #, c-format
 msgid "%s: %s flag is only allowed with the %s flag\n"
 msgstr "%s: прапорець %s можна використовувати лише з прапорцем %s\n"
 
-#: src/chgpasswd.c:227 src/chpasswd.c:226
+#: src/chgpasswd.c:229 src/chpasswd.c:227
 #, c-format
 msgid "%s: the -c and -e flags are exclusive\n"
 msgstr "%s: прапорці -c і -e є взаємно виключними\n"
 
-#: src/chgpasswd.c:242 src/chpasswd.c:241 src/newusers.c:723
+#: src/chgpasswd.c:244 src/chpasswd.c:242 src/newusers.c:720
 #, c-format
 msgid "%s: unsupported crypt method: %s\n"
 msgstr "%s: непідтримуваний метод шифрування: %s\n"
 
-#: src/chgpasswd.c:378 src/chpasswd.c:421 src/newusers.c:980
+#: src/chgpasswd.c:380 src/chpasswd.c:420 src/newusers.c:984
 #, c-format
 msgid "%s: line %jd: line too long\n"
 msgstr "%s: рядок %jd: рядок занадто довгий\n"
 
-#: src/chgpasswd.c:395 src/chpasswd.c:440
+#: src/chgpasswd.c:397 src/chpasswd.c:439
 #, c-format
 msgid "%s: line %jd: missing new password\n"
 msgstr "%s: рядок %jd: бракує нового пароля\n"
 
-#: src/chgpasswd.c:423 src/chpasswd.c:480 src/gpasswd.c:831 src/newusers.c:441
-#: src/newusers.c:512 src/newusers.c:562 src/passwd.c:331
+#: src/chgpasswd.c:425 src/chpasswd.c:481 src/gpasswd.c:831 src/newusers.c:456
+#: src/newusers.c:527 src/newusers.c:577 src/passwd.c:346
 #, c-format
 msgid "%s: failed to crypt password with salt '%s'"
 msgstr "%s: не вдалося зашифрувати пароль з базою «%s»"
 
-#: src/chgpasswd.c:435
+#: src/chgpasswd.c:437
 #, c-format
 msgid "%s: line %jd: group '%s' does not exist\n"
 msgstr "%s: рядок %jd: запису групи «%s» не існує\n"
 
-#: src/chgpasswd.c:494 src/chgpasswd.c:505 src/chpasswd.c:557
-#: src/chpasswd.c:566
+#: src/chgpasswd.c:496 src/chgpasswd.c:507 src/chpasswd.c:558
+#: src/chpasswd.c:567
 #, c-format
 msgid "%s: line %jd: failed to prepare the new %s entry '%s'\n"
 msgstr "%s: рядок %jd: не вдалося приготувати новий запис %s «%s»\n"
 
-#: src/chgpasswd.c:521 src/chpasswd.c:590
+#: src/chgpasswd.c:523 src/chpasswd.c:591
 #, c-format
 msgid "%s: error detected, changes ignored\n"
 msgstr "%s: виявлено помилку, зміни проігноровано\n"
 
-#: src/chpasswd.c:450 src/newusers.c:1176
+#: src/chpasswd.c:449 src/newusers.c:1180
 #, c-format
 msgid "%s: (line %jd, user %s) password not changed\n"
 msgstr "%s: (рядок %jd, користувач %s) пароль не змінено\n"
 
-#: src/chpasswd.c:466
+#: src/chpasswd.c:465
 #, c-format
 msgid "%s: (line %jd, user %s) invalid password hash\n"
 msgstr "%s: (рядок %jd, користувач %s) некоректний хеш пароля\n"
 
-#: src/chpasswd.c:492
+#: src/chpasswd.c:493
 #, c-format
 msgid "%s: line %jd: user '%s' does not exist\n"
 msgstr "%s: рядок %jd: запису користувача «%s» не існує\n"
 
-#: src/chsh.c:113 src/usermod.c:447
+#: src/chsh.c:118 src/usermod.c:489
 msgid "  -s, --shell SHELL             new login shell for the user account\n"
-msgstr "  -s, --shell ОБОЛОНКА          нова оболонка для входу для облікового запису\n"
+msgstr ""
+"  -s, --shell ОБОЛОНКА          нова оболонка для входу для облікового "
+"запису\n"
 
-#: src/chsh.c:127
+#: src/chsh.c:132
 msgid "Login Shell"
 msgstr "Оболонка входу"
 
-#: src/chsh.c:173
+#: src/chsh.c:178
 #, c-format
 msgid "Cannot parse shell files: %s"
 msgstr "Не вдалося обробити файли оболонки: %s"
 
-#: src/chsh.c:180
+#: src/chsh.c:185
 #, c-format
 msgid "Cannot evaluate entries in shell files: %s"
 msgstr "Не вдалося обчислити записи у файлах оболонки: %s"
 
-#: src/chsh.c:287 src/chsh.c:297 src/chsh.c:308
+#: src/chsh.c:286 src/chsh.c:296 src/chsh.c:307
 #, c-format
 msgid "You may not change the shell for '%s'.\n"
 msgstr "Ви не можете змінити оболонку для «%s».\n"
 
-#: src/chsh.c:521
+#: src/chsh.c:520
 #, c-format
 msgid "Changing the login shell for %s\n"
 msgstr "Змінюємо оболонку входу для %s\n"
 
-#: src/chsh.c:532
+#: src/chsh.c:531
 #, c-format
 msgid "%s: Invalid entry: %s\n"
 msgstr "%s: некоректний запис: %s\n"
 
-#: src/chsh.c:541
+#: src/chsh.c:540
 #, c-format
 msgid "%s: Warning: %s is an invalid shell\n"
 msgstr "%s: попередження: %s є некоректною оболонкою\n"
 
-#: src/chsh.c:543
+#: src/chsh.c:542
 #, c-format
 msgid "%s: %s is an invalid shell\n"
 msgstr "%s: %s є некоректною оболонкою\n"
 
-#: src/chsh.c:552
+#: src/chsh.c:551
 #, c-format
 msgid "%s: Warning: %s does not exist\n"
 msgstr "%s: попередження: %s не існує\n"
 
-#: src/chsh.c:554
+#: src/chsh.c:553
 #, c-format
 msgid "%s: Warning: %s is not executable\n"
 msgstr "%s: попередження: %s не є виконуваним\n"
 
-#: src/faillog.c:80
+#: src/faillog.c:93
 msgid "  -a, --all                     display faillog records for all users\n"
-msgstr "  -a, --all                     показати записи журналу помилок для усіх користувачів\n"
+msgstr ""
+"  -a, --all                     показати записи журналу помилок для усіх "
+"користувачів\n"
 
-#: src/faillog.c:82
-msgid "  -l, --lock-secs SEC           after failed login lock account for SEC seconds\n"
-msgstr "  -l, --lock-secs СЕК           після помилки під час входу заблокувати обліковий запис на СЕК секунд\n"
+#: src/faillog.c:95
+msgid ""
+"  -l, --lock-secs SEC           after failed login lock account for SEC "
+"seconds\n"
+msgstr ""
+"  -l, --lock-secs СЕК           після помилки під час входу заблокувати "
+"обліковий запис на СЕК секунд\n"
 
-#: src/faillog.c:83
-msgid "  -m, --maximum MAX             set maximum failed login counters to MAX\n"
-msgstr "  -m, --maximum МАКСИМУМ        встановити максимальну кількість помилкових спроб увійти у МАКСИМУМ\n"
+#: src/faillog.c:96
+msgid ""
+"  -m, --maximum MAX             set maximum failed login counters to MAX\n"
+msgstr ""
+"  -m, --maximum МАКСИМУМ        встановити максимальну кількість помилкових "
+"спроб увійти у МАКСИМУМ\n"
 
-#: src/faillog.c:84
+#: src/faillog.c:97
 msgid "  -r, --reset                   reset the counters of login failures\n"
 msgstr "  -r, --reset                   скинути лічильники помилок входу\n"
 
-#: src/faillog.c:86
-msgid "  -t, --time DAYS               display faillog records more recent than DAYS\n"
-msgstr "  -t, --time ДНІ                вивести записи журналу помилок, які є свіжішими за ДНІ днів\n"
+#: src/faillog.c:99
+msgid ""
+"  -t, --time DAYS               display faillog records more recent than "
+"DAYS\n"
+msgstr ""
+"  -t, --time ДНІ                вивести записи журналу помилок, які є "
+"свіжішими за ДНІ днів\n"
 
-#: src/faillog.c:87
+#: src/faillog.c:100
 msgid ""
 "  -u, --user LOGIN/RANGE        display faillog record or maintains failure\n"
 "                                counters and limits (if used with -r, -m,\n"
 "                                or -l) only for the specified LOGIN(s)\n"
 msgstr ""
-"  -u, --user ЗАПИС/ДІАПАЗОН     вивести запис журналу помилок або лічильників\n"
-"                                помилок і обмежень на помилки (якщо використано з\n"
-"                                -r, -m або -l) лише для вказаних облікових ЗАПИСІВ\n"
+"  -u, --user ЗАПИС/ДІАПАЗОН     вивести запис журналу помилок або "
+"лічильників\n"
+"                                помилок і обмежень на помилки (якщо "
+"використано з\n"
+"                                -r, -m або -l) лише для вказаних облікових "
+"ЗАПИСІВ\n"
 
-#: src/faillog.c:104 src/faillog.c:119 src/lastlog.c:125
+#: src/faillog.c:117 src/faillog.c:132 src/lastlog.c:137
 #, c-format
 msgid "%s: Failed to get the entry for UID %lu\n"
 msgstr "%s: не вдалося отримати запис для UID %lu\n"
 
-#: src/faillog.c:166
+#: src/faillog.c:179
 msgid "Login       Failures Maximum Latest                   On\n"
 msgstr "Запис       Помилок Максимум Останнє                 На\n"
 
-#: src/faillog.c:184
+#: src/faillog.c:197
 #, c-format
 msgid " [%lus left]"
 msgstr " [лишилося %lus]"
 
-#: src/faillog.c:187
+#: src/faillog.c:200
 #, c-format
 msgid " [%lds lock]"
 msgstr " [%lds блоковано]"
 
-#: src/faillog.c:252
+#: src/faillog.c:265
 #, c-format
 msgid "%s: Failed to reset fail count for UID %lu\n"
 msgstr "%s: не вдалося скинути кількість помилок для UID %lu\n"
 
-#: src/faillog.c:347
+#: src/faillog.c:360
 #, c-format
 msgid "%s: Failed to set max for UID %lu\n"
 msgstr "%s: не вдалося встановити максимум для UID %lu\n"
 
-#: src/faillog.c:444
+#: src/faillog.c:457
 #, c-format
 msgid "%s: Failed to set locktime for UID %lu\n"
 msgstr "%s: не вдалося встановити час блокування для UID %lu\n"
 
-#: src/faillog.c:601 src/lastlog.c:391
+#: src/faillog.c:604 src/lastlog.c:392
 #, c-format
 msgid "%s: Unknown user or range: %s\n"
 msgstr "%s: невідомий користувач або діапазон: %s\n"
 
-#: src/faillog.c:614 src/lastlog.c:409
+#: src/faillog.c:617 src/lastlog.c:410
 #, c-format
 msgid "%s: unexpected argument: %s\n"
 msgstr "%s: неочікуваний аргумент: %s\n"
 
-#: src/faillog.c:637 src/lastlog.c:433
+#: src/faillog.c:640 src/lastlog.c:434
 #, c-format
 msgid "%s: Cannot get the size of %s"
 msgstr "%s: не вдалося отримати розмір %s"
 
-#: src/faillog.c:662
+#: src/faillog.c:665
 #, c-format
 msgid "%s: Failed to write %s"
 msgstr "%s: не вдалося записати %s"
 
-#: src/gpasswd.c:128
+#: src/gpasswd.c:141
 #, c-format
 msgid ""
 "Usage: %s [option] GROUP\n"
@@ -1380,31 +1481,33 @@ msgstr ""
 "\n"
 "Параметри:\n"
 
-#: src/gpasswd.c:132
+#: src/gpasswd.c:145
 msgid "  -a, --add USER                add USER to GROUP\n"
 msgstr "  -a, --add КОРИСТУВАЧ          додати КОРИСТУВАЧА до ГРУПИ\n"
 
-#: src/gpasswd.c:133
+#: src/gpasswd.c:146
 msgid "  -d, --delete USER             remove USER from GROUP\n"
 msgstr "  -d, --delete КОРИСТУВАЧ       вилучити КОРИСТУВАЧА з ГРУПИ\n"
 
-#: src/gpasswd.c:135
+#: src/gpasswd.c:148
 msgid "  -Q, --root CHROOT_DIR         directory to chroot into\n"
 msgstr "  -Q, --root КАТ_CHROOT         каталог для зміни кореневого\n"
 
-#: src/gpasswd.c:136
+#: src/gpasswd.c:149
 msgid "  -r, --remove-password         remove the GROUP's password\n"
 msgstr "  -r, --remove-password         вилучити пароль ГРУПИ\n"
 
-#: src/gpasswd.c:137
-msgid "  -R, --restrict                restrict access to GROUP to its members\n"
-msgstr "  -R, --restrict                обмежити доступ до ГРУПИ її учасниками\n"
+#: src/gpasswd.c:150
+msgid ""
+"  -R, --restrict                restrict access to GROUP to its members\n"
+msgstr ""
+"  -R, --restrict                обмежити доступ до ГРУПИ її учасниками\n"
 
-#: src/gpasswd.c:138
+#: src/gpasswd.c:151
 msgid "  -M, --members USER,...        set the list of members of GROUP\n"
 msgstr "  -M, --members КОРИСТУВАЧ,...  встановити список учасників ГРУПИ\n"
 
-#: src/gpasswd.c:140
+#: src/gpasswd.c:153
 msgid ""
 "  -A, --administrators ADMIN,...\n"
 "                                set the list of administrators for GROUP\n"
@@ -1412,20 +1515,20 @@ msgstr ""
 "  -A, --administrators АДМІНІСТРАТОР,...\n"
 "                                встановити список адміністраторів для ГРУПИ\n"
 
-#: src/gpasswd.c:142
+#: src/gpasswd.c:155
 msgid "Except for the -A and -M options, the options cannot be combined.\n"
 msgstr "Окрім параметрів -A і -M, параметри не можна поєднувати.\n"
 
-#: src/gpasswd.c:144
+#: src/gpasswd.c:157
 msgid "The options cannot be combined.\n"
 msgstr "Ці параметри не можна поєднувати.\n"
 
-#: src/gpasswd.c:250
+#: src/gpasswd.c:252
 #, c-format
 msgid "%s: shadow group passwords required for -A\n"
 msgstr "%s: для -A слід вказати приховані паролі груп\n"
 
-#: src/gpasswd.c:714 src/groupmod.c:220
+#: src/gpasswd.c:714 src/groupmod.c:232
 #, c-format
 msgid "%s: group '%s' does not exist in %s\n"
 msgstr "%s: групи «%s» у %s не існує\n"
@@ -1444,7 +1547,7 @@ msgstr "Зміна пароля для групи %s\n"
 msgid "New Password: "
 msgstr "Новий пароль: "
 
-#: src/gpasswd.c:803 src/passwd.c:300
+#: src/gpasswd.c:803 src/passwd.c:315
 msgid "Re-enter new password: "
 msgstr "Повторіть новий пароль: "
 
@@ -1477,7 +1580,7 @@ msgstr "%s: користувач «%s» не є учасником «%s»\n"
 msgid "%s: Not a tty\n"
 msgstr "%s: не є терміналом\n"
 
-#: src/groupadd.c:106 src/groupdel.c:81 src/groupmod.c:121
+#: src/groupadd.c:119 src/groupdel.c:89 src/groupmod.c:133
 #, c-format
 msgid ""
 "Usage: %s [options] GROUP\n"
@@ -1488,23 +1591,26 @@ msgstr ""
 "\n"
 "Параметри:\n"
 
-#: src/groupadd.c:110
+#: src/groupadd.c:123
 msgid ""
-"  -f, --force                   exit successfully if the group already exists,\n"
+"  -f, --force                   exit successfully if the group already "
+"exists,\n"
 "                                and cancel -g if the GID is already used\n"
 msgstr ""
 "  -f, --force                   вийти з кодом успіху, якщо група вже існує,\n"
 "                                і скасувати -g, якщо GID вже використано\n"
 
-#: src/groupadd.c:112
+#: src/groupadd.c:125
 msgid "  -g, --gid GID                 use GID for the new group\n"
 msgstr "  -g, --gid GID                 використати GID для нової групи\n"
 
-#: src/groupadd.c:114 src/useradd.c:919
+#: src/groupadd.c:127 src/useradd.c:965
 msgid "  -K, --key KEY=VALUE           override /etc/login.defs defaults\n"
-msgstr "  -K, --key КЛЮЧ=ЗНАЧЕННЯ       перевизначити типові значення /etc/login.defs\n"
+msgstr ""
+"  -K, --key КЛЮЧ=ЗНАЧЕННЯ       перевизначити типові значення /etc/"
+"login.defs\n"
 
-#: src/groupadd.c:115
+#: src/groupadd.c:128
 msgid ""
 "  -o, --non-unique              allow to create groups with duplicate\n"
 "                                (non-unique) GID\n"
@@ -1512,15 +1618,19 @@ msgstr ""
 "  -o, --non-unique              дозволити створювати групи з дубльованими\n"
 "                                (не унікальними) GID\n"
 
-#: src/groupadd.c:117
-msgid "  -p, --password PASSWORD       use this encrypted password for the new group\n"
-msgstr "  -p, --password ПАРОЛЬ         використати вказаний шифрований пароль для нової групи\n"
+#: src/groupadd.c:130
+msgid ""
+"  -p, --password PASSWORD       use this encrypted password for the new "
+"group\n"
+msgstr ""
+"  -p, --password ПАРОЛЬ         використати вказаний шифрований пароль для "
+"нової групи\n"
 
-#: src/groupadd.c:118
+#: src/groupadd.c:131
 msgid "  -r, --system                  create a system group\n"
 msgstr "  -r, --system                  створити загальносистемну групу\n"
 
-#: src/groupadd.c:121
+#: src/groupadd.c:134
 msgid ""
 "  -U, --users USERS             comma-separated list of users to add as\n"
 "\t                         members of this group\n"
@@ -1528,95 +1638,109 @@ msgstr ""
 "  -U, --users КОРИСТУВАЧІ       список відокремлених комами користувачів,\n"
 "\t                         для додавання до учасників цієї групи\n"
 
-#: src/groupadd.c:219 src/groupmod.c:287
+#: src/groupadd.c:232 src/groupmod.c:299
 #, c-format
 msgid "Invalid member username %s\n"
 msgstr "Некоректне ім'я користувача учасника, %s\n"
 
-#: src/groupadd.c:269
+#: src/groupadd.c:282
 #, c-format
 msgid "%s: '%s' is not a valid group name\n"
 msgstr "%s: «%s» є некоректною назвою групи\n"
 
-#: src/groupadd.c:374 src/groupadd.c:382 src/newgidmap.c:200
+#: src/groupadd.c:387 src/groupadd.c:395 src/newgidmap.c:200
 #: src/newuidmap.c:135
 #, c-format
 msgid "%s: cannot open %s"
 msgstr "%s: не вдалося відкрити %s"
 
-#: src/groupadd.c:433 src/groupmod.c:440 src/newusers.c:246 src/newusers.c:263
+#: src/groupadd.c:430 src/groupmod.c:441 src/newusers.c:261 src/newusers.c:278
 #, c-format
 msgid "%s: invalid group ID '%s'\n"
 msgstr "%s: некоректний ідентифікатор групи «%s»\n"
 
-#: src/groupadd.c:449 src/useradd.c:1329
+#: src/groupadd.c:446 src/useradd.c:1328
 #, c-format
 msgid "%s: -K requires KEY=VALUE\n"
 msgstr "%s: разом із -K слід вказати КЛЮЧ=ЗНАЧЕННЯ\n"
 
-#: src/groupadd.c:516 src/groupmod.c:401
+#: src/groupadd.c:513 src/groupmod.c:413
 #, c-format
 msgid "%s: group '%s' already exists\n"
 msgstr "%s: група «%s» вже існує\n"
 
-#: src/groupadd.c:534 src/groupmod.c:372
+#: src/groupadd.c:531 src/groupmod.c:384
 #, c-format
 msgid "%s: GID '%lu' already exists\n"
 msgstr "%s: GID «%lu» вже існує\n"
 
-#: src/groupadd.c:564 src/groupdel.c:365 src/groupmod.c:783
+#: src/groupadd.c:561 src/groupdel.c:363 src/groupmod.c:784
 #, c-format
 msgid "%s: Cannot setup cleanup service.\n"
 msgstr "%s: не вдалося встановити службу чищення.\n"
 
-#: src/groupdel.c:87 src/groupmod.c:134 src/useradd.c:933 src/userdel.c:152
-#: src/usermod.c:442
-msgid "  -P, --prefix PREFIX_DIR       prefix directory where are located the /etc/* files\n"
-msgstr "  -P, --prefix КАТ_ПРЕФІКСА     каталог префікса, де зберігаються файли /etc/*\n"
+#: src/groupdel.c:95 src/groupmod.c:146 src/useradd.c:979 src/userdel.c:167
+#: src/usermod.c:484
+msgid ""
+"  -P, --prefix PREFIX_DIR       prefix directory where are located the /etc/"
+"* files\n"
+msgstr ""
+"  -P, --prefix КАТ_ПРЕФІКСА     каталог префікса, де зберігаються файли /etc/"
+"*\n"
 
-#: src/groupdel.c:88
-msgid "  -f, --force                   delete group even if it is the primary group of a user\n"
-msgstr "  -f, --force                   вилучити групу, навіть якщо це основна група користувача\n"
+#: src/groupdel.c:96
+msgid ""
+"  -f, --force                   delete group even if it is the primary group "
+"of a user\n"
+msgstr ""
+"  -f, --force                   вилучити групу, навіть якщо це основна група "
+"користувача\n"
 
-#: src/groupdel.c:125 src/groupdel.c:136 src/groupmod.c:309 src/groupmod.c:328
-#: src/grpconv.c:193 src/pwconv.c:225 src/userdel.c:346 src/userdel.c:363
-#: src/userdel.c:631 src/userdel.c:638 src/usermod.c:1735 src/usermod.c:1747
+#: src/groupdel.c:133 src/groupdel.c:144 src/groupmod.c:321 src/groupmod.c:340
+#: src/grpconv.c:190 src/pwconv.c:222 src/userdel.c:361 src/userdel.c:378
+#: src/userdel.c:646 src/userdel.c:653 src/usermod.c:1733 src/usermod.c:1745
 #, c-format
 msgid "%s: cannot remove entry '%s' from %s\n"
 msgstr "%s: не вдалося вилучити запис «%s» з %s\n"
 
-#: src/groupdel.c:285
+#: src/groupdel.c:293
 #, c-format
 msgid "%s: cannot remove the primary group of user '%s'\n"
 msgstr "%s: не можна вилучати основну групу користувача «%s»\n"
 
-#: src/groupdel.c:383 src/groupmod.c:799 src/newgrp.c:605 src/useradd.c:374
-#: src/useradd.c:815 src/useradd.c:1293 src/usermod.c:277 src/usermod.c:1125
+#: src/groupdel.c:381 src/groupmod.c:800 src/newgrp.c:605 src/useradd.c:420
+#: src/useradd.c:861 src/useradd.c:1292 src/usermod.c:319 src/usermod.c:1123
 #, c-format
 msgid "%s: group '%s' does not exist\n"
 msgstr "%s: групи «%s» не існує\n"
 
-#: src/groupmod.c:125
+#: src/groupmod.c:137
 msgid ""
-"  -a, --append                  append the users mentioned by -U option to the group \n"
+"  -a, --append                  append the users mentioned by -U option to "
+"the group \n"
 "                                without removing existing user members\n"
 msgstr ""
-"  -a, --append                  дописати користувачів, яких вказано за допомогою параметра -U\n"
-"                                до групи без вилучення наявних користувачів-учасників\n"
+"  -a, --append                  дописати користувачів, яких вказано за "
+"допомогою параметра -U\n"
+"                                до групи без вилучення наявних користувачів-"
+"учасників\n"
 
-#: src/groupmod.c:127
+#: src/groupmod.c:139
 msgid "  -g, --gid GID                 change the group ID to GID\n"
 msgstr "  -g, --gid GID                 змінити ідентифікатор групи на GID\n"
 
-#: src/groupmod.c:129
+#: src/groupmod.c:141
 msgid "  -n, --new-name NEW_GROUP      change the name to NEW_GROUP\n"
 msgstr "  -n, --new-name НОВА_ГРУПА     змінити назву на НОВА_ГРУПА\n"
 
-#: src/groupmod.c:130
-msgid "  -o, --non-unique              allow using a duplicate (non-unique) GID\n"
-msgstr "  -o, --non-unique              дозволити використання дублікатів (неунікальних) GID\n"
+#: src/groupmod.c:142
+msgid ""
+"  -o, --non-unique              allow using a duplicate (non-unique) GID\n"
+msgstr ""
+"  -o, --non-unique              дозволити використання дублікатів "
+"(неунікальних) GID\n"
 
-#: src/groupmod.c:131
+#: src/groupmod.c:143
 msgid ""
 "  -p, --password PASSWORD       change the password to this (encrypted)\n"
 "                                PASSWORD\n"
@@ -1624,7 +1748,7 @@ msgstr ""
 "  -p, --password ПАРОЛЬ         змінити пароль на цей (шифрований)\n"
 "                                ПАРОЛЬ\n"
 
-#: src/groupmod.c:135
+#: src/groupmod.c:147
 msgid ""
 "  -U, --users USERS             comma-separated list of users to add as\n"
 "                                members of this group\n"
@@ -1632,12 +1756,12 @@ msgstr ""
 "  -U, --users КОРИСТУВАЧІ       список відокремлених комами користувачів,\n"
 "                                для додавання до учасників цієї групи\n"
 
-#: src/groupmod.c:395 src/newusers.c:288
+#: src/groupmod.c:407 src/newusers.c:303
 #, c-format
 msgid "%s: invalid group name '%s'\n"
 msgstr "%s: некоректна назва групи «%s»\n"
 
-#: src/grpck.c:140
+#: src/grpck.c:149
 #, c-format
 msgid ""
 "Usage: %s [options] [group [gshadow]]\n"
@@ -1648,7 +1772,7 @@ msgstr ""
 "\n"
 "Параметри:\n"
 
-#: src/grpck.c:146
+#: src/grpck.c:155
 #, c-format
 msgid ""
 "Usage: %s [options] [group]\n"
@@ -1659,7 +1783,7 @@ msgstr ""
 "\n"
 "Параметри:\n"
 
-#: src/grpck.c:152 src/pwck.c:144
+#: src/grpck.c:161 src/pwck.c:153
 msgid ""
 "  -r, --read-only               display errors and warnings\n"
 "                                but do not change files\n"
@@ -1667,145 +1791,173 @@ msgstr ""
 "  -r, --read-only               виводити помилки та попередження,\n"
 "                                але не вносити зміни до файлів\n"
 
-#: src/grpck.c:155 src/pwck.c:151
+#: src/grpck.c:164 src/pwck.c:160
 msgid "  -s, --sort                    sort entries by UID\n"
 msgstr "  -s, --sort                    упорядкувати записи за UID\n"
 
-#: src/grpck.c:156
-msgid "  -S, --silence-warnings        silence controversial/paranoid warnings\n"
-msgstr "  -S, --silence-warnings        придушити неоднозначні/параноїдальні попередження\n"
+#: src/grpck.c:165
+msgid ""
+"  -S, --silence-warnings        silence controversial/paranoid warnings\n"
+msgstr ""
+"  -S, --silence-warnings        придушити неоднозначні/параноїдальні "
+"попередження\n"
 
-#: src/grpck.c:231 src/pwck.c:206
+#: src/grpck.c:228 src/pwck.c:203
 #, c-format
 msgid "%s: -s and -r are incompatible\n"
 msgstr "%s: -s та -r є несумісними\n"
 
-#: src/grpck.c:506
+#: src/grpck.c:503
 msgid "invalid group file entry"
 msgstr "некоректний запис у файлі груп"
 
-#: src/grpck.c:507 src/grpck.c:566 src/grpck.c:706 src/grpck.c:765
-#: src/grpck.c:783 src/pwck.c:405 src/pwck.c:466 src/pwck.c:722 src/pwck.c:783
-#: src/pwck.c:805
+#: src/grpck.c:504 src/grpck.c:563 src/grpck.c:703 src/grpck.c:762
+#: src/grpck.c:780 src/pwck.c:402 src/pwck.c:463 src/pwck.c:719 src/pwck.c:780
+#: src/pwck.c:802
 #, c-format
 msgid "delete line '%s'? "
 msgstr "вилучити рядок «%s»? "
 
-#: src/grpck.c:565
+#: src/grpck.c:562
 msgid "duplicate group entry"
 msgstr "дублювання запису групи"
 
-#: src/grpck.c:582
+#: src/grpck.c:579
 #, c-format
 msgid "invalid group name '%s'\n"
 msgstr "некоректна назва групи «%s»\n"
 
-#: src/grpck.c:589
+#: src/grpck.c:586
 #, c-format
 msgid "invalid group ID '%lu'\n"
 msgstr "некоректний ідентифікатор групи «%lu»\n"
 
-#: src/grpck.c:606
+#: src/grpck.c:603
 #, c-format
 msgid "group %s: no user %s\n"
 msgstr "група %s: немає користувача %s\n"
 
-#: src/grpck.c:607 src/grpck.c:816
+#: src/grpck.c:604 src/grpck.c:813
 #, c-format
 msgid "delete member '%s'? "
 msgstr "вилучити учасника «%s»? "
 
-#: src/grpck.c:623 src/grpck.c:781
+#: src/grpck.c:620 src/grpck.c:778
 #, c-format
 msgid "no matching group file entry in %s\n"
 msgstr "немає відповідного запису файла груп у %s\n"
 
-#: src/grpck.c:625
+#: src/grpck.c:622
 #, c-format
 msgid "add group '%s' in %s? "
 msgstr "додати групу «%s» до %s? "
 
-#: src/grpck.c:668
+#: src/grpck.c:665
 #, c-format
-msgid "group %s has an entry in %s, but its password field in %s is not set to 'x'\n"
-msgstr "група %s містить запис у %s, але її поле пароля у %s не встановлено у значення «x»\n"
+msgid ""
+"group %s has an entry in %s, but its password field in %s is not set to 'x'\n"
+msgstr ""
+"група %s містить запис у %s, але її поле пароля у %s не встановлено у "
+"значення «x»\n"
 
-#: src/grpck.c:705
+#: src/grpck.c:702
 msgid "invalid shadow group file entry"
 msgstr "некоректний запис у файлі прихованих груп"
 
-#: src/grpck.c:764
+#: src/grpck.c:761
 msgid "duplicate shadow group entry"
 msgstr "дублювання запису у файлі прихованих груп"
 
-#: src/grpck.c:802
+#: src/grpck.c:799
 #, c-format
 msgid "shadow group %s: no administrative user %s\n"
 msgstr "прихована група %s: немає адміністратора %s\n"
 
-#: src/grpck.c:803
+#: src/grpck.c:800
 #, c-format
 msgid "delete administrative member '%s'? "
 msgstr "вилучити адміністратора «%s»? "
 
-#: src/grpck.c:815
+#: src/grpck.c:812
 #, c-format
 msgid "shadow group %s: no user %s\n"
 msgstr "прихована група %s: немає користувача %s\n"
 
-#: src/grpck.c:884 src/pwck.c:892
+#: src/grpck.c:881 src/pwck.c:889
 #, c-format
 msgid "%s: the files have been updated\n"
 msgstr "%s: файли було оновлено\n"
 
-#: src/grpck.c:886 src/pwck.c:893
+#: src/grpck.c:883 src/pwck.c:890
 #, c-format
 msgid "%s: no changes\n"
 msgstr "%s: без змін\n"
 
-#: src/grpunconv.c:211 src/pwunconv.c:209
+#: src/grpunconv.c:208 src/pwunconv.c:206
 #, c-format
 msgid "%s: cannot delete %s\n"
 msgstr "%s: не вдалося вилучити %s\n"
 
-#: src/lastlog.c:75
-msgid "  -b, --before DAYS             print only lastlog records older than DAYS\n"
-msgstr "  -b, --before ДНІ              вивести лише ті записи lastlog, вік яких перевищує ДНІ\n"
+#: src/lastlog.c:87
+msgid ""
+"  -b, --before DAYS             print only lastlog records older than DAYS\n"
+msgstr ""
+"  -b, --before ДНІ              вивести лише ті записи lastlog, вік яких "
+"перевищує ДНІ\n"
 
-#: src/lastlog.c:76
-msgid "  -C, --clear                   clear lastlog record of a user (usable only with -u)\n"
-msgstr "  -C, --clear                   вилучити запис lastlog користувача (можна скористатися лише з -u)\n"
+#: src/lastlog.c:88
+msgid ""
+"  -C, --clear                   clear lastlog record of a user (usable only "
+"with -u)\n"
+msgstr ""
+"  -C, --clear                   вилучити запис lastlog користувача (можна "
+"скористатися лише з -u)\n"
 
-#: src/lastlog.c:79
-msgid "  -S, --set                     set lastlog record to current time (usable only with -u)\n"
-msgstr "  -S, --set                     встановити для запису lastlog поточний час (можна скористатися лише з -u)\n"
+#: src/lastlog.c:91
+msgid ""
+"  -S, --set                     set lastlog record to current time (usable "
+"only with -u)\n"
+msgstr ""
+"  -S, --set                     встановити для запису lastlog поточний час "
+"(можна скористатися лише з -u)\n"
 
-#: src/lastlog.c:80
-msgid "  -t, --time DAYS               print only lastlog records more recent than DAYS\n"
-msgstr "  -t, --time ДНІ                вивести лише записи lastlog, які є свіжішими за ДНІ\n"
+#: src/lastlog.c:92
+msgid ""
+"  -t, --time DAYS               print only lastlog records more recent than "
+"DAYS\n"
+msgstr ""
+"  -t, --time ДНІ                вивести лише записи lastlog, які є свіжішими "
+"за ДНІ\n"
 
-#: src/lastlog.c:81
-msgid "  -u, --user LOGIN              print lastlog record of the specified LOGIN\n"
-msgstr "  -u, --user ЗАПИС              вивести запис lastlog для вказаного облікового ЗАПИСУ\n"
+#: src/lastlog.c:93
+msgid ""
+"  -u, --user LOGIN              print lastlog record of the specified LOGIN\n"
+msgstr ""
+"  -u, --user ЗАПИС              вивести запис lastlog для вказаного "
+"облікового ЗАПИСУ\n"
 
-#: src/lastlog.c:82
-msgid "  -a, --active                  print lastlog excluding '**Never logged in**' users"
-msgstr "  -a, --active            вивести lastlog без користувачів **Never logged in**"
+#: src/lastlog.c:94
+msgid ""
+"  -a, --active                  print lastlog excluding '**Never logged "
+"in**' users"
+msgstr ""
+"  -a, --active            вивести lastlog без користувачів **Never logged "
+"in**"
 
-#: src/lastlog.c:150
+#: src/lastlog.c:162
 #, c-format
 msgid "Username         Port     From%*sLatest\n"
 msgstr "Користувач       Порт     З%*sОстанній вхід\n"
 
-#: src/lastlog.c:152
+#: src/lastlog.c:164
 msgid "Username                Port     Latest"
 msgstr "Користувач              Порт     Останній вхід"
 
-#: src/lastlog.c:169
+#: src/lastlog.c:181
 msgid "**Never logged in**"
 msgstr "**Ніколи не входив**"
 
-#: src/lastlog.c:189
+#: src/lastlog.c:201
 #, c-format
 msgid ""
 "%s: Selected uid(s) are higher than LASTLOG_UID_MAX (%lu),\n"
@@ -1814,12 +1966,12 @@ msgstr ""
 "%s: вибрані uid є більшими за LASTLOG_UID_MAX (%lu),\n"
 "\tвиведені дані можуть бути некоректними.\n"
 
-#: src/lastlog.c:249
+#: src/lastlog.c:261
 #, c-format
 msgid "%s: Failed to update the entry for UID %lu\n"
 msgstr "%s: не вдалося оновити запис для UID %lu\n"
 
-#: src/lastlog.c:266
+#: src/lastlog.c:278
 #, c-format
 msgid ""
 "%s: Selected uid(s) are higher than LASTLOG_UID_MAX (%lu),\n"
@@ -1828,20 +1980,21 @@ msgstr ""
 "%s: вибрані uid є більшими за LASTLOG_UID_MAX (%lu),\n"
 "\tїх не буде оновлено\n"
 
-#: src/lastlog.c:286
+#: src/lastlog.c:298
 #, c-format
 msgid "%s: Failed to update the lastlog file\n"
 msgstr "%s: не вдалося оновити файл lastlog\n"
 
-#: src/lastlog.c:414
+#: src/lastlog.c:415
 #, c-format
 msgid "%s: Option -C cannot be used together with option -S\n"
 msgstr "%s: параметр -C не можна використовувати разом із параметром -S\n"
 
-#: src/lastlog.c:419
+#: src/lastlog.c:420
 #, c-format
 msgid "%s: Options -C and -S require option -u to specify the user\n"
-msgstr "%s: параметри -C і -S потребують параметра -u для визначення користувача\n"
+msgstr ""
+"%s: параметри -C і -S потребують параметра -u для визначення користувача\n"
 
 #: src/login.c:139
 #, c-format
@@ -1955,8 +2108,11 @@ msgstr "%s: діапазон gid [%lu-%lu) -> [%lu-%lu) заборонено\n"
 
 #: src/newgidmap.c:77
 #, c-format
-msgid "usage: %s <pid> <gid> <lowergid> <count> [ <gid> <lowergid> <count> ] ... \n"
-msgstr "користування: %s <pid> <gid> <нижній_gid> <кількість> [ <gid> <нижній_gid> <кількість> ] ... \n"
+msgid ""
+"usage: %s <pid> <gid> <lowergid> <count> [ <gid> <lowergid> <count> ] ... \n"
+msgstr ""
+"користування: %s <pid> <gid> <нижній_gid> <кількість> [ <gid> <нижній_gid> "
+"<кількість> ] ... \n"
 
 #: src/newgidmap.c:104
 #, c-format
@@ -1986,12 +2142,17 @@ msgstr "%s: не вдалося встановити правила setgroups %s
 #: src/newgidmap.c:180 src/newuidmap.c:115
 #, c-format
 msgid "%s: Could not stat directory for target process"
-msgstr "%s: не вдалося отримати статистичні дані каталогу для цільового процесу"
+msgstr ""
+"%s: не вдалося отримати статистичні дані каталогу для цільового процесу"
 
 #: src/newgidmap.c:192 src/newuidmap.c:127
 #, c-format
-msgid "%s: Target process is owned by a different user: uid:%lu pw_uid:%lu st_uid:%lu, gid:%lu pw_gid:%lu st_gid:%lu\n"
-msgstr "%s: власником процесу призначення є інший користувач: uid:%lu pw_uid:%lu st_uid:%lu, gid:%lu pw_gid:%lu st_gid:%lu\n"
+msgid ""
+"%s: Target process is owned by a different user: uid:%lu pw_uid:%lu st_uid:"
+"%lu, gid:%lu pw_gid:%lu st_gid:%lu\n"
+msgstr ""
+"%s: власником процесу призначення є інший користувач: uid:%lu pw_uid:%lu "
+"st_uid:%lu, gid:%lu pw_gid:%lu st_gid:%lu\n"
 
 #: src/newgrp.c:74
 msgid "Usage: newgrp [-] [group]\n"
@@ -2001,10 +2162,11 @@ msgstr "Користування: newgrp [-] [група]\n"
 msgid "Usage: sg [-] group [[-c] command]\n"
 msgstr "Користування: sg [-] група [[-c] команда]\n"
 
-#: src/newgrp.c:191 src/passwd.c:211
+#: src/newgrp.c:191 src/passwd.c:226
 #, c-format
 msgid "%s: failed to crypt password with previous salt"
-msgstr "%s: не вдалося зашифрувати пароль за допомогою попереднього базового значення"
+msgstr ""
+"%s: не вдалося зашифрувати пароль за допомогою попереднього базового значення"
 
 #: src/newgrp.c:211
 msgid "Invalid password.\n"
@@ -2027,161 +2189,194 @@ msgstr "%s: діапазон uid [%lu-%lu) -> [%lu-%lu) заборонено\n"
 
 #: src/newuidmap.c:70
 #, c-format
-msgid "usage: %s <pid> <uid> <loweruid> <count> [ <uid> <loweruid> <count> ] ... \n"
-msgstr "користування: %s <pid> <uid> <нижній_uid> <кількість> [ <uid> <нижній_uid> <кількість> ] ... \n"
+msgid ""
+"usage: %s <pid> <uid> <loweruid> <count> [ <uid> <loweruid> <count> ] ... \n"
+msgstr ""
+"користування: %s <pid> <uid> <нижній_uid> <кількість> [ <uid> <нижній_uid> "
+"<кількість> ] ... \n"
 
-#: src/newusers.c:131 src/pwck.c:141 src/usermod.c:427
+#: src/newusers.c:146 src/pwck.c:150 src/usermod.c:469
 msgid "  -b, --badname                 allow bad names\n"
 msgstr "  -b, --badname                 дозволити «погані» назви\n"
 
-#: src/newusers.c:145
+#: src/newusers.c:160
 msgid "  -r, --system                  create system accounts\n"
-msgstr "  -r, --system                  створити загальносистемні облікові записи\n"
+msgstr ""
+"  -r, --system                  створити загальносистемні облікові записи\n"
 
-#: src/newusers.c:304
+#: src/newusers.c:319
 #, c-format
 msgid "%s: group '%s' is a shadow group, but does not exist in /etc/group\n"
 msgstr "%s: група «%s» є прихованою групою, але її запису немає в /etc/group\n"
 
-#: src/newusers.c:343 src/useradd.c:1395 src/usermod.c:1204
+#: src/newusers.c:358 src/useradd.c:1394 src/usermod.c:1202
 #, c-format
 msgid "%s: invalid user ID '%s'\n"
 msgstr "%s: некоректний ідентифікатор користувача «%s»\n"
 
-#: src/newusers.c:380 src/useradd.c:1496 src/usermod.c:1146
+#: src/newusers.c:395 src/useradd.c:1495 src/usermod.c:1144
 #, c-format
 msgid "%s: invalid user name '%s': use --badname to ignore\n"
-msgstr "%s: некоректне ім'я користувача «%s»: скористайтеся --badname, щоб проігнорувати\n"
+msgstr ""
+"%s: некоректне ім'я користувача «%s»: скористайтеся --badname, щоб "
+"проігнорувати\n"
 
-#: src/newusers.c:383 src/useradd.c:1499 src/usermod.c:1149
+#: src/newusers.c:398 src/useradd.c:1498 src/usermod.c:1147
 #, c-format
 msgid "%s: invalid user name '%s'\n"
 msgstr "%s: невірне ім'я користувача '%s'\n"
 
-#: src/newusers.c:646
+#: src/newusers.c:643
 #, c-format
 msgid "%s: Provide '--crypt-method' before number of rounds\n"
 msgstr "%s: надано «--crypt-method» до кількості раундів\n"
 
-#: src/newusers.c:985
+#: src/newusers.c:989
 #, c-format
 msgid "%s: line %jd: invalid line\n"
 msgstr "%s: рядок %jd: некоректний рядок\n"
 
-#: src/newusers.c:995
+#: src/newusers.c:999
 #, c-format
 msgid "%s: cannot update the entry of user %s (not in the passwd database)\n"
-msgstr "%s: не вдалося оновити запис користувача %s (немає у базі даних passwd)\n"
+msgstr ""
+"%s: не вдалося оновити запис користувача %s (немає у базі даних passwd)\n"
 
-#: src/newusers.c:1001 src/newusers.c:1034
+#: src/newusers.c:1005 src/newusers.c:1038
 #, c-format
 msgid "%s: line %jd: can't create user\n"
 msgstr "%s: рядок %jd: не вдалося створити запис користувача\n"
 
-#: src/newusers.c:1020
+#: src/newusers.c:1024
 #, c-format
 msgid "%s: line %jd: can't create group\n"
 msgstr "%s: рядок %jd: не вдалося створити групу\n"
 
-#: src/newusers.c:1045
+#: src/newusers.c:1049
 #, c-format
 msgid "%s: line %jd: user '%s' does not exist in %s\n"
 msgstr "%s: рядок %jd: користувача «%s» не існує у %s\n"
 
-#: src/newusers.c:1058
+#: src/newusers.c:1062
 #, c-format
 msgid "%s: line %jd"
 msgstr "%s: рядок %jd"
 
-#: src/newusers.c:1066
+#: src/newusers.c:1070
 #, c-format
 msgid "%s: line %jd: can't update password\n"
 msgstr "%s: рядок %jd: не вдалося оновити пароль\n"
 
-#: src/newusers.c:1088
+#: src/newusers.c:1092
 #, c-format
 msgid "%s: line %jd: homedir must be an absolute path\n"
 msgstr "%s: рядок %jd: домашній каталог має бути вказано як абсолютний шлях\n"
 
-#: src/newusers.c:1093
+#: src/newusers.c:1097
 #, c-format
 msgid "%s: line %jd: mkdir %s failed"
 msgstr "%s: рядок %jd: помилка під час створення каталогу %s"
 
-#: src/newusers.c:1101
+#: src/newusers.c:1105
 #, c-format
 msgid "%s: line %jd: chown %s failed"
 msgstr "%s: рядок %jd: помилка зміни власника %s"
 
-#: src/newusers.c:1111
+#: src/newusers.c:1115
 #, c-format
 msgid "%s: line %jd: can't update entry\n"
 msgstr "%s: рядок %jd: не вдалося оновити запис\n"
 
-#: src/newusers.c:1125
+#: src/newusers.c:1129
 #, c-format
 msgid "%s: can't find subordinate user range"
 msgstr "%s: не вдалося знайти підлеглий діапазон користувачів"
 
-#: src/newusers.c:1131 src/newusers.c:1149
+#: src/newusers.c:1135 src/newusers.c:1153
 #, c-format
 msgid "%s: failed to prepare new %s entry\n"
 msgstr "%s: не вдалося приготувати новий запис %s\n"
 
-#: src/newusers.c:1144
+#: src/newusers.c:1148
 #, c-format
 msgid "%s: can't find subordinate group range"
 msgstr "%s: не вдалося знайти підлеглий діапазон груп"
 
-#: src/passwd.c:157
-msgid "  -a, --all                     report password status on all accounts\n"
-msgstr "  -a, --all                     вивести звіт щодо стану паролів для усіх облікових записів\n"
+#: src/passwd.c:172
+msgid ""
+"  -a, --all                     report password status on all accounts\n"
+msgstr ""
+"  -a, --all                     вивести звіт щодо стану паролів для усіх "
+"облікових записів\n"
 
-#: src/passwd.c:158
-msgid "  -d, --delete                  delete the password for the named account\n"
-msgstr "  -d, --delete                  вилучити пароль для іменованого облікового запису\n"
+#: src/passwd.c:173
+msgid ""
+"  -d, --delete                  delete the password for the named account\n"
+msgstr ""
+"  -d, --delete                  вилучити пароль для іменованого облікового "
+"запису\n"
 
-#: src/passwd.c:159
-msgid "  -e, --expire                  force expire the password for the named account\n"
-msgstr "  -e, --expire                  примусово завершити строк дії пароля для вказаного за назвою облікового запису\n"
+#: src/passwd.c:174
+msgid ""
+"  -e, --expire                  force expire the password for the named "
+"account\n"
+msgstr ""
+"  -e, --expire                  примусово завершити строк дії пароля для "
+"вказаного за назвою облікового запису\n"
 
-#: src/passwd.c:161
+#: src/passwd.c:176
 msgid "  -k, --keep-tokens             change password only if expired\n"
-msgstr "  -k, --keep-tokens             змінити пароль, лише якщо строк дії вичерпано\n"
+msgstr ""
+"  -k, --keep-tokens             змінити пароль, лише якщо строк дії "
+"вичерпано\n"
 
-#: src/passwd.c:162
+#: src/passwd.c:177
 msgid ""
 "  -i, --inactive INACTIVE       set password inactive after expiration\n"
 "                                to INACTIVE\n"
 msgstr ""
-"  -i, --inactive НЕАКТИВНИЙ     встановити неактивність пароль після завершення\n"
+"  -i, --inactive НЕАКТИВНИЙ     встановити неактивність пароль після "
+"завершення\n"
 "                                строку дії у стан НЕАКТИВНИЙ\n"
 
-#: src/passwd.c:164
-msgid "  -l, --lock                    lock the password of the named account\n"
-msgstr "  -l, --lock                    заблокувати пароль вказаного за назвою облікового запису\n"
+#: src/passwd.c:179
+msgid ""
+"  -l, --lock                    lock the password of the named account\n"
+msgstr ""
+"  -l, --lock                    заблокувати пароль вказаного за назвою "
+"облікового запису\n"
 
-#: src/passwd.c:165 src/vipw.c:94
+#: src/passwd.c:180 src/vipw.c:110
 msgid "  -q, --quiet                   quiet mode\n"
 msgstr "  -q, --quiet                   режим без повідомлень\n"
 
-#: src/passwd.c:166
-msgid "  -r, --repository REPOSITORY   change password in REPOSITORY repository\n"
+#: src/passwd.c:181
+msgid ""
+"  -r, --repository REPOSITORY   change password in REPOSITORY repository\n"
 msgstr "  -r, --repository СХОВИЩЕ      змінити пароль у сховищі СХОВИЩЕ\n"
 
-#: src/passwd.c:169
-msgid "  -S, --status                  report password status on the named account\n"
-msgstr "  -S, --status                  вивести звіт щодо стану пароля для іменованого облікового запису\n"
+#: src/passwd.c:184
+msgid ""
+"  -S, --status                  report password status on the named account\n"
+msgstr ""
+"  -S, --status                  вивести звіт щодо стану пароля для "
+"іменованого облікового запису\n"
 
-#: src/passwd.c:170
-msgid "  -u, --unlock                  unlock the password of the named account\n"
-msgstr "  -u, --unlock                  розблокувати пароль іменованого облікового запису\n"
+#: src/passwd.c:185
+msgid ""
+"  -u, --unlock                  unlock the password of the named account\n"
+msgstr ""
+"  -u, --unlock                  розблокувати пароль іменованого облікового "
+"запису\n"
 
-#: src/passwd.c:171
-msgid "  -w, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
-msgstr "  -w, --warndays ДНІ           встановити темні попередження щодо строку дії у ДНІ\n"
+#: src/passwd.c:186
+msgid ""
+"  -w, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
+msgstr ""
+"  -w, --warndays ДНІ           встановити темні попередження щодо строку дії "
+"у ДНІ\n"
 
-#: src/passwd.c:172
+#: src/passwd.c:187
 msgid ""
 "  -x, --maxdays MAX_DAYS        set maximum number of days before password\n"
 "                                change to MAX_DAYS\n"
@@ -2189,15 +2384,15 @@ msgstr ""
 "  -x, --maxdays ДНІ             встановити максимальну кількість днів до\n"
 "                                зміни пароля у ДНІ\n"
 
-#: src/passwd.c:174
+#: src/passwd.c:189
 msgid "  -s, --stdin                   read new token from stdin\n"
 msgstr "  -s, --stdin                   прочитати новий жетон зі stdin\n"
 
-#: src/passwd.c:202
+#: src/passwd.c:217
 msgid "Old password: "
 msgstr "Старий пароль: "
 
-#: src/passwd.c:243
+#: src/passwd.c:258
 #, c-format
 msgid ""
 "Enter the new password (minimum of %zu characters)\n"
@@ -2206,85 +2401,90 @@ msgstr ""
 "Введіть новий пароль (мінімум %zu символів)\n"
 "Будь ласка, скористайтеся комбінацією великих і малих літер та цифр.\n"
 
-#: src/passwd.c:259 src/passwd.c:278
+#: src/passwd.c:274 src/passwd.c:293
 msgid "Password is too long.\n"
 msgstr "Пароль є надто довгим.\n"
 
-#: src/passwd.c:266
+#: src/passwd.c:281
 msgid "New password: "
 msgstr "Новий пароль: "
 
-#: src/passwd.c:285
+#: src/passwd.c:300
 msgid "Try again."
 msgstr "Спробуйте ще."
 
-#: src/passwd.c:296
+#: src/passwd.c:311
 msgid ""
 "\n"
 "Warning: weak password (enter it again to use it anyway)."
 msgstr ""
 "\n"
-"Попередження: надто простий пароль (введіть його знову, якщо все одно бажаєте його використовувати)."
+"Попередження: надто простий пароль (введіть його знову, якщо все одно "
+"бажаєте його використовувати)."
 
-#: src/passwd.c:308
+#: src/passwd.c:323
 msgid "They don't match; try again.\n"
 msgstr "Паролі не збігаються; спробуйте знову.\n"
 
-#: src/passwd.c:374
+#: src/passwd.c:389
 #, c-format
 msgid "The password for %s cannot be changed.\n"
 msgstr "Пароль для %s не може бути змінений.\n"
 
-#: src/passwd.c:415
+#: src/passwd.c:430
 #, c-format
 msgid "%s: malformed password data obtained for user %s\n"
-msgstr "%s: помилкове форматування даних пароля, отриманих для користувача %s\n"
+msgstr ""
+"%s: помилкове форматування даних пароля, отриманих для користувача %s\n"
 
-#: src/passwd.c:532
+#: src/passwd.c:547
 #, c-format
 msgid ""
 "%s: unlocking the password would result in a passwordless account.\n"
-"You should set a password with usermod -p to unlock the password of this account.\n"
+"You should set a password with usermod -p to unlock the password of this "
+"account.\n"
 msgstr ""
-"%s: розблокування пароля призведе до отримання облікового запису без пароля.\n"
-"Вам слід встановити пароль за допомогою usermod -p, щоб розблокувати пароль для цього облікового запису.\n"
+"%s: розблокування пароля призведе до отримання облікового запису без "
+"пароля.\n"
+"Вам слід встановити пароль за допомогою usermod -p, щоб розблокувати пароль "
+"для цього облікового запису.\n"
 
-#: src/passwd.c:838
+#: src/passwd.c:831
 #, c-format
 msgid "%s: repository %s not supported\n"
 msgstr "%s: підтримки сховища %s не передбачено\n"
 
-#: src/passwd.c:876
+#: src/passwd.c:869
 #, c-format
 msgid "%s: only root can use --stdin/-s option\n"
 msgstr "%s: лише root може використовувати параметр --stdin/-s\n"
 
-#: src/passwd.c:996
+#: src/passwd.c:989
 #, c-format
 msgid "%s: root is not authorized by SELinux to change the password of %s\n"
 msgstr "%s: root не уповноважено SELinux не зміну пароля %s\n"
 
-#: src/passwd.c:1013
+#: src/passwd.c:1006
 #, c-format
 msgid "%s: You may not view or modify password information for %s.\n"
 msgstr "%s: ви не можете переглядати та змінювати дані щодо паролів для %s.\n"
 
-#: src/passwd.c:1059
+#: src/passwd.c:1052
 #, c-format
 msgid "Changing password for %s\n"
 msgstr "Зміна пароля для %s\n"
 
-#: src/passwd.c:1063
+#: src/passwd.c:1056
 #, c-format
 msgid "The password for %s is unchanged.\n"
 msgstr "Пароль для %s не змінено.\n"
 
-#: src/passwd.c:1124 src/passwd.c:1127
+#: src/passwd.c:1117 src/passwd.c:1120
 #, c-format
 msgid "%s: password changed.\n"
 msgstr "%s: пароль змінено.\n"
 
-#: src/pwck.c:128
+#: src/pwck.c:137
 #, c-format
 msgid ""
 "Usage: %s [options] [passwd]\n"
@@ -2295,7 +2495,7 @@ msgstr ""
 "\n"
 "Параметри:\n"
 
-#: src/pwck.c:136
+#: src/pwck.c:145
 #, c-format
 msgid ""
 "Usage: %s [options] [passwd [shadow]]\n"
@@ -2306,112 +2506,118 @@ msgstr ""
 "\n"
 "Параметри:\n"
 
-#: src/pwck.c:143
+#: src/pwck.c:152
 msgid "  -q, --quiet                   report errors only\n"
 msgstr "  -q, --quiet                   повідомляти лише про помилки\n"
 
-#: src/pwck.c:228
+#: src/pwck.c:225
 #, c-format
 msgid "%s: no alternative shadow file allowed when USE_TCB is enabled.\n"
-msgstr "%s: не можна використовувати файл прихованих паролів, якщо увімкнено USE_TCB.\n"
+msgstr ""
+"%s: не можна використовувати файл прихованих паролів, якщо увімкнено "
+"USE_TCB.\n"
 
-#: src/pwck.c:404
+#: src/pwck.c:401
 msgid "invalid password file entry"
 msgstr "некоректний запис у файлі паролів"
 
-#: src/pwck.c:465
+#: src/pwck.c:462
 msgid "duplicate password entry"
 msgstr "дублювання запису у файлі паролів"
 
-#: src/pwck.c:483
+#: src/pwck.c:480
 #, c-format
 msgid "invalid user name '%s': use --badname to ignore\n"
-msgstr "некоректне ім'я користувача «%s»: скористайтеся --badname, щоб ігнорувати\n"
+msgstr ""
+"некоректне ім'я користувача «%s»: скористайтеся --badname, щоб ігнорувати\n"
 
-#: src/pwck.c:486
+#: src/pwck.c:483
 #, c-format
 msgid "invalid user name '%s'\n"
 msgstr "помилкове ім'я користувача «%s»\n"
 
-#: src/pwck.c:496
+#: src/pwck.c:493
 #, c-format
 msgid "invalid user ID '%lu'\n"
 msgstr "некоректний ідентифікатор користувача «%lu»\n"
 
-#: src/pwck.c:510
+#: src/pwck.c:507
 #, c-format
 msgid "user '%s': no group %lu\n"
 msgstr "користувач «%s»: немає групи %lu\n"
 
-#: src/pwck.c:529
+#: src/pwck.c:526
 #, c-format
 msgid "user '%s': directory '%s' does not exist\n"
 msgstr "користувач «%s»: каталогу «%s» не існує\n"
 
-#: src/pwck.c:546
+#: src/pwck.c:543
 #, c-format
 msgid "user '%s': program '%s' does not exist\n"
 msgstr "користувач «%s»: програми «%s» не існує\n"
 
-#: src/pwck.c:559
+#: src/pwck.c:556
 #, c-format
 msgid "no tcb directory for %s\n"
 msgstr "немає каталогу tcb для %s\n"
 
-#: src/pwck.c:561
+#: src/pwck.c:558
 #, c-format
 msgid "create tcb directory for %s?"
 msgstr "створити каталог tcb для %s?"
 
-#: src/pwck.c:567
+#: src/pwck.c:564
 #, c-format
 msgid "failed to create tcb directory for %s\n"
 msgstr "не вдалося створити каталог tcb для %s\n"
 
-#: src/pwck.c:576
+#: src/pwck.c:573
 #, c-format
 msgid "%s: cannot lock %s.\n"
 msgstr "%s: не вдалося заблокувати %s.\n"
 
-#: src/pwck.c:601 src/pwck.c:803
+#: src/pwck.c:598 src/pwck.c:800
 #, c-format
 msgid "no matching password file entry in %s\n"
 msgstr "немає відповідного запису у файлі паролів %s\n"
 
-#: src/pwck.c:603
+#: src/pwck.c:600
 #, c-format
 msgid "add user '%s' in %s? "
 msgstr "додати користувача «%s» до %s? "
 
-#: src/pwck.c:649
+#: src/pwck.c:646
 #, c-format
-msgid "user %s has an entry in %s, but its password field in %s is not set to 'x'\n"
-msgstr "запис користувача %s містить запис у %s, але її поле пароля у %s не встановлено у значення «x»\n"
+msgid ""
+"user %s has an entry in %s, but its password field in %s is not set to 'x'\n"
+msgstr ""
+"запис користувача %s містить запис у %s, але її поле пароля у %s не "
+"встановлено у значення «x»\n"
 
-#: src/pwck.c:721
+#: src/pwck.c:718
 msgid "invalid shadow password file entry"
 msgstr "некоректний запис у файлі прихованих паролів"
 
-#: src/pwck.c:782
+#: src/pwck.c:779
 msgid "duplicate shadow password entry"
 msgstr "дублювання запису у файлі прихованих паролів"
 
-#: src/pwck.c:823
+#: src/pwck.c:820
 #, c-format
 msgid "user %s: last password change in the future\n"
 msgstr "користувач %s: остання зміна пароля у майбутньому\n"
 
-#: src/pwck.c:860 src/pwck.c:866
+#: src/pwck.c:857 src/pwck.c:863
 #, c-format
 msgid "%s: cannot sort entries in %s\n"
 msgstr "%s: не вдалося упорядкувати записи у %s\n"
 
-#: src/pwconv.c:185 src/pwunconv.c:144
+#: src/pwconv.c:182 src/pwunconv.c:141
 #, c-format
 msgid "%s: can't work with tcb enabled\n"
 msgstr "%s: не можна працювати з увімкненим tcb\n"
 
-#: src/pwconv.c:296
+#: src/pwconv.c:293
 #, c-format
 msgid "%s: failed to change the mode of %s to 0600\n"
 msgstr "%s: не вдалося змінити режим доступу %s на 0600\n"
@@ -2428,40 +2634,40 @@ msgstr "Розпізнавання за паролем обійдено.\n"
 msgid "Please enter your OWN password as authentication.\n"
 msgstr "Будь ласка, введіть ваш власний пароль для розпізнавання.\n"
 
-#: src/su.c:176
+#: src/su.c:181
 msgid " ...killed.\n"
 msgstr " ...завершено.\n"
 
-#: src/su.c:298 src/su.c:342 src/su.c:397
+#: src/su.c:303 src/su.c:347 src/su.c:402
 #, c-format
 msgid "%s: signal masking malfunction\n"
 msgstr "%s: помилкова робота маскування сигналу\n"
 
-#: src/su.c:309
+#: src/su.c:314
 #, c-format
 msgid "%s: Cannot fork user shell\n"
 msgstr "%s: не вдалося виконати відгалуження оболонки користувача\n"
 
-#: src/su.c:319
+#: src/su.c:324
 #, c-format
 msgid "%s: signal malfunction\n"
 msgstr "%s: помилкова роботу сигналів\n"
 
-#: src/su.c:389
+#: src/su.c:394
 msgid "Session terminated, terminating shell..."
 msgstr "Сеанс перервано, перериваємо роботу оболонки..."
 
-#: src/su.c:420
+#: src/su.c:425
 msgid " ...terminated.\n"
 msgstr " ...перервано.\n"
 
-#: src/su.c:426 src/su.c:471 src/su.c:486 src/su.c:493 src/su.c:1044
-#: src/su.c:1105 src/su.c:1113
+#: src/su.c:431 src/su.c:476 src/su.c:491 src/su.c:498 src/su.c:1041
+#: src/su.c:1102 src/su.c:1110
 #, c-format
 msgid "%s: %s\n"
 msgstr "%s: %s\n"
 
-#: src/su.c:448
+#: src/su.c:453
 msgid ""
 "Usage: su [options] [-] [username [args]]\n"
 "\n"
@@ -2471,15 +2677,18 @@ msgstr ""
 "\n"
 "Параметри:\n"
 
-#: src/su.c:451
+#: src/su.c:456
 msgid "  -c, --command COMMAND         pass COMMAND to the invoked shell\n"
-msgstr "  -c, --command КОМАНДА          передати викликаній оболонці КОМАНДУ\n"
+msgstr ""
+"  -c, --command КОМАНДА          передати викликаній оболонці КОМАНДУ\n"
 
-#: src/su.c:453
+#: src/su.c:458
 msgid "  -, -l, --login                make the shell a login shell\n"
-msgstr " -, -l, --login                  перетворити оболонку на оболонку входу до системи\n"
+msgstr ""
+" -, -l, --login                  перетворити оболонку на оболонку входу до "
+"системи\n"
 
-#: src/su.c:454
+#: src/su.c:459
 msgid ""
 "  -m, -p,\n"
 "  --preserve-environment        do not reset environment variables, and\n"
@@ -2489,15 +2698,18 @@ msgstr ""
 "  --preserve-environment        не скидати змінні середовища і\n"
 "                                зберегти командну оболонку\n"
 
-#: src/su.c:457
-msgid "  -s, --shell SHELL             use SHELL instead of the default in passwd\n"
-msgstr "  -s, --shell ОБОЛОНКА          використати ОБОЛОНКУ замість типової у passwd\n"
+#: src/su.c:462
+msgid ""
+"  -s, --shell SHELL             use SHELL instead of the default in passwd\n"
+msgstr ""
+"  -s, --shell ОБОЛОНКА          використати ОБОЛОНКУ замість типової у "
+"passwd\n"
 
-#: src/su.c:459
+#: src/su.c:464
 msgid "If no username is given, assume root.\n"
 msgstr "Якщо не вказано імені користувача, буде використано root.\n"
 
-#: src/su.c:479
+#: src/su.c:484
 #, c-format
 msgid ""
 "%s: %s\n"
@@ -2506,59 +2718,59 @@ msgstr ""
 "%s: %s\n"
 "(Проігноровано)\n"
 
-#: src/su.c:517
+#: src/su.c:522
 msgid "Password field is empty, this is forbidden for all accounts.\n"
 msgstr "Поле пароля є порожнім. Це заборонено для усіх облікових записів.\n"
 
-#: src/su.c:521
+#: src/su.c:526
 msgid "Password field is empty, this is forbidden for super-user.\n"
 msgstr "Поле пароля є порожнім Це заборонено для надкористувача.\n"
 
-#: src/su.c:547 src/su.c:569
+#: src/su.c:552 src/su.c:574
 #, c-format
 msgid "You are not authorized to su %s\n"
 msgstr "Вас не уповноважено на використання su %s\n"
 
-#: src/su.c:565
+#: src/su.c:570
 msgid "(Enter your own password)"
 msgstr "(Введіть ваш пароль)"
 
-#: src/su.c:587
+#: src/su.c:592
 #, c-format
 msgid "%s: Authentication failure\n"
 msgstr "%s: помилка розпізнавання\n"
 
-#: src/su.c:610
+#: src/su.c:615
 #, c-format
 msgid "%s: You are not authorized to su at that time\n"
 msgstr "%s: вас не уповноважено на доступ до su цього разу\n"
 
-#: src/su.c:651 src/su.c:682
+#: src/su.c:656 src/su.c:687
 #, c-format
 msgid "No passwd entry for user '%s'\n"
 msgstr "Немає запису passwd для користувача «%s»\n"
 
-#: src/su.c:676
+#: src/su.c:681
 #, c-format
 msgid "Overlong user name '%s'\n"
 msgstr "Надто довге ім'я користувача «%s»\n"
 
-#: src/su.c:749
+#: src/su.c:754
 #, c-format
 msgid "%s: must be run from a terminal\n"
 msgstr "%s: має бути запущено з термінала\n"
 
-#: src/su.c:1034
+#: src/su.c:1031
 #, c-format
 msgid "%s: pam_start: error %d\n"
 msgstr "%s: pam_start: помилка %d\n"
 
-#: src/su.c:1176
+#: src/su.c:1173
 #, c-format
 msgid "%s: Cannot drop the controlling terminal\n"
 msgstr "%s: не вдалося скинути термінал керування\n"
 
-#: src/su.c:1228
+#: src/su.c:1225
 #, c-format
 msgid "Cannot execute %s\n"
 msgstr "Не вдалося виконати %s\n"
@@ -2589,57 +2801,61 @@ msgstr ""
 msgid "Entering System Maintenance Mode"
 msgstr "Входимо у режим відновлення системи"
 
-#: src/useradd.c:272
+#: src/useradd.c:318
 #, c-format
 msgid "%s: %s was created, but could not be removed\n"
 msgstr "%s: було створено %s, але його не вдалося вилучити\n"
 
-#: src/useradd.c:376 src/useradd.c:417
+#: src/useradd.c:422 src/useradd.c:463
 #, c-format
 msgid "%s: the %s= configuration in %s will be ignored\n"
 msgstr "%s: налаштування %s= у %s буде проігноровано\n"
 
-#: src/useradd.c:388
+#: src/useradd.c:434
 #, c-format
-msgid "%s: the '%s=' configuration in %s has an invalid group, ignoring the bad group\n"
-msgstr "%s: налаштування «%s=» у %s належить до некоректної групи, ігноруємо помилкову групу\n"
+msgid ""
+"%s: the '%s=' configuration in %s has an invalid group, ignoring the bad "
+"group\n"
+msgstr ""
+"%s: налаштування «%s=» у %s належить до некоректної групи, ігноруємо "
+"помилкову групу\n"
 
-#: src/useradd.c:557 src/useradd.c:564
+#: src/useradd.c:603 src/useradd.c:610
 #, c-format
 msgid "%s: cannot create new defaults file"
 msgstr "%s: не вдалося створити файл з типовими значеннями"
 
-#: src/useradd.c:571 src/useradd.c:579
+#: src/useradd.c:617 src/useradd.c:625
 #, c-format
 msgid "%s: cannot create directory for defaults file\n"
 msgstr "%s: не вдалося створити каталог для файла з типовими значеннями\n"
 
-#: src/useradd.c:589
+#: src/useradd.c:635
 #, c-format
 msgid "%s: cannot open new defaults file\n"
 msgstr "%s: не вдалося відкрити новий файл із типовими значеннями\n"
 
-#: src/useradd.c:613
+#: src/useradd.c:659
 #, c-format
 msgid "%s: line too long in %s: %s..."
 msgstr "%s: надто довгий рядок у %s: %s..."
 
-#: src/useradd.c:724
+#: src/useradd.c:770
 #, c-format
 msgid "%s: Cannot create backup file (%s)"
 msgstr "%s: не вдалося створити файл резервної копії (%s)"
 
-#: src/useradd.c:828 src/usermod.c:290
+#: src/useradd.c:874 src/usermod.c:332
 #, c-format
 msgid "%s: too many groups specified (max %zu).\n"
 msgstr "%s: вказано забагато груп (макс %zu).\n"
 
-#: src/useradd.c:877
+#: src/useradd.c:923
 #, c-format
 msgid "%s: Out of memory. Cannot find group '%s'.\n"
 msgstr "%s: бракує пам'яті. Не вдалося знайти групу «%s».\n"
 
-#: src/useradd.c:893
+#: src/useradd.c:939
 #, c-format
 msgid ""
 "Usage: %s [options] LOGIN\n"
@@ -2654,55 +2870,76 @@ msgstr ""
 "\n"
 "Параметри:\n"
 
-#: src/useradd.c:899
+#: src/useradd.c:945
 msgid "      --badname                 do not check for bad names\n"
 msgstr "      --badname                 не перевіряти на «погані» назви\n"
 
-#: src/useradd.c:900
+#: src/useradd.c:946
 msgid ""
-"  -b, --base-dir BASE_DIR       base directory for the home directory of the\n"
+"  -b, --base-dir BASE_DIR       base directory for the home directory of "
+"the\n"
 "                                new account\n"
 msgstr ""
 "  -b, --base-dir БАЗОВИЙ_КАТ    базовий каталог для домашнього каталогу\n"
 "                                нового облікового запису\n"
 
-#: src/useradd.c:903
-msgid "      --btrfs-subvolume-home    use BTRFS subvolume for home directory\n"
-msgstr "      --btrfs-subvolume-home    використати підтом BTRFS для домашнього каталогу\n"
+#: src/useradd.c:949
+msgid ""
+"      --btrfs-subvolume-home    use BTRFS subvolume for home directory\n"
+msgstr ""
+"      --btrfs-subvolume-home    використати підтом BTRFS для домашнього "
+"каталогу\n"
 
-#: src/useradd.c:905
+#: src/useradd.c:951
 msgid "  -c, --comment COMMENT         GECOS field of the new account\n"
 msgstr "  -c, --comment КОМЕНТАР         поле GECOS нового облікового запису\n"
 
-#: src/useradd.c:906
+#: src/useradd.c:952
 msgid "  -d, --home-dir HOME_DIR       home directory of the new account\n"
-msgstr "  -d, --home-dir ДОМАШНІЙ_КАТ  домашній каталог для нового облікового запису\n"
+msgstr ""
+"  -d, --home-dir ДОМАШНІЙ_КАТ  домашній каталог для нового облікового "
+"запису\n"
 
-#: src/useradd.c:907
-msgid "  -D, --defaults                print or change default useradd configuration\n"
-msgstr "  -D, --defaults                вивести або змінити типові налаштування useradd\n"
+#: src/useradd.c:953
+msgid ""
+"  -D, --defaults                print or change default useradd "
+"configuration\n"
+msgstr ""
+"  -D, --defaults                вивести або змінити типові налаштування "
+"useradd\n"
 
-#: src/useradd.c:908
+#: src/useradd.c:954
 msgid "  -e, --expiredate EXPIRE_DATE  expiration date of the new account\n"
-msgstr "  -e, --expiredate ДАТА         дата вичерпання строку дії нового облікового запису\n"
+msgstr ""
+"  -e, --expiredate ДАТА         дата вичерпання строку дії нового облікового "
+"запису\n"
 
-#: src/useradd.c:909
-msgid "  -f, --inactive INACTIVE       password inactivity period of the new account\n"
-msgstr "  -f, --inactive НЕАКТИВНИЙ     період неактивності пароля для нового облікового запису\n"
+#: src/useradd.c:955
+msgid ""
+"  -f, --inactive INACTIVE       password inactivity period of the new "
+"account\n"
+msgstr ""
+"  -f, --inactive НЕАКТИВНИЙ     період неактивності пароля для нового "
+"облікового запису\n"
 
-#: src/useradd.c:911
-msgid "  -F, --add-subids-for-system   add entries to sub[ug]id even when adding a system user\n"
-msgstr "  -F, --add-subids-for-system   додати записи до під[ug]id, навіть при додаванні загальносистемного користувача\n"
+#: src/useradd.c:957
+msgid ""
+"  -F, --add-subids-for-system   add entries to sub[ug]id even when adding a "
+"system user\n"
+msgstr ""
+"  -F, --add-subids-for-system   додати записи до під[ug]id, навіть при "
+"додаванні загальносистемного користувача\n"
 
-#: src/useradd.c:913
+#: src/useradd.c:959
 msgid ""
 "  -g, --gid GROUP               name or ID of the primary group of the new\n"
 "                                account\n"
 msgstr ""
-"  -g, --gid ГРУПА               назва або ідентифікатор основної групи нового\n"
+"  -g, --gid ГРУПА               назва або ідентифікатор основної групи "
+"нового\n"
 "                                облікового запису\n"
 
-#: src/useradd.c:915
+#: src/useradd.c:961
 msgid ""
 "  -G, --groups GROUPS           list of supplementary groups of the new\n"
 "                                account\n"
@@ -2710,35 +2947,43 @@ msgstr ""
 "  -G, --groups ГРУПИ            список додаткових груп нового\n"
 "                                облікового запису\n"
 
-#: src/useradd.c:918
-msgid "  -k, --skel SKEL_DIR           use this alternative skeleton directory\n"
-msgstr "  -k, --skel КАРКАСНИЙ_КАТАЛОГ  скористатися цим альтернативним каркасним каталогом\n"
+#: src/useradd.c:964
+msgid ""
+"  -k, --skel SKEL_DIR           use this alternative skeleton directory\n"
+msgstr ""
+"  -k, --skel КАРКАСНИЙ_КАТАЛОГ  скористатися цим альтернативним каркасним "
+"каталогом\n"
 
-#: src/useradd.c:921
+#: src/useradd.c:967
 msgid ""
 "  -l, --no-log-init             do not add the user to the lastlog and\n"
 "                                faillog databases\n"
 msgstr ""
-"  -l, --no-log-init             не додавати користувача до баз даних lastlog і\n"
+"  -l, --no-log-init             не додавати користувача до баз даних lastlog "
+"і\n"
 "                                faillog\n"
 
-#: src/useradd.c:924
+#: src/useradd.c:970
 msgid "  -m, --create-home             create the user's home directory\n"
-msgstr "  -m, --create-home             створити домашній каталог користувача\n"
+msgstr ""
+"  -m, --create-home             створити домашній каталог користувача\n"
 
-#: src/useradd.c:925
-msgid "  -M, --no-create-home          do not create the user's home directory\n"
-msgstr "  -M, --no-create-home          не створювати домашній каталог користувача\n"
+#: src/useradd.c:971
+msgid ""
+"  -M, --no-create-home          do not create the user's home directory\n"
+msgstr ""
+"  -M, --no-create-home          не створювати домашній каталог користувача\n"
 
-#: src/useradd.c:926
+#: src/useradd.c:972
 msgid ""
 "  -N, --no-user-group           do not create a group with the same name as\n"
 "                                the user\n"
 msgstr ""
-"  -N, --no-user-group           не створювати групу із тією самою назвою, що і\n"
+"  -N, --no-user-group           не створювати групу із тією самою назвою, що "
+"і\n"
 "                                назва облікового запису користувача\n"
 
-#: src/useradd.c:928
+#: src/useradd.c:974
 msgid ""
 "  -o, --non-unique              allow to create users with duplicate\n"
 "                                (non-unique) UID\n"
@@ -2746,218 +2991,253 @@ msgstr ""
 "  -o, --non-unique              дозволити створювати записи користувачів з\n"
 "                                дубльованими (не унікальними) UID\n"
 
-#: src/useradd.c:930
+#: src/useradd.c:976
 msgid "  -p, --password PASSWORD       encrypted password of the new account\n"
-msgstr "  -p, --password ПАРОЛЬ         шифрований пароль для нового облікового запису\n"
+msgstr ""
+"  -p, --password ПАРОЛЬ         шифрований пароль для нового облікового "
+"запису\n"
 
-#: src/useradd.c:931
+#: src/useradd.c:977
 msgid "  -r, --system                  create a system account\n"
-msgstr "  -r, --system                  створити загальносистемний обліковий запис\n"
+msgstr ""
+"  -r, --system                  створити загальносистемний обліковий запис\n"
 
-#: src/useradd.c:934
+#: src/useradd.c:980
 msgid "  -s, --shell SHELL             login shell of the new account\n"
-msgstr "  -s, --shell ОБОЛОНКА          оболонка входу для нового облікового запису\n"
+msgstr ""
+"  -s, --shell ОБОЛОНКА          оболонка входу для нового облікового запису\n"
 
-#: src/useradd.c:935
+#: src/useradd.c:981
 msgid "  -u, --uid UID                 user ID of the new account\n"
-msgstr "  -u, --uid UID                 ідентифікатор користувача нового облікового запису\n"
+msgstr ""
+"  -u, --uid UID                 ідентифікатор користувача нового облікового "
+"запису\n"
 
-#: src/useradd.c:936
-msgid "  -U, --user-group              create a group with the same name as the user\n"
-msgstr "  -U, --user-group              створити групу із тією самою назвою, що і назва облікового запису\n"
+#: src/useradd.c:982
+msgid ""
+"  -U, --user-group              create a group with the same name as the "
+"user\n"
+msgstr ""
+"  -U, --user-group              створити групу із тією самою назвою, що і "
+"назва облікового запису\n"
 
-#: src/useradd.c:938
-msgid "  -Z, --selinux-user SEUSER     use a specific SEUSER for the SELinux user mapping\n"
-msgstr "  -Z, --selinux-user SEКОР      використати вказаного SEКОР для прив'язки користувача SELinux\n"
+#: src/useradd.c:984
+msgid ""
+"  -Z, --selinux-user SEUSER     use a specific SEUSER for the SELinux user "
+"mapping\n"
+msgstr ""
+"  -Z, --selinux-user SEКОР      використати вказаного SEКОР для прив'язки "
+"користувача SELinux\n"
 
-#: src/useradd.c:939
-msgid "      --selinux-range SERANGE   use a specific MLS range for the SELinux user mapping\n"
-msgstr "      --selinux-range SEДІАПАЗОН скористатися певним діапазоном MLS для прив'язки користувачів SELinux\n"
+#: src/useradd.c:985
+msgid ""
+"      --selinux-range SERANGE   use a specific MLS range for the SELinux "
+"user mapping\n"
+msgstr ""
+"      --selinux-range SEДІАПАЗОН скористатися певним діапазоном MLS для "
+"прив'язки користувачів SELinux\n"
 
-#: src/useradd.c:1042 src/useradd.c:1102 src/userdel.c:200 src/userdel.c:257
-#: src/usermod.c:765 src/usermod.c:900
+#: src/useradd.c:1088 src/useradd.c:1148 src/userdel.c:215 src/userdel.c:272
+#: src/usermod.c:807 src/usermod.c:942
 #, c-format
 msgid "%s: Out of memory. Cannot update %s.\n"
 msgstr "%s: бракує пам'яті. Не вдалося оновити %s.\n"
 
-#: src/useradd.c:1203
+#: src/useradd.c:1202
 #, c-format
 msgid "%s: invalid base directory '%s'\n"
 msgstr "%s: некоректна базовий каталог «%s»\n"
 
-#: src/useradd.c:1218
+#: src/useradd.c:1217
 #, c-format
 msgid "%s: invalid comment '%s'\n"
 msgstr "%s: некоректний коментар «%s»\n"
 
-#: src/useradd.c:1228
+#: src/useradd.c:1227
 #, c-format
 msgid "%s: invalid home directory '%s'\n"
 msgstr "%s: некоректна домашня тека «%s»\n"
 
-#: src/useradd.c:1258
+#: src/useradd.c:1257
 #, c-format
 msgid "%s: shadow passwords required for -e\n"
 msgstr "%s: для -e слід вказати приховані паролі\n"
 
-#: src/useradd.c:1279
+#: src/useradd.c:1278
 #, c-format
 msgid "%s: shadow passwords required for -f\n"
 msgstr "%s: для -f слід вказати приховані паролі\n"
 
-#: src/useradd.c:1354 src/usermod.c:1081 src/usermod.c:1090
+#: src/useradd.c:1353 src/usermod.c:1079 src/usermod.c:1088
 #, c-format
 msgid "%s: invalid field '%s'\n"
 msgstr "%s: некоректне поле «%s»\n"
 
-#: src/useradd.c:1374 src/usermod.c:1184
+#: src/useradd.c:1373 src/usermod.c:1182
 #, c-format
 msgid "%s: invalid shell '%s'\n"
 msgstr "%s: некоректна оболонка «%s»\n"
 
-#: src/useradd.c:1385 src/usermod.c:1195
+#: src/useradd.c:1384 src/usermod.c:1193
 #, c-format
 msgid "%s: Warning: missing or non-executable shell '%s'\n"
-msgstr "%s: попередження: не знайдено оболонку або вказано непридатну до виконання оболонку «%s»\n"
+msgstr ""
+"%s: попередження: не знайдено оболонку або вказано непридатну до виконання "
+"оболонку «%s»\n"
 
-#: src/useradd.c:1407 src/userdel.c:929 src/usermod.c:1256
+#: src/useradd.c:1406 src/userdel.c:926 src/usermod.c:1254
 #, c-format
 msgid "%s: -Z cannot be used with --prefix\n"
 msgstr "%s: -Z не можна використовувати разом із --prefix\n"
 
-#: src/useradd.c:1414 src/userdel.c:936 src/usermod.c:1264
+#: src/useradd.c:1413 src/userdel.c:933 src/usermod.c:1262
 #, c-format
 msgid "%s: -Z requires SELinux enabled kernel\n"
 msgstr "%s: -Z потребує ядра із увімкненим SELinux\n"
 
-#: src/useradd.c:1454 src/useradd.c:1459 src/useradd.c:1464
+#: src/useradd.c:1453 src/useradd.c:1458 src/useradd.c:1463
 #, c-format
 msgid "%s: options %s and %s conflict\n"
 msgstr "%s: конфлікт параметрів %s і %s\n"
 
-#: src/useradd.c:1947
+#: src/useradd.c:1946
 #, c-format
 msgid "%s: failed to open the faillog file for UID %lu"
 msgstr "%s: не вдалося відкрити файл faillog для UID %lu"
 
-#: src/useradd.c:1955
+#: src/useradd.c:1954
 #, c-format
 msgid "%s: failed to reset the faillog entry of UID %lu"
 msgstr "%s: не вдалося скинути запис faillog UID %lu"
 
-#: src/useradd.c:1960
+#: src/useradd.c:1959
 #, c-format
 msgid "%s: failed to close the faillog file for UID %lu"
 msgstr "%s: не вдалося закрити файл faillog для UID %lu"
 
-#: src/useradd.c:1989
+#: src/useradd.c:1988
 #, c-format
 msgid "%s: failed to open the lastlog file for UID %lu"
 msgstr "%s: не вдалося відкрити файл lastlog для UID %lu"
 
-#: src/useradd.c:1997
+#: src/useradd.c:1996
 #, c-format
 msgid "%s: failed to reset the lastlog entry of UID %lu"
 msgstr "%s: не вдалося скинути запис lastlog UID %lu"
 
-#: src/useradd.c:2003
+#: src/useradd.c:2002
 #, c-format
 msgid "%s: failed to close the lastlog file for UID %lu"
 msgstr "%s: не вдалося закрити файл lastlog для UID %lu"
 
-#: src/useradd.c:2047
+#: src/useradd.c:2046
 #, c-format
 msgid "%s: failed to reset the tallylog entry of user \"%s\"\n"
 msgstr "%s: не вдалося скинути запис tallylog користувача «%s»\n"
 
-#: src/useradd.c:2124 src/useradd.c:2130
+#: src/useradd.c:2123 src/useradd.c:2129
 #, c-format
 msgid "%s: failed to prepare the new %s entry\n"
 msgstr "%s: не вдалося приготувати новий запис %s\n"
 
-#: src/useradd.c:2198
+#: src/useradd.c:2197
 #, c-format
 msgid "%s: error while duplicating string %s\n"
 msgstr "%s: помилка під час спроби дублювати рядок %s\n"
 
-#: src/useradd.c:2206
+#: src/useradd.c:2205
 #, c-format
 msgid "%s: cannot set SELinux context for home directory %s\n"
-msgstr "%s: не вдалося встановити контекст SELinux для домашнього каталогу %s\n"
+msgstr ""
+"%s: не вдалося встановити контекст SELinux для домашнього каталогу %s\n"
 
-#: src/useradd.c:2236
+#: src/useradd.c:2233
 #, c-format
 msgid "%s: error while duplicating string in BTRFS check %s\n"
 msgstr "%s: помилка під час дублювання рядка у перевірці BTRFS %s\n"
 
-#: src/useradd.c:2246
+#: src/useradd.c:2243
 #, c-format
-msgid "%s: warning: \"%s\" is not on BTRFS; creating regular directory instead of subvolume\n"
-msgstr "%s: попередження: «%s» не перебуває на BTRFS; створення звичайного каталогу замість підтому\n"
+msgid ""
+"%s: warning: \"%s\" is not on BTRFS; creating regular directory instead of "
+"subvolume\n"
+msgstr ""
+"%s: попередження: «%s» не перебуває на BTRFS; створення звичайного каталогу "
+"замість підтому\n"
 
-#: src/useradd.c:2250
+#: src/useradd.c:2247
 #, c-format
 msgid "%s: failed to create BTRFS subvolume: %s\n"
 msgstr "%s: не вдалося створити підтом BTRFS: %s\n"
 
-#: src/useradd.c:2260
+#: src/useradd.c:2261
 #, c-format
 msgid "%s: cannot create directory %s\n"
 msgstr "%s: не вдалося створити каталог %s\n"
 
-#: src/useradd.c:2266 src/useradd.c:2268 src/useradd.c:2276
+#: src/useradd.c:2267 src/useradd.c:2269 src/useradd.c:2277
 msgid "warning"
 msgstr "попередження"
 
-#: src/useradd.c:2287 src/useradd.c:2376
+#: src/useradd.c:2288 src/useradd.c:2377
 #, c-format
 msgid "%s: cannot reset SELinux file creation context\n"
 msgstr "%s: не вдалося скинути контекст створення файла SELinux\n"
 
-#: src/useradd.c:2334
+#: src/useradd.c:2335
 #, c-format
 msgid "%s: cannot set SELinux context for mailbox file %s\n"
-msgstr "%s: не вдалося встановити контекст SELinux для файла поштової скриньки %s\n"
+msgstr ""
+"%s: не вдалося встановити контекст SELinux для файла поштової скриньки %s\n"
 
-#: src/useradd.c:2345
+#: src/useradd.c:2346
 msgid "Creating mailbox file"
 msgstr "Створюємо файл поштової скриньки"
 
-#: src/useradd.c:2351
-msgid "Group 'mail' not found. Creating the user mailbox file with 0600 mode.\n"
-msgstr "Групу \"mail\" не знайдено. Поштова скринька користувача буде створено із правами доступу 0600\n"
+#: src/useradd.c:2352
+msgid ""
+"Group 'mail' not found. Creating the user mailbox file with 0600 mode.\n"
+msgstr ""
+"Групу \"mail\" не знайдено. Поштова скринька користувача буде створено із "
+"правами доступу 0600\n"
 
-#: src/useradd.c:2363
+#: src/useradd.c:2364
 msgid "Setting mailbox file permissions"
 msgstr "Встановлюємо права доступу на файл поштової скриньки"
 
-#: src/useradd.c:2367
+#: src/useradd.c:2368
 msgid "Synchronize mailbox file"
 msgstr "Синхронізувати файл mailbox"
 
-#: src/useradd.c:2370
+#: src/useradd.c:2371
 msgid "Closing mailbox file"
 msgstr "Закриття файла mailbox"
 
-#: src/useradd.c:2391
+#: src/useradd.c:2392
 #, c-format
 msgid "%s warning: %s's uid %d is greater than SYS_UID_MAX %d\n"
 msgstr "%s попередження: UID %s %d перевищує SYS_UID_MAX %d\n"
 
-#: src/useradd.c:2398
+#: src/useradd.c:2399
 #, c-format
-msgid "%s warning: %s's uid %d outside of the UID_MIN %d and UID_MAX %d range.\n"
-msgstr "%s попередження: UID %s %d лежить поза межами діапазону від UID_MIN %d до UID_MAX %d.\n"
+msgid ""
+"%s warning: %s's uid %d outside of the UID_MIN %d and UID_MAX %d range.\n"
+msgstr ""
+"%s попередження: UID %s %d лежить поза межами діапазону від UID_MIN %d до "
+"UID_MAX %d.\n"
 
-#: src/useradd.c:2533 src/usermod.c:1432
+#: src/useradd.c:2533 src/usermod.c:1430
 #, c-format
 msgid "%s: user '%s' already exists\n"
 msgstr "%s: запис користувача «%s» вже існує\n"
 
 #: src/useradd.c:2546
 #, c-format
-msgid "%s: group %s exists - if you want to add this user to that group, use -g.\n"
-msgstr "%s: група %s існує - якщо ви бажаєте додати користувача до цієї групи, скористайтеся -g.\n"
+msgid ""
+"%s: group %s exists - if you want to add this user to that group, use -g.\n"
+msgstr ""
+"%s: група %s існує - якщо ви бажаєте додати користувача до цієї групи, "
+"скористайтеся -g.\n"
 
 #: src/useradd.c:2569
 #, c-format
@@ -2989,10 +3269,12 @@ msgstr "%s: не вдалося створити ідентифікатори п
 msgid "%s: can't create subordinate group IDs"
 msgstr "%s: не вдалося створити ідентифікатори підлеглих груп"
 
-#: src/useradd.c:2650 src/usermod.c:2250
+#: src/useradd.c:2650 src/usermod.c:2248
 #, c-format
 msgid "%s: warning: the user name %s to %s SELinux user mapping failed.\n"
-msgstr "%s: попередження: не вдалося виконати прив'язку імені користувача %s до користувача %s.\n"
+msgstr ""
+"%s: попередження: не вдалося виконати прив'язку імені користувача %s до "
+"користувача %s.\n"
 
 #: src/useradd.c:2672
 #, c-format
@@ -3003,106 +3285,124 @@ msgstr ""
 "%s: попередження: домашній каталог %s вже існує.\n"
 "%s: файли із каталогу skel не буде скопійовано до домашнього каталогу.\n"
 
-#: src/userdel.c:145
+#: src/userdel.c:160
 msgid ""
-"  -f, --force                   force some actions that would fail otherwise\n"
+"  -f, --force                   force some actions that would fail "
+"otherwise\n"
 "                                e.g. removal of user still logged in\n"
 "                                or files, even if not owned by the user\n"
 msgstr ""
-"  -f, --force                   примусово виконати деякі дії, спроба виконання яких\n"
-"                                завершилася б помилкою, наприклад, вилучення користувача,\n"
-"                                який працює у системі, або файлів, навіть якщо їхнім\n"
+"  -f, --force                   примусово виконати деякі дії, спроба "
+"виконання яких\n"
+"                                завершилася б помилкою, наприклад, вилучення "
+"користувача,\n"
+"                                який працює у системі, або файлів, навіть "
+"якщо їхнім\n"
 "                                власником не є користувач\n"
 
-#: src/userdel.c:150
+#: src/userdel.c:165
 msgid "  -r, --remove                  remove home directory and mail spool\n"
-msgstr "  -r, --remove                  вилучити домашній каталог і буфер поштових даних\n"
+msgstr ""
+"  -r, --remove                  вилучити домашній каталог і буфер поштових "
+"даних\n"
 
-#: src/userdel.c:154
-msgid "  -Z, --selinux-user            remove any SELinux user mapping for the user\n"
-msgstr "  -Z, --selinux-user            вилучити усі прив'язки SELinux для користувача\n"
+#: src/userdel.c:169
+msgid ""
+"  -Z, --selinux-user            remove any SELinux user mapping for the "
+"user\n"
+msgstr ""
+"  -Z, --selinux-user            вилучити усі прив'язки SELinux для "
+"користувача\n"
 
-#: src/userdel.c:309
+#: src/userdel.c:324
 #, c-format
-msgid "%s: group %s not removed because it is not the primary group of user %s.\n"
-msgstr "%s: групу %s не вилучено, оскільки вона не є основною групою користувача %s.\n"
+msgid ""
+"%s: group %s not removed because it is not the primary group of user %s.\n"
+msgstr ""
+"%s: групу %s не вилучено, оскільки вона не є основною групою користувача "
+"%s.\n"
 
-#: src/userdel.c:316
+#: src/userdel.c:331
 #, c-format
 msgid "%s: group %s not removed because it has other members.\n"
 msgstr "%s: групу %s не вилучено, оскільки у ній є інші учасники.\n"
 
-#: src/userdel.c:332
+#: src/userdel.c:347
 #, c-format
 msgid "%s: group %s is the primary group of another user and is not removed.\n"
-msgstr "%s: група %s є основною групою іншого користувача, її не буде вилучено.\n"
+msgstr ""
+"%s: група %s є основною групою іншого користувача, її не буде вилучено.\n"
 
-#: src/userdel.c:644 src/userdel.c:649
+#: src/userdel.c:659 src/userdel.c:664
 #, c-format
 msgid "%s: cannot remove entry %lu from %s\n"
 msgstr "%s: не вдалося вилучити запис %lu з %s\n"
 
-#: src/userdel.c:743
+#: src/userdel.c:758
 #, c-format
 msgid "%s: %s mail spool (%s) not found\n"
 msgstr "%s: не знайдено буфера пошти %s (%s)\n"
 
-#: src/userdel.c:748 src/userdel.c:762 src/userdel.c:800
+#: src/userdel.c:763 src/userdel.c:777 src/userdel.c:815
 #, c-format
 msgid "%s: warning: can't remove %s"
 msgstr "%s: попередження: не вдалося вилучити %s"
 
-#: src/userdel.c:785 src/userdel.c:1040
+#: src/userdel.c:800 src/userdel.c:1037
 #, c-format
 msgid "%s: %s not owned by %s, not removing\n"
 msgstr "%s: %s не належить %s, не вилучено\n"
 
-#: src/userdel.c:834
+#: src/userdel.c:849
 #, c-format
 msgid "%s: Can't allocate memory, tcb entry for %s not removed.\n"
-msgstr "%s: не вдалося отримати оперативну пам'ять, запис tcb для %s не вилучено.\n"
+msgstr ""
+"%s: не вдалося отримати оперативну пам'ять, запис tcb для %s не вилучено.\n"
 
-#: src/userdel.c:839
+#: src/userdel.c:854
 #, c-format
 msgid "%s: Cannot drop privileges"
 msgstr "%s: не вдалося скинути привілеї"
 
-#: src/userdel.c:848
+#: src/userdel.c:863
 #, c-format
 msgid "%s: Cannot remove the content of %s"
 msgstr "%s: не вдалося вилучити вміст %s"
 
-#: src/userdel.c:856
+#: src/userdel.c:871
 #, c-format
 msgid "%s: Cannot remove tcb files for %s"
 msgstr "%s: не вдалося вилучити файли tcb для %s"
 
-#: src/userdel.c:1036
+#: src/userdel.c:1033
 #, c-format
 msgid "%s: %s home directory (%s) not found\n"
 msgstr "%s: не знайдено домашнього каталогу %s (%s)\n"
 
-#: src/userdel.c:1065
+#: src/userdel.c:1062
 #, c-format
 msgid "%s: not removing directory %s (would remove home of user %s)\n"
-msgstr "%s: не видалено теку %s (можна вилучити домашній каталог користувача %s)\n"
+msgstr ""
+"%s: не видалено теку %s (можна вилучити домашній каталог користувача %s)\n"
 
-#: src/userdel.c:1086
+#: src/userdel.c:1083
 #, c-format
 msgid "%s: error removing subvolume %s\n"
 msgstr "%s: помилка під час спроби вилучення підтому %s\n"
 
-#: src/userdel.c:1095
+#: src/userdel.c:1092
 #, c-format
 msgid "%s: error removing directory %s\n"
 msgstr "%s: помилка вилучення каталогу %s\n"
 
-#: src/userdel.c:1121 src/usermod.c:2262
+#: src/userdel.c:1118 src/usermod.c:2260
 #, c-format
 msgid "%s: warning: the user name %s to SELinux user mapping removal failed.\n"
-msgstr "%s: попередження: не вдалося вилучити прив'язку імені користувача %s до користувача SELinux.\n"
+msgstr ""
+"%s: попередження: не вдалося вилучити прив'язку імені користувача %s до "
+"користувача SELinux.\n"
 
-#: src/usermod.c:424
+#: src/usermod.c:466
 msgid ""
 "  -a, --append                  append the user to the supplemental GROUPS\n"
 "                                mentioned by the -G option without removing\n"
@@ -3112,257 +3412,305 @@ msgstr ""
 "                                які задано параметром -G, без вилучення\n"
 "                                користувача з інших груп\n"
 
-#: src/usermod.c:428
+#: src/usermod.c:470
 msgid "  -c, --comment COMMENT         new value of the GECOS field\n"
 msgstr "  -c, --comment КОМЕНТАР        нове значення поля GECOS\n"
 
-#: src/usermod.c:429
-msgid "  -d, --home HOME_DIR           new home directory for the user account\n"
-msgstr "  -d, --home-dir ДОМАШНІЙ_КАТ  новий домашній каталог для облікового запису\n"
+#: src/usermod.c:471
+msgid ""
+"  -d, --home HOME_DIR           new home directory for the user account\n"
+msgstr ""
+"  -d, --home-dir ДОМАШНІЙ_КАТ  новий домашній каталог для облікового запису\n"
 
-#: src/usermod.c:430
-msgid "  -e, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
-msgstr "  -e, --expiredate ДАТА        встановити строк дії облікового запису у ДАТА\n"
+#: src/usermod.c:472
+msgid ""
+"  -e, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
+msgstr ""
+"  -e, --expiredate ДАТА        встановити строк дії облікового запису у "
+"ДАТА\n"
 
-#: src/usermod.c:431
+#: src/usermod.c:473
 msgid ""
 "  -f, --inactive INACTIVE       set password inactive after expiration\n"
 "                                to INACTIVE\n"
 msgstr ""
-"  -f, --inactive НЕАКТИВНИЙ     встановити неактивність пароль після завершення\n"
+"  -f, --inactive НЕАКТИВНИЙ     встановити неактивність пароль після "
+"завершення\n"
 "                                строку дії у стан НЕАКТИВНИЙ\n"
 
-#: src/usermod.c:433
+#: src/usermod.c:475
 msgid "  -g, --gid GROUP               force use GROUP as new primary group\n"
-msgstr "  -g, --gid ГРУПА                примусово використати ГРУПУ як нову основну групу\n"
+msgstr ""
+"  -g, --gid ГРУПА                примусово використати ГРУПУ як нову основну "
+"групу\n"
 
-#: src/usermod.c:434
+#: src/usermod.c:476
 msgid "  -G, --groups GROUPS           new list of supplementary GROUPS\n"
 msgstr "  -G, --groups ГРУПИ            новий список допоміжних ГРУП\n"
 
-#: src/usermod.c:436
+#: src/usermod.c:478
 msgid "  -l, --login NEW_LOGIN         new value of the login name\n"
-msgstr "  -l, --login НОВИЙ_ЗАПИС       нове значення назви облікового запису\n"
+msgstr ""
+"  -l, --login НОВИЙ_ЗАПИС       нове значення назви облікового запису\n"
 
-#: src/usermod.c:437
+#: src/usermod.c:479
 msgid "  -L, --lock                    lock the user account\n"
-msgstr "  -L, --lock                    заблокувати обліковий запис користувача\n"
+msgstr ""
+"  -L, --lock                    заблокувати обліковий запис користувача\n"
 
-#: src/usermod.c:438
+#: src/usermod.c:480
 msgid ""
 "  -m, --move-home               move contents of the home directory to the\n"
 "                                new location (use only with -d)\n"
 msgstr ""
-"  -m, --move-home               пересунути вміст домашнього каталогу до нового\n"
+"  -m, --move-home               пересунути вміст домашнього каталогу до "
+"нового\n"
 "                                місця (лише у поєднанні із -d)\n"
 
-#: src/usermod.c:440
-msgid "  -o, --non-unique              allow using duplicate (non-unique) UID\n"
-msgstr "  -o, --non-unique              дозволити використання дублікатів (неунікальних) UID\n"
-
-#: src/usermod.c:441
-msgid "  -p, --password PASSWORD       use encrypted password for the new password\n"
-msgstr "  -p, --password ПАРОЛЬ         використати шифрований пароль для нового пароля\n"
-
-#: src/usermod.c:443
+#: src/usermod.c:482
 msgid ""
-"  -r, --remove                  remove the user from only the supplemental GROUPS\n"
+"  -o, --non-unique              allow using duplicate (non-unique) UID\n"
+msgstr ""
+"  -o, --non-unique              дозволити використання дублікатів "
+"(неунікальних) UID\n"
+
+#: src/usermod.c:483
+msgid ""
+"  -p, --password PASSWORD       use encrypted password for the new password\n"
+msgstr ""
+"  -p, --password ПАРОЛЬ         використати шифрований пароль для нового "
+"пароля\n"
+
+#: src/usermod.c:485
+msgid ""
+"  -r, --remove                  remove the user from only the supplemental "
+"GROUPS\n"
 "                                mentioned by the -G option without removing\n"
 "                                the user from other groups\n"
 msgstr ""
-"  -r, --remove                  вилучити користувача лише з допоміжних ГРУП,\n"
+"  -r, --remove                  вилучити користувача лише з допоміжних "
+"ГРУП,\n"
 "                                які згадано у параметрі -G, без вилучення\n"
 "                                користувача з інших груп\n"
 
-#: src/usermod.c:448
+#: src/usermod.c:490
 msgid "  -u, --uid UID                 new UID for the user account\n"
-msgstr "  -u, --uid UID                 новий UID для облікового запису користувача\n"
+msgstr ""
+"  -u, --uid UID                 новий UID для облікового запису користувача\n"
 
-#: src/usermod.c:449
+#: src/usermod.c:491
 msgid "  -U, --unlock                  unlock the user account\n"
-msgstr "  -U, --unlock                  розблокувати обліковий запис користувача\n"
+msgstr ""
+"  -U, --unlock                  розблокувати обліковий запис користувача\n"
 
-#: src/usermod.c:451
+#: src/usermod.c:493
 msgid "  -v, --add-subuids FIRST-LAST  add range of subordinate uids\n"
 msgstr "  -v, --add-subuids ПЕРШИЙ-ОСТАННІЙ додати діапазон підлеглих UID\n"
 
-#: src/usermod.c:452
+#: src/usermod.c:494
 msgid "  -V, --del-subuids FIRST-LAST  remove range of subordinate uids\n"
 msgstr "  -V, --del-subuids ПЕРШИЙ-ОСТАННІЙ вилучити діапазон підлеглих UID\n"
 
-#: src/usermod.c:453
+#: src/usermod.c:495
 msgid "  -w, --add-subgids FIRST-LAST  add range of subordinate gids\n"
 msgstr "  -w, --add-subgids ПЕРШИЙ-ОСТАННІЙ додати діапазон підлеглих GID\n"
 
-#: src/usermod.c:454
+#: src/usermod.c:496
 msgid "  -W, --del-subgids FIRST-LAST  remove range of subordinate gids\n"
 msgstr "  -W, --del-subgids ПЕРШИЙ-ОСТАННІЙ вилучити діапазон підлеглих GID\n"
 
-#: src/usermod.c:455
-msgid "  -S, --add-subids              add entries to sub[ug]id based on system defaults\n"
-msgstr "  -S, --add-subids              додати записи до під[ug]id на основі типових для системи\n"
+#: src/usermod.c:497
+msgid ""
+"  -S, --add-subids              add entries to sub[ug]id based on system "
+"defaults\n"
+msgstr ""
+"  -S, --add-subids              додати записи до під[ug]id на основі типових "
+"для системи\n"
 
-#: src/usermod.c:458
-msgid "  -Z, --selinux-user SEUSER     new SELinux user mapping for the user account\n"
-msgstr "  -Z, --selinux-user SEКОР      нова прив'язка користувача SELinux для облікового запису користувача\n"
+#: src/usermod.c:500
+msgid ""
+"  -Z, --selinux-user SEUSER     new SELinux user mapping for the user "
+"account\n"
+msgstr ""
+"  -Z, --selinux-user SEКОР      нова прив'язка користувача SELinux для "
+"облікового запису користувача\n"
 
-#: src/usermod.c:459
-msgid "      --selinux-range SERANGE   new SELinux MLS range for the user account\n"
-msgstr "      --selinux-range SEДІАПАЗОН новий діапазон MLS SELinux для облікового запису користувача\n"
+#: src/usermod.c:501
+msgid ""
+"      --selinux-range SERANGE   new SELinux MLS range for the user account\n"
+msgstr ""
+"      --selinux-range SEДІАПАЗОН новий діапазон MLS SELinux для облікового "
+"запису користувача\n"
 
-#: src/usermod.c:481
+#: src/usermod.c:523
 #, c-format
 msgid ""
 "%s: unlocking the user's password would result in a passwordless account.\n"
 "You should set a password with usermod -p to unlock this user's password.\n"
 msgstr ""
-"%s: розблокування пароля користувача призведе до отримання облікового запису без пароля\n"
-"Вам слід встановити пароль за допомогою usermod -p, щоб розблокувати пароль цього користувача.\n"
+"%s: розблокування пароля користувача призведе до отримання облікового запису "
+"без пароля\n"
+"Вам слід встановити пароль за допомогою usermod -p, щоб розблокувати пароль "
+"цього користувача.\n"
 
-#: src/usermod.c:518 src/usermod.c:603
+#: src/usermod.c:560 src/usermod.c:645
 #, c-format
 msgid "%s: user '%s' already exists in %s\n"
 msgstr "%s: запис користувача «%s» вже існує у %s\n"
 
-#: src/usermod.c:1097
+#: src/usermod.c:1095
 #, c-format
 msgid "%s: homedir must be an absolute path\n"
 msgstr "%s: домашній каталог має бути абсолютним шляхом\n"
 
-#: src/usermod.c:1216 src/usermod.c:1224
+#: src/usermod.c:1214 src/usermod.c:1222
 #, c-format
 msgid "%s: invalid subordinate uid range '%s'\n"
 msgstr "%s: некоректний діапазон підлеглих UID «%s»\n"
 
-#: src/usermod.c:1232 src/usermod.c:1240
+#: src/usermod.c:1230 src/usermod.c:1238
 #, c-format
 msgid "%s: invalid subordinate gid range '%s'\n"
 msgstr "%s: некоректний діапазон підлеглих GID «%s»\n"
 
-#: src/usermod.c:1335
+#: src/usermod.c:1333
 #, c-format
 msgid "%s: no options\n"
 msgstr "%s: немає параметрів\n"
 
-#: src/usermod.c:1352
+#: src/usermod.c:1350
 #, c-format
 msgid "%s: %s and %s are mutually exclusive flags\n"
 msgstr "%s: %s і %s є взаємно виключними прапорцями\n"
 
-#: src/usermod.c:1358
+#: src/usermod.c:1356
 #, c-format
 msgid "%s: the -L, -p, and -U flags are exclusive\n"
 msgstr "%s: прапорці -L, -p і -U є взаємно виключними\n"
 
-#: src/usermod.c:1426
+#: src/usermod.c:1424
 #, c-format
 msgid "%s: shadow passwords required for -e and -f\n"
 msgstr "%s: приховані паролі потрібні для -e і -f\n"
 
-#: src/usermod.c:1438
+#: src/usermod.c:1436
 #, c-format
 msgid "%s: UID '%lu' already exists\n"
 msgstr "%s: UID «%lu» вже існує\n"
 
-#: src/usermod.c:1446 src/usermod.c:1453
+#: src/usermod.c:1444 src/usermod.c:1451
 #, c-format
 msgid "%s: %s does not exist, you cannot use the flags %s or %s\n"
 msgstr "%s: %s не існує, ви не можете скористатися прапорцями %s і %s\n"
 
-#: src/usermod.c:1769
+#: src/usermod.c:1767
 #, c-format
 msgid "%s: directory %s exists\n"
 msgstr "%s: каталог %s вже існує\n"
 
-#: src/usermod.c:1779
+#: src/usermod.c:1777
 #, c-format
-msgid "%s: The previous home directory (%s) was not a directory. It is not removed and no home directories are created.\n"
-msgstr "%s: попередній домашній каталог (%s) не є каталогом. Його не вилучено, і не створено домашніх каталогів.\n"
+msgid ""
+"%s: The previous home directory (%s) was not a directory. It is not removed "
+"and no home directories are created.\n"
+msgstr ""
+"%s: попередній домашній каталог (%s) не є каталогом. Його не вилучено, і не "
+"створено домашніх каталогів.\n"
 
-#: src/usermod.c:1801 src/usermod.c:2319
+#: src/usermod.c:1799 src/usermod.c:2317
 #, c-format
 msgid "%s: Failed to change ownership of the home directory"
 msgstr "%s: не вдалося змінити права власності на домашній каталог"
 
-#: src/usermod.c:1815
+#: src/usermod.c:1813
 #, c-format
 msgid "%s: error: cannot move subvolume from %s to %s - different device\n"
-msgstr "%s: помилка: не вдалося пересунути підлеглий том з %s до %s — різні пристрої\n"
+msgstr ""
+"%s: помилка: не вдалося пересунути підлеглий том з %s до %s — різні "
+"пристрої\n"
 
-#: src/usermod.c:1827
+#: src/usermod.c:1825
 #, c-format
 msgid "%s: warning: failed to completely remove old home directory %s"
 msgstr "%s: увага: не вдалося повністю вилучити старий домашній каталог %s"
 
-#: src/usermod.c:1842
+#: src/usermod.c:1840
 #, c-format
 msgid "%s: cannot rename directory %s to %s\n"
 msgstr "%s: не вдалося перейменувати каталог з %s на %s\n"
 
-#: src/usermod.c:1847
+#: src/usermod.c:1845
 #, c-format
-msgid "%s: The previous home directory (%s) does not exist or is inaccessible. Move cannot be completed.\n"
-msgstr "%s: попереднього домашнього каталогу (%s) не існує або він є недоступним. Пересування не може бути завершено.\n"
+msgid ""
+"%s: The previous home directory (%s) does not exist or is inaccessible. Move "
+"cannot be completed.\n"
+msgstr ""
+"%s: попереднього домашнього каталогу (%s) не існує або він є недоступним. "
+"Пересування не може бути завершено.\n"
 
-#: src/usermod.c:1882 src/usermod.c:1893 src/usermod.c:1908
+#: src/usermod.c:1880 src/usermod.c:1891 src/usermod.c:1906
 #, c-format
 msgid "%s: failed to copy the lastlog entry of user %lu to user %lu"
-msgstr "%s: не вдалося скопіювати запис lastlog користувача %lu до користувача %lu"
+msgstr ""
+"%s: не вдалося скопіювати запис lastlog користувача %lu до користувача %lu"
 
-#: src/usermod.c:1915
+#: src/usermod.c:1913
 #, c-format
 msgid "%s: failed to copy the lastlog entry of user %ju to user %ju"
-msgstr "%s: не вдалося скопіювати запис lastlog користувача %ju до користувача %ju"
+msgstr ""
+"%s: не вдалося скопіювати запис lastlog користувача %ju до користувача %ju"
 
-#: src/usermod.c:1942 src/usermod.c:1953 src/usermod.c:1968
+#: src/usermod.c:1940 src/usermod.c:1951 src/usermod.c:1966
 #, c-format
 msgid "%s: failed to copy the faillog entry of user %lu to user %lu"
-msgstr "%s: не вдалося скопіювати запис faillog користувача %lu до користувача %lu"
+msgstr ""
+"%s: не вдалося скопіювати запис faillog користувача %lu до користувача %lu"
 
-#: src/usermod.c:1975
+#: src/usermod.c:1973
 #, c-format
 msgid "%s: failed to copy the faillog entry of user %ju to user %ju"
-msgstr "%s: не вдалося скопіювати запис faillog користувача %ju до користувача %ju"
+msgstr ""
+"%s: не вдалося скопіювати запис faillog користувача %ju до користувача %ju"
 
-#: src/usermod.c:2034
+#: src/usermod.c:2032
 #, c-format
 msgid "%s: warning: %s not owned by %s\n"
 msgstr "%s: попередження: %s не належить %s\n"
 
-#: src/usermod.c:2042
+#: src/usermod.c:2040
 msgid "failed to change mailbox owner"
 msgstr "не вдалося змінити власника поштової скриньки"
 
-#: src/usermod.c:2066
+#: src/usermod.c:2064
 msgid "failed to rename mailbox"
 msgstr "не вдалося перейменувати поштову скриньку"
 
-#: src/usermod.c:2157
+#: src/usermod.c:2155
 #, c-format
 msgid "%s: unable to find new subordinate uid range"
 msgstr "%s: не вдалося знайти новий діапазон підлеглих uid"
 
-#: src/usermod.c:2162
+#: src/usermod.c:2160
 #, c-format
 msgid "%s: unable to find new subordinate gid range"
 msgstr "%s: не вдалося знайти новий діапазон підлеглих gid"
 
-#: src/usermod.c:2175
+#: src/usermod.c:2173
 #, c-format
 msgid "%s: failed to remove uid range %ju-%ju from '%s'\n"
 msgstr "%s: не вдалося вилучити діапазон UID %ju-%ju з «%s»\n"
 
-#: src/usermod.c:2191
+#: src/usermod.c:2189
 #, c-format
 msgid "%s: failed to add uid range %ju-%ju to '%s'\n"
 msgstr "%s: не вдалося додати діапазон UID %ju-%ju до «%s»\n"
 
-#: src/usermod.c:2207
+#: src/usermod.c:2205
 #, c-format
 msgid "%s: failed to remove gid range %ju-%ju from '%s'\n"
 msgstr "%s: не вдалося вилучити діапазон GID %ju-%ju з «%s»\n"
 
-#: src/usermod.c:2223
+#: src/usermod.c:2221
 #, c-format
 msgid "%s: failed to add gid range %ju-%ju to '%s'\n"
 msgstr "%s: не вдалося додати діапазон GID %ju-%ju до «%s»\n"
@@ -3378,98 +3726,105 @@ msgstr ""
 "Можливо, вам слід внести зміни до %s для забезпечення однорідності.\n"
 "Будь ласка, скористайтеся для цього командою «%s».\n"
 
-#: src/vipw.c:91
+#: src/vipw.c:107
 msgid "  -g, --group                   edit group database\n"
 msgstr "  -g, --group                   редагувати базу даних груп\n"
 
-#: src/vipw.c:93
+#: src/vipw.c:109
 msgid "  -p, --passwd                  edit passwd database\n"
 msgstr "  -p, --passwd                  редагувати базу даних passwd\n"
 
-#: src/vipw.c:96
+#: src/vipw.c:112
 msgid "  -s, --shadow                  edit shadow or gshadow database\n"
-msgstr "  -s, --shadow                  редагувати базу даних shadow або gshadow\n"
+msgstr ""
+"  -s, --shadow                  редагувати базу даних shadow або gshadow\n"
 
-#: src/vipw.c:98
+#: src/vipw.c:114
 msgid "  -u, --user                    which user's tcb shadow file to edit\n"
-msgstr "  -u, --user                    файл tcb shadow якого користувача слід редагувати\n"
+msgstr ""
+"  -u, --user                    файл tcb shadow якого користувача слід "
+"редагувати\n"
 
-#: src/vipw.c:100
+#: src/vipw.c:116
 msgid "\n"
 msgstr "\n"
 
-#: src/vipw.c:162
+#: src/vipw.c:178
 #, c-format
 msgid "%s: failed to remove %s\n"
 msgstr "%s: не вдалося вилучити %s\n"
 
-#: src/vipw.c:184
+#: src/vipw.c:200
 #, c-format
 msgid "%s: %s is unchanged\n"
 msgstr "%s: %s не змінено\n"
 
-#: src/vipw.c:214
+#: src/vipw.c:230
 msgid "failed to create scratch directory"
 msgstr "не вдалося створити тимчасовий каталог"
 
-#: src/vipw.c:217 src/vipw.c:262 src/vipw.c:421
+#: src/vipw.c:233 src/vipw.c:278 src/vipw.c:437
 msgid "failed to drop privileges"
 msgstr "не вдалося скинути привілеї"
 
-#: src/vipw.c:242
+#: src/vipw.c:258
 msgid "Couldn't get file context"
 msgstr "Не вдалося отримати контекст файла"
 
-#: src/vipw.c:247 src/vipw.c:400
+#: src/vipw.c:263 src/vipw.c:416
 msgid "setfscreatecon () failed"
 msgstr "помилка setfscreatecon ()"
 
-#: src/vipw.c:253 src/vipw.c:276 src/vipw.c:458
+#: src/vipw.c:269 src/vipw.c:292 src/vipw.c:474
 msgid "failed to gain privileges"
 msgstr "не вдалося набути привілеї"
 
-#: src/vipw.c:257
+#: src/vipw.c:273
 msgid "Couldn't lock file"
 msgstr "Не вдалося блокувати файл"
 
-#: src/vipw.c:279
+#: src/vipw.c:295
 msgid "Couldn't make backup"
 msgstr "Не вдалося зробити резервну копію"
 
-#: src/vipw.c:385
+#: src/vipw.c:401
 #, c-format
 msgid "%s: %s killed by signal %d\n"
 msgstr "%s: роботу %s завершено сигналом %d\n"
 
-#: src/vipw.c:415
+#: src/vipw.c:431
 msgid "failed to open scratch file"
 msgstr "не вдалося відкрити тимчасовий файл"
 
-#: src/vipw.c:418
+#: src/vipw.c:434
 msgid "failed to unlink scratch file"
 msgstr "не вдалося скасувати символічне посилання на тимчасовий файл"
 
-#: src/vipw.c:424
+#: src/vipw.c:440
 msgid "failed to stat edited file"
 msgstr "не вдалося отримати статистичні дані редагованого файла"
 
-#: src/vipw.c:428
+#: src/vipw.c:444
 msgid "aprintf() failed"
 msgstr "помилка aprintf()"
 
-#: src/vipw.c:432
+#: src/vipw.c:448
 msgid "failed to create backup file"
 msgstr "не вдалося створити файл резервної копії"
 
-#: src/vipw.c:444
+#: src/vipw.c:460
 #, c-format
 msgid "%s: can't restore %s (your changes are in %s)"
 msgstr "%s: не вдалося відновити %s (ваші зміни у %s)"
 
-#: src/vipw.c:572
+#: src/vipw.c:569
 #, c-format
 msgid "%s: failed to find tcb directory for %s\n"
 msgstr "%s: не вдалося знайти каталог tcb для %s\n"
+
+#, c-format
+#~ msgid "%s: option '%s' requires an argument\n"
+#~ msgstr "%s: до параметра «%s» слід додати аргумент\n"
 
 #~ msgid ": "
 #~ msgstr ": "
@@ -3499,7 +3854,8 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ msgstr "%s: не вдалося відкрити %s: %s\n"
 
 #~ msgid ""
-#~ "  -m, --mindays MIN_DAYS        set minimum number of days before password\n"
+#~ "  -m, --mindays MIN_DAYS        set minimum number of days before "
+#~ "password\n"
 #~ "                                change to MIN_DAYS\n"
 #~ msgstr ""
 #~ "  -m, --mindays ДНІ             встановити мінімальну кількість днів до\n"
@@ -3516,15 +3872,20 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ msgid "%s: cannot open %s: %s\n"
 #~ msgstr "%s: не вдалося відкрити %s: %s\n"
 
-#~ msgid "  -o, --non-unique              allow to use a duplicate (non-unique) GID\n"
-#~ msgstr "  -o, --non-unique              дозволити використання дублікатів (неунікальних) GID\n"
+#~ msgid ""
+#~ "  -o, --non-unique              allow to use a duplicate (non-unique) "
+#~ "GID\n"
+#~ msgstr ""
+#~ "  -o, --non-unique              дозволити використання дублікатів "
+#~ "(неунікальних) GID\n"
 
 #, c-format
 #~ msgid "%s: failure forking: %s\n"
 #~ msgstr "%s: помилка відгалуження: %s\n"
 
 #~ msgid ""
-#~ "  -n, --mindays MIN_DAYS        set minimum number of days before password\n"
+#~ "  -n, --mindays MIN_DAYS        set minimum number of days before "
+#~ "password\n"
 #~ "                                change to MIN_DAYS\n"
 #~ msgstr ""
 #~ "  -n, --mindays ДНІ             встановити мінімальну кількість днів до\n"
@@ -3580,7 +3941,8 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ "  -m, -p,\n"
 #~ "  --preserve-environment        do not reset environment variables, and\n"
 #~ "                                keep the same shell\n"
-#~ "  -s, --shell SHELL             use SHELL instead of the default in passwd\n"
+#~ "  -s, --shell SHELL             use SHELL instead of the default in "
+#~ "passwd\n"
 #~ "\n"
 #~ "If no username is given, assume root.\n"
 #~ msgstr ""
@@ -3593,7 +3955,8 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ "  -m, -p,\n"
 #~ "  --preserve-environment    не скидати змінні середовища і залишити\n"
 #~ "                            таку саму оболонку\n"
-#~ "  -s, --shell ОБОЛОНКА      використати ОБОЛОНКУ замість вказаної у passwd\n"
+#~ "  -s, --shell ОБОЛОНКА      використати ОБОЛОНКУ замість вказаної у "
+#~ "passwd\n"
 #~ "\n"
 #~ "Якщо не вказано імені користувача, буде використано користувача root.\n"
 
@@ -3612,11 +3975,14 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ "  -m, --md5                     зашифрувати простий текстовий пароль за\n"
 #~ "                                допомогою алгоритму MD5\n"
 
-#~ msgid "  -c, --check                   check the user's password expiration\n"
-#~ msgstr "  -c, --check                   перевірити строк дії пароля користувача\n"
+#~ msgid ""
+#~ "  -c, --check                   check the user's password expiration\n"
+#~ msgstr ""
+#~ "  -c, --check                   перевірити строк дії пароля користувача\n"
 
 #~ msgid ""
-#~ "  -f, --force                   force password change if the user's password\n"
+#~ "  -f, --force                   force password change if the user's "
+#~ "password\n"
 #~ "                                is expired\n"
 #~ msgstr ""
 #~ "  -f, --force                   примусова зміна пароля, якщо строк\n"
@@ -3637,20 +4003,27 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ "Параметри:\n"
 
 #~ msgid ""
-#~ "  -g, --group groupname         change groupname instead of the user's group\n"
+#~ "  -g, --group groupname         change groupname instead of the user's "
+#~ "group\n"
 #~ "                                (root only)\n"
 #~ msgstr ""
-#~ "  -g, --group назва_групи       змінити на вказану групу, а не на групу користувача\n"
+#~ "  -g, --group назва_групи       змінити на вказану групу, а не на групу "
+#~ "користувача\n"
 #~ "                                (лише root)\n"
 
 #~ msgid "Actions:\n"
 #~ msgstr "Дії:\n"
 
-#~ msgid "  -a, --add username            add username to the members of the group\n"
-#~ msgstr "  -a, --add користувач          додати користувача до учасників групи\n"
+#~ msgid ""
+#~ "  -a, --add username            add username to the members of the group\n"
+#~ msgstr ""
+#~ "  -a, --add користувач          додати користувача до учасників групи\n"
 
-#~ msgid "  -d, --delete username         remove username from the members of the group\n"
-#~ msgstr "  -d, --delete користувач       вилучити користувача з учасників групи\n"
+#~ msgid ""
+#~ "  -d, --delete username         remove username from the members of the "
+#~ "group\n"
+#~ msgstr ""
+#~ "  -d, --delete користувач       вилучити користувача з учасників групи\n"
 
 #~ msgid "  -p, --purge                   purge all members from the group\n"
 #~ msgstr "  -p, --purge                   вилучити усіх учасників з групи\n"
@@ -3755,15 +4128,20 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ msgstr "Не вдалося отримати випадкові байти.\n"
 
 #~ msgid "No utmp entry.  You must exec \"login\" from the lowest level \"sh\""
-#~ msgstr "Немає запису utmp. Вам слід виконати \"login\" з \"sh\" найнижчого рівня"
+#~ msgstr ""
+#~ "Немає запису utmp. Вам слід виконати \"login\" з \"sh\" найнижчого рівня"
 
 #, c-format
 #~ msgid "%s: Could not open proc directory for target %u\n"
 #~ msgstr "%s: не вдалося відкрити каталог proc для цілі %u\n"
 
 #, c-format
-#~ msgid "%s: Target %u is owned by a different user: uid:%lu pw_uid:%lu st_uid:%lu, gid:%lu pw_gid:%lu st_gid:%lu\n"
-#~ msgstr "%s: власником цілі %u є інший користувач: uid:%lu pw_uid:%lu st_uid:%lu, gid:%lu pw_gid:%lu st_gid:%lu\n"
+#~ msgid ""
+#~ "%s: Target %u is owned by a different user: uid:%lu pw_uid:%lu st_uid:"
+#~ "%lu, gid:%lu pw_gid:%lu st_gid:%lu\n"
+#~ msgstr ""
+#~ "%s: власником цілі %u є інший користувач: uid:%lu pw_uid:%lu st_uid:%lu, "
+#~ "gid:%lu pw_gid:%lu st_gid:%lu\n"
 
 #~ msgid "Usage: id\n"
 #~ msgstr "Використання: id\n"
@@ -3796,30 +4174,38 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~| "\n"
 #~| "Options:\n"
 #~| "  -d, --lastday LAST_DAY        set last password change to LAST_DAY\n"
-#~| "  -E, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
+#~| "  -E, --expiredate EXPIRE_DATE  set account expiration date to "
+#~| "EXPIRE_DATE\n"
 #~| "  -h, --help                    display this help message and exit\n"
 #~| "  -I, --inactive INACTIVE       set password inactive after expiration\n"
 #~| "                                to INACTIVE\n"
 #~| "  -l, --list                    show account aging information\n"
-#~| "  -m, --mindays MIN_DAYS        set minimum number of days before password\n"
+#~| "  -m, --mindays MIN_DAYS        set minimum number of days before "
+#~| "password\n"
 #~| "                                change to MIN_DAYS\n"
-#~| "  -M, --maxdays MAX_DAYS        set maximim number of days before password\n"
+#~| "  -M, --maxdays MAX_DAYS        set maximim number of days before "
+#~| "password\n"
 #~| "                                change to MAX_DAYS\n"
-#~| "  -W, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
+#~| "  -W, --warndays WARN_DAYS      set expiration warning days to "
+#~| "WARN_DAYS\n"
 #~| "\n"
 #~ msgid ""
 #~ "Usage: chage [options] [LOGIN]\n"
 #~ "\n"
 #~ "Options:\n"
-#~ "  -d, --lastday LAST_DAY        set date of last password change to LAST_DAY\n"
-#~ "  -E, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
+#~ "  -d, --lastday LAST_DAY        set date of last password change to "
+#~ "LAST_DAY\n"
+#~ "  -E, --expiredate EXPIRE_DATE  set account expiration date to "
+#~ "EXPIRE_DATE\n"
 #~ "  -h, --help                    display this help message and exit\n"
 #~ "  -I, --inactive INACTIVE       set password inactive after expiration\n"
 #~ "                                to INACTIVE\n"
 #~ "  -l, --list                    show account aging information\n"
-#~ "  -m, --mindays MIN_DAYS        set minimum number of days before password\n"
+#~ "  -m, --mindays MIN_DAYS        set minimum number of days before "
+#~ "password\n"
 #~ "                                change to MIN_DAYS\n"
-#~ "  -M, --maxdays MAX_DAYS        set maximim number of days before password\n"
+#~ "  -M, --maxdays MAX_DAYS        set maximim number of days before "
+#~ "password\n"
 #~ "                                change to MAX_DAYS\n"
 #~ "  -W, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
 #~ "\n"
@@ -3831,15 +4217,21 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ "                                ОСТАННІЙ_ДЕНЬ\n"
 #~ "  -E, --expiredate ДАТА_ПРОСТР  встановити дату прострочення облікового\n"
 #~ "                                запису у ДАТА_ПРОСТР\n"
-#~ "  -h, --help                    вивести це довідкове повідомлення та вийти\n"
-#~ "  -I, --inactive НЕАКТИВНИЙ     зробити пароль неактивним після прострочення\n"
-#~ "  -l, --list                    показати інформацію про вік облікового запису\n"
-#~ "  -m, --mindays МІН_ДНІВ        встановити найменшу кількість днів перед зміною\n"
+#~ "  -h, --help                    вивести це довідкове повідомлення та "
+#~ "вийти\n"
+#~ "  -I, --inactive НЕАКТИВНИЙ     зробити пароль неактивним після "
+#~ "прострочення\n"
+#~ "  -l, --list                    показати інформацію про вік облікового "
+#~ "запису\n"
+#~ "  -m, --mindays МІН_ДНІВ        встановити найменшу кількість днів перед "
+#~ "зміною\n"
 #~ "                                пароля у МІН_ДНІВ\n"
-#~ "  -M, --maxdays МАКС_ДНІВ       встановити максимальну кількість днів перед\n"
+#~ "  -M, --maxdays МАКС_ДНІВ       встановити максимальну кількість днів "
+#~ "перед\n"
 #~ "                                зміною пароля у МАКС_ДНІВ\n"
 #~ "  -W, --warndays ПОПЕРЕДЖЕНЯЯ   встоновити кількість днів перед\n"
-#~ "                                попередженням про прострочення у ПОПЕРЕДЖЕННЯ\n"
+#~ "                                попередженням про прострочення у "
+#~ "ПОПЕРЕДЖЕННЯ\n"
 #~ "\n"
 
 #~ msgid "%s: PAM authentication failed\n"
@@ -3874,7 +4266,8 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ "Опції:\n"
 #~ "  -e, --encrypted               вказаний пароль зашифровано\n"
 #~ "  -h, --help                    показати цю допомогу та вийти\n"
-#~ "  -m, --md5                     використовувати MD5 шифрування замість DES,\n"
+#~ "  -m, --md5                     використовувати MD5 шифрування замість "
+#~ "DES,\n"
 #~ "                                якщо вказані паролі не зашифровано\n"
 #~ "\n"
 
@@ -3889,8 +4282,10 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ "Використання: chsh [параметри] [LOGIN]\n"
 #~ "\n"
 #~ "Параметри:\n"
-#~ "  -h, --help                    вивести це довідкове повідомлення та вийти\n"
-#~ "  -s, --shell ОБОЛОНКА          нова вхідна оболонка для облікового запису\n"
+#~ "  -h, --help                    вивести це довідкове повідомлення та "
+#~ "вийти\n"
+#~ "  -s, --shell ОБОЛОНКА          нова вхідна оболонка для облікового "
+#~ "запису\n"
 #~ "\n"
 
 #~ msgid "Usage: expiry {-f|-c}\n"
@@ -3927,10 +4322,13 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ "Usage: lastlog [options]\n"
 #~ "\n"
 #~ "Options:\n"
-#~ "  -b, --before DAYS             print only lastlog records older than DAYS\n"
+#~ "  -b, --before DAYS             print only lastlog records older than "
+#~ "DAYS\n"
 #~ "  -h, --help                    display this help message and exit\n"
-#~ "  -t, --time DAYS               print only lastlog records more recent than DAYS\n"
-#~ "  -u, --user LOGIN              print lastlog record of the specified LOGIN\n"
+#~ "  -t, --time DAYS               print only lastlog records more recent "
+#~ "than DAYS\n"
+#~ "  -u, --user LOGIN              print lastlog record of the specified "
+#~ "LOGIN\n"
 #~ "\n"
 #~ msgstr ""
 #~ "Використання: lastlog [параметри]\n"
@@ -3949,21 +4347,28 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~| "\n"
 #~| "Options:\n"
 #~| "  -a, --all                     report password status on all accounts\n"
-#~| "  -d, --delete                  delete the password for the named account\n"
-#~| "  -e, --expire                  force expire the password for the named account\n"
+#~| "  -d, --delete                  delete the password for the named "
+#~| "account\n"
+#~| "  -e, --expire                  force expire the password for the named "
+#~| "account\n"
 #~| "  -h, --help                    display this help message and exit\n"
 #~| "  -k, --keep-tokens             change password only if expired\n"
 #~| "  -i, --inactive INACTIVE       set password inactive after expiration\n"
 #~| "                                to INACTIVE\n"
 #~| "  -l, --lock                    lock the named account\n"
-#~| "  -n, --mindays MIN_DAYS        set minimum number of days before password\n"
+#~| "  -n, --mindays MIN_DAYS        set minimum number of days before "
+#~| "password\n"
 #~| "                                change to MIN_DAYS\n"
 #~| "  -q, --quiet                   quiet mode\n"
-#~| "  -r, --repository REPOSITORY   change password in REPOSITORY repository\n"
-#~| "  -S, --status                  report password status on the named account\n"
+#~| "  -r, --repository REPOSITORY   change password in REPOSITORY "
+#~| "repository\n"
+#~| "  -S, --status                  report password status on the named "
+#~| "account\n"
 #~| "  -u, --unlock                  unlock the named account\n"
-#~| "  -w, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
-#~| "  -x, --maxdays MAX_DAYS        set maximim number of days before password\n"
+#~| "  -w, --warndays WARN_DAYS      set expiration warning days to "
+#~| "WARN_DAYS\n"
+#~| "  -x, --maxdays MAX_DAYS        set maximim number of days before "
+#~| "password\n"
 #~| "                                change to MAX_DAYS\n"
 #~| "\n"
 #~ msgid ""
@@ -3971,21 +4376,26 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ "\n"
 #~ "Options:\n"
 #~ "  -a, --all                     report password status on all accounts\n"
-#~ "  -d, --delete                  delete the password for the named account\n"
-#~ "  -e, --expire                  force expire the password for the named account\n"
+#~ "  -d, --delete                  delete the password for the named "
+#~ "account\n"
+#~ "  -e, --expire                  force expire the password for the named "
+#~ "account\n"
 #~ "  -h, --help                    display this help message and exit\n"
 #~ "  -k, --keep-tokens             change password only if expired\n"
 #~ "  -i, --inactive INACTIVE       set password inactive after expiration\n"
 #~ "                                to INACTIVE\n"
 #~ "  -l, --lock                    lock the password of the named account\n"
-#~ "  -n, --mindays MIN_DAYS        set minimum number of days before password\n"
+#~ "  -n, --mindays MIN_DAYS        set minimum number of days before "
+#~ "password\n"
 #~ "                                change to MIN_DAYS\n"
 #~ "  -q, --quiet                   quiet mode\n"
 #~ "  -r, --repository REPOSITORY   change password in REPOSITORY repository\n"
-#~ "  -S, --status                  report password status on the named account\n"
+#~ "  -S, --status                  report password status on the named "
+#~ "account\n"
 #~ "  -u, --unlock                  unlock the password of the named account\n"
 #~ "  -w, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
-#~ "  -x, --maxdays MAX_DAYS        set maximum number of days before password\n"
+#~ "  -x, --maxdays MAX_DAYS        set maximum number of days before "
+#~ "password\n"
 #~ "                                change to MAX_DAYS\n"
 #~ "\n"
 #~ msgstr ""
@@ -3995,19 +4405,25 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ "  -a, --all                     звітувати про стан паролів усіх записів\n"
 #~ "  -d, --delete                  видалити пароль для вказаного запису\n"
 #~ "  -e, --expire                  прострочити пароль для вказаного запису\n"
-#~ "  -h, --help                    вивести це довідкове повідомлення та вийти\n"
-#~ "  -k, --keep-tokens             змінити пароль лише якщо його прострочено\n"
-#~ "  -i, --inactive INACTIVE       зробити пароль неактивним після прострочення\n"
+#~ "  -h, --help                    вивести це довідкове повідомлення та "
+#~ "вийти\n"
+#~ "  -k, --keep-tokens             змінити пароль лише якщо його "
+#~ "прострочено\n"
+#~ "  -i, --inactive INACTIVE       зробити пароль неактивним після "
+#~ "прострочення\n"
 #~ "  -l, --lock                    заблокувати вказаний запис\n"
 #~ "  -n, --mindays МІН_ДНІВ        встановити найменшу кількість днів перед\n"
 #~ "                                зміною пароля у МІН_ДНІВ\n"
 #~ "  -q, --quiet                   тихий режим\n"
 #~ "  -r, --repository СХОВИЩЕ      змінити пароль у вказаному СХОВИЩІ\n"
-#~ "  -S, --status                  звітувати про стан пароля вказаного запису\n"
+#~ "  -S, --status                  звітувати про стан пароля вказаного "
+#~ "запису\n"
 #~ "  -u, --unlock                  розблокувати вказаний запис\n"
 #~ "  -w, --warndays ПОП_ДНІВ       встановити кількість днів перед\n"
-#~ "                                повідомленням про прострочення у ПОП_ДНІВ\n"
-#~ "  -x, --maxdays МАКС_ДНІВ       встановити максимальну кількість днів перед\n"
+#~ "                                повідомленням про прострочення у "
+#~ "ПОП_ДНІВ\n"
+#~ "  -x, --maxdays МАКС_ДНІВ       встановити максимальну кількість днів "
+#~ "перед\n"
 #~ "                                зміною пароля у МАКС_ДНІВ\n"
 #~ "\n"
 
@@ -4050,7 +4466,8 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ "Параметри:\n"
 #~ "  -f, --force                   видаляти файли навіть якщо вказаний\n"
 #~ "                                користувач не є їх володарем\n"
-#~ "  -h, --help                    вивести це довідкове повідомлення та вийти\n"
+#~ "  -h, --help                    вивести це довідкове повідомлення та "
+#~ "вийти\n"
 #~ "  -r, --remove                  видалити домашню теку і поштову скриньку\n"
 #~ "\n"
 
@@ -4061,21 +4478,26 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ "Options:\n"
 #~ "  -c, --comment COMMENT         new value of the GECOS field\n"
 #~ "  -d, --home HOME_DIR           new home directory for the user account\n"
-#~ "  -e, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
+#~ "  -e, --expiredate EXPIRE_DATE  set account expiration date to "
+#~ "EXPIRE_DATE\n"
 #~ "  -f, --inactive INACTIVE       set password inactive after expiration\n"
 #~ "                                to INACTIVE\n"
 #~ "  -g, --gid GROUP               force use GROUP as new primary group\n"
 #~ "  -G, --groups GROUPS           new list of supplementary GROUPS\n"
-#~ "  -a, --append                  append the user to the supplemental GROUPS\n"
-#~ "                                mentioned by the -G option without removing\n"
+#~ "  -a, --append                  append the user to the supplemental "
+#~ "GROUPS\n"
+#~ "                                mentioned by the -G option without "
+#~ "removing\n"
 #~ "                                the user from other groups\n"
 #~ "  -h, --help                    display this help message and exit\n"
 #~ "  -l, --login NEW_LOGIN         new value of the login name\n"
 #~ "  -L, --lock                    lock the user account\n"
-#~ "  -m, --move-home               move contents of the home directory to the\n"
+#~ "  -m, --move-home               move contents of the home directory to "
+#~ "the\n"
 #~ "                                new location (use only with -d)\n"
 #~ "  -o, --non-unique              allow using duplicate (non-unique) UID\n"
-#~ "  -p, --password PASSWORD       use encrypted password for the new password\n"
+#~ "  -p, --password PASSWORD       use encrypted password for the new "
+#~ "password\n"
 #~ "  -s, --shell SHELL             new login shell for the user account\n"
 #~ "  -u, --uid UID                 new UID for the user account\n"
 #~ "  -U, --unlock                  unlock the user account\n"
@@ -4088,23 +4510,29 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ "                                (використовувати тільки з -G)\n"
 #~ "  -c, --comment КОМЕНТАР        встановити поле GECOS для нового запису\n"
 #~ "                                користувача\n"
-#~ "  -d, --home ДОМ_ТЕКА           домашня тека для нового запису користувача\n"
+#~ "  -d, --home ДОМ_ТЕКА           домашня тека для нового запису "
+#~ "користувача\n"
 #~ "  -e, --expiredate ДАТА_ПРОСТР  встановити дату прострочення запису\n"
-#~ "  -f, --inactive НЕАКТИВНИЙ     зробити пароль неактивним після прострочення\n"
+#~ "  -f, --inactive НЕАКТИВНИЙ     зробити пароль неактивним після "
+#~ "прострочення\n"
 #~ "  -g, --gid ГРУПА               використовувати ГРУПУ для нового запису\n"
 #~ "                                користувача\n"
 #~ "  -G, --groups ГРУПИ            список додаткових груп для нового запису\n"
 #~ "                                користувача\n"
-#~ "  -h, --help                    показати це довідкове повідомлення і вийти\n"
+#~ "  -h, --help                    показати це довідкове повідомлення і "
+#~ "вийти\n"
 #~ "  -l, --login НОВИЙ_ЛОГІН       нове значення реєстраційного імені\n"
 #~ "  -L, --lock                    заблокувати обліковий запис користувача\n"
-#~ "  -m, --move-home               перенести вміст домашньої теки в нове місце\n"
+#~ "  -m, --move-home               перенести вміст домашньої теки в нове "
+#~ "місце\n"
 #~ "                                (використовувати тільки з -d)\n"
-#~ "  -o, --non-unique              дозволювати створювати користувачів з UID що\n"
+#~ "  -o, --non-unique              дозволювати створювати користувачів з UID "
+#~ "що\n"
 #~ "                                повторюються\n"
 #~ "  -p, --password ПАРОЛЬ         використовувати зашифрований пароль для\n"
 #~ "                                нового запису користувача\n"
-#~ "  -s, --shell ОБОЛОНКА          вхідна оболонка для нового запису користувача\n"
+#~ "  -s, --shell ОБОЛОНКА          вхідна оболонка для нового запису "
+#~ "користувача\n"
 #~ "  -u, --uid UID                 використовувати UID для нового запису\n"
 #~ "                                користувача\n"
 #~ "  -U, --unlock                  розблокувати обліковий запис користувача\n"
@@ -4140,7 +4568,8 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ "\n"
 #~ "Параметри:\n"
 #~ "  -g, --group                   редагувати базу даних груп\n"
-#~ "  -h, --help                    вивести це довідкове повідомлення та вийти\n"
+#~ "  -h, --help                    вивести це довідкове повідомлення та "
+#~ "вийти\n"
 #~ "  -p, --passwd                  редагувати базу даних паролів\n"
 #~ "  -q, --quiet                   тихий режим\n"
 #~ "  -s, --shadow                  редагувати базу даних shadow або gshadow\n"
@@ -4167,12 +4596,17 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~| "Options:\n"
 #~| "  -a, --all                     display faillog records for all users\n"
 #~| "  -h, --help                    display this help message and exit\n"
-#~| "  -l, --lock-time SEC           after failed login lock accout to SEC seconds\n"
-#~| "  -m, --maximum MAX             set maximum failed login counters to MAX\n"
+#~| "  -l, --lock-time SEC           after failed login lock accout to SEC "
+#~| "seconds\n"
+#~| "  -m, --maximum MAX             set maximum failed login counters to "
+#~| "MAX\n"
 #~| "  -r, --reset                   reset the counters of login failures\n"
-#~| "  -t, --time DAYS               display faillog records more recent than DAYS\n"
-#~| "  -u, --user LOGIN              display faillog record or maintains failure\n"
-#~| "                                counters and limits (if used with -r, -m or -l\n"
+#~| "  -t, --time DAYS               display faillog records more recent than "
+#~| "DAYS\n"
+#~| "  -u, --user LOGIN              display faillog record or maintains "
+#~| "failure\n"
+#~| "                                counters and limits (if used with -r, -m "
+#~| "or -l\n"
 #~| "                                options) only for user with LOGIN\n"
 #~| "\n"
 #~ msgid ""
@@ -4181,12 +4615,16 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ "Options:\n"
 #~ "  -a, --all                     display faillog records for all users\n"
 #~ "  -h, --help                    display this help message and exit\n"
-#~ "  -l, --lock-time SEC           after failed login lock account to SEC seconds\n"
+#~ "  -l, --lock-time SEC           after failed login lock account to SEC "
+#~ "seconds\n"
 #~ "  -m, --maximum MAX             set maximum failed login counters to MAX\n"
 #~ "  -r, --reset                   reset the counters of login failures\n"
-#~ "  -t, --time DAYS               display faillog records more recent than DAYS\n"
-#~ "  -u, --user LOGIN              display faillog record or maintains failure\n"
-#~ "                                counters and limits (if used with -r, -m or -l\n"
+#~ "  -t, --time DAYS               display faillog records more recent than "
+#~ "DAYS\n"
+#~ "  -u, --user LOGIN              display faillog record or maintains "
+#~ "failure\n"
+#~ "                                counters and limits (if used with -r, -m "
+#~ "or -l\n"
 #~ "                                options) only for user with LOGIN\n"
 #~ "\n"
 #~ msgstr ""
@@ -4197,11 +4635,13 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ "  -h, --help            показати цю допомогу та вийти\n"
 #~ "  -l, --lock-time СЕК   після помилки входу блокувати рахунок на СЕК\n"
 #~ "                        секунд\n"
-#~ " -m, --maximum МАКС     встановити максимальну кількість помилок входу до\n"
+#~ " -m, --maximum МАКС     встановити максимальну кількість помилок входу "
+#~ "до\n"
 #~ "                        МАКС\n"
 #~ "  -r, --reset           перезавантажити лічільник помилок входу\n"
 #~ "  -t, --time ДНІВ       показати помилки входу новіші за ДНІВ\n"
-#~ "  -u, --user ЛОГІН      показати помилки входу або вести лічільники помилок\n"
+#~ "  -u, --user ЛОГІН      показати помилки входу або вести лічільники "
+#~ "помилок\n"
 #~ "                        та ліміти (якщо використовується з -r, -m або -l\n"
 #~ "                        опціями) лише для користувача з логіном ЛОГІН\n"
 #~ "\n"
@@ -4231,7 +4671,8 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ "  -h, --help                показати це довідкове повідомлення та вийти\n"
 #~ "  -K, --key КЛЮЧ=ЗНАЧЕННЯ   змінити значення за замовченням\n"
 #~ "                            з /etc/login.defs\n"
-#~ "  -o, --non-unique          дозволити створювати групи з GID що повторюються\n"
+#~ "  -o, --non-unique          дозволити створювати групи з GID що "
+#~ "повторюються\n"
 #~ "\n"
 
 #, fuzzy
@@ -4242,17 +4683,22 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ "  -g, --gid GID                 force use new GID by GROUP\n"
 #~ "  -h, --help                    display this help message and exit\n"
 #~ "  -n, --new-name NEW_GROUP      force use NEW_GROUP name by GROUP\n"
-#~ "  -o, --non-unique              allow using duplicate (non-unique) GID by GROUP\n"
-#~ "  -p, --password PASSWORD       use encrypted password for the new password\n"
+#~ "  -o, --non-unique              allow using duplicate (non-unique) GID by "
+#~ "GROUP\n"
+#~ "  -p, --password PASSWORD       use encrypted password for the new "
+#~ "password\n"
 #~ "\n"
 #~ msgstr ""
 #~ "Використання: groupmod [параметри] ГРУПА\n"
 #~ "\n"
 #~ "Параметри:\n"
 #~ "  -g, --gid GID                 встановити GID для групи\n"
-#~ "  -h, --help                    показати це довідкове повідомлення та вийти\n"
-#~ "  -n, --new-name НОВА_ГРУПА     використовувати назву НОВА_ГРУПА для ГРУПИ\n"
-#~ "  -o, --non-unique              дозволити створювати групи з GID що повторюються\n"
+#~ "  -h, --help                    показати це довідкове повідомлення та "
+#~ "вийти\n"
+#~ "  -n, --new-name НОВА_ГРУПА     використовувати назву НОВА_ГРУПА для "
+#~ "ГРУПИ\n"
+#~ "  -o, --non-unique              дозволити створювати групи з GID що "
+#~ "повторюються\n"
 #~ "\n"
 
 #, fuzzy
@@ -4262,11 +4708,13 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ "Options:\n"
 #~ "  -b, --base-dir BASE_DIR       base directory for the new user account\n"
 #~ "                                home directory\n"
-#~ "  -c, --comment COMMENT         set the GECOS field for the new user account\n"
+#~ "  -c, --comment COMMENT         set the GECOS field for the new user "
+#~ "account\n"
 #~ "  -d, --home-dir HOME_DIR       home directory for the new user account\n"
 #~ "  -D, --defaults                print or save modified default useradd\n"
 #~ "                                configuration\n"
-#~ "  -e, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
+#~ "  -e, --expiredate EXPIRE_DATE  set account expiration date to "
+#~ "EXPIRE_DATE\n"
 #~ "  -f, --inactive INACTIVE       set password inactive after expiration\n"
 #~ "                                to INACTIVE\n"
 #~ "  -g, --gid GROUP               force use GROUP for the new user account\n"
@@ -4281,7 +4729,8 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ "                                account\n"
 #~ "  -M, --no-create-home          do not create user's home directory\n"
 #~ "                                (overrides /etc/login.defs)\n"
-#~ "  -N, --no-user-group           do not create a group with the same name as\n"
+#~ "  -N, --no-user-group           do not create a group with the same name "
+#~ "as\n"
 #~ "                                the user\n"
 #~ "  -o, --non-unique              allow create user with duplicate\n"
 #~ "                                (non-unique) UID\n"
@@ -4289,8 +4738,10 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ "                                account\n"
 #~ "  -r, --system                  create a system account\n"
 #~ "  -s, --shell SHELL             the login shell for the new user account\n"
-#~ "  -u, --uid UID                 force use the UID for the new user account\n"
-#~ "  -U, --user-group              create a group with the same name as the user\n"
+#~ "  -u, --uid UID                 force use the UID for the new user "
+#~ "account\n"
+#~ "  -U, --user-group              create a group with the same name as the "
+#~ "user\n"
 #~ "%s\n"
 #~ msgstr ""
 #~ "Використання: useradd [параметри] ЛОГІН\n"
@@ -4300,21 +4751,26 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ "                                користувацьких облікових записів\n"
 #~ "  -c, --comment КОМЕНТАР        встановити поле GECOS для нового запису\n"
 #~ "                                користувача\n"
-#~ "  -d, --home-dir ДОМ_ТЕКА       домашня тека для нового запису користувача\n"
-#~ "  -D, --defaults                друкувати або зберегти змінені налаштування\n"
+#~ "  -d, --home-dir ДОМ_ТЕКА       домашня тека для нового запису "
+#~ "користувача\n"
+#~ "  -D, --defaults                друкувати або зберегти змінені "
+#~ "налаштування\n"
 #~ "                                useradd\n"
 #~ "  -e, --expiredate ДАТА_ПРОСТР  встановити дату прострочення запису\n"
-#~ "  -f, --inactive НЕАКТИВНИЙ     зробити пароль неактивним після прострочення\n"
+#~ "  -f, --inactive НЕАКТИВНИЙ     зробити пароль неактивним після "
+#~ "прострочення\n"
 #~ "  -g, --gid ГРУПА               використовувати ГРУПУ для нового запису\n"
 #~ "                                користувача\n"
 #~ "  -G, --groups ГРУПИ            список додаткових груп для нового запису\n"
 #~ "                                користувача\n"
-#~ "  -h, --help                    показати це довідкове повідомлення і вийти\n"
+#~ "  -h, --help                    показати це довідкове повідомлення і "
+#~ "вийти\n"
 #~ "  -k, --skel ТЕКА_КІСТЯКА       вказати альтернативну теку для кістяка\n"
 #~ "  -K, --key КЛЮЧ=ЗНАЧЕННЯ       переписати значення з /etc/login.defs\n"
 #~ "  -m, --create-home             створити домашню теку для запису нового\n"
 #~ "                                користувача\n"
-#~ "  -o, --non-unique              дозволювати створювати користувачів з UID що\n"
+#~ "  -o, --non-unique              дозволювати створювати користувачів з UID "
+#~ "що\n"
 #~ "                                повторюються\n"
 #~ "  -p, --password ПАРОЛЬ         використовувати зашифрований пароль для\n"
 #~ "                                нового запису користувача\n"
@@ -4499,8 +4955,11 @@ msgstr "%s: не вдалося знайти каталог tcb для %s\n"
 #~ msgid "Member to remove could not be found\n"
 #~ msgstr "Член, якого потрібно видалити, не знайдений\n"
 
-#~ msgid "Usage: groupmems -a username | -d username | -D | -l [-g groupname]\n"
-#~ msgstr "Використання: groupmems -a користувач | -d користувач | -D | -l [-g група]\n"
+#~ msgid ""
+#~ "Usage: groupmems -a username | -d username | -D | -l [-g groupname]\n"
+#~ msgstr ""
+#~ "Використання: groupmems -a користувач | -d користувач | -D | -l [-g "
+#~ "група]\n"
 
 #~ msgid "Only root can add members to different groups\n"
 #~ msgstr "Тільки root може додавати членів до інших груп\n"
