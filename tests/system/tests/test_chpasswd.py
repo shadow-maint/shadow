@@ -124,3 +124,37 @@ def test_chpasswd__same_password_gets_different_salts(shadow: Shadow):
     salt2 = shadow_entry2.password.split("$")[2]
     assert salt1 != salt2, "Each user should get its own salt"
     assert shadow_entry1.password != shadow_entry2.password, "Same password should not give the same hash"
+
+
+@pytest.mark.topology(KnownTopology.Shadow)
+def test_chpasswd__optind_reset_after_process_flags(shadow: Shadow):
+    """
+    :title: Verify chpasswd option parsing after --prefix
+    :setup:
+        1. Create a prefix tree with passwd/shadow/group files containing a test user
+    :steps:
+        1. Run chpasswd with -c SHA256 and --prefix
+        2. Check the test user's shadow entry in the prefix tree
+    :expectedresults:
+        1. chpasswd succeeds
+        2. Password in the prefix shadow file is hashed with SHA256
+    :customerscenario: True
+    """
+    prefix = "/tmp/chpasswd_prefix"
+    shadow.fs.mkdir(prefix)
+    shadow.fs.mkdir(f"{prefix}/etc")
+    shadow.fs.write(f"{prefix}/etc/passwd", "tuser1:x:1001:1001::/home/tuser1:/bin/bash\n", dedent=False)
+    shadow.fs.write(f"{prefix}/etc/shadow", "tuser1:!:19000:0:99999:7:::\n", dedent=False)
+    shadow.fs.write(f"{prefix}/etc/group", "tuser1:x:1001:\n", dedent=False)
+    shadow.fs.chmod("600", f"{prefix}/etc/shadow")
+
+    passwords_data = "tuser1:Secret123"
+    shadow.chpasswd(
+        f"-c SHA256 --prefix {prefix}",
+        passwords_data=passwords_data,
+    )
+
+    shadow_entry = shadow.tools.getent.shadow("tuser1", shadow_file=f"{prefix}/etc/shadow")
+    assert shadow_entry is not None, "tuser1 should be found in the prefix shadow file"
+    assert shadow_entry.password is not None, "Password should not be None"
+    shadow.tools.password.assert_hash(shadow_entry.password, Algorithm.SHA256)
