@@ -21,6 +21,7 @@ __all__ = [
     "GShadowEntry",
     "InitgroupsEntry",
     "SubidEntry",
+    "PasswdStatusEntry",
     "LinuxToolsUtils",
     "KillCommand",
     "GetentUtils",
@@ -553,6 +554,125 @@ class SubidEntry(object):
                 "count": int(fields[3]),
             }
         )
+
+
+class PasswdStatusEntry(object):
+    """
+    Result of ``passwd -S``
+    """
+
+    def __init__(
+        self,
+        name: str | None,
+        status: str | None,
+        last_changed: str | None,
+        min_days: int | None,
+        max_days: int | None,
+        warn_days: int | None,
+        inactivity_days: int | None,
+    ) -> None:
+        self.name: str | None = name
+        """
+        User name.
+        """
+
+        self.status: str | None = status
+        """
+        Password status.
+        """
+
+        self.last_changed: str | None = last_changed
+        """
+        Last password change date in YYYY-MM-DD format.
+        """
+
+        self.min_days: int | None = min_days
+        """
+        Minimum number of days before a password change is allowed.
+        """
+
+        self.max_days: int | None = max_days
+        """
+        Maximum number of days a password is valid.
+        """
+
+        self.warn_days: int | None = warn_days
+        """
+        Number of days to warn the user before the password expires.
+        """
+
+        self.inactivity_days: int | None = inactivity_days
+        """
+        Number of days after a password expires before the account is disabled.
+        """
+
+    @property
+    def is_locked(self) -> bool:
+        """
+        True if the user password is locked (status 'L').
+        """
+        return self.status == "L"
+
+    @property
+    def has_usable_password(self) -> bool:
+        """
+        True if the user has usable password (status 'P').
+        """
+        return self.status == "P"
+
+    @property
+    def has_no_password(self) -> bool:
+        """
+        True if the user has no password (status 'NP').
+        """
+        return self.status == "NP"
+
+    def __str__(self) -> str:
+        return (
+            f"({self.name}:{self.status}:{self.last_changed}:"
+            f"{self.min_days}:{self.max_days}:{self.warn_days}:{self.inactivity_days})"
+        )
+
+    def __repr__(self) -> str:
+        return str(self)
+
+    @classmethod
+    def FromDict(cls, d: dict[str, Any]) -> PasswdStatusEntry:
+        return cls(
+            name=d.get("name", None),
+            status=d.get("status", None),
+            last_changed=d.get("last_changed", None),
+            min_days=d.get("min_days", None),
+            max_days=d.get("max_days", None),
+            warn_days=d.get("warn_days", None),
+            inactivity_days=d.get("inactivity_days", None),
+        )
+
+    @classmethod
+    def FromOutput(cls, stdout: str) -> PasswdStatusEntry:
+        fields = stdout.split()
+        if len(fields) == 2:
+            return cls.FromDict(
+                {
+                    "name": fields[0],
+                    "status": fields[1],
+                }
+            )
+
+        if len(fields) == 7:
+            return cls.FromDict(
+                {
+                    "name": fields[0],
+                    "status": fields[1],
+                    "last_changed": fields[2],
+                    "min_days": int(fields[3]),
+                    "max_days": int(fields[4]),
+                    "warn_days": int(fields[5]),
+                    "inactivity_days": int(fields[6]),
+                }
+            )
+
+        raise ValueError(f"Unexpected passwd -S output: {stdout!r}")
 
 
 class LinuxToolsUtils(MultihostUtility[MultihostHost]):
