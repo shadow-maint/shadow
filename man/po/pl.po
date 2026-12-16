@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: man pages for shadow 4.0.16\n"
-"POT-Creation-Date: 2026-11-30 13:11+0100\n"
+"POT-Creation-Date: 2026-12-18 01:13+0100\n"
 "PO-Revision-Date: 2013-08-23 01:38+0200\n"
 "Last-Translator: Tomasz Kłoczko <kloczek@pld.org.pl>\n"
 "Language-Team: Polish <translation-team-pl@lists.sourceforge.net>\n"
@@ -83,7 +83,7 @@ msgid "shadow-utils"
 msgstr "gshadow"
 
 #. (itstool) path: refmeta/refmiscinfo
-msgid "4.21.0-rc1"
+msgid "4.21.0-rc2"
 msgstr ""
 
 #. (itstool) path: refnamediv/refpurpose
@@ -94,6 +94,13 @@ msgstr "zmiana informacji o terminie ważności hasła użytkownika"
 #. (itstool) path: cmdsynopsis/arg
 msgid "options"
 msgstr "opcje"
+
+#. (itstool) path: cmdsynopsis/arg
+#. (itstool) path: para/option
+#, fuzzy
+#| msgid "-"
+msgid "--"
+msgstr "-"
 
 #. (itstool) path: arg/replaceable
 #. (itstool) path: para/replaceable
@@ -7485,12 +7492,6 @@ msgid ""
 "directly. The <_:option-5/> option may be used to treat the next argument as "
 "a command by most shells."
 msgstr ""
-
-#. (itstool) path: para/option
-#, fuzzy
-#| msgid "-"
-msgid "--"
-msgstr "-"
 
 #. (itstool) path: refsect1/para
 msgid ""

@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: shadow_po_km\n"
 "Report-Msgid-Bugs-To: pkg-shadow-devel@lists.alioth.debian.org\n"
-"POT-Creation-Date: 2026-11-28 15:16+0100\n"
+"POT-Creation-Date: 2026-12-16 15:34+0100\n"
 "PO-Revision-Date: 2006-06-28 10:08+0700\n"
 "Last-Translator: Khoem Sokhem <khoemsokhem@khmeros.info>\n"
 "Language-Team: Khmer <support@khmeros.info>\n"
@@ -78,40 +78,40 @@ msgid "Unable to change owner or mode of tty stdin"
 msgstr "មិន​អាច​ប្តូរ​ tty %s បានឡើយ"
 
 #: lib/cleanup_group.c:178 lib/cleanup_group.c:200 lib/cleanup_user.c:101
-#: lib/cleanup_user.c:122 src/chage.c:98 src/chage.c:105 src/chage.c:541
-#: src/chage.c:547 src/chfn.c:87 src/chfn.c:457 src/chgpasswd.c:84
-#: src/chgpasswd.c:93 src/chgpasswd.c:303 src/chgpasswd.c:318 src/chpasswd.c:88
-#: src/chpasswd.c:96 src/chpasswd.c:304 src/chpasswd.c:318 src/chsh.c:87
-#: src/chsh.c:436 src/grpck.c:109 src/grpck.c:118 src/grpck.c:358
-#: src/grpck.c:367 src/grpconv.c:68 src/grpconv.c:76 src/grpconv.c:257
-#: src/grpconv.c:262 src/grpunconv.c:67 src/grpunconv.c:75 src/grpunconv.c:217
-#: src/grpunconv.c:223 src/newusers.c:164 src/newusers.c:171 src/newusers.c:178
-#: src/newusers.c:186 src/newusers.c:195 src/newusers.c:202 src/newusers.c:840
-#: src/newusers.c:854 src/newusers.c:881 src/newusers.c:896 src/newusers.c:906
-#: src/newusers.c:914 src/passwd.c:427 src/passwd.c:435 src/passwd.c:499
-#: src/passwd.c:511 src/pwck.c:95 src/pwck.c:105 src/pwck.c:346 src/pwck.c:357
-#: src/pwck.c:586 src/pwck.c:669 src/pwconv.c:93 src/pwconv.c:101
-#: src/pwconv.c:303 src/pwconv.c:309 src/pwunconv.c:55 src/pwunconv.c:62
-#: src/pwunconv.c:215 src/pwunconv.c:220 src/useradd.c:278 src/useradd.c:283
-#: src/useradd.c:288 src/useradd.c:294 src/useradd.c:301 src/useradd.c:306
-#: src/useradd.c:1601 src/useradd.c:1614 src/useradd.c:1631 src/useradd.c:1645
-#: src/useradd.c:1696 src/useradd.c:1710 src/userdel.c:399 src/userdel.c:412
-#: src/userdel.c:425 src/userdel.c:440 src/userdel.c:456 src/userdel.c:470
-#: src/userdel.c:486 src/userdel.c:493 src/userdel.c:500 src/userdel.c:508
-#: src/userdel.c:517 src/userdel.c:524 src/usermod.c:667 src/usermod.c:674
-#: src/usermod.c:683 src/usermod.c:691 src/usermod.c:698 src/usermod.c:705
-#: src/usermod.c:1480 src/usermod.c:1493 src/usermod.c:1512 src/usermod.c:1527
-#: src/usermod.c:1541 src/usermod.c:1553 src/vipw.c:168 src/vipw.c:464
+#: lib/cleanup_user.c:122 src/chage.c:111 src/chage.c:118 src/chage.c:538
+#: src/chage.c:544 src/chfn.c:94 src/chfn.c:454 src/chgpasswd.c:93
+#: src/chgpasswd.c:102 src/chgpasswd.c:305 src/chgpasswd.c:320
+#: src/chpasswd.c:98 src/chpasswd.c:106 src/chpasswd.c:305 src/chpasswd.c:319
+#: src/chsh.c:92 src/chsh.c:435 src/grpck.c:118 src/grpck.c:127 src/grpck.c:355
+#: src/grpck.c:364 src/grpconv.c:73 src/grpconv.c:81 src/grpconv.c:254
+#: src/grpconv.c:259 src/grpunconv.c:72 src/grpunconv.c:80 src/grpunconv.c:214
+#: src/grpunconv.c:220 src/newusers.c:179 src/newusers.c:186 src/newusers.c:193
+#: src/newusers.c:201 src/newusers.c:210 src/newusers.c:217 src/newusers.c:837
+#: src/newusers.c:851 src/newusers.c:878 src/newusers.c:893 src/newusers.c:903
+#: src/newusers.c:911 src/passwd.c:442 src/passwd.c:450 src/passwd.c:514
+#: src/passwd.c:526 src/pwck.c:104 src/pwck.c:114 src/pwck.c:343 src/pwck.c:354
+#: src/pwck.c:583 src/pwck.c:666 src/pwconv.c:98 src/pwconv.c:106
+#: src/pwconv.c:300 src/pwconv.c:306 src/pwunconv.c:60 src/pwunconv.c:67
+#: src/pwunconv.c:212 src/pwunconv.c:217 src/useradd.c:324 src/useradd.c:329
+#: src/useradd.c:334 src/useradd.c:340 src/useradd.c:347 src/useradd.c:352
+#: src/useradd.c:1600 src/useradd.c:1613 src/useradd.c:1630 src/useradd.c:1644
+#: src/useradd.c:1695 src/useradd.c:1709 src/userdel.c:414 src/userdel.c:427
+#: src/userdel.c:440 src/userdel.c:455 src/userdel.c:471 src/userdel.c:485
+#: src/userdel.c:501 src/userdel.c:508 src/userdel.c:515 src/userdel.c:523
+#: src/userdel.c:532 src/userdel.c:539 src/usermod.c:709 src/usermod.c:716
+#: src/usermod.c:725 src/usermod.c:733 src/usermod.c:740 src/usermod.c:747
+#: src/usermod.c:1478 src/usermod.c:1491 src/usermod.c:1510 src/usermod.c:1525
+#: src/usermod.c:1539 src/usermod.c:1551 src/vipw.c:184 src/vipw.c:480
 #, fuzzy, c-format
 msgid "%s: failed to unlock %s\n"
 msgstr "%s ៖ វាល គឺ​វែងវែងពេក​\n"
 
-#: lib/commonio.c:607
+#: lib/commonio.c:605
 #, fuzzy, c-format
 msgid "%s: Non-text file.\n"
 msgstr "%s ៖ មិន​អាច​បើក​​ឯកសារ​បានទេ\n"
 
-#: lib/commonio.c:1012 lib/commonio.c:1117
+#: lib/commonio.c:1009 lib/commonio.c:1114
 #, c-format
 msgid ""
 "Multiple entries named '%s' in %s. Please fix this with pwck or grpck.\n"
@@ -164,7 +164,7 @@ msgstr ""
 msgid "%s: Encountered error attempting to use preferred GID: %s\n"
 msgstr ""
 
-#: lib/find_new_gid.c:243 lib/find_new_uid.c:242 src/usermod.c:375
+#: lib/find_new_gid.c:243 lib/find_new_uid.c:242 src/usermod.c:417
 #, fuzzy, c-format
 msgid "%s: failed to allocate memory"
 msgstr "បរាជ័យ​ក្នុងការ​ផ្លាស់ប្ដូរ​ម្ចាស់​ប្រអប់សំបុត្រ"
@@ -350,7 +350,7 @@ msgstr "%s ៖ បន្ទាត់​ %d ៖ chown បានបរាជ័�
 msgid "%s: closing %s failed"
 msgstr "%s ៖ បន្ទាត់​ %d ៖ chown បានបរាជ័យ​\n"
 
-#: lib/limits.c:463
+#: lib/limits.c:462
 msgid "Too many logins.\n"
 msgstr "ចូល​ច្រើន​ពេក​ ។\n"
 
@@ -429,7 +429,7 @@ msgstr "ពាក្យសម្ងាត់ ៖ %s\n"
 msgid "passwd: password unchanged\n"
 msgstr "ពាក្យ​សម្ងាត់​បាន​ប្តូរ​ ។\n"
 
-#: lib/pam_pass.c:56 src/passwd.c:1098
+#: lib/pam_pass.c:56 src/passwd.c:1091
 #, c-format
 msgid "passwd: password updated successfully\n"
 msgstr "ពាក្យសម្ងាត់ ៖ ពាក្យ​សម្ងាត់​បាន​ធ្វើ​ឲ្យ​ទាន់​សម័យ​ដោយ​ជោគជ័យ​\n"
@@ -468,42 +468,37 @@ msgstr "ពាក្យ​សម្ងាត់​ ៖ "
 msgid "%s's Password: "
 msgstr "ពាក្យសម្ងាត់​របស់ %sសម្ងាត់ ៖ "
 
-#: lib/pwdcheck.c:35 src/passwd.c:224
+#: lib/pwdcheck.c:35 src/passwd.c:239
 #, c-format
 msgid "Incorrect password for %s.\n"
 msgstr "ពាក្យ​សម្ងាត់​មិន​ត្រឹមត្រូវ​សម្រាប់​ %s ។\n"
 
-#: lib/root_flag.c:50
+#: lib/root_flag.c:53
 #, c-format
 msgid "%s: multiple --root options\n"
 msgstr ""
 
-#: lib/root_flag.c:59
-#, c-format
-msgid "%s: option '%s' requires an argument\n"
-msgstr ""
-
-#: lib/root_flag.c:78 src/chage.c:728
+#: lib/root_flag.c:72 src/chage.c:725
 #, fuzzy, c-format
 msgid "%s: failed to drop privileges"
 msgstr "%s ៖ បរាជ័យ​ក្នុងការ​ទម្លាក់​សិទ្ធ (%s)\n"
 
-#: lib/root_flag.c:85
+#: lib/root_flag.c:79
 #, fuzzy, c-format
 msgid "%s: invalid chroot path '%s', only absolute paths are supported.\n"
 msgstr "%s ៖ លេខ​ទូរស័ព្ទនៅផ្ទះ​មិន​ត្រឹមត្រូវ​ ៖ '%s'\n"
 
-#: lib/root_flag.c:91
+#: lib/root_flag.c:85
 #, fuzzy, c-format
 msgid "%s: cannot access chroot directory %s"
 msgstr "%s ៖ មិន​​អាច​បង្កើត​ថត​ %s បានឡើយ\n"
 
-#: lib/root_flag.c:97
+#: lib/root_flag.c:91
 #, fuzzy, c-format
 msgid "%s: unable to chroot to directory %s"
 msgstr "%s ៖ មិន​​អាច​បង្កើត​ថត​ %s បានឡើយ\n"
 
-#: lib/root_flag.c:103
+#: lib/root_flag.c:97
 #, fuzzy, c-format
 msgid "%s: cannot chdir in chroot directory %s"
 msgstr "%s ៖ មិន​​អាច​បង្កើត​ថត​ %s បានឡើយ\n"
@@ -523,13 +518,13 @@ msgid ""
 "method.\n"
 msgstr ""
 
-#: lib/selinux.c:141
+#: lib/selinux.c:143
 #, fuzzy
 #| msgid "Cannot open the password file.\n"
 msgid "Cannot open audit interface.\n"
 msgstr "មិនអាច​បើក​ឯកសារ​ពាក្យសម្ងាត់​បានឡើយ ។\n"
 
-#: lib/selinux.c:195
+#: lib/selinux.c:197
 #, c-format
 msgid "%s: can not get previous SELinux process context"
 msgstr ""
@@ -678,7 +673,7 @@ msgstr "ថត​ root មិន​ត្រឹមត្រូវ​ '%s'\n"
 msgid "Can't change root directory to '%s'\n"
 msgstr "មិន​អាច​ប្តូរ​ថត root ទៅ​ '%s'បាន​ទេ​\n"
 
-#: lib/tcbfuncs.c:67 lib/xgetXXbyYY.c:116 src/passwd.c:448
+#: lib/tcbfuncs.c:67 lib/xgetXXbyYY.c:118 src/passwd.c:463
 #, c-format
 msgid "%s: out of memory\n"
 msgstr "%s ៖ អស់​សតិ​\n"
@@ -759,7 +754,7 @@ msgid ""
 "The account is left locked.\n"
 msgstr ""
 
-#: lib/tcbfuncs.c:568 src/faillog.c:631
+#: lib/tcbfuncs.c:568 src/faillog.c:634
 #, fuzzy, c-format
 msgid "%s: Cannot open %s"
 msgstr "%s ៖ មិនអាច​បើក​ឯកសារ​ %s បានទេ\n"
@@ -775,16 +770,16 @@ msgstr "%s ៖ បច្ចុប្បន្ន ​អ្នក​ប្រើ
 msgid "%s: user %s is currently used by process %d\n"
 msgstr "%s ៖ បច្ចុប្បន្ន ​អ្នក​ប្រើ​ %s បាន​ចូលហើយ​\n"
 
-#: lib/utmp.c:70
+#: lib/utmp.c:71
 msgid "Unable to determine your tty name."
 msgstr "មិន​អាច​កំណត់​ឈ្មោះ​ tty របស់​អ្នកបានទេ​ ។"
 
-#: lib/yesno.c:60
+#: lib/yesno.c:61
 #, fuzzy
 msgid "No"
 msgstr "ទេ\n"
 
-#: src/chage.c:131 src/userdel.c:141 src/usermod.c:420
+#: src/chage.c:144 src/userdel.c:156 src/usermod.c:462
 #, fuzzy, c-format
 msgid ""
 "Usage: %s [options] LOGIN\n"
@@ -792,245 +787,245 @@ msgid ""
 "Options:\n"
 msgstr "របៀបប្រើ ៖ %s [input]\n"
 
-#: src/chage.c:135
+#: src/chage.c:148
 msgid ""
 "  -d, --lastday LAST_DAY        set date of last password change to "
 "LAST_DAY\n"
 msgstr ""
 
-#: src/chage.c:136
+#: src/chage.c:149
 msgid ""
 "  -E, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
 msgstr ""
 
-#: src/chage.c:137 src/chgpasswd.c:127 src/chpasswd.c:129 src/chsh.c:111
-#: src/faillog.c:81 src/gpasswd.c:134 src/groupadd.c:113 src/groupdel.c:85
-#: src/groupmod.c:128 src/grpck.c:151 src/grpconv.c:93 src/grpunconv.c:92
-#: src/lastlog.c:77 src/newusers.c:144 src/passwd.c:160 src/pwck.c:142
-#: src/pwconv.c:118 src/pwunconv.c:78 src/su.c:452 src/useradd.c:917
-#: src/userdel.c:149 src/usermod.c:435 src/vipw.c:92
+#: src/chage.c:150 src/chgpasswd.c:136 src/chpasswd.c:139 src/chsh.c:116
+#: src/faillog.c:94 src/gpasswd.c:147 src/groupadd.c:126 src/groupdel.c:93
+#: src/groupmod.c:140 src/grpck.c:160 src/grpconv.c:98 src/grpunconv.c:97
+#: src/lastlog.c:89 src/newusers.c:159 src/passwd.c:175 src/pwck.c:151
+#: src/pwconv.c:123 src/pwunconv.c:83 src/su.c:457 src/useradd.c:963
+#: src/userdel.c:164 src/usermod.c:477 src/vipw.c:108
 msgid "  -h, --help                    display this help message and exit\n"
 msgstr ""
 
-#: src/chage.c:138
+#: src/chage.c:151
 msgid "  -i, --iso8601                 use YYYY-MM-DD when printing dates\n"
 msgstr ""
 
-#: src/chage.c:139
+#: src/chage.c:152
 msgid ""
 "  -I, --inactive INACTIVE       set password inactive after expiration\n"
 "                                to INACTIVE\n"
 msgstr ""
 
-#: src/chage.c:141
+#: src/chage.c:154
 msgid "  -l, --list                    show account aging information\n"
 msgstr ""
 
-#: src/chage.c:142
+#: src/chage.c:155
 msgid ""
 "  -M, --maxdays MAX_DAYS        set maximum number of days before password\n"
 "                                change to MAX_DAYS\n"
 msgstr ""
 
-#: src/chage.c:144 src/chfn.c:116 src/chgpasswd.c:128 src/chpasswd.c:130
-#: src/chsh.c:112 src/faillog.c:85 src/groupadd.c:119 src/groupdel.c:86
-#: src/groupmod.c:133 src/grpck.c:154 src/grpconv.c:94 src/grpunconv.c:93
-#: src/lastlog.c:78 src/newusers.c:146 src/passwd.c:167 src/pwck.c:146
-#: src/pwconv.c:119 src/pwunconv.c:79 src/useradd.c:932 src/userdel.c:151
-#: src/usermod.c:446 src/vipw.c:95
+#: src/chage.c:157 src/chfn.c:123 src/chgpasswd.c:137 src/chpasswd.c:140
+#: src/chsh.c:117 src/faillog.c:98 src/groupadd.c:132 src/groupdel.c:94
+#: src/groupmod.c:145 src/grpck.c:163 src/grpconv.c:99 src/grpunconv.c:98
+#: src/lastlog.c:90 src/newusers.c:161 src/passwd.c:182 src/pwck.c:155
+#: src/pwconv.c:124 src/pwunconv.c:84 src/useradd.c:978 src/userdel.c:166
+#: src/usermod.c:488 src/vipw.c:111
 msgid "  -R, --root CHROOT_DIR         directory to chroot into\n"
 msgstr ""
 
-#: src/chage.c:145 src/chpasswd.c:131 src/groupadd.c:120 src/passwd.c:168
+#: src/chage.c:158 src/chpasswd.c:141 src/groupadd.c:133 src/passwd.c:183
 msgid "  -P, --prefix PREFIX_DIR       directory prefix\n"
 msgstr ""
 
-#: src/chage.c:146
+#: src/chage.c:159
 msgid ""
 "  -W, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
 msgstr ""
 
-#: src/chage.c:164 src/chfn.c:181 src/chsh.c:126
+#: src/chage.c:177 src/chfn.c:188 src/chsh.c:131
 #, fuzzy
 msgid "Enter the new value, or press ENTER for the default"
 msgstr "បញ្ចូល​តម្លៃ​ថ្មី​ ឬ ​សង្កត់​ បញ្ចូល សម្រាប់​លំនាំដើម​\n"
 
-#: src/chage.c:168
+#: src/chage.c:181
 msgid "Maximum Password Age"
 msgstr "អាយុ​ពាក្យសម្ងាត់​អតិបរមាsword Age"
 
-#: src/chage.c:177
+#: src/chage.c:190
 msgid "Last Password Change (YYYY-MM-DD)"
 msgstr "ការប្ដូរ​ពាក្យ​សម្ងាត់​ជាលើកចុងក្រោយ (YYYY-MM-DD)"
 
-#: src/chage.c:189
+#: src/chage.c:202
 msgid "Password Expiration Warning"
 msgstr "ការព្រមាន​ការផុត​កំណត់​នៃ​ពាក្យ​សម្ងាត់​"
 
-#: src/chage.c:194
+#: src/chage.c:207
 msgid "Password Inactive"
 msgstr "ពាក្យ​សម្ងាត់​អសកម្ម​"
 
-#: src/chage.c:204
+#: src/chage.c:217
 msgid "Account Expiration Date (YYYY-MM-DD)"
 msgstr "កាលបរិច្ឆេទ​ការផុត​កំណត់របស់​​គណនី​ (YYYY-MM-DD)"
 
-#: src/chage.c:227 src/chage.c:280 src/chage.c:300
+#: src/chage.c:240 src/chage.c:293 src/chage.c:313
 #, fuzzy
 msgid "never"
 msgstr "កុំ\n"
 
-#: src/chage.c:231 src/chage.c:236 src/chage.c:241
+#: src/chage.c:244 src/chage.c:249 src/chage.c:254
 msgid "future"
 msgstr ""
 
-#: src/chage.c:262
+#: src/chage.c:275
 msgid "Last password change\t\t\t\t\t: "
 msgstr "ការប្តូរ​ពាក្យ​សម្ងាត់​លើកចុង​ក្រោយ​\t\t\t\t\t ៖ "
 
-#: src/chage.c:264 src/chage.c:275 src/chage.c:293
+#: src/chage.c:277 src/chage.c:288 src/chage.c:306
 #, fuzzy
 msgid "password must be changed"
 msgstr "ពាក្យ​សម្ងាត់​ត្រូវ​តែ​ប្តូរ​\n"
 
-#: src/chage.c:273
+#: src/chage.c:286
 msgid "Password expires\t\t\t\t\t: "
 msgstr "ពាក្យ​សម្ងាត់​ផុត​កំណត់​\t\t\t\t\t ៖ "
 
-#: src/chage.c:291
+#: src/chage.c:304
 msgid "Password inactive\t\t\t\t\t: "
 msgstr "ពាក្យ​សម្ងាត់ អសកម្ម \t\t\t\t\t ៖ "
 
-#: src/chage.c:309
+#: src/chage.c:322
 msgid "Account expires\t\t\t\t\t\t: "
 msgstr "គណនី​ផុត​កំណត់​\t\t\t\t\t\t ៖ "
 
-#: src/chage.c:312
+#: src/chage.c:325
 #, c-format
 msgid "Maximum number of days between password change\t\t: %ld\n"
 msgstr "ចំនួនថ្ងៃ​អតិបរមា​រវាង​ការផ្លាស់ប្តូរ​ពាក្យ​សម្ងាត់​\t\t ៖ %ld\n"
 
-#: src/chage.c:314
+#: src/chage.c:327
 #, c-format
 msgid "Number of days of warning before password expires\t: %ld\n"
 msgstr "ចំនួន​ថ្ងៃ​នៃការព្រមាន​ មុនពេល​ពាក្យសម្ងាត់​ផុតកំណត់\t ៖ %ld\n"
 
-#: src/chage.c:350 src/chage.c:359 src/useradd.c:1245 src/usermod.c:1105
+#: src/chage.c:347 src/chage.c:356 src/useradd.c:1244 src/usermod.c:1103
 #, c-format
 msgid "%s: invalid date '%s'\n"
 msgstr "%s ៖ កាលបរិច្ឆទ​មិន​ត្រឹមត្រូវ​ '%s'\n"
 
-#: src/chage.c:373 src/chage.c:384 src/chage.c:398 src/chgpasswd.c:198
-#: src/chpasswd.c:197 src/faillog.c:548 src/faillog.c:557 src/faillog.c:571
-#: src/lastlog.c:333 src/lastlog.c:361 src/newusers.c:667 src/passwd.c:816
-#: src/passwd.c:858 src/passwd.c:867 src/useradd.c:415 src/useradd.c:1270
-#: src/usermod.c:1113
+#: src/chage.c:370 src/chage.c:381 src/chage.c:395 src/chgpasswd.c:200
+#: src/chpasswd.c:198 src/faillog.c:551 src/faillog.c:560 src/faillog.c:574
+#: src/lastlog.c:334 src/lastlog.c:362 src/newusers.c:664 src/passwd.c:809
+#: src/passwd.c:851 src/passwd.c:860 src/useradd.c:461 src/useradd.c:1269
+#: src/usermod.c:1111
 #, c-format
 msgid "%s: invalid numeric argument '%s'\n"
 msgstr "%s ៖ អាគុយម៉ង់​ជាលេខ​មិន​ត្រឹមត្រូវ​ '%s'\n"
 
-#: src/chage.c:428
+#: src/chage.c:425
 #, c-format
 msgid "%s: do not include \"l\" with other flags\n"
 msgstr "%s ៖ មិន​រូមបញ្ចូល​ទាំង​ \"l\" ជាមួយ​ទង់​ដទៃទៀត​ទេ\n"
 
-#: src/chage.c:455 src/chage.c:757 src/chfn.c:243 src/chfn.c:251 src/chfn.c:259
-#: src/chfn.c:271 src/chfn.c:285 src/chfn.c:320 src/chfn.c:331
-#: src/gpasswd.c:211 src/login.c:304 src/passwd.c:928 src/passwd.c:974
-#: src/passwd.c:1034
+#: src/chage.c:452 src/chage.c:754 src/chfn.c:240 src/chfn.c:248 src/chfn.c:256
+#: src/chfn.c:268 src/chfn.c:282 src/chfn.c:317 src/chfn.c:328
+#: src/gpasswd.c:224 src/login.c:304 src/passwd.c:921 src/passwd.c:967
+#: src/passwd.c:1027
 #, c-format
 msgid "%s: Permission denied.\n"
 msgstr "%s ៖ សិទ្ធ​ត្រូវ​បាន​បដិសេធ ។\n"
 
-#: src/chage.c:479 src/chage.c:499 src/chfn.c:408 src/chgpasswd.c:259
-#: src/chgpasswd.c:273 src/chpasswd.c:262 src/chpasswd.c:275 src/chsh.c:386
-#: src/gpasswd.c:345 src/gpasswd.c:354 src/groupadd.c:349 src/groupadd.c:358
-#: src/groupdel.c:214 src/groupdel.c:222 src/groupmod.c:669 src/groupmod.c:679
-#: src/groupmod.c:689 src/grpck.c:281 src/grpck.c:289 src/grpconv.c:159
-#: src/grpconv.c:170 src/grpunconv.c:161 src/grpunconv.c:172 src/newusers.c:743
-#: src/newusers.c:750 src/newusers.c:757 src/newusers.c:765 src/newusers.c:775
-#: src/newusers.c:783 src/passwd.c:460 src/passwd.c:473 src/pwck.c:262
-#: src/pwck.c:269 src/pwconv.c:191 src/pwconv.c:202 src/pwunconv.c:155
-#: src/pwunconv.c:166 src/useradd.c:1733 src/useradd.c:1753 src/useradd.c:1766
-#: src/useradd.c:1783 src/useradd.c:1796 src/useradd.c:1815 src/userdel.c:549
-#: src/userdel.c:560 src/userdel.c:571 src/userdel.c:583 src/userdel.c:597
-#: src/userdel.c:609 src/usermod.c:1578 src/usermod.c:1589 src/usermod.c:1606
-#: src/usermod.c:1617 src/usermod.c:1631 src/usermod.c:1643
+#: src/chage.c:476 src/chage.c:496 src/chfn.c:405 src/chgpasswd.c:261
+#: src/chgpasswd.c:275 src/chpasswd.c:263 src/chpasswd.c:276 src/chsh.c:385
+#: src/gpasswd.c:345 src/gpasswd.c:354 src/groupadd.c:362 src/groupadd.c:371
+#: src/groupdel.c:222 src/groupdel.c:230 src/groupmod.c:670 src/groupmod.c:680
+#: src/groupmod.c:690 src/grpck.c:278 src/grpck.c:286 src/grpconv.c:156
+#: src/grpconv.c:167 src/grpunconv.c:158 src/grpunconv.c:169 src/newusers.c:740
+#: src/newusers.c:747 src/newusers.c:754 src/newusers.c:762 src/newusers.c:772
+#: src/newusers.c:780 src/passwd.c:475 src/passwd.c:488 src/pwck.c:259
+#: src/pwck.c:266 src/pwconv.c:188 src/pwconv.c:199 src/pwunconv.c:152
+#: src/pwunconv.c:163 src/useradd.c:1732 src/useradd.c:1752 src/useradd.c:1765
+#: src/useradd.c:1782 src/useradd.c:1795 src/useradd.c:1814 src/userdel.c:564
+#: src/userdel.c:575 src/userdel.c:586 src/userdel.c:598 src/userdel.c:612
+#: src/userdel.c:624 src/usermod.c:1576 src/usermod.c:1587 src/usermod.c:1604
+#: src/usermod.c:1615 src/usermod.c:1629 src/usermod.c:1641
 #, fuzzy, c-format
 msgid "%s: cannot lock %s; try again later.\n"
 msgstr "%s ៖ មិន​អាច​ចាក់សោ​ឯកសារ​បានឡើយ សូមព្យាយាម​ម្តង​ទៀតនៅពេលក្រោយ​\n"
 
-#: src/chage.c:486 src/chage.c:506 src/chfn.c:414 src/chgpasswd.c:265
-#: src/chgpasswd.c:279 src/chpasswd.c:268 src/chpasswd.c:281 src/chsh.c:392
+#: src/chage.c:483 src/chage.c:503 src/chfn.c:411 src/chgpasswd.c:267
+#: src/chgpasswd.c:281 src/chpasswd.c:269 src/chpasswd.c:282 src/chsh.c:391
 #: src/gpasswd.c:365 src/gpasswd.c:373 src/gpasswd.c:707 src/gpasswd.c:734
-#: src/groupdel.c:238 src/groupdel.c:245 src/groupmod.c:706 src/groupmod.c:715
-#: src/groupmod.c:724 src/grpck.c:303 src/grpck.c:311 src/grpconv.c:165
-#: src/grpconv.c:176 src/grpunconv.c:167 src/grpunconv.c:178 src/newusers.c:792
-#: src/newusers.c:796 src/newusers.c:800 src/newusers.c:805 src/newusers.c:812
-#: src/newusers.c:818 src/passwd.c:465 src/passwd.c:478 src/pwck.c:282
-#: src/pwck.c:290 src/pwck.c:582 src/pwconv.c:197 src/pwconv.c:208
-#: src/pwunconv.c:161 src/pwunconv.c:172 src/useradd.c:1739 src/useradd.c:1759
-#: src/useradd.c:1772 src/useradd.c:1789 src/useradd.c:1802 src/useradd.c:1821
-#: src/userdel.c:555 src/userdel.c:566 src/userdel.c:577 src/userdel.c:589
-#: src/userdel.c:603 src/userdel.c:615 src/usermod.c:1584 src/usermod.c:1595
-#: src/usermod.c:1612 src/usermod.c:1623 src/usermod.c:1637 src/usermod.c:1649
+#: src/groupdel.c:246 src/groupdel.c:253 src/groupmod.c:707 src/groupmod.c:716
+#: src/groupmod.c:725 src/grpck.c:300 src/grpck.c:308 src/grpconv.c:162
+#: src/grpconv.c:173 src/grpunconv.c:164 src/grpunconv.c:175 src/newusers.c:789
+#: src/newusers.c:793 src/newusers.c:797 src/newusers.c:802 src/newusers.c:809
+#: src/newusers.c:815 src/passwd.c:480 src/passwd.c:493 src/pwck.c:279
+#: src/pwck.c:287 src/pwck.c:579 src/pwconv.c:194 src/pwconv.c:205
+#: src/pwunconv.c:158 src/pwunconv.c:169 src/useradd.c:1738 src/useradd.c:1758
+#: src/useradd.c:1771 src/useradd.c:1788 src/useradd.c:1801 src/useradd.c:1820
+#: src/userdel.c:570 src/userdel.c:581 src/userdel.c:592 src/userdel.c:604
+#: src/userdel.c:618 src/userdel.c:630 src/usermod.c:1582 src/usermod.c:1593
+#: src/usermod.c:1610 src/usermod.c:1621 src/usermod.c:1635 src/usermod.c:1647
 #, fuzzy, c-format
 msgid "%s: cannot open %s\n"
 msgstr "%s ៖ មិនអាច​បើក​ឯកសារ​ %s បានទេ\n"
 
-#: src/chage.c:526 src/chage.c:536 src/chfn.c:452 src/chgpasswd.c:297
-#: src/chgpasswd.c:312 src/chpasswd.c:298 src/chpasswd.c:312 src/chsh.c:431
-#: src/gpasswd.c:596 src/gpasswd.c:609 src/groupadd.c:292 src/groupadd.c:312
-#: src/groupdel.c:158 src/groupdel.c:179 src/groupmod.c:497 src/groupmod.c:517
-#: src/groupmod.c:545 src/grpck.c:339 src/grpck.c:345 src/grpconv.c:245
-#: src/grpconv.c:251 src/grpunconv.c:204 src/newusers.c:835 src/newusers.c:848
-#: src/newusers.c:862 src/newusers.c:869 src/newusers.c:874 src/newusers.c:890
-#: src/passwd.c:494 src/passwd.c:506 src/pwck.c:319 src/pwck.c:329
-#: src/pwck.c:658 src/pwconv.c:281 src/pwconv.c:287 src/pwunconv.c:202
-#: src/useradd.c:1575 src/useradd.c:1580 src/useradd.c:1589 src/useradd.c:1594
-#: src/useradd.c:1672 src/useradd.c:1679 src/userdel.c:394 src/userdel.c:407
-#: src/userdel.c:420 src/userdel.c:434 src/userdel.c:451 src/userdel.c:465
-#: src/usermod.c:1475 src/usermod.c:1488 src/usermod.c:1505 src/usermod.c:1520
-#: src/usermod.c:1535 src/usermod.c:1548
+#: src/chage.c:523 src/chage.c:533 src/chfn.c:449 src/chgpasswd.c:299
+#: src/chgpasswd.c:314 src/chpasswd.c:299 src/chpasswd.c:313 src/chsh.c:430
+#: src/gpasswd.c:596 src/gpasswd.c:609 src/groupadd.c:305 src/groupadd.c:325
+#: src/groupdel.c:166 src/groupdel.c:187 src/groupmod.c:498 src/groupmod.c:518
+#: src/groupmod.c:546 src/grpck.c:336 src/grpck.c:342 src/grpconv.c:242
+#: src/grpconv.c:248 src/grpunconv.c:201 src/newusers.c:832 src/newusers.c:845
+#: src/newusers.c:859 src/newusers.c:866 src/newusers.c:871 src/newusers.c:887
+#: src/passwd.c:509 src/passwd.c:521 src/pwck.c:316 src/pwck.c:326
+#: src/pwck.c:655 src/pwconv.c:278 src/pwconv.c:284 src/pwunconv.c:199
+#: src/useradd.c:1574 src/useradd.c:1579 src/useradd.c:1588 src/useradd.c:1593
+#: src/useradd.c:1671 src/useradd.c:1678 src/userdel.c:409 src/userdel.c:422
+#: src/userdel.c:435 src/userdel.c:449 src/userdel.c:466 src/userdel.c:480
+#: src/usermod.c:1473 src/usermod.c:1486 src/usermod.c:1503 src/usermod.c:1518
+#: src/usermod.c:1533 src/usermod.c:1546
 #, fuzzy, c-format
 msgid "%s: failure while writing changes to %s\n"
 msgstr "%s ៖ ការចែកជាពីរវិធី​​បានបរាជ័យ​ ៖ %s"
 
-#: src/chage.c:580 src/chage.c:602 src/chfn.c:443 src/chsh.c:422
-#: src/gpasswd.c:671 src/gpasswd.c:677 src/groupadd.c:235 src/groupadd.c:244
-#: src/groupmod.c:304 src/groupmod.c:323 src/groupmod.c:749 src/grpck.c:642
-#: src/grpck.c:650 src/grpconv.c:230 src/grpconv.c:238 src/grpunconv.c:194
-#: src/passwd.c:597 src/passwd.c:699 src/pwck.c:630 src/pwck.c:638
-#: src/pwconv.c:265 src/pwconv.c:274 src/pwunconv.c:193 src/useradd.c:1054
-#: src/useradd.c:1114 src/useradd.c:1896 src/useradd.c:1911 src/useradd.c:2108
-#: src/useradd.c:2117 src/userdel.c:206 src/userdel.c:271 src/usermod.c:831
-#: src/usermod.c:981 src/usermod.c:1730 src/usermod.c:1742
+#: src/chage.c:577 src/chage.c:599 src/chfn.c:440 src/chsh.c:421
+#: src/gpasswd.c:671 src/gpasswd.c:677 src/groupadd.c:248 src/groupadd.c:257
+#: src/groupmod.c:316 src/groupmod.c:335 src/groupmod.c:750 src/grpck.c:639
+#: src/grpck.c:647 src/grpconv.c:227 src/grpconv.c:235 src/grpunconv.c:191
+#: src/passwd.c:612 src/passwd.c:714 src/pwck.c:627 src/pwck.c:635
+#: src/pwconv.c:262 src/pwconv.c:271 src/pwunconv.c:190 src/useradd.c:1100
+#: src/useradd.c:1160 src/useradd.c:1895 src/useradd.c:1910 src/useradd.c:2107
+#: src/useradd.c:2116 src/userdel.c:221 src/userdel.c:286 src/usermod.c:873
+#: src/usermod.c:1023 src/usermod.c:1728 src/usermod.c:1740
 #, fuzzy, c-format
 msgid "%s: failed to prepare the new %s entry '%s'\n"
 msgstr "%s ៖ បរាជ័យ​ក្នុងការ​ទម្លាក់​សិទ្ធ (%s)\n"
 
-#: src/chage.c:718
+#: src/chage.c:715
 #, c-format
 msgid "%s: the shadow password file is not present\n"
 msgstr "%s ៖ គ្មាន​វត្តមាន​​ឯកសារ​ពាក្យ​សម្ងាត់ស្រមោលទេ​\n"
 
-#: src/chage.c:734 src/chfn.c:426 src/chsh.c:405 src/groupmod.c:742
-#: src/passwd.c:565 src/passwd.c:613 src/usermod.c:1677
+#: src/chage.c:731 src/chfn.c:423 src/chsh.c:404 src/groupmod.c:743
+#: src/passwd.c:580 src/passwd.c:628 src/usermod.c:1675
 #, fuzzy, c-format
 msgid "%s: user '%s' does not exist in %s\n"
 msgstr "%s ៖ មិនទាន់មានអ្នក​ប្រើ​ %s ទេ​\n"
 
-#: src/chage.c:770
+#: src/chage.c:767
 #, c-format
 msgid "Changing the aging information for %s\n"
 msgstr "ការផ្លាស់​ប្តូរ​ព័ត៌មាន​ចាស់​សម្រាប់​ %s\n"
 
-#: src/chage.c:773
+#: src/chage.c:770
 #, c-format
 msgid "%s: error changing fields\n"
 msgstr "%s ៖ កំហុស​ការផ្លាស់ប្តូរ​វាល​\n"
 
-#: src/chfn.c:108 src/chsh.c:107 src/passwd.c:153
+#: src/chfn.c:115 src/chsh.c:112 src/passwd.c:168
 #, fuzzy, c-format
 msgid ""
 "Usage: %s [options] [LOGIN]\n"
@@ -1038,135 +1033,135 @@ msgid ""
 "Options:\n"
 msgstr "របៀបប្រើ ៖ %s [input]\n"
 
-#: src/chfn.c:112
+#: src/chfn.c:119
 msgid "  -f, --full-name FULL_NAME     change user's full name\n"
 msgstr ""
 
-#: src/chfn.c:113
+#: src/chfn.c:120
 msgid "  -h, --home-phone HOME_PHONE   change user's home phone number\n"
 msgstr ""
 
-#: src/chfn.c:114
+#: src/chfn.c:121
 msgid "  -o, --other OTHER_INFO        change user's other GECOS information\n"
 msgstr ""
 
-#: src/chfn.c:115
+#: src/chfn.c:122
 msgid "  -r, --room ROOM_NUMBER        change user's room number\n"
 msgstr ""
 
-#: src/chfn.c:117
+#: src/chfn.c:124
 msgid "  -u, --help                    display this help message and exit\n"
 msgstr ""
 
-#: src/chfn.c:118
+#: src/chfn.c:125
 msgid "  -w, --work-phone WORK_PHONE   change user's office phone number\n"
 msgstr ""
 
-#: src/chfn.c:184 src/chfn.c:186
+#: src/chfn.c:191 src/chfn.c:193
 msgid "Full Name"
 msgstr "ឈ្មោះ​ពេញ"
 
-#: src/chfn.c:186 src/chfn.c:192 src/chfn.c:198 src/chfn.c:204
+#: src/chfn.c:193 src/chfn.c:199 src/chfn.c:205 src/chfn.c:211
 #, fuzzy, c-format
 msgid "\t%s: %s\n"
 msgstr "%s ៖ %s\n"
 
-#: src/chfn.c:190 src/chfn.c:192
+#: src/chfn.c:197 src/chfn.c:199
 msgid "Room Number"
 msgstr "លេខបន្ទប់​"
 
-#: src/chfn.c:196 src/chfn.c:198
+#: src/chfn.c:203 src/chfn.c:205
 msgid "Work Phone"
 msgstr "ទូរស័ព្ទ​​​កន្លែង​​​ធ្វើការ"
 
-#: src/chfn.c:202 src/chfn.c:204
+#: src/chfn.c:209 src/chfn.c:211
 msgid "Home Phone"
 msgstr "ទូរស័ព្ទនៅ​ផ្ទះ"
 
-#: src/chfn.c:208
+#: src/chfn.c:215
 msgid "Other"
 msgstr "ផ្សេងៗ"
 
-#: src/chfn.c:264 src/chfn.c:645
+#: src/chfn.c:261 src/chfn.c:642
 #, c-format
 msgid "%s: fields too long\n"
 msgstr "%s ៖ វាល គឺ​វែងវែងពេក​\n"
 
-#: src/chfn.c:351 src/chfn.c:603 src/chsh.c:327 src/chsh.c:497
+#: src/chfn.c:348 src/chfn.c:600 src/chsh.c:326 src/chsh.c:496
 #: src/gpasswd.c:897 src/newgidmap.c:172 src/newgrp.c:438 src/newuidmap.c:107
-#: src/passwd.c:896 src/su.c:761
+#: src/passwd.c:889 src/su.c:766
 #, c-format
 msgid "%s: Cannot determine your user name.\n"
 msgstr "%s ៖ មិន​អាចកំណត់​ឈ្មោះ​អ្នកប្រើ​របស់​អ្នក​បាន​ទេ ។\n"
 
-#: src/chfn.c:366 src/chsh.c:342
+#: src/chfn.c:363 src/chsh.c:341
 #, fuzzy, c-format
 msgid "%s: PAM: %s\n"
 msgstr "%s ៖ %s\n"
 
-#: src/chfn.c:397 src/chsh.c:376 src/gpasswd.c:1070 src/passwd.c:1106
+#: src/chfn.c:394 src/chsh.c:375 src/gpasswd.c:1070 src/passwd.c:1099
 msgid "Cannot change ID to root.\n"
 msgstr "មិន​អាចផ្លាស់ប្តូរ​លេខ​សម្គាល់​ទៅ​ជា​ root បាន​ឡើយ​ ។\n"
 
-#: src/chfn.c:508
+#: src/chfn.c:505
 #, c-format
 msgid "%s: name with non-ASCII characters: '%s'\n"
 msgstr ""
 
-#: src/chfn.c:510
+#: src/chfn.c:507
 #, c-format
 msgid "%s: invalid name: '%s'\n"
 msgstr "%s ៖ ឈ្មោះ​មិន​ត្រឹមត្រូវ​ ៖ '%s'\n"
 
-#: src/chfn.c:515
+#: src/chfn.c:512
 #, c-format
 msgid "%s: room number with non-ASCII characters: '%s'\n"
 msgstr ""
 
-#: src/chfn.c:517
+#: src/chfn.c:514
 #, c-format
 msgid "%s: invalid room number: '%s'\n"
 msgstr "%s ៖ ចំនួន​បន្ទប់​មិន​ត្រឹមត្រូវ​ ៖ '%s'\n"
 
-#: src/chfn.c:521
+#: src/chfn.c:518
 #, c-format
 msgid "%s: invalid work phone: '%s'\n"
 msgstr "%s ៖ លេខទូរស័ព្ទ​នៅ​កន្លែង​ធ្វើការ​មិន​ត្រឹមត្រូវ​ ៖ '%s'\n"
 
-#: src/chfn.c:525
+#: src/chfn.c:522
 #, c-format
 msgid "%s: invalid home phone: '%s'\n"
 msgstr "%s ៖ លេខ​ទូរស័ព្ទនៅផ្ទះ​មិន​ត្រឹមត្រូវ​ ៖ '%s'\n"
 
-#: src/chfn.c:530
+#: src/chfn.c:527
 #, fuzzy, c-format
 msgid "%s: '%s' contains non-ASCII characters\n"
 msgstr "%s ៖ '%s' មាន​តួអក្សរ​មិន​ត្រឹមត្រូវ​\n"
 
-#: src/chfn.c:532
+#: src/chfn.c:529
 #, c-format
 msgid "%s: '%s' contains illegal characters\n"
 msgstr "%s ៖ '%s' មាន​តួអក្សរ​មិន​ត្រឹមត្រូវ​\n"
 
-#: src/chfn.c:591 src/chsh.c:485 src/passwd.c:904
+#: src/chfn.c:588 src/chsh.c:484 src/passwd.c:897
 #, fuzzy, c-format
 msgid "%s: Provided user name is not a valid name\n"
 msgstr "%s  ៖ %s ជា​ឈ្មោះ​ក្រុម​មិន​ត្រឹមត្រូវ​\n"
 
-#: src/chfn.c:597 src/chsh.c:491 src/gpasswd.c:199 src/gpasswd.c:242
-#: src/newusers.c:355 src/passwd.c:980 src/userdel.c:978 src/usermod.c:1291
+#: src/chfn.c:594 src/chsh.c:490 src/gpasswd.c:212 src/gpasswd.c:244
+#: src/newusers.c:370 src/passwd.c:973 src/userdel.c:975 src/usermod.c:1289
 #, fuzzy, c-format
 msgid "%s: user '%s' does not exist\n"
 msgstr "%s ៖ មិនទាន់មានអ្នក​ប្រើ​ %s ទេ​\n"
 
-#: src/chfn.c:625
+#: src/chfn.c:622
 #, c-format
 msgid "Changing the user information for %s\n"
 msgstr "កំពុងផ្លាស់​​ប្តូរ​ព័ត៌មាន​អ្នកប្រើ​សម្រាប់​ %s\n"
 
-#: src/chgpasswd.c:112 src/chpasswd.c:114 src/faillog.c:76 src/grpconv.c:89
-#: src/grpunconv.c:88 src/lastlog.c:71 src/newusers.c:127 src/pwconv.c:114
-#: src/pwunconv.c:74 src/vipw.c:87
+#: src/chgpasswd.c:121 src/chpasswd.c:124 src/faillog.c:89 src/grpconv.c:94
+#: src/grpunconv.c:93 src/lastlog.c:83 src/newusers.c:142 src/pwconv.c:119
+#: src/pwunconv.c:79 src/vipw.c:103
 #, fuzzy, c-format
 msgid ""
 "Usage: %s [options]\n"
@@ -1174,233 +1169,233 @@ msgid ""
 "Options:\n"
 msgstr "របៀបប្រើ ៖ %s [input]\n"
 
-#: src/chgpasswd.c:117 src/chpasswd.c:119 src/newusers.c:134
+#: src/chgpasswd.c:126 src/chpasswd.c:129 src/newusers.c:149
 #, c-format
 msgid "  -c, --crypt-method METHOD     the crypt method (one of %s)\n"
 msgstr ""
 
-#: src/chgpasswd.c:126 src/chpasswd.c:128
+#: src/chgpasswd.c:135 src/chpasswd.c:138
 msgid "  -e, --encrypted               supplied passwords are encrypted\n"
 msgstr ""
 
-#: src/chgpasswd.c:129 src/chpasswd.c:132 src/newusers.c:148
+#: src/chgpasswd.c:138 src/chpasswd.c:142 src/newusers.c:163
 msgid ""
 "  -s, --sha-rounds              number of rounds for the SHA, BCRYPT\n"
 "                                or YESCRYPT crypt algorithms\n"
 msgstr ""
 
-#: src/chgpasswd.c:174
+#: src/chgpasswd.c:176
 #, c-format
 msgid "%s: no crypt method defined\n"
 msgstr ""
 
-#: src/chgpasswd.c:221 src/chpasswd.c:220 src/newusers.c:707 src/useradd.c:1444
-#: src/useradd.c:1449 src/useradd.c:1470 src/usermod.c:1340 src/usermod.c:1346
-#: src/usermod.c:1364 src/usermod.c:1370 src/usermod.c:1377
+#: src/chgpasswd.c:223 src/chpasswd.c:221 src/newusers.c:704 src/useradd.c:1443
+#: src/useradd.c:1448 src/useradd.c:1469 src/usermod.c:1338 src/usermod.c:1344
+#: src/usermod.c:1362 src/usermod.c:1368 src/usermod.c:1375
 #, fuzzy, c-format
 msgid "%s: %s flag is only allowed with the %s flag\n"
 msgstr "%s: ទង់ -a គឺត្រូវបានអនុញ្ញាត​បានតែជាមួយទង់ -G ប៉ុណ្ណោះ\n"
 
-#: src/chgpasswd.c:227 src/chpasswd.c:226
+#: src/chgpasswd.c:229 src/chpasswd.c:227
 #, c-format
 msgid "%s: the -c and -e flags are exclusive\n"
 msgstr ""
 
-#: src/chgpasswd.c:242 src/chpasswd.c:241 src/newusers.c:723
+#: src/chgpasswd.c:244 src/chpasswd.c:242 src/newusers.c:720
 #, c-format
 msgid "%s: unsupported crypt method: %s\n"
 msgstr ""
 
-#: src/chgpasswd.c:378 src/chpasswd.c:421 src/newusers.c:980
+#: src/chgpasswd.c:380 src/chpasswd.c:420 src/newusers.c:984
 #, fuzzy, c-format
 #| msgid "%s: line %d: line too long\n"
 msgid "%s: line %jd: line too long\n"
 msgstr "%s ៖ បន្ទាត់​ %d ៖ បន្ទាត់​វែងពេក​\n"
 
-#: src/chgpasswd.c:395 src/chpasswd.c:440
+#: src/chgpasswd.c:397 src/chpasswd.c:439
 #, fuzzy, c-format
 #| msgid "%s: line %d: missing new password\n"
 msgid "%s: line %jd: missing new password\n"
 msgstr "%s ៖ បន្ទាត់​ %d ៖ បាត់បង់​ពាក្យ​សម្ងាត់​ថ្មី​\n"
 
-#: src/chgpasswd.c:423 src/chpasswd.c:480 src/gpasswd.c:831 src/newusers.c:441
-#: src/newusers.c:512 src/newusers.c:562 src/passwd.c:331
+#: src/chgpasswd.c:425 src/chpasswd.c:481 src/gpasswd.c:831 src/newusers.c:456
+#: src/newusers.c:527 src/newusers.c:577 src/passwd.c:346
 #, fuzzy, c-format
 msgid "%s: failed to crypt password with salt '%s'"
 msgstr "%s ៖ បរាជ័យ​ក្នុងការ​ទម្លាក់​សិទ្ធ (%s)\n"
 
-#: src/chgpasswd.c:435
+#: src/chgpasswd.c:437
 #, fuzzy, c-format
 msgid "%s: line %jd: group '%s' does not exist\n"
 msgstr "%s ៖ មិនមានក្រុម​ %sឡើយ​\n"
 
-#: src/chgpasswd.c:494 src/chgpasswd.c:505 src/chpasswd.c:557
-#: src/chpasswd.c:566
+#: src/chgpasswd.c:496 src/chgpasswd.c:507 src/chpasswd.c:558
+#: src/chpasswd.c:567
 #, fuzzy, c-format
 msgid "%s: line %jd: failed to prepare the new %s entry '%s'\n"
 msgstr "%s ៖ បន្ទាត់​ %d ៖ មិនអាចធ្វើឲ្យ​ធាតុបញ្ចូល​ទាន់សម័យបានឡើយ\n"
 
-#: src/chgpasswd.c:521 src/chpasswd.c:590
+#: src/chgpasswd.c:523 src/chpasswd.c:591
 #, c-format
 msgid "%s: error detected, changes ignored\n"
 msgstr "%s ៖ បានរកឃើញ​កំហុស មិនអើពើនឹងការផ្លាស់ប្ដូរ​\n"
 
-#: src/chpasswd.c:450 src/newusers.c:1176
+#: src/chpasswd.c:449 src/newusers.c:1180
 #, fuzzy, c-format
 msgid "%s: (line %jd, user %s) password not changed\n"
 msgstr "%s ៖ មិនទាន់មានអ្នក​ប្រើ​ %s ទេ​\n"
 
-#: src/chpasswd.c:466
+#: src/chpasswd.c:465
 #, fuzzy, c-format
 msgid "%s: (line %jd, user %s) invalid password hash\n"
 msgstr "%s ៖ មិនទាន់មានអ្នក​ប្រើ​ %s ទេ​\n"
 
-#: src/chpasswd.c:492
+#: src/chpasswd.c:493
 #, fuzzy, c-format
 msgid "%s: line %jd: user '%s' does not exist\n"
 msgstr "%s ៖ មិនទាន់មានអ្នក​ប្រើ​ %s ទេ​\n"
 
-#: src/chsh.c:113 src/usermod.c:447
+#: src/chsh.c:118 src/usermod.c:489
 msgid "  -s, --shell SHELL             new login shell for the user account\n"
 msgstr ""
 
-#: src/chsh.c:127
+#: src/chsh.c:132
 msgid "Login Shell"
 msgstr "សែលចូល"
 
-#: src/chsh.c:173
+#: src/chsh.c:178
 #, fuzzy, c-format
 msgid "Cannot parse shell files: %s"
 msgstr "%s ៖ មិនអាចប្ដូរឈ្មោះ​ថត​ %s ទៅ​ជា​ %s បានឡើយ\n"
 
-#: src/chsh.c:180
+#: src/chsh.c:185
 #, fuzzy, c-format
 #| msgid "%s: cannot create new defaults file\n"
 msgid "Cannot evaluate entries in shell files: %s"
 msgstr "%s ៖ មិន​អាច​បង្កើត​ឯកសារ​លំនាំ​ដើម​ថ្មី​បានឡើយ​\n"
 
-#: src/chsh.c:287 src/chsh.c:297 src/chsh.c:308
+#: src/chsh.c:286 src/chsh.c:296 src/chsh.c:307
 #, fuzzy, c-format
 msgid "You may not change the shell for '%s'.\n"
 msgstr "អ្នក​មិនអាច​​ប្តូរ​សែល​សម្រាប់​ %s បានទេ ។\n"
 
-#: src/chsh.c:521
+#: src/chsh.c:520
 #, c-format
 msgid "Changing the login shell for %s\n"
 msgstr "កំពុង​ផ្លាស់ប្ដូរ​សែល​ចូល​សម្រាប់ %s\n"
 
-#: src/chsh.c:532
+#: src/chsh.c:531
 #, c-format
 msgid "%s: Invalid entry: %s\n"
 msgstr "%s ៖ ធាតុបញ្ចូល​​មិន​ត្រឹមត្រូវ​ ៖ %s\n"
 
-#: src/chsh.c:541
+#: src/chsh.c:540
 #, fuzzy, c-format
 msgid "%s: Warning: %s is an invalid shell\n"
 msgstr "%s គឺជា​សែល​មិន​ត្រឹមត្រូវ​ ។\n"
 
-#: src/chsh.c:543
+#: src/chsh.c:542
 #, fuzzy, c-format
 msgid "%s: %s is an invalid shell\n"
 msgstr "%s គឺជា​សែល​មិន​ត្រឹមត្រូវ​ ។\n"
 
-#: src/chsh.c:552
+#: src/chsh.c:551
 #, fuzzy, c-format
 msgid "%s: Warning: %s does not exist\n"
 msgstr "%s ៖ មិនទាន់មានអ្នក​ប្រើ​ %s ទេ​\n"
 
-#: src/chsh.c:554
+#: src/chsh.c:553
 #, fuzzy, c-format
 msgid "%s: Warning: %s is not executable\n"
 msgstr "%s ៖ ការព្រមាន ៖​ %s មិនត្រូវបានទទួល​យក​ដោយ %s ឡើយ\n"
 
-#: src/faillog.c:80
+#: src/faillog.c:93
 msgid "  -a, --all                     display faillog records for all users\n"
 msgstr ""
 
-#: src/faillog.c:82
+#: src/faillog.c:95
 msgid ""
 "  -l, --lock-secs SEC           after failed login lock account for SEC "
 "seconds\n"
 msgstr ""
 
-#: src/faillog.c:83
+#: src/faillog.c:96
 msgid ""
 "  -m, --maximum MAX             set maximum failed login counters to MAX\n"
 msgstr ""
 
-#: src/faillog.c:84
+#: src/faillog.c:97
 msgid "  -r, --reset                   reset the counters of login failures\n"
 msgstr ""
 
-#: src/faillog.c:86
+#: src/faillog.c:99
 msgid ""
 "  -t, --time DAYS               display faillog records more recent than "
 "DAYS\n"
 msgstr ""
 
-#: src/faillog.c:87
+#: src/faillog.c:100
 msgid ""
 "  -u, --user LOGIN/RANGE        display faillog record or maintains failure\n"
 "                                counters and limits (if used with -r, -m,\n"
 "                                or -l) only for the specified LOGIN(s)\n"
 msgstr ""
 
-#: src/faillog.c:104 src/faillog.c:119 src/lastlog.c:125
+#: src/faillog.c:117 src/faillog.c:132 src/lastlog.c:137
 #, fuzzy, c-format
 msgid "%s: Failed to get the entry for UID %lu\n"
 msgstr "%s ៖ មិន​​អាច​បង្កើត​ថត​ %s បានឡើយ\n"
 
-#: src/faillog.c:166
+#: src/faillog.c:179
 msgid "Login       Failures Maximum Latest                   On\n"
 msgstr "ចូល       ភាពបរាជ័យ​នៃការចូល​ចុងក្រោយ​ជាអតិបរមា                   លើ\n"
 
-#: src/faillog.c:184
+#: src/faillog.c:197
 #, fuzzy, c-format
 msgid " [%lus left]"
 msgstr " [%lds នៅសល់]"
 
-#: src/faillog.c:187
+#: src/faillog.c:200
 #, c-format
 msgid " [%lds lock]"
 msgstr " [%lds ជាប់សោ]"
 
-#: src/faillog.c:252
+#: src/faillog.c:265
 #, fuzzy, c-format
 msgid "%s: Failed to reset fail count for UID %lu\n"
 msgstr "%s ៖ មិន​​អាច​បង្កើត​ថត​ %s បានឡើយ\n"
 
-#: src/faillog.c:347
+#: src/faillog.c:360
 #, fuzzy, c-format
 msgid "%s: Failed to set max for UID %lu\n"
 msgstr "%s ៖ បរាជ័យ​ក្នុងការ​ទម្លាក់​សិទ្ធ (%s)\n"
 
-#: src/faillog.c:444
+#: src/faillog.c:457
 #, fuzzy, c-format
 msgid "%s: Failed to set locktime for UID %lu\n"
 msgstr "%s ៖ មិន​​អាច​បង្កើត​ថត​ %s បានឡើយ\n"
 
-#: src/faillog.c:601 src/lastlog.c:391
+#: src/faillog.c:604 src/lastlog.c:392
 #, fuzzy, c-format
 msgid "%s: Unknown user or range: %s\n"
 msgstr "មិន​ស្គាល់​អ្នក​ប្រើ ៖ %s\n"
 
-#: src/faillog.c:614 src/lastlog.c:409
+#: src/faillog.c:617 src/lastlog.c:410
 #, fuzzy, c-format
 msgid "%s: unexpected argument: %s\n"
 msgstr "កំណត់ត្រាចុងក្រោយ ៖ អាគុយម៉ង់​មិន​រំពឹង​ទុក​ ៖ %s\n"
 
-#: src/faillog.c:637 src/lastlog.c:433
+#: src/faillog.c:640 src/lastlog.c:434
 #, fuzzy, c-format
 msgid "%s: Cannot get the size of %s"
 msgstr "%s ៖ មិនអាចប្ដូរឈ្មោះ​ថត​ %s ទៅ​ជា​ %s បានឡើយ\n"
 
-#: src/faillog.c:662
+#: src/faillog.c:665
 #, fuzzy, c-format
 msgid "%s: Failed to write %s"
 msgstr "%s ៖ បរាជ័យ​ក្នុងការ​ទម្លាក់​សិទ្ធ (%s)\n"
 
-#: src/gpasswd.c:128
+#: src/gpasswd.c:141
 #, fuzzy, c-format
 msgid ""
 "Usage: %s [option] GROUP\n"
@@ -1408,53 +1403,53 @@ msgid ""
 "Options:\n"
 msgstr "របៀបប្រើ ៖ %s [input]\n"
 
-#: src/gpasswd.c:132
+#: src/gpasswd.c:145
 msgid "  -a, --add USER                add USER to GROUP\n"
 msgstr ""
 
-#: src/gpasswd.c:133
+#: src/gpasswd.c:146
 msgid "  -d, --delete USER             remove USER from GROUP\n"
 msgstr ""
 
-#: src/gpasswd.c:135
+#: src/gpasswd.c:148
 msgid "  -Q, --root CHROOT_DIR         directory to chroot into\n"
 msgstr ""
 
-#: src/gpasswd.c:136
+#: src/gpasswd.c:149
 msgid "  -r, --remove-password         remove the GROUP's password\n"
 msgstr ""
 
-#: src/gpasswd.c:137
+#: src/gpasswd.c:150
 msgid ""
 "  -R, --restrict                restrict access to GROUP to its members\n"
 msgstr ""
 
-#: src/gpasswd.c:138
+#: src/gpasswd.c:151
 msgid "  -M, --members USER,...        set the list of members of GROUP\n"
 msgstr ""
 
-#: src/gpasswd.c:140
+#: src/gpasswd.c:153
 msgid ""
 "  -A, --administrators ADMIN,...\n"
 "                                set the list of administrators for GROUP\n"
 msgstr ""
 
-#: src/gpasswd.c:142
+#: src/gpasswd.c:155
 #, fuzzy
 msgid "Except for the -A and -M options, the options cannot be combined.\n"
 msgstr "មិនអាចប្ដូរ​ពាក្យ​សម្ងាត់​សម្រាប់​ %s បានឡើយ ។\n"
 
-#: src/gpasswd.c:144
+#: src/gpasswd.c:157
 #, fuzzy
 msgid "The options cannot be combined.\n"
 msgstr "មិនអាចប្ដូរ​ពាក្យ​សម្ងាត់​សម្រាប់​ %s បានឡើយ ។\n"
 
-#: src/gpasswd.c:250
+#: src/gpasswd.c:252
 #, c-format
 msgid "%s: shadow group passwords required for -A\n"
 msgstr "%s ៖ បានទាមទារ​ពាក្យសម្ងាត់​ក្រុម​ស្រមោល​សម្រាប់​ -A\n"
 
-#: src/gpasswd.c:714 src/groupmod.c:220
+#: src/gpasswd.c:714 src/groupmod.c:232
 #, fuzzy, c-format
 msgid "%s: group '%s' does not exist in %s\n"
 msgstr "%s ៖ មិនមានក្រុម​ %sឡើយ​\n"
@@ -1473,7 +1468,7 @@ msgstr "កំពុង​ប្តូរ​ពាក្យ​សម្ងាត
 msgid "New Password: "
 msgstr "ពាក្យសម្ងាត់​ថ្មី ៖ "
 
-#: src/gpasswd.c:803 src/passwd.c:300
+#: src/gpasswd.c:803 src/passwd.c:315
 msgid "Re-enter new password: "
 msgstr "បញ្ចូល​ពាក្យ​សម្ងាត់​ថ្មី​ឡើង​វិញ ៖ "
 
@@ -1506,7 +1501,7 @@ msgstr "%s ៖ មិនទាន់មានអ្នក​ប្រើ​ %s 
 msgid "%s: Not a tty\n"
 msgstr "%s ៖ មិនមែន​ tty\n"
 
-#: src/groupadd.c:106 src/groupdel.c:81 src/groupmod.c:121
+#: src/groupadd.c:119 src/groupdel.c:89 src/groupmod.c:133
 #, fuzzy, c-format
 msgid ""
 "Usage: %s [options] GROUP\n"
@@ -1514,154 +1509,154 @@ msgid ""
 "Options:\n"
 msgstr "របៀបប្រើ ៖ %s [input]\n"
 
-#: src/groupadd.c:110
+#: src/groupadd.c:123
 msgid ""
 "  -f, --force                   exit successfully if the group already "
 "exists,\n"
 "                                and cancel -g if the GID is already used\n"
 msgstr ""
 
-#: src/groupadd.c:112
+#: src/groupadd.c:125
 msgid "  -g, --gid GID                 use GID for the new group\n"
 msgstr ""
 
-#: src/groupadd.c:114 src/useradd.c:919
+#: src/groupadd.c:127 src/useradd.c:965
 msgid "  -K, --key KEY=VALUE           override /etc/login.defs defaults\n"
 msgstr ""
 
-#: src/groupadd.c:115
+#: src/groupadd.c:128
 msgid ""
 "  -o, --non-unique              allow to create groups with duplicate\n"
 "                                (non-unique) GID\n"
 msgstr ""
 
-#: src/groupadd.c:117
+#: src/groupadd.c:130
 msgid ""
 "  -p, --password PASSWORD       use this encrypted password for the new "
 "group\n"
 msgstr ""
 
-#: src/groupadd.c:118
+#: src/groupadd.c:131
 msgid "  -r, --system                  create a system group\n"
 msgstr ""
 
-#: src/groupadd.c:121
+#: src/groupadd.c:134
 msgid ""
 "  -U, --users USERS             comma-separated list of users to add as\n"
 "\t                         members of this group\n"
 msgstr ""
 
-#: src/groupadd.c:219 src/groupmod.c:287
+#: src/groupadd.c:232 src/groupmod.c:299
 #, fuzzy, c-format
 #| msgid "invalid user name '%s'\n"
 msgid "Invalid member username %s\n"
 msgstr "ឈ្មោះ​អ្នក​ប្រើ​មិន​ត្រឹមត្រូវ​ '%s'\n"
 
-#: src/groupadd.c:269
+#: src/groupadd.c:282
 #, fuzzy, c-format
 msgid "%s: '%s' is not a valid group name\n"
 msgstr "%s  ៖ %s ជា​ឈ្មោះ​ក្រុម​មិន​ត្រឹមត្រូវ​\n"
 
-#: src/groupadd.c:374 src/groupadd.c:382 src/newgidmap.c:200
+#: src/groupadd.c:387 src/groupadd.c:395 src/newgidmap.c:200
 #: src/newuidmap.c:135
 #, fuzzy, c-format
 msgid "%s: cannot open %s"
 msgstr "%s ៖ មិនអាច​បើក​ឯកសារ​ %s បានទេ\n"
 
-#: src/groupadd.c:433 src/groupmod.c:440 src/newusers.c:246 src/newusers.c:263
+#: src/groupadd.c:430 src/groupmod.c:441 src/newusers.c:261 src/newusers.c:278
 #, fuzzy, c-format
 msgid "%s: invalid group ID '%s'\n"
 msgstr "ឈ្មោះ​ក្រុម​ '%s' មិនត្រឹមត្រូវ\n"
 
-#: src/groupadd.c:449 src/useradd.c:1329
+#: src/groupadd.c:446 src/useradd.c:1328
 #, c-format
 msgid "%s: -K requires KEY=VALUE\n"
 msgstr "%s: -K ទាមទារ​ KEY=VALUE\n"
 
-#: src/groupadd.c:516 src/groupmod.c:401
+#: src/groupadd.c:513 src/groupmod.c:413
 #, fuzzy, c-format
 msgid "%s: group '%s' already exists\n"
 msgstr "%s ៖ មានក្រុម​ %s រួច​ហើយ​\n"
 
-#: src/groupadd.c:534 src/groupmod.c:372
+#: src/groupadd.c:531 src/groupmod.c:384
 #, c-format
 msgid "%s: GID '%lu' already exists\n"
 msgstr ""
 
-#: src/groupadd.c:564 src/groupdel.c:365 src/groupmod.c:783
+#: src/groupadd.c:561 src/groupdel.c:363 src/groupmod.c:784
 #, fuzzy, c-format
 msgid "%s: Cannot setup cleanup service.\n"
 msgstr "%s ៖ មិន​អាចកំណត់​ឈ្មោះ​អ្នកប្រើ​របស់​អ្នក​បាន​ទេ ។\n"
 
-#: src/groupdel.c:87 src/groupmod.c:134 src/useradd.c:933 src/userdel.c:152
-#: src/usermod.c:442
+#: src/groupdel.c:95 src/groupmod.c:146 src/useradd.c:979 src/userdel.c:167
+#: src/usermod.c:484
 msgid ""
 "  -P, --prefix PREFIX_DIR       prefix directory where are located the /etc/"
 "* files\n"
 msgstr ""
 
-#: src/groupdel.c:88
+#: src/groupdel.c:96
 msgid ""
 "  -f, --force                   delete group even if it is the primary group "
 "of a user\n"
 msgstr ""
 
-#: src/groupdel.c:125 src/groupdel.c:136 src/groupmod.c:309 src/groupmod.c:328
-#: src/grpconv.c:193 src/pwconv.c:225 src/userdel.c:346 src/userdel.c:363
-#: src/userdel.c:631 src/userdel.c:638 src/usermod.c:1735 src/usermod.c:1747
+#: src/groupdel.c:133 src/groupdel.c:144 src/groupmod.c:321 src/groupmod.c:340
+#: src/grpconv.c:190 src/pwconv.c:222 src/userdel.c:361 src/userdel.c:378
+#: src/userdel.c:646 src/userdel.c:653 src/usermod.c:1733 src/usermod.c:1745
 #, fuzzy, c-format
 msgid "%s: cannot remove entry '%s' from %s\n"
 msgstr "%s ៖ មិនអាចប្ដូរឈ្មោះ​ថត​ %s ទៅ​ជា​ %s បានឡើយ\n"
 
-#: src/groupdel.c:285
+#: src/groupdel.c:293
 #, fuzzy, c-format
 msgid "%s: cannot remove the primary group of user '%s'\n"
 msgstr "%s ៖ មិនអាចផ្លាស់​​ប្តូរ​អ្នក​ប្រើបានទេ​ '%s' លើ​ម៉ាស៊ីន​ភ្ញៀវ NIS បានទេ ។\n"
 
-#: src/groupdel.c:383 src/groupmod.c:799 src/newgrp.c:605 src/useradd.c:374
-#: src/useradd.c:815 src/useradd.c:1293 src/usermod.c:277 src/usermod.c:1125
+#: src/groupdel.c:381 src/groupmod.c:800 src/newgrp.c:605 src/useradd.c:420
+#: src/useradd.c:861 src/useradd.c:1292 src/usermod.c:319 src/usermod.c:1123
 #, fuzzy, c-format
 msgid "%s: group '%s' does not exist\n"
 msgstr "%s ៖ មិនមានក្រុម​ %sឡើយ​\n"
 
-#: src/groupmod.c:125
+#: src/groupmod.c:137
 msgid ""
 "  -a, --append                  append the users mentioned by -U option to "
 "the group \n"
 "                                without removing existing user members\n"
 msgstr ""
 
-#: src/groupmod.c:127
+#: src/groupmod.c:139
 msgid "  -g, --gid GID                 change the group ID to GID\n"
 msgstr ""
 
-#: src/groupmod.c:129
+#: src/groupmod.c:141
 msgid "  -n, --new-name NEW_GROUP      change the name to NEW_GROUP\n"
 msgstr ""
 
-#: src/groupmod.c:130
+#: src/groupmod.c:142
 msgid ""
 "  -o, --non-unique              allow using a duplicate (non-unique) GID\n"
 msgstr ""
 
-#: src/groupmod.c:131
+#: src/groupmod.c:143
 msgid ""
 "  -p, --password PASSWORD       change the password to this (encrypted)\n"
 "                                PASSWORD\n"
 msgstr ""
 
-#: src/groupmod.c:135
+#: src/groupmod.c:147
 msgid ""
 "  -U, --users USERS             comma-separated list of users to add as\n"
 "                                members of this group\n"
 msgstr ""
 
-#: src/groupmod.c:395 src/newusers.c:288
+#: src/groupmod.c:407 src/newusers.c:303
 #, fuzzy, c-format
 msgid "%s: invalid group name '%s'\n"
 msgstr "ឈ្មោះ​ក្រុម​ '%s' មិនត្រឹមត្រូវ\n"
 
-#: src/grpck.c:140
+#: src/grpck.c:149
 #, fuzzy, c-format
 msgid ""
 "Usage: %s [options] [group [gshadow]]\n"
@@ -1669,7 +1664,7 @@ msgid ""
 "Options:\n"
 msgstr "របៀបប្រើ ៖ %s [input]\n"
 
-#: src/grpck.c:146
+#: src/grpck.c:155
 #, fuzzy, c-format
 msgid ""
 "Usage: %s [options] [group]\n"
@@ -1677,197 +1672,197 @@ msgid ""
 "Options:\n"
 msgstr "របៀបប្រើ ៖ %s [input]\n"
 
-#: src/grpck.c:152 src/pwck.c:144
+#: src/grpck.c:161 src/pwck.c:153
 msgid ""
 "  -r, --read-only               display errors and warnings\n"
 "                                but do not change files\n"
 msgstr ""
 
-#: src/grpck.c:155 src/pwck.c:151
+#: src/grpck.c:164 src/pwck.c:160
 msgid "  -s, --sort                    sort entries by UID\n"
 msgstr ""
 
-#: src/grpck.c:156
+#: src/grpck.c:165
 msgid ""
 "  -S, --silence-warnings        silence controversial/paranoid warnings\n"
 msgstr ""
 
-#: src/grpck.c:231 src/pwck.c:206
+#: src/grpck.c:228 src/pwck.c:203
 #, fuzzy, c-format
 msgid "%s: -s and -r are incompatible\n"
 msgstr "%s ៖ -s និង​ -r គឺមិន​ត្រូវ​គ្នាទេ​\n"
 
-#: src/grpck.c:506
+#: src/grpck.c:503
 #, fuzzy
 msgid "invalid group file entry"
 msgstr "ធាតុបញ្ចូល​ឯកសារក្រុម​មិនត្រឹមត្រូវ​\n"
 
-#: src/grpck.c:507 src/grpck.c:566 src/grpck.c:706 src/grpck.c:765
-#: src/grpck.c:783 src/pwck.c:405 src/pwck.c:466 src/pwck.c:722 src/pwck.c:783
-#: src/pwck.c:805
+#: src/grpck.c:504 src/grpck.c:563 src/grpck.c:703 src/grpck.c:762
+#: src/grpck.c:780 src/pwck.c:402 src/pwck.c:463 src/pwck.c:719 src/pwck.c:780
+#: src/pwck.c:802
 #, c-format
 msgid "delete line '%s'? "
 msgstr "លុប​បន្ទាត់​ '%s' ឬ ? "
 
-#: src/grpck.c:565
+#: src/grpck.c:562
 #, fuzzy
 msgid "duplicate group entry"
 msgstr "ធាតុបញ្ចូល​​ក្រុម​ស្ទួន​\n"
 
-#: src/grpck.c:582
+#: src/grpck.c:579
 #, c-format
 msgid "invalid group name '%s'\n"
 msgstr "ឈ្មោះ​ក្រុម​ '%s' មិនត្រឹមត្រូវ\n"
 
-#: src/grpck.c:589
+#: src/grpck.c:586
 #, fuzzy, c-format
 msgid "invalid group ID '%lu'\n"
 msgstr "ឈ្មោះ​ក្រុម​ '%s' មិនត្រឹមត្រូវ\n"
 
-#: src/grpck.c:606
+#: src/grpck.c:603
 #, c-format
 msgid "group %s: no user %s\n"
 msgstr "ក្រុម​ %s ៖ គ្មាន​អ្នកប្រើ​ %s\n"
 
-#: src/grpck.c:607 src/grpck.c:816
+#: src/grpck.c:604 src/grpck.c:813
 #, c-format
 msgid "delete member '%s'? "
 msgstr "លុប​សមាជិក​ '%s' ឬ ? "
 
-#: src/grpck.c:623 src/grpck.c:781
+#: src/grpck.c:620 src/grpck.c:778
 #, c-format
 msgid "no matching group file entry in %s\n"
 msgstr "គ្មាន​ធាតុបញ្ចូល​ឯកសារ​ក្រុមផ្គូរផ្គង​នៅក្នុង​​ %s ទេ\n"
 
-#: src/grpck.c:625
+#: src/grpck.c:622
 #, fuzzy, c-format
 msgid "add group '%s' in %s? "
 msgstr "បន្ថែម​ក្រុម​ '%s' ទៅក្នុង​ %s ឬ ?"
 
-#: src/grpck.c:668
+#: src/grpck.c:665
 #, c-format
 msgid ""
 "group %s has an entry in %s, but its password field in %s is not set to 'x'\n"
 msgstr ""
 
-#: src/grpck.c:705
+#: src/grpck.c:702
 #, fuzzy
 msgid "invalid shadow group file entry"
 msgstr "ធាតុ​ឯកសារ​ក្រុម​ស្រមោល​មិន​ត្រឹមត្រូវ\n"
 
-#: src/grpck.c:764
+#: src/grpck.c:761
 #, fuzzy
 msgid "duplicate shadow group entry"
 msgstr "ធាតុ​ក្រុម​ស្រមោល​ស្ទួន​\n"
 
-#: src/grpck.c:802
+#: src/grpck.c:799
 #, c-format
 msgid "shadow group %s: no administrative user %s\n"
 msgstr "ក្រុម​ស្រមោល​ %s ៖ គ្មានអ្នកប្រើដែលគ្រប់គ្រង​ %s ទេ\n"
 
-#: src/grpck.c:803
+#: src/grpck.c:800
 #, c-format
 msgid "delete administrative member '%s'? "
 msgstr "លុប​សមាជិក​ដែល​គ្រប់គ្រង​ '%s' ឬ ? "
 
-#: src/grpck.c:815
+#: src/grpck.c:812
 #, c-format
 msgid "shadow group %s: no user %s\n"
 msgstr "ក្រុម​ស្រមោល​ %s ៖ គ្មាន​អ្នក​ប្រើ​ %s ទេ\n"
 
-#: src/grpck.c:884 src/pwck.c:892
+#: src/grpck.c:881 src/pwck.c:889
 #, c-format
 msgid "%s: the files have been updated\n"
 msgstr "%s ៖ មិនបានធ្វើឲ្យ​ឯកសារទាន់សម័យឡើយ​\n"
 
-#: src/grpck.c:886 src/pwck.c:893
+#: src/grpck.c:883 src/pwck.c:890
 #, c-format
 msgid "%s: no changes\n"
 msgstr "%s ៖គ្មាន​ការផ្លាស់ប្ដូរ​\n"
 
-#: src/grpunconv.c:211 src/pwunconv.c:209
+#: src/grpunconv.c:208 src/pwunconv.c:206
 #, fuzzy, c-format
 msgid "%s: cannot delete %s\n"
 msgstr "%s ៖ មិនអាច​ធ្វើឲ្យឯកសារ %s ទាន់សម័យ​បានទេ\n"
 
-#: src/lastlog.c:75
+#: src/lastlog.c:87
 msgid ""
 "  -b, --before DAYS             print only lastlog records older than DAYS\n"
 msgstr ""
 
-#: src/lastlog.c:76
+#: src/lastlog.c:88
 msgid ""
 "  -C, --clear                   clear lastlog record of a user (usable only "
 "with -u)\n"
 msgstr ""
 
-#: src/lastlog.c:79
+#: src/lastlog.c:91
 msgid ""
 "  -S, --set                     set lastlog record to current time (usable "
 "only with -u)\n"
 msgstr ""
 
-#: src/lastlog.c:80
+#: src/lastlog.c:92
 msgid ""
 "  -t, --time DAYS               print only lastlog records more recent than "
 "DAYS\n"
 msgstr ""
 
-#: src/lastlog.c:81
+#: src/lastlog.c:93
 msgid ""
 "  -u, --user LOGIN              print lastlog record of the specified LOGIN\n"
 msgstr ""
 
-#: src/lastlog.c:82
+#: src/lastlog.c:94
 msgid ""
 "  -a, --active                  print lastlog excluding '**Never logged "
 "in**' users"
 msgstr ""
 
-#: src/lastlog.c:150
+#: src/lastlog.c:162
 #, fuzzy, c-format
 msgid "Username         Port     From%*sLatest\n"
 msgstr "ឈ្មោះ​អ្នក​ប្រើ                ច្រក     ចុង​ក្រោយ​បំផុត​\n"
 
-#: src/lastlog.c:152
+#: src/lastlog.c:164
 #, fuzzy
 msgid "Username                Port     Latest"
 msgstr "ឈ្មោះ​អ្នក​ប្រើ                ច្រក     ចុង​ក្រោយ​បំផុត​\n"
 
-#: src/lastlog.c:169
+#: src/lastlog.c:181
 msgid "**Never logged in**"
 msgstr "**មិន​ដែល​ចូល​សោះ**"
 
-#: src/lastlog.c:189
+#: src/lastlog.c:201
 #, c-format
 msgid ""
 "%s: Selected uid(s) are higher than LASTLOG_UID_MAX (%lu),\n"
 "\tthe output might be incorrect.\n"
 msgstr ""
 
-#: src/lastlog.c:249
+#: src/lastlog.c:261
 #, fuzzy, c-format
 msgid "%s: Failed to update the entry for UID %lu\n"
 msgstr "%s ៖ មិន​​អាច​បង្កើត​ថត​ %s បានឡើយ\n"
 
-#: src/lastlog.c:266
+#: src/lastlog.c:278
 #, c-format
 msgid ""
 "%s: Selected uid(s) are higher than LASTLOG_UID_MAX (%lu),\n"
 "\tthey will not be updated.\n"
 msgstr ""
 
-#: src/lastlog.c:286
+#: src/lastlog.c:298
 #, fuzzy, c-format
 msgid "%s: Failed to update the lastlog file\n"
 msgstr "%s ៖ មិនអាច​ធ្វើឲ្យ​ឯកសារ​ពាក្យ​សម្ងាត់​ទាន់សម័យ​បានទេ\n"
 
-#: src/lastlog.c:414
+#: src/lastlog.c:415
 #, c-format
 msgid "%s: Option -C cannot be used together with option -S\n"
 msgstr ""
 
-#: src/lastlog.c:419
+#: src/lastlog.c:420
 #, c-format
 msgid "%s: Options -C and -S require option -u to specify the user\n"
 msgstr ""
@@ -1910,12 +1905,12 @@ msgstr ""
 "\n"
 "[បាន​វៀង​ការ​ផ្ដាច់ -- បាន​អនុញ្ញាត​ការ​ចូល​ជា root ។]\n"
 
-#: src/login.c:497
+#: src/login.c:499
 #, c-format
 msgid "%s: Cannot possibly work without effective root\n"
 msgstr ""
 
-#: src/login.c:606
+#: src/login.c:608
 #, fuzzy, c-format
 msgid ""
 "\n"
@@ -1924,60 +1919,60 @@ msgstr ""
 "\n"
 "អស់​ពេល​ចូល​បន្ទាប់ពី %d វិនាទី ។\n"
 
-#: src/login.c:619
+#: src/login.c:621
 #, c-format
 msgid "login: PAM Failure, aborting: %s\n"
 msgstr "ចូល ៖ PAM បរាជ័យ​ កំពុង​បោះបង់​ ៖ %s\n"
 
-#: src/login.c:649
+#: src/login.c:651
 #, c-format
 msgid "%s login: "
 msgstr "%s ចូល ៖ "
 
-#: src/login.c:651
+#: src/login.c:653
 msgid "login: "
 msgstr "ចូល​ ៖ "
 
-#: src/login.c:694 src/login.c:737
+#: src/login.c:696 src/login.c:739
 #, fuzzy, c-format
 msgid "Maximum number of tries exceeded (%u)\n"
 msgstr "បាន​លើសពី​ចំនួន​អតិបរ​មា​នៃ​ការ​សាកល្បង​ (%d)\n"
 
-#: src/login.c:700
+#: src/login.c:702
 msgid "login: abort requested by PAM\n"
 msgstr "ចូល​ ៖  PAM បានស្នើឲ្យ​បោះបង់ចោល​\n"
 
-#: src/login.c:731 src/login.c:978 src/sulogin.c:174
+#: src/login.c:733 src/login.c:980 src/sulogin.c:174
 msgid "Login incorrect"
 msgstr "ចូល​មិន​ត្រឹមត្រូវ​"
 
-#: src/login.c:777
+#: src/login.c:779
 #, fuzzy, c-format
 msgid "Cannot find user (%s)\n"
 msgstr "%s ៖ បន្ទាត់​ %d ៖ មិន​អាច​រក​អ្នកប្រើ​ %s ឃើញឡើយ\n"
 
-#: src/login.c:1090 src/newgrp.c:297
+#: src/login.c:1094 src/newgrp.c:297
 #, fuzzy, c-format
 #| msgid "%s: failure forking: %s"
 msgid "%s: failure forking"
 msgstr "%s ៖ ការចែកជាពីរវិធី​​បានបរាជ័យ​ ៖ %s"
 
-#: src/login.c:1111
+#: src/login.c:1115
 #, c-format
 msgid "TIOCSCTTY failed on %s"
 msgstr ""
 
-#: src/login.c:1185
+#: src/login.c:1189
 #, fuzzy
 msgid "Warning: login re-enabled after temporary lockout."
 msgstr "ការព្រមាន ៖ បាន​អនុញ្ញាតឲ្យចូល​ម្តង​ទៀត​បន្ទាប់​ពី ចេញ​បណ្តោះអាសន្ន​​\n"
 
-#: src/login.c:1201
+#: src/login.c:1205
 #, c-format
 msgid "Last login: %s on %s"
 msgstr "ចូល​ចុងក្រោយ ៖​ %s លើ​ %s"
 
-#: src/login.c:1205
+#: src/login.c:1209
 #, c-format
 msgid " from %.*s"
 msgstr "ពី​ %.*s"
@@ -2041,7 +2036,7 @@ msgstr "របៀបប្រើ ៖ newgrp [-] [group]\n"
 msgid "Usage: sg [-] group [[-c] command]\n"
 msgstr "របៀបប្រើ​ ៖ ក្រុម sg [[-c] command]\n"
 
-#: src/newgrp.c:191 src/passwd.c:211
+#: src/newgrp.c:191 src/passwd.c:226
 #, fuzzy, c-format
 msgid "%s: failed to crypt password with previous salt"
 msgstr "%s ៖ បរាជ័យ​ក្នុងការ​ទម្លាក់​សិទ្ធ (%s)\n"
@@ -2072,183 +2067,183 @@ msgid ""
 "usage: %s <pid> <uid> <loweruid> <count> [ <uid> <loweruid> <count> ] ... \n"
 msgstr ""
 
-#: src/newusers.c:131 src/pwck.c:141 src/usermod.c:427
+#: src/newusers.c:146 src/pwck.c:150 src/usermod.c:469
 msgid "  -b, --badname                 allow bad names\n"
 msgstr ""
 
-#: src/newusers.c:145
+#: src/newusers.c:160
 msgid "  -r, --system                  create system accounts\n"
 msgstr ""
 
-#: src/newusers.c:304
+#: src/newusers.c:319
 #, fuzzy, c-format
 msgid "%s: group '%s' is a shadow group, but does not exist in /etc/group\n"
 msgstr "%s ៖ មិនមានក្រុម​ %sឡើយ​\n"
 
-#: src/newusers.c:343 src/useradd.c:1395 src/usermod.c:1204
+#: src/newusers.c:358 src/useradd.c:1394 src/usermod.c:1202
 #, fuzzy, c-format
 msgid "%s: invalid user ID '%s'\n"
 msgstr "%s ៖ឈ្មោះ​អ្នក​ប្រើ​មិន​ត្រឹមត្រូវ​ '%s'\n"
 
-#: src/newusers.c:380 src/useradd.c:1496 src/usermod.c:1146
+#: src/newusers.c:395 src/useradd.c:1495 src/usermod.c:1144
 #, fuzzy, c-format
 #| msgid "%s: invalid user name '%s'\n"
 msgid "%s: invalid user name '%s': use --badname to ignore\n"
 msgstr "%s ៖ឈ្មោះ​អ្នក​ប្រើ​មិន​ត្រឹមត្រូវ​ '%s'\n"
 
-#: src/newusers.c:383 src/useradd.c:1499 src/usermod.c:1149
+#: src/newusers.c:398 src/useradd.c:1498 src/usermod.c:1147
 #, c-format
 msgid "%s: invalid user name '%s'\n"
 msgstr "%s ៖ឈ្មោះ​អ្នក​ប្រើ​មិន​ត្រឹមត្រូវ​ '%s'\n"
 
-#: src/newusers.c:646
+#: src/newusers.c:643
 #, c-format
 msgid "%s: Provide '--crypt-method' before number of rounds\n"
 msgstr ""
 
-#: src/newusers.c:985
+#: src/newusers.c:989
 #, fuzzy, c-format
 #| msgid "%s: line %d: invalid line\n"
 msgid "%s: line %jd: invalid line\n"
 msgstr "%s ៖ បន្ទាត់​ %d ៖ បន្ទាត់​មិន​ត្រឹមត្រូវ​\n"
 
-#: src/newusers.c:995
+#: src/newusers.c:999
 #, fuzzy, c-format
 msgid "%s: cannot update the entry of user %s (not in the passwd database)\n"
 msgstr "%s ៖ មិនអាច​ធ្វើឲ្យធាតុបញ្ចូល​ទាន់សម័យ​សម្រាប់ %s បានឡើយ\n"
 
-#: src/newusers.c:1001 src/newusers.c:1034
+#: src/newusers.c:1005 src/newusers.c:1038
 #, fuzzy, c-format
 msgid "%s: line %jd: can't create user\n"
 msgstr "%s ៖ បន្ទាត់​ %d ៖ មិន​អាច​បង្កើត​ GID បានឡើយ\n"
 
-#: src/newusers.c:1020
+#: src/newusers.c:1024
 #, fuzzy, c-format
 msgid "%s: line %jd: can't create group\n"
 msgstr "%s ៖ បន្ទាត់​ %d ៖ មិន​អាច​បង្កើត​ GID បានឡើយ\n"
 
-#: src/newusers.c:1045
+#: src/newusers.c:1049
 #, fuzzy, c-format
 msgid "%s: line %jd: user '%s' does not exist in %s\n"
 msgstr "%s ៖ មិនទាន់មានអ្នក​ប្រើ​ %s ទេ​\n"
 
-#: src/newusers.c:1058
+#: src/newusers.c:1062
 #, fuzzy, c-format
 msgid "%s: line %jd"
 msgstr "%s ៖​ ប្តូរ​ឈ្មោះ​ ៖ %s"
 
-#: src/newusers.c:1066
+#: src/newusers.c:1070
 #, fuzzy, c-format
 #| msgid "%s: line %d: can't update password\n"
 msgid "%s: line %jd: can't update password\n"
 msgstr "%s ៖ បន្ទាត់​ %d ៖ មិន​អាច​ធ្វើ​ឲ្យ​ពាក្យ​សម្ងាត់​ទាន់សម័យ​បានឡើយ​\n"
 
-#: src/newusers.c:1088
+#: src/newusers.c:1092
 #, fuzzy, c-format
 msgid "%s: line %jd: homedir must be an absolute path\n"
 msgstr "%s ៖ បន្ទាត់​ %d ៖ mkdir បានបរាជ័យ​\n"
 
-#: src/newusers.c:1093
+#: src/newusers.c:1097
 #, fuzzy, c-format
 msgid "%s: line %jd: mkdir %s failed"
 msgstr "%s ៖ បន្ទាត់​ %d ៖ mkdir បានបរាជ័យ​\n"
 
-#: src/newusers.c:1101
+#: src/newusers.c:1105
 #, fuzzy, c-format
 msgid "%s: line %jd: chown %s failed"
 msgstr "%s ៖ បន្ទាត់​ %d ៖ chown បានបរាជ័យ​\n"
 
-#: src/newusers.c:1111
+#: src/newusers.c:1115
 #, fuzzy, c-format
 #| msgid "%s: line %d: can't update entry\n"
 msgid "%s: line %jd: can't update entry\n"
 msgstr "%s ៖ បន្ទាត់​ %d ៖ មិនអាចធ្វើឲ្យ​ធាតុបញ្ចូល​ទាន់សម័យបានឡើយ\n"
 
-#: src/newusers.c:1125
+#: src/newusers.c:1129
 #, fuzzy, c-format
 msgid "%s: can't find subordinate user range"
 msgstr "%s ៖ មិន​អាច​បង្កើត​ %s បានឡើយ\n"
 
-#: src/newusers.c:1131 src/newusers.c:1149
+#: src/newusers.c:1135 src/newusers.c:1153
 #, fuzzy, c-format
 msgid "%s: failed to prepare new %s entry\n"
 msgstr "%s ៖ បរាជ័យ​ក្នុងការ​ទម្លាក់​សិទ្ធ (%s)\n"
 
-#: src/newusers.c:1144
+#: src/newusers.c:1148
 #, fuzzy, c-format
 msgid "%s: can't find subordinate group range"
 msgstr "%s ៖ មិនអាច​ធ្វើឲ្យ​ឯកសារក្រុម​ទាន់សម័យបានទេ​\n"
 
-#: src/passwd.c:157
+#: src/passwd.c:172
 msgid ""
 "  -a, --all                     report password status on all accounts\n"
 msgstr ""
 
-#: src/passwd.c:158
+#: src/passwd.c:173
 msgid ""
 "  -d, --delete                  delete the password for the named account\n"
 msgstr ""
 
-#: src/passwd.c:159
+#: src/passwd.c:174
 msgid ""
 "  -e, --expire                  force expire the password for the named "
 "account\n"
 msgstr ""
 
-#: src/passwd.c:161
+#: src/passwd.c:176
 msgid "  -k, --keep-tokens             change password only if expired\n"
 msgstr ""
 
-#: src/passwd.c:162
+#: src/passwd.c:177
 msgid ""
 "  -i, --inactive INACTIVE       set password inactive after expiration\n"
 "                                to INACTIVE\n"
 msgstr ""
 
-#: src/passwd.c:164
+#: src/passwd.c:179
 msgid ""
 "  -l, --lock                    lock the password of the named account\n"
 msgstr ""
 
-#: src/passwd.c:165 src/vipw.c:94
+#: src/passwd.c:180 src/vipw.c:110
 msgid "  -q, --quiet                   quiet mode\n"
 msgstr ""
 
-#: src/passwd.c:166
+#: src/passwd.c:181
 msgid ""
 "  -r, --repository REPOSITORY   change password in REPOSITORY repository\n"
 msgstr ""
 
-#: src/passwd.c:169
+#: src/passwd.c:184
 msgid ""
 "  -S, --status                  report password status on the named account\n"
 msgstr ""
 
-#: src/passwd.c:170
+#: src/passwd.c:185
 msgid ""
 "  -u, --unlock                  unlock the password of the named account\n"
 msgstr ""
 
-#: src/passwd.c:171
+#: src/passwd.c:186
 msgid ""
 "  -w, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS\n"
 msgstr ""
 
-#: src/passwd.c:172
+#: src/passwd.c:187
 msgid ""
 "  -x, --maxdays MAX_DAYS        set maximum number of days before password\n"
 "                                change to MAX_DAYS\n"
 msgstr ""
 
-#: src/passwd.c:174
+#: src/passwd.c:189
 msgid "  -s, --stdin                   read new token from stdin\n"
 msgstr ""
 
-#: src/passwd.c:202
+#: src/passwd.c:217
 msgid "Old password: "
 msgstr "ពាក្យ​សម្ងាត់​ចាស់ ៖ "
 
-#: src/passwd.c:243
+#: src/passwd.c:258
 #, fuzzy, c-format
 msgid ""
 "Enter the new password (minimum of %zu characters)\n"
@@ -2257,22 +2252,22 @@ msgstr ""
 "បញ្ចូល​ពាក្យ​សម្ងាត់​ថ្មី​ (តួអក្សរ​​អប្បបរមានៃ​ %d អតិបរមានៃ %d)\n"
 "សូម​ប្រើ​អក្សរ​ធំ​ អក្សរ​តូច​ ​និង លេខ​ចូល​គ្នា​ ។\n"
 
-#: src/passwd.c:259 src/passwd.c:278
+#: src/passwd.c:274 src/passwd.c:293
 #, fuzzy
 #| msgid "%s: fields too long\n"
 msgid "Password is too long.\n"
 msgstr "%s ៖ វាល គឺ​វែងវែងពេក​\n"
 
-#: src/passwd.c:266
+#: src/passwd.c:281
 msgid "New password: "
 msgstr "ពាក្យ​សម្ងាត់​ថ្មី​ ៖ "
 
-#: src/passwd.c:285
+#: src/passwd.c:300
 #, fuzzy
 msgid "Try again."
 msgstr "សូមព្យាយាម​ម្តង​ទៀត​ ។\n"
 
-#: src/passwd.c:296
+#: src/passwd.c:311
 #, fuzzy
 msgid ""
 "\n"
@@ -2281,22 +2276,22 @@ msgstr ""
 "\n"
 "ការព្រមាន ៖ ពាក្យ​សម្ងាត់មិនសូវមានសុវត្ថិភាព​ (សូម​បញ្ចូល​វា​ម្តង​ទៀត​​ដើម្បី​ប្រើវា​) ។\n"
 
-#: src/passwd.c:308
+#: src/passwd.c:323
 msgid "They don't match; try again.\n"
 msgstr "ពួកវាមិនផ្គូរផ្គងគ្នាទេ ។ សូមព្យាយាម​ម្តង​ទៀត​ ។\n"
 
-#: src/passwd.c:374
+#: src/passwd.c:389
 #, c-format
 msgid "The password for %s cannot be changed.\n"
 msgstr "មិនអាចប្ដូរ​ពាក្យ​សម្ងាត់​សម្រាប់​ %s បានឡើយ ។\n"
 
-#: src/passwd.c:415
+#: src/passwd.c:430
 #, fuzzy, c-format
 #| msgid "%s: shadow passwords required for -e\n"
 msgid "%s: malformed password data obtained for user %s\n"
 msgstr "%s ៖ បានទាមទារ​ពាក្យ​សម្ងាត់​ស្រមោល​​សម្រាប់​-e\n"
 
-#: src/passwd.c:532
+#: src/passwd.c:547
 #, c-format
 msgid ""
 "%s: unlocking the password would result in a passwordless account.\n"
@@ -2304,42 +2299,42 @@ msgid ""
 "account.\n"
 msgstr ""
 
-#: src/passwd.c:838
+#: src/passwd.c:831
 #, c-format
 msgid "%s: repository %s not supported\n"
 msgstr "%s ៖ ឃ្លាំង​ %s មិន​បាន​គាំទ្រឡើយ​\n"
 
-#: src/passwd.c:876
+#: src/passwd.c:869
 #, c-format
 msgid "%s: only root can use --stdin/-s option\n"
 msgstr ""
 
-#: src/passwd.c:996
+#: src/passwd.c:989
 #, c-format
 msgid "%s: root is not authorized by SELinux to change the password of %s\n"
 msgstr ""
 
-#: src/passwd.c:1013
+#: src/passwd.c:1006
 #, c-format
 msgid "%s: You may not view or modify password information for %s.\n"
 msgstr "%s ៖ អ្នក​មិនអាច​មើល​ ឬ កែប្រែ​ព័ត៌មាន​ពាក្យ​សម្ងាត់​សម្រាប់​ %s បានឡើយ ។\n"
 
-#: src/passwd.c:1059
+#: src/passwd.c:1052
 #, c-format
 msgid "Changing password for %s\n"
 msgstr "កំពុង​ប្តូរ​ពាក្យ​សម្ងាត់​សម្រាប់​ %s\n"
 
-#: src/passwd.c:1063
+#: src/passwd.c:1056
 #, c-format
 msgid "The password for %s is unchanged.\n"
 msgstr "មិនបានប្ដូរ​ពាក្យ​សម្ងាត់​សម្រាប់​ %s ឡើយ ។\n"
 
-#: src/passwd.c:1124 src/passwd.c:1127
+#: src/passwd.c:1117 src/passwd.c:1120
 #, fuzzy, c-format
 msgid "%s: password changed.\n"
 msgstr "ពាក្យ​សម្ងាត់​បាន​ប្តូរ​ ។\n"
 
-#: src/pwck.c:128
+#: src/pwck.c:137
 #, fuzzy, c-format
 msgid ""
 "Usage: %s [options] [passwd]\n"
@@ -2347,7 +2342,7 @@ msgid ""
 "Options:\n"
 msgstr "របៀបប្រើ ៖ %s [input]\n"
 
-#: src/pwck.c:136
+#: src/pwck.c:145
 #, fuzzy, c-format
 msgid ""
 "Usage: %s [options] [passwd [shadow]]\n"
@@ -2355,119 +2350,119 @@ msgid ""
 "Options:\n"
 msgstr "របៀបប្រើ ៖ %s [input]\n"
 
-#: src/pwck.c:143
+#: src/pwck.c:152
 msgid "  -q, --quiet                   report errors only\n"
 msgstr ""
 
-#: src/pwck.c:228
+#: src/pwck.c:225
 #, c-format
 msgid "%s: no alternative shadow file allowed when USE_TCB is enabled.\n"
 msgstr ""
 
-#: src/pwck.c:404
+#: src/pwck.c:401
 #, fuzzy
 msgid "invalid password file entry"
 msgstr "ធាតុបញ្ចូល​ឯកសារ​ពាក្យសម្ងាត់​មិនត្រឹមត្រូវ\n"
 
-#: src/pwck.c:465
+#: src/pwck.c:462
 #, fuzzy
 msgid "duplicate password entry"
 msgstr "ធាតុបញ្ចូល​ពាក្យ​សម្ងាត់​ស្ទួន​\n"
 
-#: src/pwck.c:483
+#: src/pwck.c:480
 #, fuzzy, c-format
 #| msgid "%s: invalid user name '%s'\n"
 msgid "invalid user name '%s': use --badname to ignore\n"
 msgstr "%s ៖ឈ្មោះ​អ្នក​ប្រើ​មិន​ត្រឹមត្រូវ​ '%s'\n"
 
-#: src/pwck.c:486
+#: src/pwck.c:483
 #, fuzzy, c-format
 #| msgid "%s: invalid user name '%s'\n"
 msgid "invalid user name '%s'\n"
 msgstr "%s ៖ឈ្មោះ​អ្នក​ប្រើ​មិន​ត្រឹមត្រូវ​ '%s'\n"
 
-#: src/pwck.c:496
+#: src/pwck.c:493
 #, fuzzy, c-format
 msgid "invalid user ID '%lu'\n"
 msgstr "ឈ្មោះ​អ្នក​ប្រើ​មិន​ត្រឹមត្រូវ​ '%s'\n"
 
-#: src/pwck.c:510
+#: src/pwck.c:507
 #, fuzzy, c-format
 msgid "user '%s': no group %lu\n"
 msgstr "អ្នក​ប្រើ​ %s ៖ គ្មាន​ក្រុម​ %u\n"
 
-#: src/pwck.c:529
+#: src/pwck.c:526
 #, fuzzy, c-format
 msgid "user '%s': directory '%s' does not exist\n"
 msgstr "អ្នក​ប្រើ %s ៖ មិនទាន់មាន​ថត​ %s នៅ​ឡើយ​ទេ​\n"
 
-#: src/pwck.c:546
+#: src/pwck.c:543
 #, fuzzy, c-format
 msgid "user '%s': program '%s' does not exist\n"
 msgstr "អ្នកប្រើ​ %s ៖ មិនទាន់មាន​កម្មវិធី​ %s នៅឡើយទេ\n"
 
-#: src/pwck.c:559
+#: src/pwck.c:556
 #, fuzzy, c-format
 msgid "no tcb directory for %s\n"
 msgstr "%s ៖ មិន​​អាច​បង្កើត​ថត​ %s បានឡើយ\n"
 
-#: src/pwck.c:561
+#: src/pwck.c:558
 #, fuzzy, c-format
 msgid "create tcb directory for %s?"
 msgstr "%s ៖ មិន​​អាច​បង្កើត​ថត​ %s បានឡើយ\n"
 
-#: src/pwck.c:567
+#: src/pwck.c:564
 #, fuzzy, c-format
 msgid "failed to create tcb directory for %s\n"
 msgstr "%s ៖ មិន​​អាច​បង្កើត​ថត​ %s បានឡើយ\n"
 
-#: src/pwck.c:576
+#: src/pwck.c:573
 #, fuzzy, c-format
 msgid "%s: cannot lock %s.\n"
 msgstr "%s ៖ មិន​អាច​ចាក់សោ​ឯកសារ​ %s បានទេ\n"
 
-#: src/pwck.c:601 src/pwck.c:803
+#: src/pwck.c:598 src/pwck.c:800
 #, c-format
 msgid "no matching password file entry in %s\n"
 msgstr "មិនមាន​ធាតុបញ្ចូល​ឯកសារ​ពាក្យសម្ងាត់​ដែលផ្គូរផ្គង​នៅក្នុង​ %s ឡើយ\n"
 
-#: src/pwck.c:603
+#: src/pwck.c:600
 #, c-format
 msgid "add user '%s' in %s? "
 msgstr "បន្ថែម​អ្នក​ប្រើ​ '%s'ក្នុង​ %s ឬ ? "
 
-#: src/pwck.c:649
+#: src/pwck.c:646
 #, c-format
 msgid ""
 "user %s has an entry in %s, but its password field in %s is not set to 'x'\n"
 msgstr ""
 
-#: src/pwck.c:721
+#: src/pwck.c:718
 #, fuzzy
 msgid "invalid shadow password file entry"
 msgstr "ធាតុបញ្ចូល​ឯកសារ​ពាក្យ​សម្ងាត់​ស្រមោល​មិនត្រឹមត្រូវ​\n"
 
-#: src/pwck.c:782
+#: src/pwck.c:779
 #, fuzzy
 msgid "duplicate shadow password entry"
 msgstr "ធាតុ​បញ្ចូល​ពាក្យសម្ងាត់​ស្រមោល​ស្ទួន​\n"
 
-#: src/pwck.c:823
+#: src/pwck.c:820
 #, c-format
 msgid "user %s: last password change in the future\n"
 msgstr "អ្នកប្រើ​ %s ៖ ពាក្យ​សម្ងាត់​ចុងក្រោយ​​ប្ដូរនៅក្នុង​អនាគត\n"
 
-#: src/pwck.c:860 src/pwck.c:866
+#: src/pwck.c:857 src/pwck.c:863
 #, fuzzy, c-format
 msgid "%s: cannot sort entries in %s\n"
 msgstr "%s ៖ មិនអាច​បើក​ឯកសារ​ %s បានទេ\n"
 
-#: src/pwconv.c:185 src/pwunconv.c:144
+#: src/pwconv.c:182 src/pwunconv.c:141
 #, fuzzy, c-format
 msgid "%s: can't work with tcb enabled\n"
 msgstr "%s ៖ មិន​អាច​សរសេរ​ឯកសារ​ឡើង​វិញបានទេ​\n"
 
-#: src/pwconv.c:296
+#: src/pwconv.c:293
 #, c-format
 msgid "%s: failed to change the mode of %s to 0600\n"
 msgstr ""
@@ -2484,40 +2479,40 @@ msgstr "ការ​ផ្ទៀងផ្ទាត់​ភាព​ត្រឹ
 msgid "Please enter your OWN password as authentication.\n"
 msgstr "សូម​បញ្ចូល​ពាក្យ​សម្ងាត់ផ្ទាល់ខ្លួន​របស់អ្នក​ ជា​ការផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវ​ ។\n"
 
-#: src/su.c:176
+#: src/su.c:181
 msgid " ...killed.\n"
 msgstr ""
 
-#: src/su.c:298 src/su.c:342 src/su.c:397
+#: src/su.c:303 src/su.c:347 src/su.c:402
 #, c-format
 msgid "%s: signal masking malfunction\n"
 msgstr ""
 
-#: src/su.c:309
+#: src/su.c:314
 #, fuzzy, c-format
 msgid "%s: Cannot fork user shell\n"
 msgstr "%s ៖ មិន​អាច​ចាក់សោ​ឯកសារ​ %s បានទេ\n"
 
-#: src/su.c:319
+#: src/su.c:324
 #, c-format
 msgid "%s: signal malfunction\n"
 msgstr ""
 
-#: src/su.c:389
+#: src/su.c:394
 msgid "Session terminated, terminating shell..."
 msgstr ""
 
-#: src/su.c:420
+#: src/su.c:425
 msgid " ...terminated.\n"
 msgstr ""
 
-#: src/su.c:426 src/su.c:471 src/su.c:486 src/su.c:493 src/su.c:1044
-#: src/su.c:1105 src/su.c:1113
+#: src/su.c:431 src/su.c:476 src/su.c:491 src/su.c:498 src/su.c:1041
+#: src/su.c:1102 src/su.c:1110
 #, c-format
 msgid "%s: %s\n"
 msgstr "%s ៖ %s\n"
 
-#: src/su.c:448
+#: src/su.c:453
 #, fuzzy
 msgid ""
 "Usage: su [options] [-] [username [args]]\n"
@@ -2525,31 +2520,31 @@ msgid ""
 "Options:\n"
 msgstr "របៀបប្រើ ៖ %s [input]\n"
 
-#: src/su.c:451
+#: src/su.c:456
 msgid "  -c, --command COMMAND         pass COMMAND to the invoked shell\n"
 msgstr ""
 
-#: src/su.c:453
+#: src/su.c:458
 msgid "  -, -l, --login                make the shell a login shell\n"
 msgstr ""
 
-#: src/su.c:454
+#: src/su.c:459
 msgid ""
 "  -m, -p,\n"
 "  --preserve-environment        do not reset environment variables, and\n"
 "                                keep the same shell\n"
 msgstr ""
 
-#: src/su.c:457
+#: src/su.c:462
 msgid ""
 "  -s, --shell SHELL             use SHELL instead of the default in passwd\n"
 msgstr ""
 
-#: src/su.c:459
+#: src/su.c:464
 msgid "If no username is given, assume root.\n"
 msgstr ""
 
-#: src/su.c:479
+#: src/su.c:484
 #, c-format
 msgid ""
 "%s: %s\n"
@@ -2558,60 +2553,60 @@ msgstr ""
 "%s: %s\n"
 "(មិន​អើពើ​)\n"
 
-#: src/su.c:517
+#: src/su.c:522
 msgid "Password field is empty, this is forbidden for all accounts.\n"
 msgstr ""
 
-#: src/su.c:521
+#: src/su.c:526
 msgid "Password field is empty, this is forbidden for super-user.\n"
 msgstr ""
 
-#: src/su.c:547 src/su.c:569
+#: src/su.c:552 src/su.c:574
 #, c-format
 msgid "You are not authorized to su %s\n"
 msgstr "អ្នកគ្មាន​ការ​អនុញ្ញាតឲ្យ​ចូល​ទៅ​កាន់​ su ទេ​ %s\n"
 
-#: src/su.c:565
+#: src/su.c:570
 msgid "(Enter your own password)"
 msgstr "(បញ្ចូល​ពាក្យ​សម្ងាត់​ផ្ទាល់​ខ្លួនរបស់អ្នក​)"
 
-#: src/su.c:587
+#: src/su.c:592
 #, fuzzy, c-format
 msgid "%s: Authentication failure\n"
 msgstr "%s ៖ PAM ការ​ផ្ទៀងផ្ទាត់​ភាព​ត្រឹមត្រូវបាន​បរាជ័យ​\n"
 
-#: src/su.c:610
+#: src/su.c:615
 #, fuzzy, c-format
 msgid "%s: You are not authorized to su at that time\n"
 msgstr "អ្នកគ្មាន​ការ​អនុញ្ញាតឲ្យ​ចូល​ទៅ​កាន់​ su ទេ​ %s\n"
 
-#: src/su.c:651 src/su.c:682
+#: src/su.c:656 src/su.c:687
 #, fuzzy, c-format
 msgid "No passwd entry for user '%s'\n"
 msgstr "គ្មាន​ធាតុ​ពាក្យ​សម្ងាត់​សម្រាប់ 'root'​ ឡើយ\n"
 
-#: src/su.c:676
+#: src/su.c:681
 #, fuzzy, c-format
 #| msgid "invalid user name '%s'\n"
 msgid "Overlong user name '%s'\n"
 msgstr "ឈ្មោះ​អ្នក​ប្រើ​មិន​ត្រឹមត្រូវ​ '%s'\n"
 
-#: src/su.c:749
+#: src/su.c:754
 #, c-format
 msgid "%s: must be run from a terminal\n"
 msgstr "%s ៖ ត្រូវ​តែ​រត់​ពី ស្ថានីយមួយ\n"
 
-#: src/su.c:1034
+#: src/su.c:1031
 #, c-format
 msgid "%s: pam_start: error %d\n"
 msgstr "%s ៖ pam_start ៖ កំហុស​ %d\n"
 
-#: src/su.c:1176
+#: src/su.c:1173
 #, fuzzy, c-format
 msgid "%s: Cannot drop the controlling terminal\n"
 msgstr "%s ៖ មិនអាចប្ដូរឈ្មោះ​ថត​ %s ទៅ​ជា​ %s បានឡើយ\n"
 
-#: src/su.c:1228
+#: src/su.c:1225
 #, fuzzy, c-format
 msgid "Cannot execute %s\n"
 msgstr "មិន​អាចប្រតិបត្តិ​ %s បានទេ"
@@ -2645,62 +2640,62 @@ msgstr ""
 msgid "Entering System Maintenance Mode"
 msgstr "កំពុង​បញ្ចូល​របៀប​តំហែទាំ​ប្រព័ន្ធ​\n"
 
-#: src/useradd.c:272
+#: src/useradd.c:318
 #, c-format
 msgid "%s: %s was created, but could not be removed\n"
 msgstr ""
 
-#: src/useradd.c:376 src/useradd.c:417
+#: src/useradd.c:422 src/useradd.c:463
 #, c-format
 msgid "%s: the %s= configuration in %s will be ignored\n"
 msgstr ""
 
-#: src/useradd.c:388
+#: src/useradd.c:434
 #, c-format
 msgid ""
 "%s: the '%s=' configuration in %s has an invalid group, ignoring the bad "
 "group\n"
 msgstr ""
 
-#: src/useradd.c:557 src/useradd.c:564
+#: src/useradd.c:603 src/useradd.c:610
 #, fuzzy, c-format
 #| msgid "%s: cannot create new defaults file\n"
 msgid "%s: cannot create new defaults file"
 msgstr "%s ៖ មិន​អាច​បង្កើត​ឯកសារ​លំនាំ​ដើម​ថ្មី​បានឡើយ​\n"
 
-#: src/useradd.c:571 src/useradd.c:579
+#: src/useradd.c:617 src/useradd.c:625
 #, fuzzy, c-format
 #| msgid "%s: cannot create new defaults file\n"
 msgid "%s: cannot create directory for defaults file\n"
 msgstr "%s ៖ មិន​អាច​បង្កើត​ឯកសារ​លំនាំ​ដើម​ថ្មី​បានឡើយ​\n"
 
-#: src/useradd.c:589
+#: src/useradd.c:635
 #, c-format
 msgid "%s: cannot open new defaults file\n"
 msgstr "%s ៖ មិន​អាច​បើក​ឯកសារ​លំនាំដើម​ថ្មី​​បានលឡើយ\n"
 
-#: src/useradd.c:613
+#: src/useradd.c:659
 #, fuzzy, c-format
 msgid "%s: line too long in %s: %s..."
 msgstr "%s ៖ បន្ទាត់​ %d ៖ chown បានបរាជ័យ​\n"
 
-#: src/useradd.c:724
+#: src/useradd.c:770
 #, fuzzy, c-format
 msgid "%s: Cannot create backup file (%s)"
 msgstr "%s ៖ មិន​​អាច​បង្កើត​ថត​ %s បានឡើយ\n"
 
-#: src/useradd.c:828 src/usermod.c:290
+#: src/useradd.c:874 src/usermod.c:332
 #, fuzzy, c-format
 #| msgid "%s: too many groups specified (max %d).\n"
 msgid "%s: too many groups specified (max %zu).\n"
 msgstr "%s ៖ ក្រុម​ដែលបានបញ្ជាក់​ច្រើនពេក​ (អតិ​ %d) ។\n"
 
-#: src/useradd.c:877
+#: src/useradd.c:923
 #, fuzzy, c-format
 msgid "%s: Out of memory. Cannot find group '%s'.\n"
 msgstr "%s: អស់​សតិ​ក្នុង​ក្នុងការធ្វើឲ្យ​ក្រុមទាន់សម័យ\n"
 
-#: src/useradd.c:893
+#: src/useradd.c:939
 #, fuzzy, c-format
 msgid ""
 "Usage: %s [options] LOGIN\n"
@@ -2710,317 +2705,317 @@ msgid ""
 "Options:\n"
 msgstr "របៀបប្រើ ៖ %s [input]\n"
 
-#: src/useradd.c:899
+#: src/useradd.c:945
 msgid "      --badname                 do not check for bad names\n"
 msgstr ""
 
-#: src/useradd.c:900
+#: src/useradd.c:946
 msgid ""
 "  -b, --base-dir BASE_DIR       base directory for the home directory of "
 "the\n"
 "                                new account\n"
 msgstr ""
 
-#: src/useradd.c:903
+#: src/useradd.c:949
 msgid ""
 "      --btrfs-subvolume-home    use BTRFS subvolume for home directory\n"
 msgstr ""
 
-#: src/useradd.c:905
+#: src/useradd.c:951
 msgid "  -c, --comment COMMENT         GECOS field of the new account\n"
 msgstr ""
 
-#: src/useradd.c:906
+#: src/useradd.c:952
 msgid "  -d, --home-dir HOME_DIR       home directory of the new account\n"
 msgstr ""
 
-#: src/useradd.c:907
+#: src/useradd.c:953
 msgid ""
 "  -D, --defaults                print or change default useradd "
 "configuration\n"
 msgstr ""
 
-#: src/useradd.c:908
+#: src/useradd.c:954
 msgid "  -e, --expiredate EXPIRE_DATE  expiration date of the new account\n"
 msgstr ""
 
-#: src/useradd.c:909
+#: src/useradd.c:955
 msgid ""
 "  -f, --inactive INACTIVE       password inactivity period of the new "
 "account\n"
 msgstr ""
 
-#: src/useradd.c:911
+#: src/useradd.c:957
 msgid ""
 "  -F, --add-subids-for-system   add entries to sub[ug]id even when adding a "
 "system user\n"
 msgstr ""
 
-#: src/useradd.c:913
+#: src/useradd.c:959
 msgid ""
 "  -g, --gid GROUP               name or ID of the primary group of the new\n"
 "                                account\n"
 msgstr ""
 
-#: src/useradd.c:915
+#: src/useradd.c:961
 msgid ""
 "  -G, --groups GROUPS           list of supplementary groups of the new\n"
 "                                account\n"
 msgstr ""
 
-#: src/useradd.c:918
+#: src/useradd.c:964
 msgid ""
 "  -k, --skel SKEL_DIR           use this alternative skeleton directory\n"
 msgstr ""
 
-#: src/useradd.c:921
+#: src/useradd.c:967
 msgid ""
 "  -l, --no-log-init             do not add the user to the lastlog and\n"
 "                                faillog databases\n"
 msgstr ""
 
-#: src/useradd.c:924
+#: src/useradd.c:970
 msgid "  -m, --create-home             create the user's home directory\n"
 msgstr ""
 
-#: src/useradd.c:925
+#: src/useradd.c:971
 msgid ""
 "  -M, --no-create-home          do not create the user's home directory\n"
 msgstr ""
 
-#: src/useradd.c:926
+#: src/useradd.c:972
 msgid ""
 "  -N, --no-user-group           do not create a group with the same name as\n"
 "                                the user\n"
 msgstr ""
 
-#: src/useradd.c:928
+#: src/useradd.c:974
 msgid ""
 "  -o, --non-unique              allow to create users with duplicate\n"
 "                                (non-unique) UID\n"
 msgstr ""
 
-#: src/useradd.c:930
+#: src/useradd.c:976
 msgid "  -p, --password PASSWORD       encrypted password of the new account\n"
 msgstr ""
 
-#: src/useradd.c:931
+#: src/useradd.c:977
 msgid "  -r, --system                  create a system account\n"
 msgstr ""
 
-#: src/useradd.c:934
+#: src/useradd.c:980
 msgid "  -s, --shell SHELL             login shell of the new account\n"
 msgstr ""
 
-#: src/useradd.c:935
+#: src/useradd.c:981
 msgid "  -u, --uid UID                 user ID of the new account\n"
 msgstr ""
 
-#: src/useradd.c:936
+#: src/useradd.c:982
 msgid ""
 "  -U, --user-group              create a group with the same name as the "
 "user\n"
 msgstr ""
 
-#: src/useradd.c:938
+#: src/useradd.c:984
 msgid ""
 "  -Z, --selinux-user SEUSER     use a specific SEUSER for the SELinux user "
 "mapping\n"
 msgstr ""
 
-#: src/useradd.c:939
+#: src/useradd.c:985
 msgid ""
 "      --selinux-range SERANGE   use a specific MLS range for the SELinux "
 "user mapping\n"
 msgstr ""
 
-#: src/useradd.c:1042 src/useradd.c:1102 src/userdel.c:200 src/userdel.c:257
-#: src/usermod.c:765 src/usermod.c:900
+#: src/useradd.c:1088 src/useradd.c:1148 src/userdel.c:215 src/userdel.c:272
+#: src/usermod.c:807 src/usermod.c:942
 #, fuzzy, c-format
 msgid "%s: Out of memory. Cannot update %s.\n"
 msgstr "%s: អស់​សតិ​ក្នុង​ក្នុងការធ្វើឲ្យ​ក្រុមទាន់សម័យ\n"
 
-#: src/useradd.c:1203
+#: src/useradd.c:1202
 #, c-format
 msgid "%s: invalid base directory '%s'\n"
 msgstr "%s  ៖ ថត​មូលដ្ឋាន​មិន​ត្រឹមត្រូវ​ '%s'\n"
 
-#: src/useradd.c:1218
+#: src/useradd.c:1217
 #, c-format
 msgid "%s: invalid comment '%s'\n"
 msgstr "%s ៖ សេចក្តី​អត្ថាធិប្បាយ​មិនត្រឹមត្រូវ​ '%s'\n"
 
-#: src/useradd.c:1228
+#: src/useradd.c:1227
 #, c-format
 msgid "%s: invalid home directory '%s'\n"
 msgstr "%s ៖ ថត​ផ្ទះ​មិន​ត្រឹមត្រូវ​ '%s'\n"
 
-#: src/useradd.c:1258
+#: src/useradd.c:1257
 #, c-format
 msgid "%s: shadow passwords required for -e\n"
 msgstr "%s ៖ បានទាមទារ​ពាក្យ​សម្ងាត់​ស្រមោល​​សម្រាប់​-e\n"
 
-#: src/useradd.c:1279
+#: src/useradd.c:1278
 #, c-format
 msgid "%s: shadow passwords required for -f\n"
 msgstr "%s ៖ បានទាមទារពាក្យ​សម្ងាត់​ស្រមោល​​សម្រាប់​ -f\n"
 
-#: src/useradd.c:1354 src/usermod.c:1081 src/usermod.c:1090
+#: src/useradd.c:1353 src/usermod.c:1079 src/usermod.c:1088
 #, c-format
 msgid "%s: invalid field '%s'\n"
 msgstr "%s ៖ វាល​មិនត្រឹមត្រូវ​ '%s'\n"
 
-#: src/useradd.c:1374 src/usermod.c:1184
+#: src/useradd.c:1373 src/usermod.c:1182
 #, c-format
 msgid "%s: invalid shell '%s'\n"
 msgstr "%s ៖ សែល​មិន​ត្រឹមត្រូវ​ '%s'\n"
 
-#: src/useradd.c:1385 src/usermod.c:1195
+#: src/useradd.c:1384 src/usermod.c:1193
 #, fuzzy, c-format
 msgid "%s: Warning: missing or non-executable shell '%s'\n"
 msgstr "%s ៖ ការព្រមាន ៖​ %s មិនត្រូវបានទទួល​យក​ដោយ %s ឡើយ\n"
 
-#: src/useradd.c:1407 src/userdel.c:929 src/usermod.c:1256
+#: src/useradd.c:1406 src/userdel.c:926 src/usermod.c:1254
 #, fuzzy, c-format
 #| msgid "%s: cannot rewrite password file\n"
 msgid "%s: -Z cannot be used with --prefix\n"
 msgstr "%s ៖ មិន​អាច​សរសេរ​ឯកសារ​ពាក្យ​សម្ងាត់​ឡើង​វិញ​បានឡើយ\n"
 
-#: src/useradd.c:1414 src/userdel.c:936 src/usermod.c:1264
+#: src/useradd.c:1413 src/userdel.c:933 src/usermod.c:1262
 #, c-format
 msgid "%s: -Z requires SELinux enabled kernel\n"
 msgstr ""
 
-#: src/useradd.c:1454 src/useradd.c:1459 src/useradd.c:1464
+#: src/useradd.c:1453 src/useradd.c:1458 src/useradd.c:1463
 #, c-format
 msgid "%s: options %s and %s conflict\n"
 msgstr ""
 
-#: src/useradd.c:1947
+#: src/useradd.c:1946
 #, fuzzy, c-format
 msgid "%s: failed to open the faillog file for UID %lu"
 msgstr "%s ៖ មិន​​អាច​បង្កើត​ថត​ %s បានឡើយ\n"
 
-#: src/useradd.c:1955
+#: src/useradd.c:1954
 #, fuzzy, c-format
 msgid "%s: failed to reset the faillog entry of UID %lu"
 msgstr "%s ៖ មិន​​អាច​បង្កើត​ថត​ %s បានឡើយ\n"
 
-#: src/useradd.c:1960
+#: src/useradd.c:1959
 #, fuzzy, c-format
 msgid "%s: failed to close the faillog file for UID %lu"
 msgstr "%s ៖ មិន​​អាច​បង្កើត​ថត​ %s បានឡើយ\n"
 
-#: src/useradd.c:1989
+#: src/useradd.c:1988
 #, fuzzy, c-format
 msgid "%s: failed to open the lastlog file for UID %lu"
 msgstr "%s ៖ មិនអាច​ធ្វើឲ្យ​ឯកសារ​ពាក្យ​សម្ងាត់​ទាន់សម័យ​បានទេ\n"
 
-#: src/useradd.c:1997
+#: src/useradd.c:1996
 #, fuzzy, c-format
 msgid "%s: failed to reset the lastlog entry of UID %lu"
 msgstr "%s ៖ មិន​​អាច​បង្កើត​ថត​ %s បានឡើយ\n"
 
-#: src/useradd.c:2003
+#: src/useradd.c:2002
 #, fuzzy, c-format
 msgid "%s: failed to close the lastlog file for UID %lu"
 msgstr "%s ៖ មិន​​អាច​បង្កើត​ថត​ %s បានឡើយ\n"
 
-#: src/useradd.c:2047
+#: src/useradd.c:2046
 #, fuzzy, c-format
 msgid "%s: failed to reset the tallylog entry of user \"%s\"\n"
 msgstr "%s ៖ មិន​​អាច​បង្កើត​ថត​ %s បានឡើយ\n"
 
-#: src/useradd.c:2124 src/useradd.c:2130
+#: src/useradd.c:2123 src/useradd.c:2129
 #, fuzzy, c-format
 msgid "%s: failed to prepare the new %s entry\n"
 msgstr "%s ៖ បរាជ័យ​ក្នុងការ​ទម្លាក់​សិទ្ធ (%s)\n"
 
-#: src/useradd.c:2198
+#: src/useradd.c:2197
 #, fuzzy, c-format
 #| msgid "%s: error updating files\n"
 msgid "%s: error while duplicating string %s\n"
 msgstr "%s ៖ មានកំហុសក្នុងការ​ធ្វើឲ្យ​ឯកសារទាន់សម័យ\n"
 
-#: src/useradd.c:2206
+#: src/useradd.c:2205
 #, fuzzy, c-format
 #| msgid "%s: cannot create directory %s\n"
 msgid "%s: cannot set SELinux context for home directory %s\n"
 msgstr "%s ៖ មិន​​អាច​បង្កើត​ថត​ %s បានឡើយ\n"
 
-#: src/useradd.c:2236
+#: src/useradd.c:2233
 #, c-format
 msgid "%s: error while duplicating string in BTRFS check %s\n"
 msgstr ""
 
-#: src/useradd.c:2246
+#: src/useradd.c:2243
 #, c-format
 msgid ""
 "%s: warning: \"%s\" is not on BTRFS; creating regular directory instead of "
 "subvolume\n"
 msgstr ""
 
-#: src/useradd.c:2250
+#: src/useradd.c:2247
 #, fuzzy, c-format
 msgid "%s: failed to create BTRFS subvolume: %s\n"
 msgstr "បរាជ័យ​ក្នុងការ​ផ្លាស់ប្ដូរ​ម្ចាស់​ប្រអប់សំបុត្រ"
 
-#: src/useradd.c:2260
+#: src/useradd.c:2261
 #, c-format
 msgid "%s: cannot create directory %s\n"
 msgstr "%s ៖ មិន​​អាច​បង្កើត​ថត​ %s បានឡើយ\n"
 
-#: src/useradd.c:2266 src/useradd.c:2268 src/useradd.c:2276
+#: src/useradd.c:2267 src/useradd.c:2269 src/useradd.c:2277
 msgid "warning"
 msgstr ""
 
-#: src/useradd.c:2287 src/useradd.c:2376
+#: src/useradd.c:2288 src/useradd.c:2377
 #, c-format
 msgid "%s: cannot reset SELinux file creation context\n"
 msgstr ""
 
-#: src/useradd.c:2334
+#: src/useradd.c:2335
 #, fuzzy, c-format
 msgid "%s: cannot set SELinux context for mailbox file %s\n"
 msgstr "ការផ្លាស់​ប្តូរ​ព័ត៌មាន​ចាស់​សម្រាប់​ %s\n"
 
-#: src/useradd.c:2345
+#: src/useradd.c:2346
 msgid "Creating mailbox file"
 msgstr "កំពុង​បង្កើត​ឯកសារ​ប្រអប់​សំបុត្រ​"
 
-#: src/useradd.c:2351
+#: src/useradd.c:2352
 msgid ""
 "Group 'mail' not found. Creating the user mailbox file with 0600 mode.\n"
 msgstr "រក​ក្រុម​​ 'សំបុត្រ​' មិន​ឃើញ​ឡើយ ។ កំពុង​បង្កើត​ឯកសារប្រអប់​សំបុត្រ​អ្នក​ប្រើ​ជាមួយ​របៀប​ 0600 ។\n"
 
-#: src/useradd.c:2363
+#: src/useradd.c:2364
 msgid "Setting mailbox file permissions"
 msgstr "ការកំណត់​សិទ្ធ​លើ​ឯកសារ​ប្រអប់​សំបុត្រ​"
 
-#: src/useradd.c:2367
+#: src/useradd.c:2368
 #, fuzzy
 #| msgid "Creating mailbox file"
 msgid "Synchronize mailbox file"
 msgstr "កំពុង​បង្កើត​ឯកសារ​ប្រអប់​សំបុត្រ​"
 
-#: src/useradd.c:2370
+#: src/useradd.c:2371
 #, fuzzy
 #| msgid "Creating mailbox file"
 msgid "Closing mailbox file"
 msgstr "កំពុង​បង្កើត​ឯកសារ​ប្រអប់​សំបុត្រ​"
 
-#: src/useradd.c:2391
+#: src/useradd.c:2392
 #, c-format
 msgid "%s warning: %s's uid %d is greater than SYS_UID_MAX %d\n"
 msgstr ""
 
-#: src/useradd.c:2398
+#: src/useradd.c:2399
 #, c-format
 msgid ""
 "%s warning: %s's uid %d outside of the UID_MIN %d and UID_MAX %d range.\n"
 msgstr ""
 
-#: src/useradd.c:2533 src/usermod.c:1432
+#: src/useradd.c:2533 src/usermod.c:1430
 #, fuzzy, c-format
 msgid "%s: user '%s' already exists\n"
 msgstr "%s ៖ អ្នក​ប្រើ​ %s មាន​រួច​ហើយ​\n"
@@ -3061,7 +3056,7 @@ msgstr "%s ៖ មិន​អាច​បង្កើត​ %s បានឡើ
 msgid "%s: can't create subordinate group IDs"
 msgstr "%s ៖ មិន​អាច​បង្កើត​ %s បានឡើយ\n"
 
-#: src/useradd.c:2650 src/usermod.c:2250
+#: src/useradd.c:2650 src/usermod.c:2248
 #, c-format
 msgid "%s: warning: the user name %s to %s SELinux user mapping failed.\n"
 msgstr ""
@@ -3078,7 +3073,7 @@ msgstr ""
 "%s ៖ ការព្រមាន​ ៖ មានថតផ្ទះ​រួចហើយ ។\n"
 "មិនចម្លង​​ឯកសារណាមួយ​ពីថត​ skel ចូលក្នុង​វានោះទេ ។\n"
 
-#: src/userdel.c:145
+#: src/userdel.c:160
 msgid ""
 "  -f, --force                   force some actions that would fail "
 "otherwise\n"
@@ -3086,158 +3081,158 @@ msgid ""
 "                                or files, even if not owned by the user\n"
 msgstr ""
 
-#: src/userdel.c:150
+#: src/userdel.c:165
 msgid "  -r, --remove                  remove home directory and mail spool\n"
 msgstr ""
 
-#: src/userdel.c:154
+#: src/userdel.c:169
 msgid ""
 "  -Z, --selinux-user            remove any SELinux user mapping for the "
 "user\n"
 msgstr ""
 
-#: src/userdel.c:309
+#: src/userdel.c:324
 #, fuzzy, c-format
 msgid ""
 "%s: group %s not removed because it is not the primary group of user %s.\n"
 msgstr "%s ៖ មិនអាចផ្លាស់​​ប្តូរ​អ្នក​ប្រើបានទេ​ '%s' លើ​ម៉ាស៊ីន​ភ្ញៀវ NIS បានទេ ។\n"
 
-#: src/userdel.c:316
+#: src/userdel.c:331
 #, c-format
 msgid "%s: group %s not removed because it has other members.\n"
 msgstr ""
 
-#: src/userdel.c:332
+#: src/userdel.c:347
 #, fuzzy, c-format
 msgid "%s: group %s is the primary group of another user and is not removed.\n"
 msgstr "%s ៖ មិនអាច​យកក្រុម %s ដែលជា​ក្រុម​ចម្បង​សម្រាប់​អ្នកប្រើដទៃទៀតចេញបានទេ ។\n"
 
-#: src/userdel.c:644 src/userdel.c:649
+#: src/userdel.c:659 src/userdel.c:664
 #, fuzzy, c-format
 msgid "%s: cannot remove entry %lu from %s\n"
 msgstr "%s ៖ មិនអាចប្ដូរឈ្មោះ​ថត​ %s ទៅ​ជា​ %s បានឡើយ\n"
 
-#: src/userdel.c:743
+#: src/userdel.c:758
 #, fuzzy, c-format
 msgid "%s: %s mail spool (%s) not found\n"
 msgstr "%s ៖ ថត​ផ្ទះ​មិន​ត្រឹមត្រូវ​ '%s'\n"
 
-#: src/userdel.c:748 src/userdel.c:762 src/userdel.c:800
+#: src/userdel.c:763 src/userdel.c:777 src/userdel.c:815
 #, fuzzy, c-format
 msgid "%s: warning: can't remove %s"
 msgstr "%s  ៖ ការព្រមាន​ ៖ មិន​អាច​យកចេញបានឡើយ "
 
-#: src/userdel.c:785 src/userdel.c:1040
+#: src/userdel.c:800 src/userdel.c:1037
 #, c-format
 msgid "%s: %s not owned by %s, not removing\n"
 msgstr "%s ៖ %s មិន​បានទទួលយក​​ %s ទេ, មិនយកចេញ​\n"
 
-#: src/userdel.c:834
+#: src/userdel.c:849
 #, c-format
 msgid "%s: Can't allocate memory, tcb entry for %s not removed.\n"
 msgstr ""
 
-#: src/userdel.c:839
+#: src/userdel.c:854
 #, fuzzy, c-format
 msgid "%s: Cannot drop privileges"
 msgstr "%s ៖ បរាជ័យ​ក្នុងការ​ទម្លាក់​សិទ្ធ (%s)\n"
 
-#: src/userdel.c:848
+#: src/userdel.c:863
 #, fuzzy, c-format
 msgid "%s: Cannot remove the content of %s"
 msgstr "%s ៖ មិនអាចប្ដូរឈ្មោះ​ថត​ %s ទៅ​ជា​ %s បានឡើយ\n"
 
-#: src/userdel.c:856
+#: src/userdel.c:871
 #, fuzzy, c-format
 msgid "%s: Cannot remove tcb files for %s"
 msgstr "%s ៖ មិនអាចប្ដូរឈ្មោះ​ថត​ %s ទៅ​ជា​ %s បានឡើយ\n"
 
-#: src/userdel.c:1036
+#: src/userdel.c:1033
 #, fuzzy, c-format
 msgid "%s: %s home directory (%s) not found\n"
 msgstr "%s ៖ ថត​ផ្ទះ​មិន​ត្រឹមត្រូវ​ '%s'\n"
 
-#: src/userdel.c:1065
+#: src/userdel.c:1062
 #, c-format
 msgid "%s: not removing directory %s (would remove home of user %s)\n"
 msgstr "%s ៖ មិនយក​ថត​ %s ចេញ​ឡើយ (នឹងយក​ថតផ្ទះ​របស់អ្នកប្រើ %s ចេញ)\n"
 
-#: src/userdel.c:1086
+#: src/userdel.c:1083
 #, fuzzy, c-format
 #| msgid "%s: error removing directory %s\n"
 msgid "%s: error removing subvolume %s\n"
 msgstr "%s ៖ មានកំហុស​ក្នុងការយក​ថត​ %s ចេញ\n"
 
-#: src/userdel.c:1095
+#: src/userdel.c:1092
 #, c-format
 msgid "%s: error removing directory %s\n"
 msgstr "%s ៖ មានកំហុស​ក្នុងការយក​ថត​ %s ចេញ\n"
 
-#: src/userdel.c:1121 src/usermod.c:2262
+#: src/userdel.c:1118 src/usermod.c:2260
 #, c-format
 msgid "%s: warning: the user name %s to SELinux user mapping removal failed.\n"
 msgstr ""
 
-#: src/usermod.c:424
+#: src/usermod.c:466
 msgid ""
 "  -a, --append                  append the user to the supplemental GROUPS\n"
 "                                mentioned by the -G option without removing\n"
 "                                the user from other groups\n"
 msgstr ""
 
-#: src/usermod.c:428
+#: src/usermod.c:470
 msgid "  -c, --comment COMMENT         new value of the GECOS field\n"
 msgstr ""
 
-#: src/usermod.c:429
+#: src/usermod.c:471
 msgid ""
 "  -d, --home HOME_DIR           new home directory for the user account\n"
 msgstr ""
 
-#: src/usermod.c:430
+#: src/usermod.c:472
 msgid ""
 "  -e, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE\n"
 msgstr ""
 
-#: src/usermod.c:431
+#: src/usermod.c:473
 msgid ""
 "  -f, --inactive INACTIVE       set password inactive after expiration\n"
 "                                to INACTIVE\n"
 msgstr ""
 
-#: src/usermod.c:433
+#: src/usermod.c:475
 msgid "  -g, --gid GROUP               force use GROUP as new primary group\n"
 msgstr ""
 
-#: src/usermod.c:434
+#: src/usermod.c:476
 msgid "  -G, --groups GROUPS           new list of supplementary GROUPS\n"
 msgstr ""
 
-#: src/usermod.c:436
+#: src/usermod.c:478
 msgid "  -l, --login NEW_LOGIN         new value of the login name\n"
 msgstr ""
 
-#: src/usermod.c:437
+#: src/usermod.c:479
 msgid "  -L, --lock                    lock the user account\n"
 msgstr ""
 
-#: src/usermod.c:438
+#: src/usermod.c:480
 msgid ""
 "  -m, --move-home               move contents of the home directory to the\n"
 "                                new location (use only with -d)\n"
 msgstr ""
 
-#: src/usermod.c:440
+#: src/usermod.c:482
 msgid ""
 "  -o, --non-unique              allow using duplicate (non-unique) UID\n"
 msgstr ""
 
-#: src/usermod.c:441
+#: src/usermod.c:483
 msgid ""
 "  -p, --password PASSWORD       use encrypted password for the new password\n"
 msgstr ""
 
-#: src/usermod.c:443
+#: src/usermod.c:485
 msgid ""
 "  -r, --remove                  remove the user from only the supplemental "
 "GROUPS\n"
@@ -3245,202 +3240,202 @@ msgid ""
 "                                the user from other groups\n"
 msgstr ""
 
-#: src/usermod.c:448
+#: src/usermod.c:490
 msgid "  -u, --uid UID                 new UID for the user account\n"
 msgstr ""
 
-#: src/usermod.c:449
+#: src/usermod.c:491
 msgid "  -U, --unlock                  unlock the user account\n"
 msgstr ""
 
-#: src/usermod.c:451
+#: src/usermod.c:493
 msgid "  -v, --add-subuids FIRST-LAST  add range of subordinate uids\n"
 msgstr ""
 
-#: src/usermod.c:452
+#: src/usermod.c:494
 msgid "  -V, --del-subuids FIRST-LAST  remove range of subordinate uids\n"
 msgstr ""
 
-#: src/usermod.c:453
+#: src/usermod.c:495
 msgid "  -w, --add-subgids FIRST-LAST  add range of subordinate gids\n"
 msgstr ""
 
-#: src/usermod.c:454
+#: src/usermod.c:496
 msgid "  -W, --del-subgids FIRST-LAST  remove range of subordinate gids\n"
 msgstr ""
 
-#: src/usermod.c:455
+#: src/usermod.c:497
 msgid ""
 "  -S, --add-subids              add entries to sub[ug]id based on system "
 "defaults\n"
 msgstr ""
 
-#: src/usermod.c:458
+#: src/usermod.c:500
 msgid ""
 "  -Z, --selinux-user SEUSER     new SELinux user mapping for the user "
 "account\n"
 msgstr ""
 
-#: src/usermod.c:459
+#: src/usermod.c:501
 msgid ""
 "      --selinux-range SERANGE   new SELinux MLS range for the user account\n"
 msgstr ""
 
-#: src/usermod.c:481
+#: src/usermod.c:523
 #, c-format
 msgid ""
 "%s: unlocking the user's password would result in a passwordless account.\n"
 "You should set a password with usermod -p to unlock this user's password.\n"
 msgstr ""
 
-#: src/usermod.c:518 src/usermod.c:603
+#: src/usermod.c:560 src/usermod.c:645
 #, fuzzy, c-format
 msgid "%s: user '%s' already exists in %s\n"
 msgstr "%s ៖ អ្នក​ប្រើ​ %s មាន​រួច​ហើយ​\n"
 
-#: src/usermod.c:1097
+#: src/usermod.c:1095
 #, c-format
 msgid "%s: homedir must be an absolute path\n"
 msgstr ""
 
-#: src/usermod.c:1216 src/usermod.c:1224
+#: src/usermod.c:1214 src/usermod.c:1222
 #, fuzzy, c-format
 msgid "%s: invalid subordinate uid range '%s'\n"
 msgstr "%s ៖ កាលបរិច្ឆទ​មិន​ត្រឹមត្រូវ​ '%s'\n"
 
-#: src/usermod.c:1232 src/usermod.c:1240
+#: src/usermod.c:1230 src/usermod.c:1238
 #, fuzzy, c-format
 msgid "%s: invalid subordinate gid range '%s'\n"
 msgstr "%s ៖ កាលបរិច្ឆទ​មិន​ត្រឹមត្រូវ​ '%s'\n"
 
-#: src/usermod.c:1335
+#: src/usermod.c:1333
 #, fuzzy, c-format
 msgid "%s: no options\n"
 msgstr "%s ៖ មិនអាច​បើក​ឯកសារ​ %s បានទេ\n"
 
-#: src/usermod.c:1352
+#: src/usermod.c:1350
 #, c-format
 msgid "%s: %s and %s are mutually exclusive flags\n"
 msgstr ""
 
-#: src/usermod.c:1358
+#: src/usermod.c:1356
 #, c-format
 msgid "%s: the -L, -p, and -U flags are exclusive\n"
 msgstr ""
 
-#: src/usermod.c:1426
+#: src/usermod.c:1424
 #, c-format
 msgid "%s: shadow passwords required for -e and -f\n"
 msgstr "%s ៖ ពាក្យ​សម្ងាត់​ស្រមោល​បានត្រូវការ​​ -e និង -f\n"
 
-#: src/usermod.c:1438
+#: src/usermod.c:1436
 #, c-format
 msgid "%s: UID '%lu' already exists\n"
 msgstr ""
 
-#: src/usermod.c:1446 src/usermod.c:1453
+#: src/usermod.c:1444 src/usermod.c:1451
 #, c-format
 msgid "%s: %s does not exist, you cannot use the flags %s or %s\n"
 msgstr ""
 
-#: src/usermod.c:1769
+#: src/usermod.c:1767
 #, c-format
 msgid "%s: directory %s exists\n"
 msgstr "%s ៖ មានថត​ %s ​រួច​ហើយ​\n"
 
-#: src/usermod.c:1779
+#: src/usermod.c:1777
 #, c-format
 msgid ""
 "%s: The previous home directory (%s) was not a directory. It is not removed "
 "and no home directories are created.\n"
 msgstr ""
 
-#: src/usermod.c:1801 src/usermod.c:2319
+#: src/usermod.c:1799 src/usermod.c:2317
 #, fuzzy, c-format
 msgid "%s: Failed to change ownership of the home directory"
 msgstr "%s ៖ មិន​​អាច​បង្កើត​ថត​ %s បានឡើយ\n"
 
-#: src/usermod.c:1815
+#: src/usermod.c:1813
 #, c-format
 msgid "%s: error: cannot move subvolume from %s to %s - different device\n"
 msgstr ""
 
-#: src/usermod.c:1827
+#: src/usermod.c:1825
 #, c-format
 msgid "%s: warning: failed to completely remove old home directory %s"
 msgstr "%s ៖ ការព្រមាន ៖ បរាជ័យ​ក្នុងការ​បញ្ចប់​ការយកថតផ្ទះ %s ចាស់ចេញ"
 
-#: src/usermod.c:1842
+#: src/usermod.c:1840
 #, c-format
 msgid "%s: cannot rename directory %s to %s\n"
 msgstr "%s ៖ មិនអាចប្ដូរឈ្មោះ​ថត​ %s ទៅ​ជា​ %s បានឡើយ\n"
 
-#: src/usermod.c:1847
+#: src/usermod.c:1845
 #, c-format
 msgid ""
 "%s: The previous home directory (%s) does not exist or is inaccessible. Move "
 "cannot be completed.\n"
 msgstr ""
 
-#: src/usermod.c:1882 src/usermod.c:1893 src/usermod.c:1908
+#: src/usermod.c:1880 src/usermod.c:1891 src/usermod.c:1906
 #, fuzzy, c-format
 msgid "%s: failed to copy the lastlog entry of user %lu to user %lu"
 msgstr "%s ៖ មិនអាច​ធ្វើឲ្យ​ឯកសារ​ពាក្យ​សម្ងាត់​ទាន់សម័យ​បានទេ\n"
 
-#: src/usermod.c:1915
+#: src/usermod.c:1913
 #, fuzzy, c-format
 msgid "%s: failed to copy the lastlog entry of user %ju to user %ju"
 msgstr "%s ៖ មិនអាច​ធ្វើឲ្យ​ឯកសារ​ពាក្យ​សម្ងាត់​ទាន់សម័យ​បានទេ\n"
 
-#: src/usermod.c:1942 src/usermod.c:1953 src/usermod.c:1968
+#: src/usermod.c:1940 src/usermod.c:1951 src/usermod.c:1966
 #, fuzzy, c-format
 msgid "%s: failed to copy the faillog entry of user %lu to user %lu"
 msgstr "%s ៖ មិន​​អាច​បង្កើត​ថត​ %s បានឡើយ\n"
 
-#: src/usermod.c:1975
+#: src/usermod.c:1973
 #, fuzzy, c-format
 msgid "%s: failed to copy the faillog entry of user %ju to user %ju"
 msgstr "%s ៖ មិន​​អាច​បង្កើត​ថត​ %s បានឡើយ\n"
 
-#: src/usermod.c:2034
+#: src/usermod.c:2032
 #, c-format
 msgid "%s: warning: %s not owned by %s\n"
 msgstr "%s ៖ ការព្រមាន ៖​ %s មិនត្រូវបានទទួល​យក​ដោយ %s ឡើយ\n"
 
-#: src/usermod.c:2042
+#: src/usermod.c:2040
 msgid "failed to change mailbox owner"
 msgstr "បរាជ័យ​ក្នុងការ​ផ្លាស់ប្ដូរ​ម្ចាស់​ប្រអប់សំបុត្រ"
 
-#: src/usermod.c:2066
+#: src/usermod.c:2064
 msgid "failed to rename mailbox"
 msgstr "​បរាជ័យ​ក្នុងការប្ដូរឈ្មោះប្រអប់"
 
-#: src/usermod.c:2157
+#: src/usermod.c:2155
 #, fuzzy, c-format
 msgid "%s: unable to find new subordinate uid range"
 msgstr "%s ៖ កាលបរិច្ឆទ​មិន​ត្រឹមត្រូវ​ '%s'\n"
 
-#: src/usermod.c:2162
+#: src/usermod.c:2160
 #, fuzzy, c-format
 msgid "%s: unable to find new subordinate gid range"
 msgstr "%s ៖ កាលបរិច្ឆទ​មិន​ត្រឹមត្រូវ​ '%s'\n"
 
-#: src/usermod.c:2175
+#: src/usermod.c:2173
 #, fuzzy, c-format
 msgid "%s: failed to remove uid range %ju-%ju from '%s'\n"
 msgstr "%s ៖ បរាជ័យ​ក្នុងការ​ទម្លាក់​សិទ្ធ (%s)\n"
 
-#: src/usermod.c:2191
+#: src/usermod.c:2189
 #, fuzzy, c-format
 msgid "%s: failed to add uid range %ju-%ju to '%s'\n"
 msgstr "%s ៖ បរាជ័យ​ក្នុងការ​ទម្លាក់​សិទ្ធ (%s)\n"
 
-#: src/usermod.c:2207
+#: src/usermod.c:2205
 #, fuzzy, c-format
 msgid "%s: failed to remove gid range %ju-%ju from '%s'\n"
 msgstr "%s ៖ បរាជ័យ​ក្នុងការ​ទម្លាក់​សិទ្ធ (%s)\n"
 
-#: src/usermod.c:2223
+#: src/usermod.c:2221
 #, fuzzy, c-format
 msgid "%s: failed to add gid range %ju-%ju to '%s'\n"
 msgstr "%s ៖ បរាជ័យ​ក្នុងការ​ទម្លាក់​សិទ្ធ (%s)\n"
@@ -3453,108 +3448,108 @@ msgid ""
 "Please use the command '%s' to do so.\n"
 msgstr ""
 
-#: src/vipw.c:91
+#: src/vipw.c:107
 msgid "  -g, --group                   edit group database\n"
 msgstr ""
 
-#: src/vipw.c:93
+#: src/vipw.c:109
 msgid "  -p, --passwd                  edit passwd database\n"
 msgstr ""
 
-#: src/vipw.c:96
+#: src/vipw.c:112
 msgid "  -s, --shadow                  edit shadow or gshadow database\n"
 msgstr ""
 
-#: src/vipw.c:98
+#: src/vipw.c:114
 msgid "  -u, --user                    which user's tcb shadow file to edit\n"
 msgstr ""
 
-#: src/vipw.c:100
+#: src/vipw.c:116
 msgid "\n"
 msgstr ""
 
-#: src/vipw.c:162
+#: src/vipw.c:178
 #, fuzzy, c-format
 msgid "%s: failed to remove %s\n"
 msgstr "%s ៖ បរាជ័យ​ក្នុងការ​ទម្លាក់​សិទ្ធ (%s)\n"
 
-#: src/vipw.c:184
+#: src/vipw.c:200
 #, fuzzy, c-format
 msgid "%s: %s is unchanged\n"
 msgstr ""
 "\n"
 "%s ៖ %s មិនត្រូវបានប្ដូរឡើយ​\n"
 
-#: src/vipw.c:214
+#: src/vipw.c:230
 #, fuzzy
 msgid "failed to create scratch directory"
 msgstr "​បរាជ័យ​ក្នុងការប្ដូរឈ្មោះប្រអប់"
 
-#: src/vipw.c:217 src/vipw.c:262 src/vipw.c:421
+#: src/vipw.c:233 src/vipw.c:278 src/vipw.c:437
 #, fuzzy
 msgid "failed to drop privileges"
 msgstr "%s ៖ បរាជ័យ​ក្នុងការ​ទម្លាក់​សិទ្ធ (%s)\n"
 
-#: src/vipw.c:242
+#: src/vipw.c:258
 #, fuzzy
 msgid "Couldn't get file context"
 msgstr "មិនអាច​ចាក់សោ​ឯកសារបានឡើយ"
 
-#: src/vipw.c:247 src/vipw.c:400
+#: src/vipw.c:263 src/vipw.c:416
 msgid "setfscreatecon () failed"
 msgstr ""
 
-#: src/vipw.c:253 src/vipw.c:276 src/vipw.c:458
+#: src/vipw.c:269 src/vipw.c:292 src/vipw.c:474
 #, fuzzy
 msgid "failed to gain privileges"
 msgstr "%s ៖ បរាជ័យ​ក្នុងការ​ទម្លាក់​សិទ្ធ (%s)\n"
 
-#: src/vipw.c:257
+#: src/vipw.c:273
 msgid "Couldn't lock file"
 msgstr "មិនអាច​ចាក់សោ​ឯកសារបានឡើយ"
 
-#: src/vipw.c:279
+#: src/vipw.c:295
 msgid "Couldn't make backup"
 msgstr "មិនអាច​បង្កើត​ព័ត៌មាន​បម្រុងទុក​បានឡើយ"
 
-#: src/vipw.c:385
+#: src/vipw.c:401
 #, c-format
 msgid "%s: %s killed by signal %d\n"
 msgstr ""
 
-#: src/vipw.c:415
+#: src/vipw.c:431
 #, fuzzy
 msgid "failed to open scratch file"
 msgstr "%s ៖ មិនអាច​បើក​ឯកសារក្រុម​បានទេ​\n"
 
-#: src/vipw.c:418
+#: src/vipw.c:434
 #, fuzzy
 msgid "failed to unlink scratch file"
 msgstr "%s ៖ វាល គឺ​វែងវែងពេក​\n"
 
-#: src/vipw.c:424
+#: src/vipw.c:440
 #, fuzzy
 msgid "failed to stat edited file"
 msgstr "​បរាជ័យ​ក្នុងការប្ដូរឈ្មោះប្រអប់"
 
-#: src/vipw.c:428
+#: src/vipw.c:444
 #, fuzzy
 #| msgid "%s: can't open file\n"
 msgid "aprintf() failed"
 msgstr "%s ៖ មិន​អាច​បើក​​ឯកសារ​បានទេ\n"
 
-#: src/vipw.c:432
+#: src/vipw.c:448
 #, fuzzy
 msgid "failed to create backup file"
 msgstr "​បរាជ័យ​ក្នុងការប្ដូរឈ្មោះប្រអប់"
 
-#: src/vipw.c:444
+#: src/vipw.c:460
 #, fuzzy, c-format
 #| msgid "%s: can't restore %s: %s (your changes are in %s)\n"
 msgid "%s: can't restore %s (your changes are in %s)"
 msgstr "%s ៖ មិន​អាច​ស្តារ %s ៖ %s (ការប្ដូរ​របស់អ្នក​គឺនៅក្នុង​ %s)\n"
 
-#: src/vipw.c:572
+#: src/vipw.c:569
 #, fuzzy, c-format
 msgid "%s: failed to find tcb directory for %s\n"
 msgstr "%s  ៖ ថត​មូលដ្ឋាន​មិន​ត្រឹមត្រូវ​ '%s'\n"

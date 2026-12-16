@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: shadow-man 4.20.0-rc2\n"
-"POT-Creation-Date: 2026-11-30 13:11+0100\n"
+"POT-Creation-Date: 2026-12-18 01:13+0100\n"
 "PO-Revision-Date: 2026-09-26 13:10+0800\n"
 "Last-Translator: Alang Hsu <alang.hsu@gmail.com>\n"
 "Language-Team: Chinese (traditional) <zh-l10n@lists.slat.org>\n"
@@ -89,7 +89,7 @@ msgstr "shadow-utils"
 #. (itstool) path: refmeta/refmiscinfo
 #, fuzzy
 #| msgid "4.20.0-rc2"
-msgid "4.21.0-rc1"
+msgid "4.21.0-rc2"
 msgstr "4.20.0-rc2"
 
 #. (itstool) path: refnamediv/refpurpose
@@ -100,6 +100,11 @@ msgstr "變更使用者密碼到期資訊"
 #. (itstool) path: cmdsynopsis/arg
 msgid "options"
 msgstr "選項"
+
+#. (itstool) path: cmdsynopsis/arg
+#. (itstool) path: para/option
+msgid "--"
+msgstr "--"
 
 #. (itstool) path: arg/replaceable
 #. (itstool) path: para/replaceable
@@ -7484,10 +7489,6 @@ msgstr ""
 "<_:command-1/> 命令用於在登入作業階段中成為另一使用者。不帶 <_:option-2/> 呼"
 "叫時，<_:command-3/> 預設成為超級使用者。<_:option-4/> 選項可提供如使用者直接"
 "登入般的環境。多數 Shell 可用 <_:option-5/> 選項將下一個引數視為命令。"
-
-#. (itstool) path: para/option
-msgid "--"
-msgstr "--"
 
 #. (itstool) path: refsect1/para
 msgid ""

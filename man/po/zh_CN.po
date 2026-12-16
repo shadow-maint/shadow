@@ -4,7 +4,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: shadow-man-pages VERSION\n"
-"POT-Creation-Date: 2026-11-30 13:11+0100\n"
+"POT-Creation-Date: 2026-12-18 01:13+0100\n"
 "PO-Revision-Date: 2013-08-23 01:42+0200\n"
 "Last-Translator: YunQiang Su <wzssyqa@gmail.com>\n"
 "Language-Team: Chinese (simplified) <i18n-zh@googlegroups.com>\n"
@@ -83,7 +83,7 @@ msgid "shadow-utils"
 msgstr "shadow-utils"
 
 #. (itstool) path: refmeta/refmiscinfo
-msgid "4.21.0-rc1"
+msgid "4.21.0-rc2"
 msgstr ""
 
 #. (itstool) path: refnamediv/refpurpose
@@ -94,6 +94,13 @@ msgstr "更改用户密码过期信息"
 #. (itstool) path: cmdsynopsis/arg
 msgid "options"
 msgstr "选项"
+
+#. (itstool) path: cmdsynopsis/arg
+#. (itstool) path: para/option
+#, fuzzy
+#| msgid "-"
+msgid "--"
+msgstr "-"
 
 #. (itstool) path: arg/replaceable
 #. (itstool) path: para/replaceable
@@ -8762,12 +8769,6 @@ msgstr ""
 "<option>username</option> 使用时，<command>su</command> 默认会变成超级用户。"
 "可选的选项 <option>-</option>，可以用于提供一个类似于用户直接登录的环境，用户"
 "可能期望是这样的。"
-
-#. (itstool) path: para/option
-#, fuzzy
-#| msgid "-"
-msgid "--"
-msgstr "-"
 
 #. (itstool) path: refsect1/para
 msgid ""

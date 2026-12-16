@@ -8,7 +8,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: shadow 4.1.5\n"
-"POT-Creation-Date: 2026-11-30 13:11+0100\n"
+"POT-Creation-Date: 2026-12-18 01:13+0100\n"
 "PO-Revision-Date: 2013-08-23 01:38+0200\n"
 "Last-Translator: Giuseppe Sacco <eppesuig@debian.org>\n"
 "Language-Team: Italian <tp@lists.linux.it>\n"
@@ -87,7 +87,7 @@ msgid "shadow-utils"
 msgstr "shadow-utils"
 
 #. (itstool) path: refmeta/refmiscinfo
-msgid "4.21.0-rc1"
+msgid "4.21.0-rc2"
 msgstr ""
 
 # type: Plain text
@@ -99,6 +99,13 @@ msgstr "cambia le informazioni sulla scadenza della password"
 #. (itstool) path: cmdsynopsis/arg
 msgid "options"
 msgstr "opzioni"
+
+#. (itstool) path: cmdsynopsis/arg
+#. (itstool) path: para/option
+#, fuzzy
+#| msgid "-"
+msgid "--"
+msgstr "-"
 
 # type: TH
 #. (itstool) path: arg/replaceable
@@ -10322,12 +10329,6 @@ msgstr ""
 "<command>su</command> acquisice i privilegi di amministratore. L'opzione "
 "<option>-</option> può essere usata per fornire un ambiente simile a quello "
 "che l'utente troverebbe se effettuasse il login direttamente."
-
-#. (itstool) path: para/option
-#, fuzzy
-#| msgid "-"
-msgid "--"
-msgstr "-"
 
 #. (itstool) path: refsect1/para
 msgid ""
