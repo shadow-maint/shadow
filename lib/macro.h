@@ -23,14 +23,17 @@
 #define ARG_2_(a, b, ...)  b
 
 
+// IS_PAREN - argument is parenthesized?
+#define IS_PAREN(x)           ARG_2(IS_PAREN_PROBE_ x, 0)
+#define IS_PAREN_PROBE_(...)  ,1
+
+
 // DEFARG - default argument
 #define DEFARG(def, arg)      DEFARG_(def, arg)
 #define DEFARG_(def, arg)     CAT(ARG_, DEFARG_SELECT_(arg))(def, arg)
-#define DEFARG_SELECT_(x)     CAT(DEFARG_SELECT__, DEFARG_IS_PAREN_(x))(x)
+#define DEFARG_SELECT_(x)     CAT(DEFARG_SELECT__, IS_PAREN(x))(x)
 #define DEFARG_SELECT__1(x)   2
 #define DEFARG_SELECT__0(x)   ARG_2(DEFARG_PROBE_ ## x, 2)
-#define DEFARG_IS_PAREN_(x)   ARG_2(DEFARG_PAREN_PROBE_ x, 0)
-#define DEFARG_PAREN_PROBE_(...)  ,1
 #define DEFARG_PROBE_default  ,1
 #define DEFARG_PROBE_         ,1
 
