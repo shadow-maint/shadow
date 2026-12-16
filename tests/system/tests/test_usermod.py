@@ -5,7 +5,7 @@ Test usermod
 from __future__ import annotations
 
 import pytest
-from passlib.hash import sha512_crypt
+from passlib.hash import sha512_crypt  # type: ignore[import-untyped]
 from pytest_mh.conn import ProcessError
 
 from framework.roles.shadow import Shadow
@@ -393,3 +393,39 @@ def test_usermod__remove_user_from_nonexistent_supplementary_group(shadow: Shado
         tgroup2_gshadow = shadow.tools.getent.gshadow("tgroup1")
         assert tgroup2_gshadow is not None, "Group should be found"
         assert "tuser2" not in tgroup2_gshadow.members, "tuser1 should not be a member of tgroup2"
+
+
+@pytest.mark.topology(KnownTopology.Shadow)
+@pytest.mark.parametrize(
+    "gecos",
+    [
+        pytest.param("--prefix=/tmp/evil", id="prefix_equals_tmp"),
+        pytest.param("--prefix=/etc", id="prefix_equals_etc"),
+        pytest.param("foo --prefix=/tmp/evil", id="prefix_embedded"),
+        pytest.param("--prefix=/tmp/evil --help", id="prefix_plus_help"),
+        pytest.param("-c --prefix=/tmp/evil", id="prefix_after_c"),
+        pytest.param("-P/tmp/evil", id="short_prefix_attached"),
+        pytest.param("-P /tmp/evil", id="short_prefix_separate"),
+    ],
+)
+def test_usermod__prefix_string_in_gecos_not_parsed_as_option(shadow: Shadow, gecos: str):
+    """
+    :title: GECOS containing '--prefix=' is treated as data, not as an option
+    :setup:
+        1. Create test user
+    :steps:
+        1. Set user's GECOS to a value containing '--prefix='
+        2. Check passwd entry
+    :expectedresults:
+        1. usermod succeeds
+        2. GECOS is stored literally
+    :customerscenario: True
+    """
+    shadow.useradd("tuser1")
+
+    shadow.usermod(f"-c '{gecos}' tuser1")
+
+    passwd_entry = shadow.tools.getent.passwd("tuser1")
+    assert passwd_entry is not None, "User should be found"
+    assert passwd_entry.name == "tuser1", "Incorrect username"
+    assert passwd_entry.gecos == gecos, "GECOS should be stored literally"
