@@ -9,7 +9,7 @@ a lot of mail...
 * Serge E. Hallyn <serge@hallyn.com> (2014-now)
 * Christian Brauner <christian@brauner.io> (2019-now)
 * Iker Pedrosa <ipedrosa@redhat.com> (2022-now)
-* Alejandro Colomar <alx@kernel.org> (2023-now) (4.14 stable)
+* Alejandro Colomar <alx@kernel.org> (2023-now)
 
 To verify signatures on releases, use the following keys under keys/ :
 
