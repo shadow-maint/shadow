@@ -27,7 +27,7 @@
 #include "shadowlog.h"
 #include "string/sprintf/aprintf.h"
 #include "string/strcmp/streq.h"
-#include "string/strcmp/strprefix.h"
+#include "string/strstr/strprefix.h"
 
 
 #define SHADOWTCB_HASH_BY 1000

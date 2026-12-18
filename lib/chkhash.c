@@ -9,7 +9,7 @@
 #include <string.h>
 
 #include "string/strcmp/streq.h"
-#include "string/strcmp/strprefix.h"
+#include "string/strstr/strprefix.h"
 
 
 /*
