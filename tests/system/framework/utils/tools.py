@@ -795,7 +795,9 @@ class GetentUtils(MultihostUtility[MultihostHost]):
         """
         return self.__exec(PasswdEntry, "passwd", name, service)
 
-    def shadow(self, name: str | int, *, service: str | None = None) -> ShadowEntry | None:
+    def shadow(
+        self, name: str | int, *, service: str | None = None, shadow_file: str | None = None
+    ) -> ShadowEntry | None:
         """
         Call ``getent shadow $name``
 
@@ -803,9 +805,18 @@ class GetentUtils(MultihostUtility[MultihostHost]):
         :type name: str | int
         :param service: Service used, defaults to None
         :type service: str | None
+        :param shadow_file: Path to an alternate shadow file to read from instead
+            of querying NSS via ``getent``, defaults to None (= ``/etc/shadow``).
+        :type shadow_file: str | None
         :return: shadow data, None if not found
         :rtype: ShadowEntry | None
         """
+        if shadow_file is not None:
+            result = self.host.conn.run(f"grep -E '^{name}:' {shadow_file}", raise_on_error=False)
+            if result.rc != 0:
+                return None
+            return ShadowEntry.FromOutput(result.stdout)
+
         return self.__exec(ShadowEntry, "shadow", name, service)
 
     def group(self, name: str | int, *, service: str | None = None) -> GroupEntry | None:
