@@ -21,7 +21,7 @@ are used for managing group accounts.
 
 The main development branch is at [https://github.com/shadow-maint/shadow.git](https://github.com/shadow-maint/shadow)
 
-See [STABLE.md](https://github.com/shadow-maint/shadow/blob/master/STABLE.md) for a list of supported stable branches.
+See [SECURITY.md](https://github.com/shadow-maint/shadow/blob/master/SECURITY.md) for a list of supported stable branches.
 
 ## Contacts
 There are several ways to contact us:
