@@ -21,21 +21,19 @@ are used for managing group accounts.
 
 The main development branch is at [https://github.com/shadow-maint/shadow.git](https://github.com/shadow-maint/shadow)
 
-See [STABLE.md](https://github.com/shadow-maint/shadow/blob/master/STABLE.md) for a list of supported stable branches.
+See [SECURITY.md](https://github.com/shadow-maint/shadow/blob/master/SECURITY.md) for a list of supported stable branches.
 
 ## Contacts
 There are several ways to contact us:
-* [the general discussion mailing list](
-  https://alioth-lists.debian.net/mailman/listinfo/pkg-shadow-devel)
+* [the general discussion mailing list](mailto:<shadow@lists.linux.dev>)
 * the #shadow IRC channel on libera.chat:
   * irc://irc.libera.chat/shadow
 
 ### Mailing archives
-* [the general discussion mailing list archive](
-  https://alioth-lists.debian.net/pipermail/pkg-shadow-devel/)
-* [the commit mailing list archive](
-  https://alioth-lists-archive.debian.net/pipermail/pkg-shadow-commits/),
-  only used for historical purposes
+* [the mailing list archive](
+  https://lore.kernel.org/shadow/)
+* [the mailing list details](
+  https://subspace.kernel.org/lists.linux.dev.html)
 
 ## Contributions
 
