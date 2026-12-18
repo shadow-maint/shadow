@@ -53,7 +53,7 @@ is_valid_name(const char *name, bool badnames)
 	 || streq(name, ".")
 	 || streq(name, "..")
 	 || strspn(name, "-")
-	 || strpbrk(name, " \"#',/:;")
+	 || strpbrk(name, " !\"#'&*+,/:;@|~")
 	 || strchriscntrl_c(name)
 	 || a2i(int, &(int){0}, name, &end, 0,,) == 0 || streq(end, ""))
 	{
