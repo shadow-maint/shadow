@@ -21,6 +21,7 @@
 
 #include "alloc/reallocf.h"
 #include "io/fprintf.h"
+#include "macro/defer.h"
 #include "search/l/lsearch.h"
 #include "shadow/grp/agetgroups.h"
 #include "shadowlog.h"
@@ -41,6 +42,7 @@ add_groups(const char *list)
 	size_t  n;
 
 	gids = agetgroups(&n);
+	defer {free(gids);}
 	if (gids == NULL)
 		return -1;
 
@@ -49,8 +51,9 @@ add_groups(const char *list)
 		return -1;
 
 	dup = strdup(list);
+	defer {free(dup);}
 	if (dup == NULL)
-		goto free_gids;
+		return -1;
 
 	if (!streq(dup, "")) {
 		char  *g, *p;
@@ -68,19 +71,13 @@ add_groups(const char *list)
 			LSEARCH(gid_t, &grp->gr_gid, gids, &n);
 		}
 	}
-	free(dup);
 
 	if (setgroups(n, gids) == -1) {
 		fprinte(log_get_logfd(), "setgroups");
-		goto free_gids;
+		return -1;
 	}
 
-	free(gids);
 	return 0;
-
-free_gids:
-	free(gids);
-	return -1;
 }
 #else				/* !USE_PAM */
 extern int ISO_C_forbids_an_empty_translation_unit;
