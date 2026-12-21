@@ -228,3 +228,31 @@ def test_passwd__lock_account_no_shadow_entry(shadow: Shadow):
     assert shadow_entry.name == "tuser", "Incorrect username"
     assert shadow_entry.password is not None, "Password should not be None"
     shadow.tools.password.assert_locked(shadow_entry.password)
+
+
+@pytest.mark.topology(KnownTopology.Shadow)
+def test_passwd__unlock_password(shadow: Shadow):
+    """
+    :title: Unlock the locked password for user
+    :setup:
+        1. Create a test user with password
+        2. Lock the password for user
+    :steps:
+        1. Unlock the locked password
+        2. Check shadow entry for user
+    :expectedresults:
+        1. Password is unlocked
+        2. Shadow entry is found with valid password hash
+    :customerscenario: False
+    """
+    shadow.useradd("tuser")
+    shadow.passwd("--stdin tuser", new_password="Secret123")
+    shadow.passwd("-l tuser")
+
+    shadow.passwd("-u tuser")
+
+    shadow_entry = shadow.tools.getent.shadow("tuser")
+    assert shadow_entry is not None, "User should be found"
+    assert shadow_entry.name == "tuser", "Incorrect username"
+    assert shadow_entry.password is not None, "Password should not be None"
+    shadow.tools.password.assert_hash(shadow_entry.password)
