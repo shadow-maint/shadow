@@ -201,3 +201,30 @@ def test_passwd__status_no_shadow_entry(shadow: Shadow):
     assert result.rc == 0, f"Expected rc=0, got {result.rc}"
     status = PasswdStatusEntry.FromOutput(result.stdout)
     assert status.name == "tuser", f"Expected username in output: {result.stdout}"
+
+
+@pytest.mark.topology(KnownTopology.Shadow)
+def test_passwd__lock_account_no_shadow_entry(shadow: Shadow):
+    """
+    :title: Lock account when user has no shadow entry
+    :setup:
+        1. Create a test user
+        2. Remove shadow entry manually
+    :steps:
+        1. Lock password for user
+        2. Check shadow entry for user
+    :expectedresults:
+        1. User password is locked
+        2. Shadow entry is found with locked password
+    :customerscenario: False
+    """
+    shadow.useradd("tuser")
+    shadow.fs.sed("/^tuser:/d", "/etc/shadow")
+
+    shadow.passwd("-l tuser")
+
+    shadow_entry = shadow.tools.getent.shadow("tuser")
+    assert shadow_entry is not None, "User should be found"
+    assert shadow_entry.name == "tuser", "Incorrect username"
+    assert shadow_entry.password is not None, "Password should not be None"
+    shadow.tools.password.assert_locked(shadow_entry.password)
