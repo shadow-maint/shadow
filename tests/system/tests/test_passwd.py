@@ -289,3 +289,28 @@ def test_passwd__unlock_empty_password(shadow: Shadow):
     assert shadow_entry.name == "tuser", "Incorrect username"
     assert shadow_entry.password is not None, "Password should not be None"
     shadow.tools.password.assert_locked(shadow_entry.password)
+
+
+@pytest.mark.topology(KnownTopology.Shadow)
+def test_passwd__delete_password(shadow: Shadow):
+    """
+    :title: Delete the password for user
+    :setup:
+        1. Create a test user with password
+    :steps:
+        1. Delete the password for user
+        2. Check shadow entry for user
+    :expectedresults:
+        1. Password is deleted
+        2. Shadow entry is found with empty password
+    :customerscenario: False
+    """
+    shadow.useradd("tuser")
+    shadow.passwd("--stdin tuser", new_password="Secret123")
+
+    shadow.passwd("-d tuser")
+
+    shadow_entry = shadow.tools.getent.shadow("tuser")
+    assert shadow_entry is not None, "User should be found"
+    assert shadow_entry.name == "tuser", "Incorrect username"
+    shadow.tools.password.assert_empty(shadow_entry.password)
