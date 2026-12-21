@@ -5,6 +5,7 @@ Test passwd
 from __future__ import annotations
 
 import pytest
+from pytest_mh.conn import ProcessError
 
 from framework.misc import days_since_epoch
 from framework.roles.shadow import Shadow
@@ -256,3 +257,35 @@ def test_passwd__unlock_password(shadow: Shadow):
     assert shadow_entry.name == "tuser", "Incorrect username"
     assert shadow_entry.password is not None, "Password should not be None"
     shadow.tools.password.assert_hash(shadow_entry.password)
+
+
+@pytest.mark.topology(KnownTopology.Shadow)
+def test_passwd__unlock_empty_password(shadow: Shadow):
+    """
+    :title: Unlocking user with empty password fails
+    :setup:
+        1. Create a test user
+        2. Delete the password for user
+        3. Lock the user account
+    :steps:
+        1. Attempt to unlock the user
+        2. Check shadow entry for user
+    :expectedresults:
+        1. passwd command fails with error (cannot unlock passwordless account)
+        2. Shadow entry is found without any change
+    :customerscenario: False
+    """
+    shadow.useradd("tuser")
+    shadow.passwd("-d tuser")
+    shadow.passwd("-l tuser")
+
+    with pytest.raises(ProcessError) as exc_info:
+        shadow.passwd("-u tuser")
+
+    assert exc_info.value.rc == 3, f"Expected rc=3 (cannot unlock passwordless account), got {exc_info.value.rc}"
+
+    shadow_entry = shadow.tools.getent.shadow("tuser")
+    assert shadow_entry is not None, "User should be found"
+    assert shadow_entry.name == "tuser", "Incorrect username"
+    assert shadow_entry.password is not None, "Password should not be None"
+    shadow.tools.password.assert_locked(shadow_entry.password)
