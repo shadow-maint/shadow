@@ -4,7 +4,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: 1:4.0.18.2-1\n"
-"POT-Creation-Date: 2026-12-18 01:13+0100\n"
+"POT-Creation-Date: 2026-12-22 19:45+0100\n"
 "PO-Revision-Date: 2013-08-23 01:39+0200\n"
 "Last-Translator: Yuri Kozlov <yuray@komyakino.ru>\n"
 "Language-Team: Russian <debian-l10n-russian@lists.debian.org>\n"
@@ -89,7 +89,7 @@ msgid "shadow-utils"
 msgstr "shadow-utils"
 
 #. (itstool) path: refmeta/refmiscinfo
-msgid "4.21.0-rc2"
+msgid "4.21.0"
 msgstr ""
 
 # type: Content of: <refentry><refnamediv><refpurpose>

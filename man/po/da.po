@@ -20,7 +20,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: shadow-man\n"
-"POT-Creation-Date: 2026-12-18 01:13+0100\n"
+"POT-Creation-Date: 2026-12-22 19:45+0100\n"
 "PO-Revision-Date: 2013-08-23 01:35+0200\n"
 "Last-Translator: Joe Hansen <joedalton2@yahoo.dk>\n"
 "Language-Team: Danish <debian-l10n-danish@lists.debian.org>\n"
@@ -98,7 +98,7 @@ msgid "shadow-utils"
 msgstr "shadow-utils"
 
 #. (itstool) path: refmeta/refmiscinfo
-msgid "4.21.0-rc2"
+msgid "4.21.0"
 msgstr ""
 
 #. (itstool) path: refnamediv/refpurpose

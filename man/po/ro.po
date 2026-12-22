@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: shadow-man 4.21.0-rc1\n"
 "Report-Msgid-Bugs-To: pkg-shadow-devel@lists.alioth.debian.org\n"
-"POT-Creation-Date: 2026-12-18 01:13+0100\n"
+"POT-Creation-Date: 2026-12-22 19:45+0100\n"
 "PO-Revision-Date: 2026-12-03 11:20+0100\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <translation-team-ro@lists.sourceforge.net>\n"
@@ -99,7 +99,7 @@ msgstr "shadow-utils"
 #. (itstool) path: refmeta/refmiscinfo
 #, fuzzy
 #| msgid "4.21.0-rc1"
-msgid "4.21.0-rc2"
+msgid "4.21.0"
 msgstr "4.21.0-rc1"
 
 #. (itstool) path: refnamediv/refpurpose

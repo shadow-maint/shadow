@@ -8,7 +8,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: shadow-man-pages\n"
-"POT-Creation-Date: 2026-12-18 01:13+0100\n"
+"POT-Creation-Date: 2026-12-22 19:45+0100\n"
 "PO-Revision-Date: 2023-02-08 22:03+0100\n"
 "Last-Translator: Markus Hiereth <translation@hiereth.de>\n"
 "Language-Team: debian-l10n-german <debian-l10n-german@lists.debian.org>\n"
@@ -88,7 +88,7 @@ msgid "shadow-utils"
 msgstr "shadow-utils"
 
 #. (itstool) path: refmeta/refmiscinfo
-msgid "4.21.0-rc2"
+msgid "4.21.0"
 msgstr ""
 
 # ENDE Teil 38 weiter mit chage
