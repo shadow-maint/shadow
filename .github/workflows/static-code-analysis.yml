@@ -14,14 +14,14 @@ jobs:
       security-events: write
     steps:
     - name: Checkout repository
-      uses: actions/checkout@v3
+      uses: actions/checkout@v7
 
     - name: Install dependencies
       id: dependencies
       uses: ./.github/actions/install-dependencies
 
     - name: Initialize CodeQL
-      uses: github/codeql-action/init@v2
+      uses: github/codeql-action/init@v4
       with:
         languages: cpp
         queries: +security-and-quality
@@ -35,7 +35,7 @@ jobs:
         make -Orecurse -j$PROCESSORS
 
     - name: Perform CodeQL Analysis
-      uses: github/codeql-action/analyze@v2
+      uses: github/codeql-action/analyze@v4
 
   differential-shellcheck:
     runs-on: ubuntu-latest
@@ -46,13 +46,13 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
       # Doc: https://github.com/redhat-plumbers-in-action/differential-shellcheck#usage
       - name: Differential ShellCheck
-        uses: redhat-plumbers-in-action/differential-shellcheck@v3
+        uses: redhat-plumbers-in-action/differential-shellcheck@v5
         with:
           severity: warning
           token: ${{ secrets.GITHUB_TOKEN }}
@@ -62,10 +62,10 @@ jobs:
     permissions:
       contents: read
     steps:
-    - uses: actions/setup-python@v5
+    - uses: actions/setup-python@v7
 
     - name: Checkout repository
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
 
     - name: Setup virtual environment
       working-directory: ./tests/system
