@@ -314,3 +314,28 @@ def test_passwd__delete_password(shadow: Shadow):
     assert shadow_entry is not None, "User should be found"
     assert shadow_entry.name == "tuser", "Incorrect username"
     shadow.tools.password.assert_empty(shadow_entry.password)
+
+
+@pytest.mark.topology(KnownTopology.Shadow)
+def test_passwd__set_mindays(shadow: Shadow):
+    """
+    :title: Set minimum days after which password can be changed
+    :setup:
+        1. Create a test user
+    :steps:
+        1. Run passwd command to set minimum days
+        2. Check the shadow entry
+    :expectedresults:
+        1. Command runs successfully
+        2. Shadow entry has min_days correctly set
+    :customerscenario: False
+    """
+    shadow.useradd("tuser")
+
+    shadow.passwd("--mindays 10 tuser")
+
+    shadow_entry = shadow.tools.getent.shadow("tuser")
+    assert shadow_entry is not None, "User should be found"
+    assert shadow_entry.name == "tuser", "Incorrect username"
+    assert shadow_entry.password is not None, "Password should not be None"
+    assert shadow_entry.min_days == 10, f"Expected min_days=10, got {shadow_entry.min_days}"
