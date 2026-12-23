@@ -67,6 +67,16 @@ class Shadow(BaseLinuxRole[ShadowHost]):
             "-u",
             "--status",
             "-S",
+            "--mindays",
+            "-n",
+            "--maxdays",
+            "-x",
+            "--warndays",
+            "-w",
+            "--inactive",
+            "-i",
+            "--help",
+            "-h",
         ]
         return any(flag in args_str for flag in non_interactive_flags)
 
