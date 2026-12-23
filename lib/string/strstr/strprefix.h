@@ -1,9 +1,9 @@
-// SPDX-FileCopyrightText: 2024-2025, Alejandro Colomar <alx@kernel.org>
+// SPDX-FileCopyrightText: 2024, Alejandro Colomar <alx@kernel.org>
 // SPDX-License-Identifier: BSD-3-Clause
 
 
-#ifndef SHADOW_INCLUDE_LIB_STRING_STRCMP_STRCASEPREFIX_H_
-#define SHADOW_INCLUDE_LIB_STRING_STRCMP_STRCASEPREFIX_H_
+#ifndef SHADOW_INCLUDE_LIB_STRING_STRSTR_STRPREFIX_H_
+#define SHADOW_INCLUDE_LIB_STRING_STRSTR_STRPREFIX_H_
 
 
 #include "config.h"
@@ -15,12 +15,12 @@
 #include "cast.h"
 
 
-// string case-insensitive prefix
-#define strcaseprefix(s, prefix)                                      \
+// string prefix
+#define strprefix(s, prefix)                                          \
 ({                                                                    \
 	const char  *p_;                                              \
 	                                                              \
-	p_ = strcaseprefix_(s, prefix);                               \
+	p_ = strprefix_(s, prefix);                                   \
 	                                                              \
 	_Generic(s,                                                   \
 		const char *:                     p_,                 \
@@ -31,15 +31,19 @@
 })
 
 
-ATTR_STRING(1) ATTR_STRING(2)
-inline const char *strcaseprefix_(const char *s, const char *prefix);
+ATTR_STRING(1)
+ATTR_STRING(2)
+inline const char *strprefix_(const char *s, const char *prefix);
 
 
-// strprefix_(), but case-insensitive.
+/*
+ * Return NULL if s does not start with prefix.
+ * Return `s + strlen(prefix)` if s starts with prefix.
+ */
 inline const char *
-strcaseprefix_(const char *s, const char *prefix)
+strprefix_(const char *s, const char *prefix)
 {
-	if (strncasecmp(s, prefix, strlen(prefix)) != 0)
+	if (strncmp(s, prefix, strlen(prefix)) != 0)
 		return NULL;
 
 	return s + strlen(prefix);

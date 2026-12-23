@@ -40,8 +40,8 @@
 #include "sizeof.h"
 #include "string/strchr/strnul.h"
 #include "string/strcmp/streq.h"
-#include "string/strcmp/strprefix.h"
 #include "string/strdup/strdup.h"
+#include "string/strstr/strprefix.h"
 
 #undef NDEBUG
 #include <assert.h>

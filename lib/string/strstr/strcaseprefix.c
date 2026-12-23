@@ -4,7 +4,7 @@
 
 #include "config.h"
 
-#include "string/strcmp/strcaseprefix.h"
+#include "string/strstr/strcaseprefix.h"
 
 
 extern inline const char *strcaseprefix_(const char *s, const char *prefix);
