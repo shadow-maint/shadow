@@ -314,3 +314,28 @@ def test_passwd__delete_password(shadow: Shadow):
     assert shadow_entry is not None, "User should be found"
     assert shadow_entry.name == "tuser", "Incorrect username"
     shadow.tools.password.assert_empty(shadow_entry.password)
+
+
+@pytest.mark.topology(KnownTopology.Shadow)
+def test_passwd__set_expire(shadow: Shadow):
+    """
+    :title: Set password expiry
+    :setup:
+        1. Create a test user
+    :steps:
+        1. Run passwd command to set password expiry
+        2. Check the shadow entry
+    :expectedresults:
+        1. Command runs successfully
+        2. Shadow entry last_changed is 0, forcing password change on next login
+    :customerscenario: False
+    """
+    shadow.useradd("tuser")
+
+    shadow.passwd("--expire tuser")
+
+    shadow_entry = shadow.tools.getent.shadow("tuser")
+    assert shadow_entry is not None, "User should be found"
+    assert shadow_entry.name == "tuser", "Incorrect username"
+    assert shadow_entry.password is not None, "Password should not be None"
+    assert shadow_entry.last_changed == 0, f"Expected last_changed=0, got {shadow_entry.last_changed}"
