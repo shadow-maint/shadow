@@ -314,3 +314,150 @@ def test_passwd__delete_password(shadow: Shadow):
     assert shadow_entry is not None, "User should be found"
     assert shadow_entry.name == "tuser", "Incorrect username"
     shadow.tools.password.assert_empty(shadow_entry.password)
+
+
+@pytest.mark.topology(KnownTopology.Shadow)
+def test_passwd__set_mindays(shadow: Shadow):
+    """
+    :title: Set minimum days after which password can be changed
+    :setup:
+        1. Create a test user
+    :steps:
+        1. Run passwd command to set minimum days
+        2. Check the shadow entry
+    :expectedresults:
+        1. Command runs successfully
+        2. Shadow entry has min_days correctly set
+    :customerscenario: False
+    """
+    shadow.useradd("tuser")
+
+    shadow.passwd("--mindays 10 tuser")
+
+    shadow_entry = shadow.tools.getent.shadow("tuser")
+    assert shadow_entry is not None, "User should be found"
+    assert shadow_entry.name == "tuser", "Incorrect username"
+    assert shadow_entry.password is not None, "Password should not be None"
+    assert shadow_entry.min_days == 10, f"Expected min_days=10, got {shadow_entry.min_days}"
+
+
+@pytest.mark.topology(KnownTopology.Shadow)
+def test_passwd__set_maxdays(shadow: Shadow):
+    """
+    :title: Set maximum days for which a password is valid
+    :setup:
+        1. Create a test user
+    :steps:
+        1. Run passwd command to set maximum days
+        2. Check the shadow entry
+    :expectedresults:
+        1. Command runs successfully
+        2. Shadow entry has max_days correctly set
+    :customerscenario: False
+    """
+    shadow.useradd("tuser")
+
+    shadow.passwd("--maxdays 10 tuser")
+
+    shadow_entry = shadow.tools.getent.shadow("tuser")
+    assert shadow_entry is not None, "User should be found"
+    assert shadow_entry.name == "tuser", "Incorrect username"
+    assert shadow_entry.password is not None, "Password should not be None"
+    assert shadow_entry.max_days == 10, f"Expected max_days=10, got {shadow_entry.max_days}"
+
+
+@pytest.mark.topology(KnownTopology.Shadow)
+def test_passwd__set_warndays(shadow: Shadow):
+    """
+    :title: Set warning days before a password is expired
+    :setup:
+        1. Create a test user
+    :steps:
+        1. Run passwd command to set warning days
+        2. Check the shadow entry
+    :expectedresults:
+        1. Command runs successfully
+        2. Shadow entry has warn_days correctly set
+    :customerscenario: False
+    """
+    shadow.useradd("tuser")
+
+    shadow.passwd("--warndays 10 tuser")
+
+    shadow_entry = shadow.tools.getent.shadow("tuser")
+    assert shadow_entry is not None, "User should be found"
+    assert shadow_entry.name == "tuser", "Incorrect username"
+    assert shadow_entry.password is not None, "Password should not be None"
+    assert shadow_entry.warn_days == 10, f"Expected warn_days=10, got {shadow_entry.warn_days}"
+
+
+@pytest.mark.topology(KnownTopology.Shadow)
+def test_passwd__set_inactive(shadow: Shadow):
+    """
+    :title: Set inactivity days after password is expired
+    :setup:
+        1. Create a test user
+    :steps:
+        1. Run passwd command to set inactive days
+        2. Check the shadow entry
+    :expectedresults:
+        1. Command runs successfully
+        2. Shadow entry has inactivity_days correctly set
+    :customerscenario: False
+    """
+    shadow.useradd("tuser")
+
+    shadow.passwd("--inactive 10 tuser")
+
+    shadow_entry = shadow.tools.getent.shadow("tuser")
+    assert shadow_entry is not None, "User should be found"
+    assert shadow_entry.name == "tuser", "Incorrect username"
+    assert shadow_entry.password is not None, "Password should not be None"
+    assert shadow_entry.inactivity_days == 10, f"Expected inactivity_days=10, got {shadow_entry.inactivity_days}"
+
+
+@pytest.mark.topology(KnownTopology.Shadow)
+def test_passwd__set_expire(shadow: Shadow):
+    """
+    :title: Set password expiry
+    :setup:
+        1. Create a test user with password
+    :steps:
+        1. Run passwd command to set password expiry
+        2. Check the shadow entry
+    :expectedresults:
+        1. Command runs successfully
+        2. Shadow entry has expire_days correctly set
+    :customerscenario: False
+    """
+    shadow.useradd("tuser")
+
+    shadow.passwd("--expire tuser")
+
+    shadow_entry = shadow.tools.getent.shadow("tuser")
+    assert shadow_entry is not None, "User should be found"
+    assert shadow_entry.name == "tuser", "Incorrect username"
+    assert shadow_entry.password is not None, "Password should not be None"
+    assert shadow_entry.last_changed == 0, f"Expected last_changed=0, got {shadow_entry.last_changed}"
+
+
+@pytest.mark.topology(KnownTopology.Shadow)
+def test_passwd__status_all_accounts(shadow: Shadow):
+    """
+    :title: Display status for all accounts with -a option
+    :setup:
+        1. Create two test users
+    :steps:
+        1. Run passwd command to check status of all accounts
+    :expectedresults:
+        1. Output contains entries for both users
+    :customerscenario: False
+    """
+    shadow.useradd("tuser1")
+    shadow.useradd("tuser2")
+
+    result = shadow.passwd("-S -a")
+
+    assert result.rc == 0, f"Expected rc=0, got {result.rc}"
+    assert "tuser1" in result.stdout, f"Expected tuser1 in output: {result.stdout}"
+    assert "tuser2" in result.stdout, f"Expected tuser2 in output: {result.stdout}"
