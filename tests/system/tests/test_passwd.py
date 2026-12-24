@@ -414,3 +414,28 @@ def test_passwd__set_inactive(shadow: Shadow):
     assert shadow_entry.name == "tuser", "Incorrect username"
     assert shadow_entry.password is not None, "Password should not be None"
     assert shadow_entry.inactivity_days == 10, f"Expected inactivity_days=10, got {shadow_entry.inactivity_days}"
+
+
+@pytest.mark.topology(KnownTopology.Shadow)
+def test_passwd__set_expire(shadow: Shadow):
+    """
+    :title: Set password expiry
+    :setup:
+        1. Create a test user with password
+    :steps:
+        1. Run passwd command to set password expiry
+        2. Check the shadow entry
+    :expectedresults:
+        1. Command runs successfully
+        2. Shadow entry has expire_days correctly set
+    :customerscenario: False
+    """
+    shadow.useradd("tuser")
+
+    shadow.passwd("--expire tuser")
+
+    shadow_entry = shadow.tools.getent.shadow("tuser")
+    assert shadow_entry is not None, "User should be found"
+    assert shadow_entry.name == "tuser", "Incorrect username"
+    assert shadow_entry.password is not None, "Password should not be None"
+    assert shadow_entry.last_changed == 0, f"Expected last_changed=0, got {shadow_entry.last_changed}"
