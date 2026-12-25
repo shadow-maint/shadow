@@ -144,7 +144,7 @@ static void print_one (/*@null@*/const struct passwd *pw)
 		 * as if we were reading an non existing entry in the
 		 * sparse lastlog file).
 		 */
-		memzero_explicit(&ll, sizeof(ll));
+		memzero_explicit_T(&ll, 1, struct lastlog);
 	}
 
 	/* Filter out entries that do not match with the -t or -b options */
@@ -235,7 +235,7 @@ static void update_one (/*@null@*/const struct passwd *pw)
 	err = fseeko (lastlogfile, offset, SEEK_SET);
 	assert (0 == err);
 
-	memzero_explicit(&ll, sizeof(ll));
+	memzero_explicit_T(&ll, 1, struct lastlog);
 
 	if (Sflg) {
 		ll.ll_time = NOW;
