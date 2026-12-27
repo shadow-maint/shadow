@@ -2099,8 +2099,7 @@ msgstr "%s: GID-intervall [%lu-%lu) -> [%lu-%lu) tillåts inte\n"
 msgid ""
 "usage: %s <pid> <gid> <lowergid> <count> [ <gid> <lowergid> <count> ] ... \n"
 msgstr ""
-"användning: %s <pid> <gid> <LÄGRE_GID> <ANTAL> [ <gid> <lägregid> "
-"<LÄGRE_GID> ] ... \n"
+"användning: %s <pid> <gid> <LÄGRE_GID> <ANTAL> [ <gid> <LÄGRE_GID> <ANTAL> ] ... \n"
 "\n"
 
 #: src/newgidmap.c:104
@@ -2179,8 +2178,7 @@ msgstr "%s: UID-intervall [%lu-%lu) -> [%lu-%lu) tillåts inte\n"
 msgid ""
 "usage: %s <pid> <uid> <loweruid> <count> [ <uid> <loweruid> <count> ] ... \n"
 msgstr ""
-"användning: %s <pid> <uid> <LÄGRE_GID> <ANTAL> [ <uid> <LÄGRE_UID> "
-"<ANTAL> ] ... \n"
+"användning: %s <pid> <uid> <LÄGRE_UID> <ANTAL> [ <uid> <LÄGRE_UID> <ANTAL> ] ... \n"
 "\n"
 
 #: src/newusers.c:146 src/pwck.c:150 src/usermod.c:469
