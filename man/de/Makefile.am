@@ -3,10 +3,8 @@ mandir = @mandir@/de
 
 man_MANS = \
 	man1/chage.1 \
-	man1/chfn.1 \
 	man8/chgpasswd.8 \
 	man8/chpasswd.8 \
-	man1/chsh.1 \
 	man5/faillog.5 \
 	man8/faillog.8 \
 	man3/getspnam.3 \
@@ -18,35 +16,60 @@ man_MANS = \
 	man8/grpconv.8 \
 	man8/grpunconv.8 \
 	man5/gshadow.5 \
-	man1/login.1 \
 	man5/login.defs.5 \
-	man1/newgrp.1 \
 	man8/newusers.8 \
-	man8/nologin.8 \
 	man1/passwd.1 \
 	man5/passwd.5 \
 	man8/pwck.8 \
 	man8/pwconv.8 \
 	man8/pwunconv.8 \
-	man1/sg.1 \
 	man3/shadow.3 \
 	man5/shadow.5 \
-	man1/su.1 \
-	man5/suauth.5 \
 	man8/useradd.8 \
 	man8/userdel.8 \
-	man8/usermod.8 \
-	man8/vigr.8 \
-	man8/vipw.8
+	man8/usermod.8
+
+if WITH_CHFN
+man_MANS += man1/chfn.1
+endif
+
+if WITH_CHSH
+man_MANS += man1/chsh.1
+endif
+
+if WITH_LOGIN
+man_MANS += man1/login.1
+endif
+
+if WITH_NOLOGIN
+man_MANS += man8/nologin.8
+endif
+
+if WITH_NEWGRP
+man_MANS += man1/newgrp.1 man1/sg.1
+endif
+
+if WITH_SU
+man_MANS += man1/su.1 man5/suauth.5
+endif
+
+if WITH_VIPW
+man_MANS += man8/vigr.8 man8/vipw.8
+endif
 
 if ENABLE_LASTLOG
 man_MANS += man8/lastlog.8
 endif
 
-man_nopam = \
-	man5/limits.5 \
-	man5/login.access.5 \
-	man5/porttime.5
+man_nopam =
+
+if WITH_LOGIN_OR_SU
+man_nopam += man5/limits.5 man5/porttime.5
+endif
+
+if WITH_LOGIN
+man_nopam += man5/login.access.5
+endif
 
 if !USE_PAM
 man_MANS += $(man_nopam)
@@ -62,3 +85,19 @@ endif
 
 include ../generate_translations.mak
 
+# Keep these files in the make dist archive even when their programs
+# are disabled.
+EXTRA_DIST += \
+	man1/chfn.1 \
+	man1/chsh.1 \
+	man1/login.1 \
+	man1/newgrp.1 \
+	man1/sg.1 \
+	man1/su.1 \
+	man5/limits.5 \
+	man5/login.access.5 \
+	man5/porttime.5 \
+	man5/suauth.5 \
+	man8/nologin.8 \
+	man8/vigr.8 \
+	man8/vipw.8

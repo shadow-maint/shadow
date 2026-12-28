@@ -6,17 +6,25 @@ sysconf_DATA = login.defs
 defaultdir = $(sysconfdir)/default
 default_DATA =
 
-nonpam_files = \
-	limits \
-	login.access
+nonpam_files =
+
+if WITH_LOGIN_OR_SU
+nonpam_files += limits
+endif
+if WITH_LOGIN
+nonpam_files += login.access
+endif
 
 if !USE_PAM
 nonpamdir = $(sysconfdir)
 nonpam_DATA = $(nonpam_files)
 endif
 
+# Keep these files in the make dist archive even when their programs
+# are disabled.
 EXTRA_DIST = \
-	$(nonpam_files) \
+	limits \
+	login.access \
 	$(sysconf_DATA) \
 	$(default_DATA)
 

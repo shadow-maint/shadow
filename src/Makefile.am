@@ -26,9 +26,24 @@ AM_CFLAGS = $(LIBBSD_CFLAGS)
 # and installation would be much simpler (just two directories,
 # $prefix/bin and $prefix/sbin, no install-data hacks...)
 
-bin_PROGRAMS   = login
-sbin_PROGRAMS  = nologin
-ubin_PROGRAMS  = faillog chage chfn chsh gpasswd newgrp passwd
+bin_PROGRAMS   =
+if WITH_LOGIN
+bin_PROGRAMS  += login
+endif
+sbin_PROGRAMS  =
+if WITH_NOLOGIN
+sbin_PROGRAMS += nologin
+endif
+ubin_PROGRAMS  = faillog chage gpasswd passwd
+if WITH_CHFN
+ubin_PROGRAMS += chfn
+endif
+if WITH_CHSH
+ubin_PROGRAMS += chsh
+endif
+if WITH_NEWGRP
+ubin_PROGRAMS += newgrp
+endif
 if ENABLE_SUBIDS
 ubin_PROGRAMS += newgidmap newuidmap
 endif
@@ -53,15 +68,30 @@ usbin_PROGRAMS = \
 	pwunconv \
 	useradd \
 	userdel \
-	usermod \
-	vipw
+	usermod
+
+if WITH_VIPW
+usbin_PROGRAMS += vipw
+endif
 
 # sulogin from sysvinit
-noinst_PROGRAMS = sulogin
+noinst_PROGRAMS =
+if WITH_SULOGIN
+noinst_PROGRAMS += sulogin
+endif
 
 suidusbins     =
 suidbins       =
-suidubins      = chage chfn chsh gpasswd newgrp
+suidubins      = chage gpasswd
+if WITH_CHFN
+suidubins     += chfn
+endif
+if WITH_CHSH
+suidubins     += chsh
+endif
+if WITH_NEWGRP
+suidubins     += newgrp
+endif
 if WITH_SU
 suidbins      += su
 endif
@@ -126,8 +156,12 @@ vipw_LDADD     = $(LDADD) $(LIBAUDIT) $(LIBSELINUX) $(LIBECONF)
 
 install-am: all-am
 	$(MAKE) $(AM_MAKEFLAGS) install-exec-am install-data-am
+if WITH_NEWGRP
 	ln -sf newgrp	$(DESTDIR)$(ubindir)/sg
+endif
+if WITH_VIPW
 	ln -sf vipw	$(DESTDIR)$(usbindir)/vigr
+endif
 	set -e; for i in $(suidbins); do \
 		chmod $(suidperms) $(DESTDIR)$(bindir)/$$i; \
 	done
