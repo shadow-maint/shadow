@@ -3,19 +3,33 @@
 
 pamd_files = \
 	chpasswd \
-	chfn \
-	chsh \
-	login \
 	newusers \
 	passwd
+
+if WITH_CHFN
+pamd_files += chfn
+endif
+if WITH_CHSH
+pamd_files += chsh
+endif
+if WITH_LOGIN
+pamd_files += login
+endif
+if WITH_SU
+pamd_files += su
+endif
 
 if USE_PAM
 pamddir = $(sysconfdir)/pam.d
 pamd_DATA = $(pamd_files)
 endif
 
-if WITH_SU
-pamd_files += su
-endif
-
 EXTRA_DIST = $(pamd_files)
+
+# Keep these files in the make dist archive even when their programs
+# are disabled.
+EXTRA_DIST += \
+	chfn \
+	chsh \
+	login \
+	su

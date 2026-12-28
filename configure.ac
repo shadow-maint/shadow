@@ -192,9 +192,30 @@ AC_ARG_WITH([sssd],
 AC_ARG_WITH([group-name-max-length],
 	[AS_HELP_STRING([--with-group-name-max-length], [set max group name length @<:@default=32@:>@])],
 	[with_group_name_max_length=$withval], [with_group_name_max_length=yes])
+AC_ARG_WITH([chfn],
+	[AS_HELP_STRING([--with-chfn], [build and install chfn program and man page @<:@default=yes@:>@])],
+	[with_chfn=$withval], [with_chfn=yes])
+AC_ARG_WITH([chsh],
+	[AS_HELP_STRING([--with-chsh], [build and install chsh program and man page @<:@default=yes@:>@])],
+	[with_chsh=$withval], [with_chsh=yes])
+AC_ARG_WITH([login],
+	[AS_HELP_STRING([--with-login], [build and install login program and man page @<:@default=yes@:>@])],
+	[with_login=$withval], [with_login=yes])
+AC_ARG_WITH([nologin],
+	[AS_HELP_STRING([--with-nologin], [build and install nologin program and man page @<:@default=yes@:>@])],
+	[with_nologin=$withval], [with_nologin=yes])
+AC_ARG_WITH([newgrp],
+	[AS_HELP_STRING([--with-newgrp], [build and install newgrp, sg alias, and man pages @<:@default=yes@:>@])],
+	[with_newgrp=$withval], [with_newgrp=yes])
 AC_ARG_WITH([su],
 	[AS_HELP_STRING([--with-su], [build and install su program and man page @<:@default=yes@:>@])],
 	[with_su=$withval], [with_su=yes])
+AC_ARG_WITH([sulogin],
+	[AS_HELP_STRING([--with-sulogin], [build the sulogin program @<:@default=yes@:>@])],
+	[with_sulogin=$withval], [with_sulogin=yes])
+AC_ARG_WITH([vipw],
+	[AS_HELP_STRING([--with-vipw], [build and install vipw, vigr alias, and man pages @<:@default=yes@:>@])],
+	[with_vipw=$withval], [with_vipw=yes])
 AC_ARG_WITH([libbsd],
 	[AS_HELP_STRING([--with-libbsd], [use libbsd support @<:@default=yes if found@:>@])],
 	[with_libbsd=$withval], [with_libbsd=yes])
@@ -233,7 +254,15 @@ if test "X$with_sssd" = "Xyes"; then
 fi
 
 AS_IF([test "$with_su" != "no"], [AC_DEFINE([WITH_SU], [1], [Build with su])])
+AM_CONDITIONAL([WITH_CHFN], [test "x$with_chfn" != "xno"])
+AM_CONDITIONAL([WITH_CHSH], [test "x$with_chsh" != "xno"])
+AM_CONDITIONAL([WITH_LOGIN], [test "x$with_login" != "xno"])
+AM_CONDITIONAL([WITH_LOGIN_OR_SU], [test "x$with_login" != "xno" || test "x$with_su" != "xno"])
+AM_CONDITIONAL([WITH_NOLOGIN], [test "x$with_nologin" != "xno"])
+AM_CONDITIONAL([WITH_NEWGRP], [test "x$with_newgrp" != "xno"])
 AM_CONDITIONAL([WITH_SU], [test "x$with_su" != "xno"])
+AM_CONDITIONAL([WITH_SULOGIN], [test "x$with_sulogin" != "xno"])
+AM_CONDITIONAL([WITH_VIPW], [test "x$with_vipw" != "xno"])
 
 dnl Check for some functions in libc first, only if not found check for
 dnl other libraries.  This should prevent linking libnsl if not really
@@ -636,7 +665,14 @@ AC_MSG_NOTICE([shadow ${PACKAGE_VERSION} has been configured with the following 
 	enable lastlog:			$enable_lastlog
 	enable logind:			$enable_logind
 	use file caps:			$with_fcaps
+	install chfn:			$with_chfn
+	install chsh:			$with_chsh
+	install login:			$with_login
+	install nologin:		$with_nologin
+	install newgrp and sg:		$with_newgrp
 	install su:			$with_su
+	build sulogin:			$with_sulogin
+	install vipw and vigr:		$with_vipw
 	enabled vendor dir:             $enable_vendordir
 	enable syslog: 			$enable_syslog
 
