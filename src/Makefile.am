@@ -34,7 +34,10 @@ sbin_PROGRAMS  =
 if WITH_NOLOGIN
 sbin_PROGRAMS += nologin
 endif
-ubin_PROGRAMS  = faillog chage gpasswd passwd
+ubin_PROGRAMS  = chage gpasswd passwd
+if WITH_FAILLOG
+ubin_PROGRAMS += faillog
+endif
 if WITH_CHFN
 ubin_PROGRAMS += chfn
 endif
