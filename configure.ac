@@ -198,6 +198,9 @@ AC_ARG_WITH([chfn],
 AC_ARG_WITH([chsh],
 	[AS_HELP_STRING([--with-chsh], [build and install chsh program and man page @<:@default=yes@:>@])],
 	[with_chsh=$withval], [with_chsh=yes])
+AC_ARG_WITH([faillog],
+	[AS_HELP_STRING([--with-faillog], [build and install faillog program and man pages @<:@default=yes@:>@])],
+	[with_faillog=$withval], [with_faillog=yes])
 AC_ARG_WITH([login],
 	[AS_HELP_STRING([--with-login], [build and install login program and man page @<:@default=yes@:>@])],
 	[with_login=$withval], [with_login=yes])
@@ -256,6 +259,7 @@ fi
 AS_IF([test "$with_su" != "no"], [AC_DEFINE([WITH_SU], [1], [Build with su])])
 AM_CONDITIONAL([WITH_CHFN], [test "x$with_chfn" != "xno"])
 AM_CONDITIONAL([WITH_CHSH], [test "x$with_chsh" != "xno"])
+AM_CONDITIONAL([WITH_FAILLOG], [test "x$with_faillog" != "xno"])
 AM_CONDITIONAL([WITH_LOGIN], [test "x$with_login" != "xno"])
 AM_CONDITIONAL([WITH_LOGIN_OR_SU], [test "x$with_login" != "xno" || test "x$with_su" != "xno"])
 AM_CONDITIONAL([WITH_NOLOGIN], [test "x$with_nologin" != "xno"])
@@ -667,6 +671,7 @@ AC_MSG_NOTICE([shadow ${PACKAGE_VERSION} has been configured with the following 
 	use file caps:			$with_fcaps
 	install chfn:			$with_chfn
 	install chsh:			$with_chsh
+	install faillog:		$with_faillog
 	install login:			$with_login
 	install nologin:		$with_nologin
 	install newgrp and sg:		$with_newgrp

@@ -3,8 +3,6 @@ mandir = @mandir@/sv
 # 2012.01.28 - activate manpages with more than 50% translated messages
 man_MANS = \
 	man1/chage.1 \
-	man5/faillog.5 \
-	man8/faillog.8 \
 	man3/getspnam.3 \
 	man8/groupadd.8 \
 	man8/groupdel.8 \
@@ -19,6 +17,10 @@ man_MANS = \
 
 if WITH_CHSH
 man_MANS += man1/chsh.1
+endif
+
+if WITH_FAILLOG
+man_MANS += man5/faillog.5 man8/faillog.8
 endif
 
 if WITH_NEWGRP
@@ -66,9 +68,11 @@ EXTRA_DIST += \
 	man1/chsh.1 \
 	man1/newgrp.1 \
 	man1/sg.1 \
+	man5/faillog.5 \
 	man5/limits.5 \
 	man5/porttime.5 \
 	man5/suauth.5 \
+	man8/faillog.8 \
 	man8/nologin.8 \
 	man8/vigr.8 \
 	man8/vipw.8
