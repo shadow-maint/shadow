@@ -102,20 +102,8 @@ static void endportent (void)
 static struct port *
 getportent(void)
 {
-	int  saveerr;
-
 	static char  buf[BUFSIZ];
 
-
-	/*
-	 * If the ports file is not open, open the file.  Do not rewind
-	 * since we want to search from the beginning each time.
-	 */
-
-	saveerr = errno;
-	if (NULL == ports)
-		setportent();
-	errno = saveerr;
 	if (NULL == ports)
 		return NULL;
 
