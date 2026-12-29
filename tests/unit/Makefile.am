@@ -11,6 +11,7 @@ check_PROGRAMS = \
     test_chkhash \
     test_chkname \
     test_defarg \
+    test_defer \
     test_stprintf \
     test_strtcpy \
     test_typetraits \
@@ -85,6 +86,18 @@ test_defarg_CFLAGS = \
 test_defarg_LDFLAGS = \
     $(NULL)
 test_defarg_LDADD = \
+    $(CMOCKA_LIBS) \
+    $(NULL)
+
+test_defer_SOURCES = \
+    test_defer.c \
+    $(NULL)
+test_defer_CFLAGS = \
+    $(AM_CFLAGS) \
+    $(NULL)
+test_defer_LDFLAGS = \
+    $(NULL)
+test_defer_LDADD = \
     $(CMOCKA_LIBS) \
     $(NULL)
 
