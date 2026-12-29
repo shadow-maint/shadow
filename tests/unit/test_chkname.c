@@ -74,6 +74,7 @@ test_is_valid_user_name_ok(MAYBE_UNUSED void ** _1)
 	assert_true(is_valid_user_name("_.-", false));
 	assert_true(is_valid_user_name(".007", false));
 	assert_true(is_valid_user_name("0_0", false));
+	assert_false(is_valid_user_name("08", false));
 	assert_true(is_valid_user_name("some_longish_user_name_sHould_also_be_valid.wHY_not", false));
 }
 
