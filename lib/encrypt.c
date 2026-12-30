@@ -17,7 +17,7 @@
 #include "prototypes.h"
 #include "defines.h"
 #include "shadowlog.h"
-#include "string/strcmp/strprefix.h"
+#include "string/strstr/strprefix.h"
 
 
 /*@exposed@*//*@null@*/char *pw_encrypt (const char *clear, const char *salt)

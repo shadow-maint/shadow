@@ -21,7 +21,7 @@
 #include "io/fprintf.h"
 #include "prototypes.h"
 #include "shadowlog.h"
-#include "string/strcmp/strprefix.h"
+#include "string/strstr/strprefix.h"
 #include "subordinateio.h"
 
 

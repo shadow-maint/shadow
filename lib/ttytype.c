@@ -20,7 +20,7 @@
 #include "io/fgets/fgets.h"
 #include "prototypes.h"
 #include "string/strcmp/streq.h"
-#include "string/strcmp/strprefix.h"
+#include "string/strstr/strprefix.h"
 #include "string/strtok/stpsep.h"
 
 

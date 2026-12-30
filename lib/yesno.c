@@ -17,7 +17,7 @@
 
 #include "alloc/malloc.h"
 #include "prototypes.h"
-#include "string/strcmp/strcaseprefix.h"
+#include "string/strstr/strcaseprefix.h"
 
 
 /*
