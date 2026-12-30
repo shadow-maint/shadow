@@ -14,6 +14,7 @@
 #include "string/strchr/strchrcnt.h"
 #include "string/strcmp/streq.h"
 #include "string/strdup/strdup.h"
+#include "string/strtok/astrsep2ls.h"
 #include "string/strtok/strsep2ls.h"
 
 #undef NDEBUG
@@ -232,6 +233,24 @@ comma_to_list(const char *comma)
 	strsep2ls(members, ",", n, array);
 
 	return array;
+}
+
+
+char **
+build_list(char *s)
+{
+	char    **l;
+	size_t  n;
+
+	l = astrsep2ls(s, ",");
+	if (l == NULL)
+		return NULL;
+
+	n = lslen(l);
+	if (streq(l[n-1], ""))
+		l[n-1] = NULL;
+
+	return l;
 }
 
 
