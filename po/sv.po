@@ -136,11 +136,11 @@ msgid_plural ""
 "%d failures since last login.\n"
 "Last was %s on %s.\n"
 msgstr[0] ""
-"%d inloggningsfel sedan föregående inloggning.\n"
-"Senast var %s den %s.\n"
+"%d inloggningsfel sedan senaste inloggningen.\n"
+"Senaste felet inträffade %s på %s.\n"
 msgstr[1] ""
-"%d flera inloggningsfel sedan föregående inloggningen.\n"
-"Senast var %s den %s.\n"
+"%d inloggningsfel sedan senaste inloggningen.\n"
+"Senaste felet inträffade %s på %s.\n"
 
 #: lib/find_new_gid.c:62
 #, c-format
