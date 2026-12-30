@@ -136,11 +136,11 @@ msgid_plural ""
 "%d failures since last login.\n"
 "Last was %s on %s.\n"
 msgstr[0] ""
-"%d inloggningsfel sedan föregående inloggning.\n"
-"Senast var %s den %s.\n"
+"%d inloggningsfel sedan senaste inloggningen.\n"
+"Senaste felet inträffade %s på %s.\n"
 msgstr[1] ""
-"%d flera inloggningsfel sedan föregående inloggningen.\n"
-"Senast var %s den %s.\n"
+"%d inloggningsfel sedan senaste inloggningen.\n"
+"Senaste felet inträffade %s på %s.\n"
 
 #: lib/find_new_gid.c:62
 #, c-format
@@ -531,7 +531,7 @@ msgid ""
 "Invalid ENCRYPT_METHOD value: '%s'.\n"
 "Defaulting to SHA512.\n"
 msgstr ""
-"Ogiltigt ENCRYPT_METHOD värde \"%s\".\n"
+"Ogiltigt ENCRYPT_METHOD-värde \"%s\".\n"
 "Faller tillbaka på SHA512.\n"
 
 #: lib/salt.c:415
@@ -1397,12 +1397,9 @@ msgid ""
 "                                counters and limits (if used with -r, -m,\n"
 "                                or -l) only for the specified LOGIN(s)\n"
 msgstr ""
-"  -u, --user INLOGGNING/INTERVALL        visa faillog-posten samt uppdatera "
-"räknare eller gränser\n"
-"                                räknare och gränser (om de används med -r, "
-"-m,\n"
-"                                eller -l) endast för angiven/angivna "
-"INLOGGNING(ar)\n"
+"  -u, --user INLOGGNING/INTERVALL        visa faillog-posten eller uppdatera\n"
+"                                räknare och gränser (om -r, -m eller -l\n"
+"                                används) endast för angivna INLOGGNINGAR\n"
 
 #: src/faillog.c:117 src/faillog.c:132 src/lastlog.c:137
 #, c-format
@@ -2068,7 +2065,7 @@ msgstr "Kan inte hitta användaren (%s)\n"
 #: src/login.c:1094 src/newgrp.c:297
 #, c-format
 msgid "%s: failure forking"
-msgstr "%s: misslyckande förgrening"
+msgstr "%s: kunde inte skapa en underprocess"
 
 #: src/login.c:1115
 #, c-format
@@ -2812,7 +2809,7 @@ msgstr "%s: raden är för lång i %s: %s…"
 #: src/useradd.c:770
 #, c-format
 msgid "%s: Cannot create backup file (%s)"
-msgstr "%s: säkerhetskopiafil (%s)"
+msgstr "%s: kan inte skapa säkerhetskopiefil (%s)"
 
 #: src/useradd.c:874 src/usermod.c:332
 #, c-format
@@ -3474,7 +3471,7 @@ msgid ""
 "  -S, --add-subids              add entries to sub[ug]id based on system "
 "defaults\n"
 msgstr ""
-"  -S, --add-subids              llägg till poster i sub[ug]id baserat på "
+"  -S, --add-subids              lägg till poster i sub[ug]id baserat på "
 "systemstandardvärden\n"
 
 #: src/usermod.c:500
