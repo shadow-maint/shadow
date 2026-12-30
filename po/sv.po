@@ -2100,7 +2100,6 @@ msgid ""
 "usage: %s <pid> <gid> <lowergid> <count> [ <gid> <lowergid> <count> ] ... \n"
 msgstr ""
 "användning: %s <pid> <gid> <LÄGRE_GID> <ANTAL> [ <gid> <LÄGRE_GID> <ANTAL> ] ... \n"
-"\n"
 
 #: src/newgidmap.c:104
 #, c-format
@@ -2179,7 +2178,6 @@ msgid ""
 "usage: %s <pid> <uid> <loweruid> <count> [ <uid> <loweruid> <count> ] ... \n"
 msgstr ""
 "användning: %s <pid> <uid> <LÄGRE_UID> <ANTAL> [ <uid> <LÄGRE_UID> <ANTAL> ] ... \n"
-"\n"
 
 #: src/newusers.c:146 src/pwck.c:150 src/usermod.c:469
 msgid "  -b, --badname                 allow bad names\n"
