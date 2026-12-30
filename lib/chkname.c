@@ -51,7 +51,7 @@ is_valid_name(const char *name, bool badnames)
 	 || streq(name, ".")
 	 || streq(name, "..")
 	 || strspn(name, "-")
-	 || strpbrk(name, " \"#',/:;")
+	 || strpbrk(name, " !\"#'&*+,/:;@|~")
 	 || strchriscntrl_c(name)
 	 || strisinteger(name))
 	{
