@@ -339,3 +339,27 @@ def test_passwd__set_expire(shadow: Shadow):
     assert shadow_entry.name == "tuser", "Incorrect username"
     assert shadow_entry.password is not None, "Password should not be None"
     assert shadow_entry.last_changed == 0, f"Expected last_changed=0, got {shadow_entry.last_changed}"
+
+
+@pytest.mark.topology(KnownTopology.Shadow)
+def test_passwd__status_all_accounts(shadow: Shadow):
+    """
+    :title: Display status for all accounts
+    :setup:
+        1. Create two test users
+    :steps:
+        1. Run passwd command to check status of all accounts
+    :expectedresults:
+        1. Output contains entries for both users
+    :customerscenario: False
+    """
+    shadow.useradd("tuser1")
+    shadow.useradd("tuser2")
+
+    result = shadow.passwd("-S -a")
+
+    assert result.rc == 0, f"Expected rc=0, got {result.rc}"
+    entries = PasswdStatusEntry.FromOutputAll(result.stdout)
+    names = [entry.name for entry in entries]
+    assert "tuser1" in names, f"Expected tuser1 in output: {result.stdout}"
+    assert "tuser2" in names, f"Expected tuser2 in output: {result.stdout}"
