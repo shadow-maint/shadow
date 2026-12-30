@@ -116,6 +116,7 @@ libshadow_la_SOURCES = \
 	isexpired.c \
 	limits.c \
 	list.c \
+	list.h \
 	lockpw.c \
 	loginprompt.c \
 	macro.h \
@@ -208,6 +209,8 @@ libshadow_la_SOURCES = \
 	shadow/passwd/sgetpwent.h \
 	shadow/shadow/sgetspent.c \
 	shadow/shadow/sgetspent.h \
+	shadow/subid/sgetsient.c \
+	shadow/subid/sgetsient.h \
 	shadowio.c \
 	shadowio.h \
 	shadowlog.c \
@@ -264,8 +267,6 @@ libshadow_la_SOURCES = \
 	string/strspn/strrspn.h \
 	string/strtok/stpsep.c \
 	string/strtok/stpsep.h \
-	string/strtok/astrsep2ls.c \
-	string/strtok/astrsep2ls.h \
 	string/strtok/strsep2arr.c \
 	string/strtok/strsep2arr.h \
 	string/strtok/strsep2ls.c \
