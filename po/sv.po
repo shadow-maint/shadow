@@ -2065,7 +2065,7 @@ msgstr "Kan inte hitta användaren (%s)\n"
 #: src/login.c:1094 src/newgrp.c:297
 #, c-format
 msgid "%s: failure forking"
-msgstr "%s: misslyckande förgrening"
+msgstr "%s: kunde inte skapa en underprocess"
 
 #: src/login.c:1115
 #, c-format
@@ -2809,7 +2809,7 @@ msgstr "%s: raden är för lång i %s: %s…"
 #: src/useradd.c:770
 #, c-format
 msgid "%s: Cannot create backup file (%s)"
-msgstr "%s: säkerhetskopiafil (%s)"
+msgstr "%s: kan inte skapa säkerhetskopiefil (%s)"
 
 #: src/useradd.c:874 src/usermod.c:332
 #, c-format
@@ -3471,7 +3471,7 @@ msgid ""
 "  -S, --add-subids              add entries to sub[ug]id based on system "
 "defaults\n"
 msgstr ""
-"  -S, --add-subids              llägg till poster i sub[ug]id baserat på "
+"  -S, --add-subids              lägg till poster i sub[ug]id baserat på "
 "systemstandardvärden\n"
 
 #: src/usermod.c:500
