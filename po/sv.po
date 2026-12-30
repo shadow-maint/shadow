@@ -531,7 +531,7 @@ msgid ""
 "Invalid ENCRYPT_METHOD value: '%s'.\n"
 "Defaulting to SHA512.\n"
 msgstr ""
-"Ogiltigt ENCRYPT_METHOD värde \"%s\".\n"
+"Ogiltigt ENCRYPT_METHOD-värde \"%s\".\n"
 "Faller tillbaka på SHA512.\n"
 
 #: lib/salt.c:415
@@ -1397,12 +1397,9 @@ msgid ""
 "                                counters and limits (if used with -r, -m,\n"
 "                                or -l) only for the specified LOGIN(s)\n"
 msgstr ""
-"  -u, --user INLOGGNING/INTERVALL        visa faillog-posten samt uppdatera "
-"räknare eller gränser\n"
-"                                räknare och gränser (om de används med -r, "
-"-m,\n"
-"                                eller -l) endast för angiven/angivna "
-"INLOGGNING(ar)\n"
+"  -u, --user INLOGGNING/INTERVALL        visa faillog-posten eller uppdatera\n"
+"                                räknare och gränser (om -r, -m eller -l\n"
+"                                används) endast för angivna INLOGGNINGAR\n"
 
 #: src/faillog.c:117 src/faillog.c:132 src/lastlog.c:137
 #, c-format
