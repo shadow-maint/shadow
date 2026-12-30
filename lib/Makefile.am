@@ -100,7 +100,6 @@ libshadow_la_SOURCES = \
 	getopt/getopt.c \
 	getopt/getopt.h \
 	getrange.c \
-	gettime.c \
 	groupio.c \
 	groupmem.c \
 	groupio.h \
@@ -279,6 +278,8 @@ libshadow_la_SOURCES = \
 	sulog.c \
 	sysconf.c \
 	sysconf.h \
+	time/date.c \
+	time/date.h \
 	time/day_to_str.c \
 	time/day_to_str.h \
 	ttytype.c \
