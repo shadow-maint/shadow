@@ -314,3 +314,52 @@ def test_passwd__delete_password(shadow: Shadow):
     assert shadow_entry is not None, "User should be found"
     assert shadow_entry.name == "tuser", "Incorrect username"
     shadow.tools.password.assert_empty(shadow_entry.password)
+
+
+@pytest.mark.topology(KnownTopology.Shadow)
+def test_passwd__set_expire(shadow: Shadow):
+    """
+    :title: Set password expiry
+    :setup:
+        1. Create a test user
+    :steps:
+        1. Run passwd command to set password expiry
+        2. Check the shadow entry
+    :expectedresults:
+        1. Command runs successfully
+        2. Shadow entry last_changed is 0, forcing password change on next login
+    :customerscenario: False
+    """
+    shadow.useradd("tuser")
+
+    shadow.passwd("--expire tuser")
+
+    shadow_entry = shadow.tools.getent.shadow("tuser")
+    assert shadow_entry is not None, "User should be found"
+    assert shadow_entry.name == "tuser", "Incorrect username"
+    assert shadow_entry.password is not None, "Password should not be None"
+    assert shadow_entry.last_changed == 0, f"Expected last_changed=0, got {shadow_entry.last_changed}"
+
+
+@pytest.mark.topology(KnownTopology.Shadow)
+def test_passwd__status_all_accounts(shadow: Shadow):
+    """
+    :title: Display status for all accounts
+    :setup:
+        1. Create two test users
+    :steps:
+        1. Run passwd command to check status of all accounts
+    :expectedresults:
+        1. Output contains entries for both users
+    :customerscenario: False
+    """
+    shadow.useradd("tuser1")
+    shadow.useradd("tuser2")
+
+    result = shadow.passwd("-S -a")
+
+    assert result.rc == 0, f"Expected rc=0, got {result.rc}"
+    entries = PasswdStatusEntry.FromOutputAll(result.stdout)
+    names = [entry.name for entry in entries]
+    assert "tuser1" in names, f"Expected tuser1 in output: {result.stdout}"
+    assert "tuser2" in names, f"Expected tuser2 in output: {result.stdout}"

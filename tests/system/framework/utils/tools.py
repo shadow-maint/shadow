@@ -674,6 +674,10 @@ class PasswdStatusEntry(object):
 
         raise ValueError(f"Unexpected passwd -S output: {stdout!r}")
 
+    @classmethod
+    def FromOutputAll(cls, stdout: str) -> list[PasswdStatusEntry]:
+        return [cls.FromOutput(line) for line in stdout.splitlines() if line.strip()]
+
 
 class LinuxToolsUtils(MultihostUtility[MultihostHost]):
     """
