@@ -5,3 +5,6 @@
 #include "config.h"
 
 #include "string/strdup/strdup.h"
+
+
+extern inline char *strdup_and_clear(const char *s);
